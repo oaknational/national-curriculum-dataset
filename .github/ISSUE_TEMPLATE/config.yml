@@ -1,0 +1,10 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Feedback on the curriculum content
+    url: https://www.gov.uk/government/consultations/education-for-all-a-national-curriculum-with-ambition-for-every-child
+    about: >-
+      Comments on what the curriculum itself says go to the Department for Education's
+      consultation feedback form, not to this repository.
+  - name: Report a security vulnerability
+    url: https://github.com/oaknational/national-curriculum-dataset/blob/main/SECURITY.md
+    about: Do not open an issue. Follow the security policy.

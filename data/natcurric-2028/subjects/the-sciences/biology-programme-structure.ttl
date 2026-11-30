@@ -1,0 +1,633 @@
+@prefix natcurric: <https://nationalcurriculum.uk/def/natcurric/> .
+@prefix nat: <https://nationalcurriculum.uk/id/2028/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+# =========================================================================
+# Draft national curriculum in England (2028) - Biology programme structure
+# =========================================================================
+
+<https://nationalcurriculum.uk/id/2028/biology-programme-structure>
+  a owl:Ontology ;
+  dc:title "Draft national curriculum in England (2028) - Biology programme structure"@en ;
+  dcterms:created "2026-11-30"^^xsd:date ;
+  dcterms:creator <https://www.gov.uk/government/organisations/department-for-education> ;
+  dcterms:description "Biology programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isPartOf <https://nationalcurriculum.uk/id/dataset/2028/biology-programme-structure> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:license <http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> ;
+  dcterms:modified "2026-11-30T14:07:37Z"^^xsd:dateTime ;
+  dcterms:rights "Crown copyright"@en ;
+  owl:imports <https://nationalcurriculum.uk/def/natcurric> ,
+    nat:curriculum ,
+    nat:temporal-structure ,
+    nat:the-sciences-knowledge-taxonomy ;
+  owl:versionIRI <https://nationalcurriculum.uk/id/2028/biology-programme-structure/0.1.0> ;
+  owl:versionInfo "0.1.0" ;
+  rdfs:comment "Biology programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  rdfs:label "Draft national curriculum in England (2028) - Biology programme structure"@en .
+
+nat:aim-biology-48068a89
+  a natcurric:Aim ;
+  natcurric:aimPosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "apply biological knowledge to real-life issues and consider how this knowledge can be used to address complex and emerging challenges, such as in responding to climate change and biodiversity loss, or to create new opportunities, such as by developing new medicines and vaccines"@en .
+
+nat:aim-biology-4e0a7762
+  a natcurric:Aim ;
+  natcurric:aimPosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "engage in practical and investigative biology, including fieldwork techniques, to explore living organisms and their environments, using practical experience to refine explanations of biological phenomena"@en .
+
+nat:aim-biology-527281cb
+  a natcurric:Aim ;
+  natcurric:aimPosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "develop understanding of how biological science is carried out and how biologists use observations and ideas to generate and refine explanations of the structures, functions and interactions of organisms, their life cycles, evolution and dependence upon their environments"@en .
+
+nat:aim-biology-ac816882
+  a natcurric:Aim ;
+  natcurric:aimPosition "5"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "reason with scientific knowledge, recognising how discussion and evidence-informed debate contribute to building and evaluating scientific understanding, and use critical thinking to distinguish evidence from opinion and to challenge misinformation when considering the personal, local and global applications of scientific knowledge"@en .
+
+nat:aim-biology-cba2ddc8
+  a natcurric:Aim ;
+  natcurric:aimPosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "build strong understanding of the biological ideas that explain the structures, functions, processes and interactions of living organisms, enabling pupils to use this knowledge to interpret evidence and make sense of the living world"@en .
+
+nat:contentgroup-ks1-biology-experimental-skills-and-strategies-e54a52ba
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-add-data-to-pre-prepared-charts-and-tables-and-use-these-to-b609fc15 ,
+    nat:contentdescriptor-carry-out-controlled-tests-making-simple-comparisons-by-f8bd8897 ,
+    nat:contentdescriptor-make-predictions-and-suggest-simple-approaches-to-gather-18df71e1 ,
+    nat:contentdescriptor-use-equipment-safely-and-use-simple-information-sources-to-1668a40e ;
+  natcurric:includesStrandOrSubStrand nat:substrand-experimental-skills-and-strategies-e54a52ba ;
+  natcurric:isContentGroupOf nat:scheme-ks1-biology ;
+  rdfs:label "Biology Key Stage 1 - Experimental skills and strategies"@en .
+
+nat:contentgroup-ks1-biology-scientific-attitudes-language-and-ways-of-thinking-and-02a18f04
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-ask-simple-scientific-questions-based-on-everyday-c63d5481 ,
+    nat:contentdescriptor-distinguish-between-the-meaning-of-scientific-vocabulary-e655c414 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-scientific-attitudes-language-and-ways-of-thinking-and-02a18f04 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-biology ;
+  rdfs:label "Biology Key Stage 1 - Scientific attitudes, language and ways of thinking and reasoning"@en .
+
+nat:contentgroup-ks1-biology-year-1-strand-the-sciences-ecosystems-biodiversity-and-sustainability
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-1 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-observe-how-local-weather-and-day-length-changes-across-the-d56f2b6f ,
+    nat:contentdescriptor-observe-that-the-appearance-and-growth-of-some-local-plants-1b41f8f9 ,
+    nat:contentdescriptor-observe-that-the-behaviour-of-some-local-animals-changes-0e293343 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-ecosystems-biodiversity-and-sustainability ;
+  natcurric:isContentGroupOf nat:scheme-ks1-biology ;
+  rdfs:label "Biology Year 1 - Ecosystems, biodiversity and sustainability"@en .
+
+nat:contentgroup-ks1-biology-year-1-strand-the-sciences-plant-animal-and-human-health
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-1 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-recognise-that-some-parts-of-plants-are-eaten-as-food-deb5c683 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-plant-animal-and-human-health ;
+  natcurric:isContentGroupOf nat:scheme-ks1-biology ;
+  rdfs:label "Biology Year 1 - Plant, animal and human health"@en .
+
+nat:contentgroup-ks1-biology-year-1-strand-the-sciences-structures-and-processes-of-living-organisms
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-1 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-observe-and-identify-the-parts-of-the-human-body-associated-bd037f22 ,
+    nat:contentdescriptor-observe-the-structure-of-flowering-plants-that-includes-7f30b6ab ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-structures-and-processes-of-living-organisms ;
+  natcurric:isContentGroupOf nat:scheme-ks1-biology ;
+  rdfs:label "Biology Year 1 - Structures and processes of living organisms"@en .
+
+nat:contentgroup-ks1-biology-year-1-strand-the-sciences-variation-classification-and-evolution
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-1 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-compare-observable-features-of-humans-and-other-familiar-7cd81191 ,
+    nat:contentdescriptor-identify-and-name-a-range-of-common-and-local-vertebrates-fd45bdb5 ,
+    nat:contentdescriptor-observe-and-name-a-variety-of-local-garden-and-wild-0a077fbb ,
+    nat:contentdescriptor-recognise-that-humans-are-mammals-5dd3f370 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-variation-classification-and-evolution ;
+  natcurric:isContentGroupOf nat:scheme-ks1-biology ;
+  rdfs:label "Biology Year 1 - Variation, classification and evolution"@en .
+
+nat:contentgroup-ks1-biology-year-2-strand-the-sciences-ecosystems-biodiversity-and-sustainability
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-2 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-how-plants-grow-and-can-provide-food-for-humans-and-other-8ae8e162 ,
+    nat:contentdescriptor-observe-and-name-a-variety-of-local-habitats-and-the-18530a5a ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-ecosystems-biodiversity-and-sustainability ;
+  natcurric:isContentGroupOf nat:scheme-ks1-biology ;
+  rdfs:label "Biology Year 2 - Ecosystems, biodiversity and sustainability"@en .
+
+nat:contentgroup-ks1-biology-year-2-strand-the-sciences-life-cycles-and-inheritance
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-2 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-compare-the-common-observable-features-of-individuals-fd5d308a ,
+    nat:contentdescriptor-recognise-that-vertebrates-have-offspring-which-grow-into-f71175ca ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-life-cycles-and-inheritance ;
+  natcurric:isContentGroupOf nat:scheme-ks1-biology ;
+  rdfs:label "Biology Year 2 - Life cycles and inheritance"@en .
+
+nat:contentgroup-ks1-biology-year-2-strand-the-sciences-plant-animal-and-human-health
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-2 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-the-importance-for-humans-of-physical-activity-a-balanced-02d5acef ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-plant-animal-and-human-health ;
+  natcurric:isContentGroupOf nat:scheme-ks1-biology ;
+  rdfs:label "Biology Year 2 - Plant, animal and human health"@en .
+
+nat:contentgroup-ks1-biology-year-2-strand-the-sciences-structures-and-processes-of-living-organisms
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-2 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-observe-that-mature-plants-need-light-a-suitable-1ed61e15 ,
+    nat:contentdescriptor-the-differences-between-things-that-are-alive-once-alive-0a1ccf9d ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-structures-and-processes-of-living-organisms ;
+  natcurric:isContentGroupOf nat:scheme-ks1-biology ;
+  rdfs:label "Biology Year 2 - Structures and processes of living organisms"@en .
+
+nat:contentgroup-ks1-biology-year-2-strand-the-sciences-variation-classification-and-evolution
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-2 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-understand-that-most-living-things-live-in-habitats-to-5af8a0ca ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-variation-classification-and-evolution ;
+  natcurric:isContentGroupOf nat:scheme-ks1-biology ;
+  rdfs:label "Biology Year 2 - Variation, classification and evolution"@en .
+
+nat:contentgroup-ks2-biology-experimental-skills-and-strategies-e54a52ba
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-carry-out-controlled-tests-making-simple-comparisons-by-ad45d3ea ,
+    nat:contentdescriptor-identify-strengths-and-limitations-of-the-approach-used-9a89f56d ,
+    nat:contentdescriptor-plan-approaches-based-on-prior-knowledge-including-by-e4c9a63c ,
+    nat:contentdescriptor-record-and-represent-data-using-tables-venn-and-carroll-3701d4f7 ,
+    nat:contentdescriptor-use-equipment-safely-and-use-information-sources-5b2aa24d ;
+  natcurric:includesStrandOrSubStrand nat:substrand-experimental-skills-and-strategies-e54a52ba ;
+  natcurric:isContentGroupOf nat:scheme-ks2-biology ;
+  rdfs:label "Biology Key Stage 2 - Experimental skills and strategies"@en .
+
+nat:contentgroup-ks2-biology-mathematical-skills-and-techniques-691db0dd
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-choose-suitable-units-and-simple-representations-for-c390a90b ;
+  natcurric:includesStrandOrSubStrand nat:substrand-mathematical-skills-and-techniques-691db0dd ;
+  natcurric:isContentGroupOf nat:scheme-ks2-biology ;
+  rdfs:label "Biology Key Stage 2 - Mathematical skills and techniques"@en .
+
+nat:contentgroup-ks2-biology-scientific-attitudes-language-and-ways-of-thinking-and-02a18f04
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-ask-scientific-questions-and-make-predictions-based-on-54bd644a ,
+    nat:contentdescriptor-contemporary-scientists-and-others-who-use-scientific-97976949 ,
+    nat:contentdescriptor-make-connections-across-the-sciences-and-with-other-5c330848 ,
+    nat:contentdescriptor-review-simply-presented-information-and-claims-related-to-ef7a91c7 ,
+    nat:contentdescriptor-understand-how-scientific-ideas-have-developed-over-time-b5b18eac ,
+    nat:contentdescriptor-use-evidence-models-diagrams-data-and-observations-to-9712e48a ,
+    nat:contentdescriptor-use-scientific-vocabulary-with-confidence-fluency-accuracy-6fc4af87 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-scientific-attitudes-language-and-ways-of-thinking-and-02a18f04 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-biology ;
+  rdfs:label "Biology Key Stage 2 - Scientific attitudes, language and ways of thinking and reasoning"@en .
+
+nat:contentgroup-ks2-biology-year-3-strand-the-sciences-ecosystems-biodiversity-and-sustainability
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-3 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-how-some-living-and-non-living-things-decay-and-others-do-4c4d3661 ,
+    nat:contentdescriptor-observe-that-different-types-of-soil-are-made-from-0def2885 ,
+    nat:contentdescriptor-the-importance-of-healthy-soils-for-plant-growth-b6a686cc ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-ecosystems-biodiversity-and-sustainability ;
+  natcurric:isContentGroupOf nat:scheme-ks2-biology ;
+  rdfs:label "Biology Year 3 - Ecosystems, biodiversity and sustainability"@en .
+
+nat:contentgroup-ks2-biology-year-3-strand-the-sciences-life-cycles-and-inheritance
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-3 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-how-the-function-of-most-flowers-is-to-produce-fruit-which-7ca8c4eb ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-life-cycles-and-inheritance ;
+  natcurric:isContentGroupOf nat:scheme-ks2-biology ;
+  rdfs:label "Biology Year 3 - Life cycles and inheritance"@en .
+
+nat:contentgroup-ks2-biology-year-3-strand-the-sciences-structures-and-processes-of-living-organisms
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-3 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-identify-and-describe-the-functions-of-different-parts-of-04860891 ,
+    nat:contentdescriptor-recognise-that-humans-and-some-other-animals-have-internal-16aae72f ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-structures-and-processes-of-living-organisms ;
+  natcurric:isContentGroupOf nat:scheme-ks2-biology ;
+  rdfs:label "Biology Year 3 - Structures and processes of living organisms"@en .
+
+nat:contentgroup-ks2-biology-year-3-strand-the-sciences-variation-classification-and-evolution
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-3 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-compare-human-skeletons-with-other-vertebrate-skeletons-59c07240 ,
+    nat:contentdescriptor-recognise-that-vertebrates-have-a-backbone-and-an-internal-7f477f6e ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-variation-classification-and-evolution ;
+  natcurric:isContentGroupOf nat:scheme-ks2-biology ;
+  rdfs:label "Biology Year 3 - Variation, classification and evolution"@en .
+
+nat:contentgroup-ks2-biology-year-4-strand-the-sciences-ecosystems-biodiversity-and-sustainability
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-4 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-construct-and-interpret-a-variety-of-food-chains-4e310170 ,
+    nat:contentdescriptor-how-changes-to-the-environment-can-affect-the-food-chains-ad43a91f ,
+    nat:contentdescriptor-how-human-actions-have-led-to-a-reduction-in-some-insect-b2ed80a4 ,
+    nat:contentdescriptor-recognise-that-animals-cannot-produce-their-own-food-and-so-9f9ac709 ,
+    nat:contentdescriptor-the-diet-of-a-variety-of-familiar-mammals-that-are-56b8c31a ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-ecosystems-biodiversity-and-sustainability ;
+  natcurric:isContentGroupOf nat:scheme-ks2-biology ;
+  rdfs:label "Biology Year 4 - Ecosystems, biodiversity and sustainability"@en .
+
+nat:contentgroup-ks2-biology-year-4-strand-the-sciences-life-cycles-and-inheritance
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-4 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-how-flowers-can-be-pollinated-by-insects-other-animals-and-6311c3ca ,
+    nat:contentdescriptor-observe-that-seeds-are-dispersed-in-different-ways-b778776b ,
+    nat:contentdescriptor-pollination-happens-when-pollen-is-transferred-from-the-058f4940 ,
+    nat:contentdescriptor-the-stages-of-the-life-cycle-of-a-flowering-plant-12da0c39 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-life-cycles-and-inheritance ;
+  natcurric:isContentGroupOf nat:scheme-ks2-biology ;
+  rdfs:label "Biology Year 4 - Life cycles and inheritance"@en .
+
+nat:contentgroup-ks2-biology-year-5-strand-the-sciences-ecosystems-biodiversity-and-sustainability
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-5 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-biodiversity-which-is-the-variety-of-living-things-in-a-6c27b80f ,
+    nat:contentdescriptor-how-greater-biodiversity-can-increase-the-resilience-of-bb0a4fa0 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-ecosystems-biodiversity-and-sustainability ;
+  natcurric:isContentGroupOf nat:scheme-ks2-biology ;
+  rdfs:label "Biology Year 5 - Ecosystems, biodiversity and sustainability"@en .
+
+nat:contentgroup-ks2-biology-year-5-strand-the-sciences-life-cycles-and-inheritance
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-5 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-compare-the-life-cycles-of-different-vertebrates-and-916974d2 ,
+    nat:contentdescriptor-how-human-activity-and-changing-climate-are-affecting-how-eac9ba26 ,
+    nat:contentdescriptor-understand-that-humans-grow-and-develop-through-the-main-57f6adc2 ,
+    nat:contentdescriptor-understand-that-most-animals-reproduce-sexually-and-produce-25da5d8f ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-life-cycles-and-inheritance ;
+  natcurric:isContentGroupOf nat:scheme-ks2-biology ;
+  rdfs:label "Biology Year 5 - Life cycles and inheritance"@en .
+
+nat:contentgroup-ks2-biology-year-5-strand-the-sciences-variation-classification-and-evolution
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-5 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-understand-that-animals-can-be-classified-into-vertebrates-50e994ed ,
+    nat:contentdescriptor-understand-that-plants-can-be-classified-into-flowering-and-2a48db77 ,
+    nat:contentdescriptor-use-branching-keys-to-identify-and-name-a-variety-of-plants-cb6abc88 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-variation-classification-and-evolution ;
+  natcurric:isContentGroupOf nat:scheme-ks2-biology ;
+  rdfs:label "Biology Year 5 - Variation, classification and evolution"@en .
+
+nat:contentgroup-ks2-biology-year-6-strand-the-sciences-human-impact-on-the-biological-world
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-6 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-how-human-actions-can-affect-a-range-of-habitats-in-91c7da0c ,
+    nat:contentdescriptor-how-medicines-can-be-used-to-treat-ill-health-by-reducing-2d4f1381 ,
+    nat:contentdescriptor-recognise-that-vaccinations-can-be-used-to-prevent-some-12f8c811 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-human-impact-on-the-biological-world ;
+  natcurric:isContentGroupOf nat:scheme-ks2-biology ;
+  rdfs:label "Biology Year 6 - Human impact on the biological world"@en .
+
+nat:contentgroup-ks2-biology-year-6-strand-the-sciences-plant-animal-and-human-health
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-6 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-how-environment-and-lifestyle-can-affect-physical-and-54feed50 ,
+    nat:contentdescriptor-how-humans-need-the-right-types-and-amounts-of-nutrients-ced7750f ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-plant-animal-and-human-health ;
+  natcurric:isContentGroupOf nat:scheme-ks2-biology ;
+  rdfs:label "Biology Year 6 - Plant, animal and human health"@en .
+
+nat:contentgroup-ks2-biology-year-6-strand-the-sciences-structures-and-processes-of-living-organisms
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-6 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-observe-that-most-seeds-do-not-need-light-to-germinate-but-84754d49 ,
+    nat:contentdescriptor-observe-that-seeds-need-water-and-a-suitable-temperature-to-d7d04782 ,
+    nat:contentdescriptor-the-need-for-carbon-dioxide-for-the-growth-of-mature-plants-0b07ab97 ,
+    nat:contentdescriptor-understand-that-in-light-plants-produce-oxygen-that-is-1ca7fde5 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-structures-and-processes-of-living-organisms ;
+  natcurric:isContentGroupOf nat:scheme-ks2-biology ;
+  rdfs:label "Biology Year 6 - Structures and processes of living organisms"@en .
+
+nat:contentgroup-ks2-biology-year-6-strand-the-sciences-variation-classification-and-evolution
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-6 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-how-fossils-provide-evidence-of-evolution-and-extinction-df7ebf15 ,
+    nat:contentdescriptor-how-groups-of-animals-and-plants-may-become-extinct-when-9cea60a6 ,
+    nat:contentdescriptor-how-human-activity-can-cause-environmental-change-which-may-8ad86127 ,
+    nat:contentdescriptor-identify-that-groups-of-living-organisms-have-changed-over-d5206dda ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-variation-classification-and-evolution ;
+  natcurric:isContentGroupOf nat:scheme-ks2-biology ;
+  rdfs:label "Biology Year 6 - Variation, classification and evolution"@en .
+
+nat:contentgroup-ks3-biology-experimental-skills-and-strategies-e54a52ba
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-follow-procedures-and-methods-to-answer-questions-explore-38cb2b05 ,
+    nat:contentdescriptor-identify-independent-dependent-and-control-variables-decide-5339dcab ,
+    nat:contentdescriptor-interpret-findings-draw-conclusions-and-develop-379ef226 ,
+    nat:contentdescriptor-make-and-record-observations-and-measurements-objectively-caf2c1d6 ,
+    nat:contentdescriptor-review-techniques-data-and-results-and-identify-anomalies-11655c9f ,
+    nat:contentdescriptor-use-appropriate-apparatus-materials-and-instruments-to-0482ca34 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-experimental-skills-and-strategies-e54a52ba ;
+  natcurric:isContentGroupOf nat:scheme-ks3-biology ;
+  rdfs:label "Biology Key Stage 3 - Experimental skills and strategies"@en .
+
+nat:contentgroup-ks3-biology-mathematical-skills-and-techniques-691db0dd
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-calculate-unknown-values-in-proportional-relationships-f0a3065c ,
+    nat:contentdescriptor-make-sense-of-and-use-various-types-of-relationships-d0effda3 ,
+    nat:contentdescriptor-plot-graphs-from-scientific-data-choosing-appropriate-b26dc91a ,
+    nat:contentdescriptor-select-appropriate-units-for-physical-quantities-including-c41b32b3 ,
+    nat:contentdescriptor-think-with-2-d-or-3-d-representations-of-systems-or-objects-3fe31ab2 ,
+    nat:contentdescriptor-use-estimates-to-check-measurements-and-calculated-values-01e3e3e0 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-mathematical-skills-and-techniques-691db0dd ;
+  natcurric:isContentGroupOf nat:scheme-ks3-biology ;
+  rdfs:label "Biology Key Stage 3 - Mathematical skills and techniques"@en .
+
+nat:contentgroup-ks3-biology-scientific-attitudes-language-and-ways-of-thinking-and-02a18f04
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-apply-general-scientific-principles-to-specific-cases-to-16851271 ,
+    nat:contentdescriptor-apply-scientific-ideas-processes-and-ways-of-thinking-in-a273a64e ,
+    nat:contentdescriptor-collaborate-constructively-and-resiliently-with-others-in-a5a69c76 ,
+    nat:contentdescriptor-describe-systems-in-terms-of-parts-interactions-and-4835d46d ,
+    nat:contentdescriptor-interpret-data-to-identify-patterns-and-trends-present-10c3551a ,
+    nat:contentdescriptor-recognise-and-use-simple-physical-diagrammatic-or-1d060e83 ,
+    nat:contentdescriptor-review-information-and-claims-related-to-scientific-issues-d06f1ef0 ,
+    nat:contentdescriptor-understand-that-scientific-ideas-developed-across-cultures-d66e21aa ,
+    nat:contentdescriptor-use-data-and-observations-to-identify-patterns-and-develop-ec305121 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-scientific-attitudes-language-and-ways-of-thinking-and-02a18f04 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-biology ;
+  rdfs:label "Biology Key Stage 3 - Scientific attitudes, language and ways of thinking and reasoning"@en .
+
+nat:contentgroup-ks3-biology-strand-the-sciences-ecosystems-biodiversity-and-sustainability
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-compare-and-contrast-the-organisms-living-in-two-d49c6763 ,
+    nat:contentdescriptor-how-climate-change-can-impact-organisms-and-ecosystems-b230249b ,
+    nat:contentdescriptor-how-organisms-affect-and-are-affected-by-the-environment-on-ede51913 ,
+    nat:contentdescriptor-how-some-animals-live-in-groups-of-varying-size-and-social-e8020c40 ,
+    nat:contentdescriptor-the-different-levels-of-organisation-in-an-ecosystem-from-49b04d7e ,
+    nat:contentdescriptor-the-interdependence-of-fungi-plants-and-animals-including-8a194f52 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-ecosystems-biodiversity-and-sustainability ;
+  natcurric:isContentGroupOf nat:scheme-ks3-biology ;
+  rdfs:label "Biology Key Stage 3 - Ecosystems, biodiversity and sustainability"@en .
+
+nat:contentgroup-ks3-biology-strand-the-sciences-human-impact-on-the-biological-world
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-how-conservation-and-sustainability-can-help-restore-db773f75 ,
+    nat:contentdescriptor-recognise-that-some-medicines-treat-the-symptoms-of-ill-a3816660 ,
+    nat:contentdescriptor-the-positive-and-negative-effects-humans-can-have-on-14f8d091 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-human-impact-on-the-biological-world ;
+  natcurric:isContentGroupOf nat:scheme-ks3-biology ;
+  rdfs:label "Biology Key Stage 3 - Human impact on the biological world"@en .
+
+nat:contentgroup-ks3-biology-strand-the-sciences-life-cycles-and-inheritance
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-a-simple-model-of-the-genome-including-chromosomes-genes-1361f73b ,
+    nat:contentdescriptor-fertilisation-gestation-and-birth-as-stages-in-human-sexual-2ce5dac4 ,
+    nat:contentdescriptor-heredity-as-the-transmission-of-genetic-information-stored-0afcdaf4 ,
+    nat:contentdescriptor-sexual-reproduction-in-flowering-plants-including-59dc35bb ,
+    nat:contentdescriptor-the-structure-and-functions-of-reproductive-systems-in-c0e7c778 ,
+    nat:contentdescriptor-the-structure-and-functions-of-the-male-and-female-human-2965d785 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-life-cycles-and-inheritance ;
+  natcurric:isContentGroupOf nat:scheme-ks3-biology ;
+  rdfs:label "Biology Key Stage 3 - Life cycles and inheritance"@en .
+
+nat:contentgroup-ks3-biology-strand-the-sciences-plant-animal-and-human-health
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-how-behaviours-and-environmental-factors-can-increase-or-4d91197d ,
+    nat:contentdescriptor-how-exercise-asthma-and-vaping-or-smoking-affect-the-gas-0abe1847 ,
+    nat:contentdescriptor-how-imbalanced-diets-can-contribute-to-obesity-starvation-812a04d6 ,
+    nat:contentdescriptor-how-infectious-diseases-can-spread-in-plants-and-animals-92c875b4 ,
+    nat:contentdescriptor-how-pathogens-cause-infectious-diseases-in-plants-and-be191de6 ,
+    nat:contentdescriptor-how-recreational-drug-use-and-substance-misuse-can-affect-57aa1fd5 ,
+    nat:contentdescriptor-recognise-that-dietary-requirements-vary-between-782ea32b ,
+    nat:contentdescriptor-the-content-of-a-healthy-human-diet-and-why-carbohydrates-2884199d ,
+    nat:contentdescriptor-the-impact-of-extreme-heat-on-health-184eac35 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-plant-animal-and-human-health ;
+  natcurric:isContentGroupOf nat:scheme-ks3-biology ;
+  rdfs:label "Biology Key Stage 3 - Plant, animal and human health"@en .
+
+nat:contentgroup-ks3-biology-strand-the-sciences-structures-and-processes-of-living-organisms
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-photosynthesis-in-plants-as-the-process-by-which-plants-b279fdf5 ,
+    nat:contentdescriptor-processes-structure-and-functions-that-support-exchange-and-7a46e91c ,
+    nat:contentdescriptor-similarities-and-differences-between-plant-and-animal-cells-7ce82134 ,
+    nat:contentdescriptor-the-adaptations-of-leaves-for-photosynthesis-and-the-role-69834654 ,
+    nat:contentdescriptor-the-structure-and-functions-of-the-skeleton-and-muscles-in-d00eedd2 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-structures-and-processes-of-living-organisms ;
+  natcurric:isContentGroupOf nat:scheme-ks3-biology ;
+  rdfs:label "Biology Key Stage 3 - Structures and processes of living organisms"@en .
+
+nat:contentgroup-ks3-biology-strand-the-sciences-thinking-and-working-scientifically-in-biology
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-biological-methods-including-microscopy-and-fieldwork-aba4a4f1 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-thinking-and-working-scientifically-in-biology ;
+  natcurric:isContentGroupOf nat:scheme-ks3-biology ;
+  rdfs:label "Biology Key Stage 3 - Thinking and working scientifically in biology"@en .
+
+nat:contentgroup-ks3-biology-strand-the-sciences-variation-classification-and-evolution
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-how-variation-competition-and-reproduction-can-lead-to-0cbcd29d ,
+    nat:contentdescriptor-identification-and-classification-of-organisms-into-groups-6981fc18 ,
+    nat:contentdescriptor-variation-between-individuals-within-a-species-which-can-be-ea574ccc ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-variation-classification-and-evolution ;
+  natcurric:isContentGroupOf nat:scheme-ks3-biology ;
+  rdfs:label "Biology Key Stage 3 - Variation, classification and evolution"@en .
+
+nat:contentgroup-ks4-biology-experimental-skills-and-strategies-e54a52ba
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-follow-plan-and-adapt-procedures-including-investigations-3e191f63 ,
+    nat:contentdescriptor-interpret-observations-and-data-to-identify-patterns-trends-e058759e ,
+    nat:contentdescriptor-make-observations-and-measurements-including-repeat-1afe9fdd ,
+    nat:contentdescriptor-review-data-and-methods-in-terms-of-accuracy-precision-667b29cf ,
+    nat:contentdescriptor-set-up-and-manipulate-apparatus-and-consider-risk-and-fa2639c6 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-experimental-skills-and-strategies-e54a52ba ;
+  natcurric:isContentGroupOf nat:scheme-ks4-biology ;
+  rdfs:label "Biology Key Stage 4 - Experimental skills and strategies"@en .
+
+nat:contentgroup-ks4-biology-mathematical-skills-and-techniques-691db0dd
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-perform-multi-step-calculations-including-negative-numbers-069594b1 ,
+    nat:contentdescriptor-plot-appropriate-graphs-of-data-to-identify-trends-and-134ee7a4 ,
+    nat:contentdescriptor-recognise-calculate-and-use-rates-of-change-quantity-per-e76ccf59 ,
+    nat:contentdescriptor-recognise-relationships-that-express-proportion-and-inverse-f02f84d8 ,
+    nat:contentdescriptor-use-estimation-to-verify-that-calculated-values-are-of-the-a5ea164e ,
+    nat:contentdescriptor-use-precise-scientific-definitions-si-units-prefixes-powers-6ff25c4e ,
+    nat:contentdescriptor-use-spreadsheets-or-equivalent-to-predict-values-and-78da9878 ,
+    nat:contentdescriptor-use-statistical-methods-to-handle-scientific-data-6d58cb65 ,
+    nat:contentdescriptor-use-symbols-and-numbers-in-decimal-form-substitute-values-a77fd4ff ;
+  natcurric:includesStrandOrSubStrand nat:substrand-mathematical-skills-and-techniques-691db0dd ;
+  natcurric:isContentGroupOf nat:scheme-ks4-biology ;
+  rdfs:label "Biology Key Stage 4 - Mathematical skills and techniques"@en .
+
+nat:contentgroup-ks4-biology-scientific-attitudes-language-and-ways-of-thinking-and-02a18f04
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-critically-evaluate-explanations-counterclaims-reasoning-404f21a0 ,
+    nat:contentdescriptor-evaluate-the-personal-social-economic-and-environmental-d11e1c69 ,
+    nat:contentdescriptor-interpret-patterns-trends-and-relationships-in-observations-e9b3779d ,
+    nat:contentdescriptor-present-scientific-methods-data-ideas-and-implications-in-a-54a1d0e9 ,
+    nat:contentdescriptor-understand-how-the-sciences-address-societal-challenges-48a42286 ,
+    nat:contentdescriptor-understand-that-scientific-explanations-are-developed-8b4d3ef8 ,
+    nat:contentdescriptor-use-inductive-deductive-and-abductive-reasoning-to-reach-ddc79eda ,
+    nat:contentdescriptor-use-physical-descriptive-diagrammatic-abstract-numerical-3ac36649 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-scientific-attitudes-language-and-ways-of-thinking-and-02a18f04 ;
+  natcurric:isContentGroupOf nat:scheme-ks4-biology ;
+  rdfs:label "Biology Key Stage 4 - Scientific attitudes, language and ways of thinking and reasoning"@en .
+
+nat:contentgroup-ks4-biology-strand-the-sciences-ecosystems-biodiversity-and-sustainability
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-changes-in-population-which-result-in-species-becoming-e55258cb ,
+    nat:contentdescriptor-how-abiotic-and-biotic-factors-can-affect-biodiversity-8c4aac05 ,
+    nat:contentdescriptor-how-biomass-originates-with-the-producer-and-is-transferred-541548ac ,
+    nat:contentdescriptor-how-field-investigation-can-be-used-to-measure-and-5bf796cf ,
+    nat:contentdescriptor-how-higher-biodiversity-improves-the-resilience-of-e9b836fe ,
+    nat:contentdescriptor-how-some-species-have-become-extinct-as-a-result-of-human-61406793 ,
+    nat:contentdescriptor-measuring-and-valuing-biodiversity-at-genetic-species-and-582621e0 ,
+    nat:contentdescriptor-the-impacts-of-climate-change-on-animals-plants-and-2cbe7d27 ,
+    nat:contentdescriptor-the-role-of-microorganisms-in-cycling-materials-through-1b34eb5e ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-ecosystems-biodiversity-and-sustainability ;
+  natcurric:isContentGroupOf nat:scheme-ks4-biology ;
+  rdfs:label "Biology Key Stage 4 - Ecosystems, biodiversity and sustainability"@en .
+
+nat:contentgroup-ks4-biology-strand-the-sciences-human-impact-on-the-biological-world
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-how-biological-knowledge-is-used-to-reduce-or-prevent-the-e26bff1f ,
+    nat:contentdescriptor-how-biologists-apply-biological-knowledge-to-reduce-the-05a7aa46 ,
+    nat:contentdescriptor-how-sustainable-systems-have-a-positive-impact-on-organisms-49aeaf72 ,
+    nat:contentdescriptor-possible-biotechnical-and-agricultural-solutions-including-72581460 ,
+    nat:contentdescriptor-the-importance-of-biodiversity-and-the-benefits-and-6d9e15ef ,
+    nat:contentdescriptor-the-process-of-discovering-and-developing-potential-new-294edf97 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-human-impact-on-the-biological-world ;
+  natcurric:isContentGroupOf nat:scheme-ks4-biology ;
+  rdfs:label "Biology Key Stage 4 - Human impact on the biological world"@en .
+
+nat:contentgroup-ks4-biology-strand-the-sciences-life-cycles-and-inheritance
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-genetic-technology-as-a-process-that-involves-modifying-the-0c1e9655 ,
+    nat:contentdescriptor-genetic-variation-resulting-from-mutation-including-66e8d656 ,
+    nat:contentdescriptor-hormonal-and-non-hormonal-methods-of-contraception-b892c7b7 ,
+    nat:contentdescriptor-lifestyle-factors-and-behaviour-that-can-affect-fertility-f64d7446 ,
+    nat:contentdescriptor-meiosis-gametes-and-the-role-of-sexual-and-asexual-88e2f8c8 ,
+    nat:contentdescriptor-models-of-single-gene-inheritance-including-dominant-and-25624a6c ,
+    nat:contentdescriptor-recognise-that-the-brain-changes-over-time-500d67ce ,
+    nat:contentdescriptor-the-function-of-stem-cells-in-embryonic-and-adult-animals-9c7e934e ,
+    nat:contentdescriptor-the-interactions-of-oestrogen-and-progesterone-in-the-f22f7323 ,
+    nat:contentdescriptor-the-process-of-mitosis-in-growth-including-the-cell-cycle-ab70ee20 ,
+    nat:contentdescriptor-the-role-of-chromosomes-in-sex-determination-in-humans-9397aa2a ,
+    nat:contentdescriptor-the-roles-of-hormones-in-human-reproduction-including-73ec9f78 ,
+    nat:contentdescriptor-the-structure-of-dna-and-how-the-genome-interacts-with-the-67464fe6 ,
+    nat:contentdescriptor-understand-that-many-animals-learn-including-humans-and-can-2625a456 ,
+    nat:contentdescriptor-understand-that-most-phenotypic-features-are-affected-by-3a124c85 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-life-cycles-and-inheritance ;
+  natcurric:isContentGroupOf nat:scheme-ks4-biology ;
+  rdfs:label "Biology Key Stage 4 - Life cycles and inheritance"@en .
+
+nat:contentgroup-ks4-biology-strand-the-sciences-plant-animal-and-human-health
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-how-lifestyle-factors-can-increase-the-likelihood-of-some-1ebbc5d2 ,
+    nat:contentdescriptor-how-many-non-communicable-human-diseases-are-caused-by-a-478ad711 ,
+    nat:contentdescriptor-infectious-diseases-in-plants-and-animals-including-how-fbb896b2 ,
+    nat:contentdescriptor-the-benefits-risks-and-ethical-implications-of-applications-1735ed52 ,
+    nat:contentdescriptor-the-role-of-the-human-immune-system-in-defence-against-b53af75b ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-plant-animal-and-human-health ;
+  natcurric:isContentGroupOf nat:scheme-ks4-biology ;
+  rdfs:label "Biology Key Stage 4 - Plant, animal and human health"@en .
+
+nat:contentgroup-ks4-biology-strand-the-sciences-structures-and-processes-of-living-organisms
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-how-a-variety-of-environmental-factors-have-an-effect-on-96eb1827 ,
+    nat:contentdescriptor-how-a-variety-of-factors-impact-the-requirements-of-c2424a71 ,
+    nat:contentdescriptor-how-all-living-organisms-control-their-internal-environment-f490d45b ,
+    nat:contentdescriptor-how-during-cellular-respiration-atp-is-made-as-molecules-of-412fe8d0 ,
+    nat:contentdescriptor-photosynthesis-in-plants-including-the-two-stage-model-used-a3fa88f3 ,
+    nat:contentdescriptor-recognise-that-all-life-depends-on-biological-molecules-d8901263 ,
+    nat:contentdescriptor-the-differences-between-the-main-sub-cellular-structures-of-10ad2cbd ,
+    nat:contentdescriptor-the-mechanism-of-enzymes-5f9ff2cd ,
+    nat:contentdescriptor-the-processes-of-aerobic-and-anaerobic-respiration-f2e93549 ,
+    nat:contentdescriptor-the-processes-structure-and-functions-that-support-exchange-cfb7c7fb ,
+    nat:contentdescriptor-the-structure-and-function-of-biological-molecules-e27cfeaa ,
+    nat:contentdescriptor-the-structure-and-functions-in-the-human-body-that-support-12074b12 ,
+    nat:contentdescriptor-the-structure-of-cells-including-nucleus-genetic-material-3039b90e ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-structures-and-processes-of-living-organisms ;
+  natcurric:isContentGroupOf nat:scheme-ks4-biology ;
+  rdfs:label "Biology Key Stage 4 - Structures and processes of living organisms"@en .
+
+nat:contentgroup-ks4-biology-strand-the-sciences-thinking-and-working-scientifically-in-biology
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-biological-methods-including-observation-and-measurement-of-26497918 ,
+    nat:contentdescriptor-how-biological-models-including-ecosystem-models-can-be-b567d4fe ,
+    nat:contentdescriptor-how-modern-evidence-and-technologies-can-refine-7e9ca2a5 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-thinking-and-working-scientifically-in-biology ;
+  natcurric:isContentGroupOf nat:scheme-ks4-biology ;
+  rdfs:label "Biology Key Stage 4 - Thinking and working scientifically in biology"@en .
+
+nat:contentgroup-ks4-biology-strand-the-sciences-variation-classification-and-evolution
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-evolution-as-a-change-in-the-inherited-characteristics-of-a-62427544 ,
+    nat:contentdescriptor-genetic-variation-within-a-population-of-a-species-caused-a2c3b83a ,
+    nat:contentdescriptor-identification-and-classification-of-organisms-using-12f651be ,
+    nat:contentdescriptor-the-range-of-evidence-for-evolution-and-the-development-of-ce8b338c ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-variation-classification-and-evolution ;
+  natcurric:isContentGroupOf nat:scheme-ks4-biology ;
+  rdfs:label "Biology Key Stage 4 - Variation, classification and evolution"@en .
+
+nat:scheme-ks1-biology
+  a natcurric:Scheme ;
+  dcterms:description "Pupils learn that biology helps describe and explain everyday phenomena in the living world around them. Through first-hand experiences, they notice how common plants and animals have characteristic observable features, how they or their behaviour can change across the four seasons, and how there are distinct differences between things that are alive, once alive, and never alive. They begin to use simple scientific language to talk about these ideas, ask questions about what they notice, and explore biological phenomena through observation, comparison and simple tests. In doing so, they start to connect what they see, hear and feel with early scientific explanations of how organisms meet their needs for survival, how the five human senses work, and why living things are suited to and dependent on their local habitats."@en ;
+  natcurric:coversKeyStage nat:key-stage-1 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-biology ;
+  rdfs:label "KS1 Biology"@en .
+
+nat:scheme-ks2-biology
+  a natcurric:Scheme ;
+  dcterms:description "Pupils develop a broader understanding of biological phenomena observed in the wider world. They learn that plants and animals can be classified into major groups using branching keys, and that life cycles vary across vertebrates, invertebrates, and flowering plants. They learn that life depends on balanced food chains, healthy soils and decay, and that greater biodiversity improves habitat resilience and helps habitats respond to environmental change. They are introduced to the concepts of evolution and extinction, including through the fossil record. They learn that plants produce oxygen and extract carbon dioxide, and that an organism's physical and mental health is affected by its nutrients, environment, and lifestyle choices. They deepen understanding by recognising relationships, including the relationship between animals, plants and their environment, and the impact of human activity and a changing climate on animals and plants. With increasing independence, they use scientific language and observations to justify explanations and communicate their understanding clearly."@en ;
+  natcurric:coversKeyStage nat:key-stage-2 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-biology ;
+  rdfs:label "KS2 Biology"@en .
+
+nat:scheme-ks3-biology
+  a natcurric:Scheme ;
+  dcterms:description "Pupils develop practical skills in observation and evidence collection in the laboratory and in the field, and understand how biologists use evidence to develop and refine scientific explanations. Pupils build their understanding of how organisms interact, depend on one another, adapt to their environments and compete for resources. They learn that life emerges from the organisation and integration of biological structures, and that all organisms are composed of cells that take in nutrients, remove waste, respond to internal and external changes, and produce new cells. Pupils learn that organisms grow and develop and cells, tissues and organs become specialised for particular functions. They learn that physical and mental health arise from interactions between the organism, its behaviour and environment and other organisms. Pupils explore how humans can sustainably support organisms and ecosystems, address the impacts of climate change, and consider universal health issues such as infection and deficiencies."@en ;
+  natcurric:coversKeyStage nat:key-stage-3 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-biology ;
+  rdfs:label "KS3 Biology"@en .
+
+nat:scheme-ks4-biology
+  a natcurric:Scheme ;
+  dcterms:description "Pupils investigate the biological world through practical experience. They study a range of organisms, including humans, and learn about fungi, plants, animals and their interdependence as part of complex ecosystems. They understand how biologists improve outcomes through advances in medicine, conservation of biodiversity, and sustainable resource use and ecosystem management. Pupils recognise the implications of developments in medicine and genetics for healthcare, agriculture, biotechnology and classification. They learn that most life depends on photosynthetic organisms, and that organisms are interconnected, with humans influencing and relying on them. Pupils study health, reproduction and biological structures, and understand that better adapted individuals are more likely to survive and reproduce, driving evolution over generations."@en ;
+  natcurric:coversKeyStage nat:key-stage-4 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-biology ;
+  rdfs:label "KS4 Biology"@en .
+
+nat:subject-biology
+  a natcurric:Subject ;
+  natcurric:coversStrand nat:strand-the-sciences-ecosystems-biodiversity-and-sustainability ,
+    nat:strand-the-sciences-human-impact-on-the-biological-world ,
+    nat:strand-the-sciences-life-cycles-and-inheritance ,
+    nat:strand-the-sciences-plant-animal-and-human-health ,
+    nat:strand-the-sciences-structures-and-processes-of-living-organisms ,
+    nat:strand-the-sciences-thinking-and-working-scientifically-in-biology ,
+    nat:strand-the-sciences-thinking-and-working-scientifically-in-the-sciences ,
+    nat:strand-the-sciences-variation-classification-and-evolution ;
+  natcurric:hasAim nat:aim-biology-48068a89 ,
+    nat:aim-biology-4e0a7762 ,
+    nat:aim-biology-527281cb ,
+    nat:aim-biology-ac816882 ,
+    nat:aim-biology-cba2ddc8 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSubjectOf nat:subjectgroup-the-sciences ;
+  natcurric:subjectRationale "Biology provides pupils with an understanding of the biological world and their place within it, through opportunities to explore biological structures, functions and processes at every level, from cells to ecosystems.\nBy exploring the world around them, pupils gain an understanding of key concepts such as inheritance, evolution, extinction, disease, biodiversity and the interdependence of all organisms, including humans. They learn how biological knowledge can be applied to the world today, by informing decisions about health, vaccines, conservation and the sustainable management of ecosystems.\nBiology, Chemistry and Physics are interconnected. They share key methodologies, such as evidence-based reasoning and evaluation, but also the shared goal of promoting our collective understanding and appreciation of the world around us, from the smallest cell to the wider universe. Science should be engaging, inspiring and practical, so that all pupils develop the knowledge, skills and curiosity to understand the world, make informed decisions and engage confidently with science in their lives, further study and work."@en ;
+  rdfs:label "Biology"@en .
+
+nat:subjectgroup-the-sciences
+  a natcurric:SubjectGroup ;
+  natcurric:coversDiscipline nat:discipline-the-sciences ;
+  natcurric:isSubjectGroupOf nat:national-curriculum ;
+  rdfs:label "The sciences"@en .

@@ -1,0 +1,1075 @@
+@prefix natcurric: <https://nationalcurriculum.uk/def/natcurric/> .
+@prefix nat: <https://nationalcurriculum.uk/id/2028/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+# ===========================================================================
+# Draft national curriculum in England (2028) - Languages programme structure
+# ===========================================================================
+
+<https://nationalcurriculum.uk/id/2028/languages-programme-structure>
+  a owl:Ontology ;
+  dc:title "Draft national curriculum in England (2028) - Languages programme structure"@en ;
+  dcterms:created "2026-11-30"^^xsd:date ;
+  dcterms:creator <https://www.gov.uk/government/organisations/department-for-education> ;
+  dcterms:description "Languages programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isPartOf <https://nationalcurriculum.uk/id/dataset/2028/languages-programme-structure> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:license <http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> ;
+  dcterms:modified "2026-11-30T14:07:37Z"^^xsd:dateTime ;
+  dcterms:rights "Crown copyright"@en ;
+  owl:imports <https://nationalcurriculum.uk/def/natcurric> ,
+    nat:curriculum ,
+    nat:languages-knowledge-taxonomy ,
+    nat:temporal-structure ;
+  owl:versionIRI <https://nationalcurriculum.uk/id/2028/languages-programme-structure/0.1.0> ;
+  owl:versionInfo "0.1.0" ;
+  rdfs:comment "Languages programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  rdfs:label "Draft national curriculum in England (2028) - Languages programme structure"@en .
+
+nat:aim-languages-2ff2267b
+  a natcurric:Aim ;
+  natcurric:aimPosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "make substantive progress in the knowledge, understanding and use of the specified phonology and phonics, vocabulary, and grammar of the language(s) they are learning through a carefully sequenced core curriculum that builds cumulatively, drawing on and extending their existing linguistic repertoire, and preparing them for further language study"@en .
+
+nat:aim-languages-63f87d7d
+  a natcurric:Aim ;
+  natcurric:aimPosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "understand and respond to spoken and written language from a variety of sources"@en .
+
+nat:aim-languages-9500dde0
+  a natcurric:Aim ;
+  natcurric:aimPosition "5"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "exchange ideas, thoughts, and feelings clearly, accurately, and creatively using speaking, listening, reading and writing"@en .
+
+nat:aim-languages-de55cf4e
+  a natcurric:Aim ;
+  natcurric:aimPosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "develop cultural and intercultural competence to support understanding across languages and cultures, recognise similarities and differences, communicate meaningfully, engage respectfully and act thoughtfully, working well with others within and beyond their immediate environment"@en .
+
+nat:aim-languages-fe583f43
+  a natcurric:Aim ;
+  natcurric:aimPosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "actively engage in a rich, inspiring, and worthwhile languages education that fosters curiosity about languages and cultures, sustains motivation over time, and develops an enduring appreciation of the value of languages and language learning throughout their lives"@en .
+
+nat:contentgroup-ks2-languages-adjectives-819557f6
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-age-6cd4af72 ,
+    nat:contentdescriptor-colours-3e8a4f1a ,
+    nat:contentdescriptor-feelings-and-emotions-56ab41ea ,
+    nat:contentdescriptor-qualities-9761d07c ,
+    nat:contentdescriptor-size-and-length-674df82a ,
+    nat:contentdescriptor-states-or-conditions-0b6ac735 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-adjectives-819557f6 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-languages ;
+  rdfs:label "Languages Key Stage 2 - Adjectives"@en .
+
+nat:contentgroup-ks2-languages-adverbs-0de516c9
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-frequency-8b12dc43 ,
+    nat:contentdescriptor-intensifiers-ef55b268 ,
+    nat:contentdescriptor-manner-6c56aa0b ,
+    nat:contentdescriptor-position-location-374b3f8d ,
+    nat:contentdescriptor-time-sequence-4248991d ;
+  natcurric:includesStrandOrSubStrand nat:substrand-adverbs-0de516c9 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-languages ;
+  rdfs:label "Languages Key Stage 2 - Adverbs"@en .
+
+nat:contentgroup-ks2-languages-adverbs-and-prepositions-fd5658bb
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-add-information-using-familiar-phrases-to-express-time-c8efb2b1 ,
+    nat:contentdescriptor-use-high-frequency-adverbs-to-express-frequency-manner-and-228c1e9f ,
+    nat:contentdescriptor-use-high-frequency-prepositions-to-express-location-and-374337e4 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-adverbs-and-prepositions-fd5658bb ;
+  natcurric:isContentGroupOf nat:scheme-ks2-languages ;
+  rdfs:label "Languages Key Stage 2 - Adverbs and prepositions"@en .
+
+nat:contentgroup-ks2-languages-agreement-and-description-20f73b65
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-apply-basic-agreement-by-matching-adjectives-with-nouns-for-73437ca1 ,
+    nat:contentdescriptor-compare-people-objects-and-activities-build-31854722 ,
+    nat:contentdescriptor-make-descriptions-stronger-using-high-frequency-16723a1d ,
+    nat:contentdescriptor-use-high-frequency-adjectives-to-describe-people-animals-8e6ca335 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-agreement-and-description-20f73b65 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-languages ;
+  rdfs:label "Languages Key Stage 2 - Agreement and description"@en .
+
+nat:contentgroup-ks2-languages-building-sentences-8f573d50
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-construct-positive-and-negative-sentences-using-appropriate-8234667a ,
+    nat:contentdescriptor-give-simple-instructions-and-commands-by-using-the-656c913a ,
+    nat:contentdescriptor-use-familiar-question-structures-and-question-words-to-ask-081b9c43 ,
+    nat:contentdescriptor-use-the-equivalent-of-there-is-there-are-to-say-that-49663a30 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-building-sentences-8f573d50 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-languages ;
+  rdfs:label "Languages Key Stage 2 - Building sentences"@en .
+
+nat:contentgroup-ks2-languages-conjunctions-552410af
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-coordinating-190040bf ,
+    nat:contentdescriptor-subordinating-40a79822 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-conjunctions-552410af ;
+  natcurric:isContentGroupOf nat:scheme-ks2-languages ;
+  rdfs:label "Languages Key Stage 2 - Conjunctions"@en .
+
+nat:contentgroup-ks2-languages-consonant-blends-cd470c77
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-kn-explicit-focus-4da16fa6 ,
+    nat:contentdescriptor-pf-explicit-focus-8573cc8f ,
+    nat:contentdescriptor-s-explicit-focus-fea0549a ,
+    nat:contentdescriptor-sp-sp-explicit-focus-87af3fee ,
+    nat:contentdescriptor-st-st-explicit-focus-ed1fed3d ,
+    nat:contentdescriptor-zw-explicit-focus-a0e913dc ;
+  natcurric:includesStrandOrSubStrand nat:substrand-consonant-blends-cd470c77 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-languages ;
+  rdfs:label "Languages Key Stage 2 - Consonant blends"@en .
+
+nat:contentgroup-ks2-languages-consonants-3616091e
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-b-0c5b22c0 ,
+    nat:contentdescriptor-c-explicit-focus-96d9820f ,
+    nat:contentdescriptor-d-fed00d87 ,
+    nat:contentdescriptor-dz-88aff407 ,
+    nat:contentdescriptor-f-3ec780d6 ,
+    nat:contentdescriptor-g-0ff22a48 ,
+    nat:contentdescriptor-h-65e5febd ,
+    nat:contentdescriptor-j-explicit-focus-00c9af03 ,
+    nat:contentdescriptor-k-8fa7fc07 ,
+    nat:contentdescriptor-kh-explicit-focus-4ad65fcb ,
+    nat:contentdescriptor-l-4eb686ae ,
+    nat:contentdescriptor-m-7d29d816 ,
+    nat:contentdescriptor-n-explicit-focus-04485fec ,
+    nat:contentdescriptor-n-f078e195 ,
+    nat:contentdescriptor-ng-064957c8 ,
+    nat:contentdescriptor-p-0d63deb1 ,
+    nat:contentdescriptor-r-explicit-focus-a6b4750f ,
+    nat:contentdescriptor-r-explicit-focus-b7f73aba ,
+    nat:contentdescriptor-r-explicit-focus-d09c0032 ,
+    nat:contentdescriptor-s-a8cbe41e ,
+    nat:contentdescriptor-s-explicit-focus-3c4155c6 ,
+    nat:contentdescriptor-t-5888d054 ,
+    nat:contentdescriptor-th-explicit-focus-168afad3 ,
+    nat:contentdescriptor-ts-explicit-focus-5b9f3cbb ,
+    nat:contentdescriptor-ts-explicit-focus-9673048a ,
+    nat:contentdescriptor-v-d9f3bd1b ,
+    nat:contentdescriptor-x-explicit-focus-779b9f28 ,
+    nat:contentdescriptor-z-7f372256 ,
+    nat:contentdescriptor-z-explicit-focus-cde6cec5 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-consonants-3616091e ;
+  natcurric:isContentGroupOf nat:scheme-ks2-languages ;
+  rdfs:label "Languages Key Stage 2 - Consonants"@en .
+
+nat:contentgroup-ks2-languages-determiners-d42d0279
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-articles-8141abcf ,
+    nat:contentdescriptor-numbers-72badc5a ,
+    nat:contentdescriptor-possessives-308836c4 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-determiners-d42d0279 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-languages ;
+  rdfs:label "Languages Key Stage 2 - Determiners"@en .
+
+nat:contentgroup-ks2-languages-german-dipthongs-8cb8ddef
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-ai-explicit-focus-d993e508 ,
+    nat:contentdescriptor-au-explicit-focus-7a1f3eeb ,
+    nat:contentdescriptor-oy-explicit-focus-4102fa66 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-german-dipthongs-8cb8ddef ;
+  natcurric:isContentGroupOf nat:scheme-ks2-languages ;
+  rdfs:label "Languages Key Stage 2 - German Dipthongs"@en .
+
+nat:contentgroup-ks2-languages-joining-ideas-63df8b2b
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-give-a-simple-reason-using-the-equivalent-of-because-build-34907fed ,
+    nat:contentdescriptor-join-ideas-together-using-the-equivalent-of-and-build-5aa50b43 ,
+    nat:contentdescriptor-show-a-simple-contrast-using-the-equivalent-of-but-build-b0b45cb8 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-joining-ideas-63df8b2b ;
+  natcurric:isContentGroupOf nat:scheme-ks2-languages ;
+  rdfs:label "Languages Key Stage 2 - Joining ideas"@en .
+
+nat:contentgroup-ks2-languages-language-functions-0e73b5bc
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-narrative-sequencing-25d2a893 ,
+    nat:contentdescriptor-negation-5dabaf5a ,
+    nat:contentdescriptor-question-words-005916c5 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-language-functions-0e73b5bc ;
+  natcurric:isContentGroupOf nat:scheme-ks2-languages ;
+  rdfs:label "Languages Key Stage 2 - Language Functions"@en .
+
+nat:contentgroup-ks2-languages-listening-for-understanding-ac16fd90
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-recognise-the-sounds-sentence-patterns-and-structures-of-ee95e478 ,
+    nat:contentdescriptor-recognise-the-use-of-intonation-patterns-to-convey-meaning-4a760eb7 ,
+    nat:contentdescriptor-understand-and-respond-to-questions-statements-and-e3d700f7 ,
+    nat:contentdescriptor-understand-high-frequency-vocabulary-used-in-real-time-10ce09ce ,
+    nat:contentdescriptor-use-prior-learning-intonation-and-context-for-working-out-26083c13 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-listening-for-understanding-ac16fd90 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-languages ;
+  rdfs:label "Languages Key Stage 2 - Listening for understanding"@en .
+
+nat:contentgroup-ks2-languages-multiword-units-fd975358
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-fixed-expressions-490122c2 ,
+    nat:contentdescriptor-greetings-ae0df267 ,
+    nat:contentdescriptor-identity-and-wellbeing-a1dc2c6e ,
+    nat:contentdescriptor-leave-taking-b51956a5 ,
+    nat:contentdescriptor-politeness-91d96963 ,
+    nat:contentdescriptor-social-exchange-5a4ebf4b ,
+    nat:contentdescriptor-weather-9d0171e4 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-multiword-units-fd975358 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-languages ;
+  rdfs:label "Languages Key Stage 2 - Multiword units"@en .
+
+nat:contentgroup-ks2-languages-nouns-articles-and-determiners-1bdabeef
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-form-and-use-familiar-singular-and-plural-nouns-build-6e34fb23 ,
+    nat:contentdescriptor-recognise-and-use-high-frequency-nouns-to-identify-people-fa68ada9 ,
+    nat:contentdescriptor-recognise-grammatical-gender-to-distinguish-masculine-and-86de1e50 ,
+    nat:contentdescriptor-use-common-determiners-for-possessive-adjectives-build-72c7c093 ,
+    nat:contentdescriptor-use-definite-and-indefinite-articles-with-familiar-nouns-da25f513 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-nouns-articles-and-determiners-1bdabeef ;
+  natcurric:isContentGroupOf nat:scheme-ks2-languages ;
+  rdfs:label "Languages Key Stage 2 - Nouns, articles and determiners"@en .
+
+nat:contentgroup-ks2-languages-nouns-f85f846a
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-animals-7022e01e ,
+    nat:contentdescriptor-clothing-80d0533d ,
+    nat:contentdescriptor-days-of-the-week-937de746 ,
+    nat:contentdescriptor-food-and-drink-9fa86fd1 ,
+    nat:contentdescriptor-home-e9984ce3 ,
+    nat:contentdescriptor-months-of-the-year-903a6c2f ,
+    nat:contentdescriptor-natural-world-e499a766 ,
+    nat:contentdescriptor-objects-2237692a ,
+    nat:contentdescriptor-parts-of-the-body-f94c99a0 ,
+    nat:contentdescriptor-people-873155f1 ,
+    nat:contentdescriptor-physical-appearance-2c873dfb ,
+    nat:contentdescriptor-places-9d9d6a10 ,
+    nat:contentdescriptor-seasons-6f337491 ,
+    nat:contentdescriptor-time-5c7cb9a4 ,
+    nat:contentdescriptor-transport-9ed6a4a5 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-nouns-f85f846a ;
+  natcurric:isContentGroupOf nat:scheme-ks2-languages ;
+  rdfs:label "Languages Key Stage 2 - Nouns"@en .
+
+nat:contentgroup-ks2-languages-prepositions-7caaa319
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-accompaniment-manner-c3a13b92 ,
+    nat:contentdescriptor-place-d149109a ;
+  natcurric:includesStrandOrSubStrand nat:substrand-prepositions-7caaa319 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-languages ;
+  rdfs:label "Languages Key Stage 2 - Prepositions"@en .
+
+nat:contentgroup-ks2-languages-pronouns-and-possession-63bebfb7
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-refer-back-to-people-and-things-using-familiar-pronouns-b59f3c18 ,
+    nat:contentdescriptor-say-who-something-or-someone-belongs-to-using-high-3482aad1 ,
+    nat:contentdescriptor-use-first-second-and-third-person-singular-and-third-person-cf749036 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-pronouns-and-possession-63bebfb7 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-languages ;
+  rdfs:label "Languages Key Stage 2 - Pronouns and possession"@en .
+
+nat:contentgroup-ks2-languages-pronouns-e962dc92
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-subject-pronouns-48e96406 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-pronouns-e962dc92 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-languages ;
+  rdfs:label "Languages Key Stage 2 - Pronouns"@en .
+
+nat:contentgroup-ks2-languages-reading-for-understanding-59adf75e
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-convey-key-information-from-simple-texts-in-the-target-222a7348 ,
+    nat:contentdescriptor-use-grapheme-phoneme-correspondences-together-with-db63b097 ,
+    nat:contentdescriptor-use-prior-knowledge-of-vocabulary-including-high-utility-75bcd2eb ;
+  natcurric:includesStrandOrSubStrand nat:substrand-reading-for-understanding-59adf75e ;
+  natcurric:isContentGroupOf nat:scheme-ks2-languages ;
+  rdfs:label "Languages Key Stage 2 - Reading for understanding"@en .
+
+nat:contentgroup-ks2-languages-semi-vowels-d4cec7f6
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-j-explicit-focus-bb54e246 ,
+    nat:contentdescriptor-w-explicit-focus-4670eee9 ,
+    nat:contentdescriptor-y-explicit-focus-8461e810 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-semi-vowels-d4cec7f6 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-languages ;
+  rdfs:label "Languages Key Stage 2 - Semi-vowels"@en .
+
+nat:contentgroup-ks2-languages-spanish-dipthongs-ee5418f0
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-ai-162e58f4 ,
+    nat:contentdescriptor-au-06ff4841 ,
+    nat:contentdescriptor-ei-f694d1e3 ,
+    nat:contentdescriptor-eu-0d1b2442 ,
+    nat:contentdescriptor-ja-c6e996ed ,
+    nat:contentdescriptor-je-4e7ac4c1 ,
+    nat:contentdescriptor-jo-a9f90361 ,
+    nat:contentdescriptor-ju-2551b360 ,
+    nat:contentdescriptor-oi-c093e866 ,
+    nat:contentdescriptor-wa-7ca8af4e ,
+    nat:contentdescriptor-we-a69019d9 ,
+    nat:contentdescriptor-wi-8353fcca ;
+  natcurric:includesStrandOrSubStrand nat:substrand-spanish-dipthongs-ee5418f0 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-languages ;
+  rdfs:label "Languages Key Stage 2 - Spanish Dipthongs"@en .
+
+nat:contentgroup-ks2-languages-spoken-production-and-interaction-2fe6586f
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-articulate-words-and-simple-sentences-using-comprehensible-437e10fd ,
+    nat:contentdescriptor-draw-on-knowledge-of-other-languages-they-know-including-5809c6cc ,
+    nat:contentdescriptor-notice-areas-of-divergence-in-the-sound-system-of-the-19616406 ,
+    nat:contentdescriptor-notice-how-stress-patterns-intonation-or-other-features-of-b72fd32a ,
+    nat:contentdescriptor-present-and-exchange-personal-information-and-express-ideas-9b4f162f ;
+  natcurric:includesStrandOrSubStrand nat:substrand-spoken-production-and-interaction-2fe6586f ;
+  natcurric:isContentGroupOf nat:scheme-ks2-languages ;
+  rdfs:label "Languages Key Stage 2 - Spoken production and interaction"@en .
+
+nat:contentgroup-ks2-languages-strand-languages-language-and-culture
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-identify-countries-where-the-language-is-spoken-and-694a64ec ,
+    nat:contentdescriptor-learn-about-and-compare-aspects-of-everyday-life-484a1223 ,
+    nat:contentdescriptor-use-culturally-appropriate-greetings-6048e3bf ;
+  natcurric:includesStrandOrSubStrand nat:strand-languages-language-and-culture ;
+  natcurric:isContentGroupOf nat:scheme-ks2-languages ;
+  rdfs:label "Languages Key Stage 2 - Language and culture"@en .
+
+nat:contentgroup-ks2-languages-transcription-and-encoding-f4943b39
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-apply-knowledge-of-core-phonics-and-common-patterns-in-b1cc6774 ,
+    nat:contentdescriptor-develop-phonics-knowledge-for-encoding-spoken-language-da396a32 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-transcription-and-encoding-f4943b39 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-languages ;
+  rdfs:label "Languages Key Stage 2 - Transcription and encoding"@en .
+
+nat:contentgroup-ks2-languages-verbs-768639cb
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-express-the-near-future-by-combining-the-verb-to-go-with-ef434917 ,
+    nat:contentdescriptor-express-what-someone-can-or-wants-to-do-using-modal-verbs-6752912f ,
+    nat:contentdescriptor-say-what-is-not-happening-or-not-true-by-forming-negative-4428dd5e ,
+    nat:contentdescriptor-use-high-utility-regular-and-irregular-verbs-to-talk-about-15beca12 ,
+    nat:contentdescriptor-use-the-verb-to-be-to-describe-people-feelings-and-e2ec4c48 ,
+    nat:contentdescriptor-use-the-verb-to-have-to-express-possession-and-in-common-dd028b83 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-verbs-768639cb ;
+  natcurric:isContentGroupOf nat:scheme-ks2-languages ;
+  rdfs:label "Languages Key Stage 2 - Verbs"@en .
+
+nat:contentgroup-ks2-languages-verbs-b99d3bb8
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-being-fe69b686 ,
+    nat:contentdescriptor-communicating-21740223 ,
+    nat:contentdescriptor-doing-63fec0a6 ,
+    nat:contentdescriptor-feeling-fc363641 ,
+    nat:contentdescriptor-moving-c28dd587 ,
+    nat:contentdescriptor-perceiving-b2d486e1 ,
+    nat:contentdescriptor-powerful-verbs-896aa4f5 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-verbs-b99d3bb8 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-languages ;
+  rdfs:label "Languages Key Stage 2 - Verbs"@en .
+
+nat:contentgroup-ks2-languages-vowels-21cadaa2
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-a-4387714d ,
+    nat:contentdescriptor-a-939bc5fa ,
+    nat:contentdescriptor-a-explicit-focus-43f72657 ,
+    nat:contentdescriptor-e-157a41e1 ,
+    nat:contentdescriptor-e-77a78d43 ,
+    nat:contentdescriptor-e-eb9d53a2 ,
+    nat:contentdescriptor-e-explicit-focus-4a4bc85e ,
+    nat:contentdescriptor-e-explicit-focus-732d86e3 ,
+    nat:contentdescriptor-i-300134e7 ,
+    nat:contentdescriptor-i-edcfc511 ,
+    nat:contentdescriptor-i-ffa1a5c7 ,
+    nat:contentdescriptor-o-2324c64f ,
+    nat:contentdescriptor-o-4d8c2386 ,
+    nat:contentdescriptor-o-da288e57 ,
+    nat:contentdescriptor-o-explicit-focus-b74c7a1b ,
+    nat:contentdescriptor-o-explicit-focus-f0e2549c ,
+    nat:contentdescriptor-o-fe99910c ,
+    nat:contentdescriptor-oe-explicit-focus-b661ade0 ,
+    nat:contentdescriptor-oe-explicit-focus-c3835903 ,
+    nat:contentdescriptor-schwa-46355310 ,
+    nat:contentdescriptor-u-e0878d98 ,
+    nat:contentdescriptor-u-e736b853 ,
+    nat:contentdescriptor-y-explicit-focus-29d92e23 ,
+    nat:contentdescriptor-y-explicit-focus-659df288 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-vowels-21cadaa2 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-languages ;
+  rdfs:label "Languages Key Stage 2 - Vowels"@en .
+
+nat:contentgroup-ks2-languages-written-production-80c04f12
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-use-sound-spelling-correspondences-for-writing-words-and-ee0fa189 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-written-production-80c04f12 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-languages ;
+  rdfs:label "Languages Key Stage 2 - Written production"@en .
+
+nat:contentgroup-ks3-languages-adjectives-819557f6
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-evaluating-d586083f ,
+    nat:contentdescriptor-feelings-and-emotions-51c77573 ,
+    nat:contentdescriptor-ordinals-3b136e09 ,
+    nat:contentdescriptor-personal-qualities-a364b02f ,
+    nat:contentdescriptor-physical-states-b8e74d86 ,
+    nat:contentdescriptor-time-change-33b4e06b ,
+    nat:contentdescriptor-wider-world-6b9e50eb ;
+  natcurric:includesStrandOrSubStrand nat:substrand-adjectives-819557f6 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-languages ;
+  rdfs:label "Languages Key Stage 3 - Adjectives"@en .
+
+nat:contentgroup-ks3-languages-adverbs-0de516c9
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-degree-0d022051 ,
+    nat:contentdescriptor-frequency-a6635519 ,
+    nat:contentdescriptor-manner-3c152638 ,
+    nat:contentdescriptor-point-of-view-2e6bf621 ,
+    nat:contentdescriptor-position-location-204fbf3d ,
+    nat:contentdescriptor-time-adverbial-phrases-fe082d46 ,
+    nat:contentdescriptor-time-single-adverb-800be540 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-adverbs-0de516c9 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-languages ;
+  rdfs:label "Languages Key Stage 3 - Adverbs"@en .
+
+nat:contentgroup-ks3-languages-adverbs-and-prepositions-fd5658bb
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-express-how-much-or-how-strongly-by-using-intensifiers-and-33284b35 ,
+    nat:contentdescriptor-extend-the-range-of-high-frequency-adverbs-to-express-e2479382 ,
+    nat:contentdescriptor-extend-the-range-of-high-frequency-adverbs-to-express-time-bc477e27 ,
+    nat:contentdescriptor-say-how-long-something-happens-using-appropriate-cb37f2fe ,
+    nat:contentdescriptor-say-how-something-happens-by-using-high-frequency-manner-14c177e7 ,
+    nat:contentdescriptor-say-when-things-happen-by-using-a-wider-range-of-time-1ec78a57 ,
+    nat:contentdescriptor-say-where-things-are-and-where-people-go-by-using-fdc241a6 ,
+    nat:contentdescriptor-show-when-things-happen-by-using-temporal-adverbs-phrases-e477bc2f ;
+  natcurric:includesStrandOrSubStrand nat:substrand-adverbs-and-prepositions-fd5658bb ;
+  natcurric:isContentGroupOf nat:scheme-ks3-languages ;
+  rdfs:label "Languages Key Stage 3 - Adverbs and prepositions"@en .
+
+nat:contentgroup-ks3-languages-agreement-and-description-20f73b65
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-apply-agreement-accurately-across-descriptions-as-8895f155 ,
+    nat:contentdescriptor-compare-and-evaluate-using-comparative-and-superlative-10f531fe ,
+    nat:contentdescriptor-compare-people-things-and-experiences-using-comparative-27561b8a ,
+    nat:contentdescriptor-express-degree-and-intensity-by-continuing-to-use-high-5a98ee63 ,
+    nat:contentdescriptor-express-stronger-or-weaker-descriptions-using-intensifiers-1e08004a ,
+    nat:contentdescriptor-extend-the-range-of-high-frequency-adjectives-to-describe-72591e08 ,
+    nat:contentdescriptor-extend-the-use-of-high-frequency-adjectives-by-using-them-d19ec394 ,
+    nat:contentdescriptor-give-more-precise-information-using-adjectives-adverbs-and-1ff0e69b ,
+    nat:contentdescriptor-maintain-gender-and-number-agreement-connect-a3810763 ,
+    nat:contentdescriptor-say-what-is-the-most-or-least-using-high-frequency-fec2707f ;
+  natcurric:includesStrandOrSubStrand nat:substrand-agreement-and-description-20f73b65 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-languages ;
+  rdfs:label "Languages Key Stage 3 - Agreement and description"@en .
+
+nat:contentgroup-ks3-languages-building-sentences-8f573d50
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-ask-a-wider-range-of-questions-using-question-words-and-2ef7a793 ,
+    nat:contentdescriptor-build-longer-sentences-and-maintain-appropriate-word-order-23348677 ,
+    nat:contentdescriptor-describe-what-there-is-in-a-place-or-situation-using-16da1acd ,
+    nat:contentdescriptor-develop-ideas-using-conjunctions-to-create-longer-sentences-67cf6831 ,
+    nat:contentdescriptor-give-positive-and-negative-commands-by-extending-the-use-of-9765c0a4 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-building-sentences-8f573d50 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-languages ;
+  rdfs:label "Languages Key Stage 3 - Building sentences"@en .
+
+nat:contentgroup-ks3-languages-conjunctions-552410af
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-coordinating-8fe2f88b ,
+    nat:contentdescriptor-subordinating-fc6ddba8 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-conjunctions-552410af ;
+  natcurric:isContentGroupOf nat:scheme-ks3-languages ;
+  rdfs:label "Languages Key Stage 3 - Conjunctions"@en .
+
+nat:contentgroup-ks3-languages-consonant-blends-cd470c77
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-kn-explicit-focus-4da16fa6 ,
+    nat:contentdescriptor-pf-explicit-focus-8573cc8f ,
+    nat:contentdescriptor-s-explicit-focus-fea0549a ,
+    nat:contentdescriptor-sp-sp-explicit-focus-87af3fee ,
+    nat:contentdescriptor-st-st-explicit-focus-ed1fed3d ,
+    nat:contentdescriptor-zw-explicit-focus-a0e913dc ;
+  natcurric:includesStrandOrSubStrand nat:substrand-consonant-blends-cd470c77 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-languages ;
+  rdfs:label "Languages Key Stage 3 - Consonant blends"@en .
+
+nat:contentgroup-ks3-languages-consonants-3616091e
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-b-0c5b22c0 ,
+    nat:contentdescriptor-c-explicit-focus-96d9820f ,
+    nat:contentdescriptor-d-fed00d87 ,
+    nat:contentdescriptor-dz-88aff407 ,
+    nat:contentdescriptor-f-3ec780d6 ,
+    nat:contentdescriptor-g-0ff22a48 ,
+    nat:contentdescriptor-h-65e5febd ,
+    nat:contentdescriptor-j-explicit-focus-00c9af03 ,
+    nat:contentdescriptor-k-8fa7fc07 ,
+    nat:contentdescriptor-kh-explicit-focus-4ad65fcb ,
+    nat:contentdescriptor-l-4eb686ae ,
+    nat:contentdescriptor-m-7d29d816 ,
+    nat:contentdescriptor-n-explicit-focus-04485fec ,
+    nat:contentdescriptor-n-f078e195 ,
+    nat:contentdescriptor-ng-064957c8 ,
+    nat:contentdescriptor-p-0d63deb1 ,
+    nat:contentdescriptor-r-explicit-focus-a6b4750f ,
+    nat:contentdescriptor-r-explicit-focus-b7f73aba ,
+    nat:contentdescriptor-r-explicit-focus-d09c0032 ,
+    nat:contentdescriptor-s-a8cbe41e ,
+    nat:contentdescriptor-s-explicit-focus-3c4155c6 ,
+    nat:contentdescriptor-t-5888d054 ,
+    nat:contentdescriptor-th-explicit-focus-168afad3 ,
+    nat:contentdescriptor-ts-explicit-focus-5b9f3cbb ,
+    nat:contentdescriptor-ts-explicit-focus-9673048a ,
+    nat:contentdescriptor-v-d9f3bd1b ,
+    nat:contentdescriptor-x-explicit-focus-779b9f28 ,
+    nat:contentdescriptor-z-7f372256 ,
+    nat:contentdescriptor-z-explicit-focus-cde6cec5 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-consonants-3616091e ;
+  natcurric:isContentGroupOf nat:scheme-ks3-languages ;
+  rdfs:label "Languages Key Stage 3 - Consonants"@en .
+
+nat:contentgroup-ks3-languages-determiners-d42d0279
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-demonstrative-determiners-fef690ca ,
+    nat:contentdescriptor-possessive-determiners-adjectives-26eb552c ,
+    nat:contentdescriptor-quantifiers-93db861a ;
+  natcurric:includesStrandOrSubStrand nat:substrand-determiners-d42d0279 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-languages ;
+  rdfs:label "Languages Key Stage 3 - Determiners"@en .
+
+nat:contentgroup-ks3-languages-german-dipthongs-8cb8ddef
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-ai-explicit-focus-d993e508 ,
+    nat:contentdescriptor-au-explicit-focus-7a1f3eeb ,
+    nat:contentdescriptor-oy-explicit-focus-4102fa66 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-german-dipthongs-8cb8ddef ;
+  natcurric:isContentGroupOf nat:scheme-ks3-languages ;
+  rdfs:label "Languages Key Stage 3 - German Dipthongs"@en .
+
+nat:contentgroup-ks3-languages-joining-ideas-63df8b2b
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-explain-what-happens-as-a-result-of-something-by-using-1ba27680 ,
+    nat:contentdescriptor-express-contrast-by-using-conjunctions-connect-d4861bed ,
+    nat:contentdescriptor-give-reasons-for-opinions-and-actions-using-conjunctions-to-1b5eee36 ,
+    nat:contentdescriptor-link-events-in-time-using-common-time-conjunctions-extend-0a3ec044 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-joining-ideas-63df8b2b ;
+  natcurric:isContentGroupOf nat:scheme-ks3-languages ;
+  rdfs:label "Languages Key Stage 3 - Joining ideas"@en .
+
+nat:contentgroup-ks3-languages-language-functions-0e73b5bc
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-connectives-f3d1b6d5 ,
+    nat:contentdescriptor-negation-b401e48b ,
+    nat:contentdescriptor-question-forms-0ba6cd36 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-language-functions-0e73b5bc ;
+  natcurric:isContentGroupOf nat:scheme-ks3-languages ;
+  rdfs:label "Languages Key Stage 3 - Language Functions"@en .
+
+nat:contentgroup-ks3-languages-listening-for-understanding-ac16fd90
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-identify-and-respond-to-ideas-thoughts-and-feelings-f9f0b052 ,
+    nat:contentdescriptor-process-and-understand-spoken-texts-of-increasing-12d975aa ,
+    nat:contentdescriptor-summarise-and-convey-key-points-either-in-the-target-c4cd05c8 ,
+    nat:contentdescriptor-understand-the-main-points-and-some-details-from-clearly-d9a5a4f5 ,
+    nat:contentdescriptor-use-prior-learning-and-listening-strategies-including-4007a751 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-listening-for-understanding-ac16fd90 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-languages ;
+  rdfs:label "Languages Key Stage 3 - Listening for understanding"@en .
+
+nat:contentgroup-ks3-languages-nouns-articles-and-determiners-1bdabeef
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-build-detailed-noun-phrases-by-combining-determiners-768332d3 ,
+    nat:contentdescriptor-build-longer-noun-phrases-to-combine-determiners-nouns-and-f43a1b78 ,
+    nat:contentdescriptor-express-possession-and-relationships-between-people-and-e373769e ,
+    nat:contentdescriptor-maintain-agreement-in-longer-noun-phrases-by-applying-185d9faf ,
+    nat:contentdescriptor-make-meaning-clear-when-introducing-and-referring-back-to-439ef253 ,
+    nat:contentdescriptor-use-appropriate-gender-agreement-across-familiar-noun-00ea7936 ,
+    nat:contentdescriptor-use-regular-and-high-frequency-irregular-plural-forms-f34a1fe4 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-nouns-articles-and-determiners-1bdabeef ;
+  natcurric:isContentGroupOf nat:scheme-ks3-languages ;
+  rdfs:label "Languages Key Stage 3 - Nouns, articles and determiners"@en .
+
+nat:contentgroup-ks3-languages-nouns-f85f846a
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-eating-and-drinking-be3f9d29 ,
+    nat:contentdescriptor-education-45488a93 ,
+    nat:contentdescriptor-health-and-wellbeing-030ae079 ,
+    nat:contentdescriptor-leisure-and-culture-2f7695b2 ,
+    nat:contentdescriptor-money-245969f4 ,
+    nat:contentdescriptor-nature-and-environment-828a4320 ,
+    nat:contentdescriptor-people-8816e686 ,
+    nat:contentdescriptor-places-74ded61a ,
+    nat:contentdescriptor-technology-and-media-137f44b3 ,
+    nat:contentdescriptor-thinking-feeling-and-communicating-1152e5f6 ,
+    nat:contentdescriptor-time-31368d83 ,
+    nat:contentdescriptor-travel-and-transport-796cc611 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-nouns-f85f846a ;
+  natcurric:isContentGroupOf nat:scheme-ks3-languages ;
+  rdfs:label "Languages Key Stage 3 - Nouns"@en .
+
+nat:contentgroup-ks3-languages-prepositions-7caaa319
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-direction-movement-6e629e2b ,
+    nat:contentdescriptor-place-position-a53c1d91 ,
+    nat:contentdescriptor-relationship-purpose-8b84eb2b ,
+    nat:contentdescriptor-time-b65b2729 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-prepositions-7caaa319 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-languages ;
+  rdfs:label "Languages Key Stage 3 - Prepositions"@en .
+
+nat:contentgroup-ks3-languages-pronouns-and-possession-63bebfb7
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-add-information-about-people-and-things-using-relative-1de5e3cb ,
+    nat:contentdescriptor-extend-ways-of-showing-possession-as-appropriate-by-using-90041a1d ,
+    nat:contentdescriptor-use-pronouns-appropriately-across-persons-and-numbers-6ad3315b ,
+    nat:contentdescriptor-use-pronouns-to-replace-nouns-and-refer-back-to-people-and-7be5b7f1 ,
+    nat:contentdescriptor-use-subject-and-object-pronouns-accurately-extend-c3537ec6 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-pronouns-and-possession-63bebfb7 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-languages ;
+  rdfs:label "Languages Key Stage 3 - Pronouns and possession"@en .
+
+nat:contentgroup-ks3-languages-pronouns-e962dc92
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-direct-object-pronouns-f9c0f77a ,
+    nat:contentdescriptor-emphatic-pronouns-stressed-stand-alone-pronouns-before-verb-7cfb07b0 ,
+    nat:contentdescriptor-indefinite-pronouns-these-refer-to-unspecified-people-and-4d2e45f6 ,
+    nat:contentdescriptor-indirect-object-pronouns-fa73530b ,
+    nat:contentdescriptor-reflexive-pronouns-these-are-used-when-the-subject-and-3b6ec4c1 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-pronouns-e962dc92 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-languages ;
+  rdfs:label "Languages Key Stage 3 - Pronouns"@en .
+
+nat:contentgroup-ks3-languages-reading-for-understanding-59adf75e
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-identify-summarise-and-convey-key-information-from-adapted-da39732d ,
+    nat:contentdescriptor-infer-meaning-using-prior-knowledge-and-context-drawing-on-fb70f9ab ,
+    nat:contentdescriptor-recognise-sound-spelling-patterns-and-apply-knowledge-of-5bf5421f ,
+    nat:contentdescriptor-translate-words-phrases-and-short-and-longer-passages-from-f14746ec ,
+    nat:contentdescriptor-use-knowledge-of-sounds-words-and-grammar-for-understanding-9e8aaa83 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-reading-for-understanding-59adf75e ;
+  natcurric:isContentGroupOf nat:scheme-ks3-languages ;
+  rdfs:label "Languages Key Stage 3 - Reading for understanding"@en .
+
+nat:contentgroup-ks3-languages-semi-vowels-d4cec7f6
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-j-explicit-focus-bb54e246 ,
+    nat:contentdescriptor-w-explicit-focus-4670eee9 ,
+    nat:contentdescriptor-y-explicit-focus-8461e810 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-semi-vowels-d4cec7f6 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-languages ;
+  rdfs:label "Languages Key Stage 3 - Semi-vowels"@en .
+
+nat:contentgroup-ks3-languages-spanish-dipthongs-ee5418f0
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-ai-162e58f4 ,
+    nat:contentdescriptor-au-06ff4841 ,
+    nat:contentdescriptor-ei-f694d1e3 ,
+    nat:contentdescriptor-eu-0d1b2442 ,
+    nat:contentdescriptor-ja-c6e996ed ,
+    nat:contentdescriptor-je-4e7ac4c1 ,
+    nat:contentdescriptor-jo-a9f90361 ,
+    nat:contentdescriptor-ju-2551b360 ,
+    nat:contentdescriptor-oi-c093e866 ,
+    nat:contentdescriptor-wa-7ca8af4e ,
+    nat:contentdescriptor-we-a69019d9 ,
+    nat:contentdescriptor-wi-8353fcca ;
+  natcurric:includesStrandOrSubStrand nat:substrand-spanish-dipthongs-ee5418f0 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-languages ;
+  rdfs:label "Languages Key Stage 3 - Spanish Dipthongs"@en .
+
+nat:contentgroup-ks3-languages-spoken-production-and-interaction-2fe6586f
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-adapt-language-to-different-audiences-and-for-different-b31e4474 ,
+    nat:contentdescriptor-construct-meaning-collaboratively-and-apply-knowledge-of-18c6274c ,
+    nat:contentdescriptor-initiate-and-sustain-conversations-with-increasing-b8b72831 ,
+    nat:contentdescriptor-retrieve-and-use-vocabulary-and-high-utility-verbs-with-8f2a1d8f ,
+    nat:contentdescriptor-use-intonation-in-support-of-meaning-making-a99d3f22 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-spoken-production-and-interaction-2fe6586f ;
+  natcurric:isContentGroupOf nat:scheme-ks3-languages ;
+  rdfs:label "Languages Key Stage 3 - Spoken production and interaction"@en .
+
+nat:contentgroup-ks3-languages-strand-languages-language-and-culture
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-compare-their-own-ideas-perspectives-and-values-with-those-5f91ca6b ,
+    nat:contentdescriptor-learn-about-the-everyday-lives-and-perspectives-of-young-5e947e4d ,
+    nat:contentdescriptor-understand-that-words-tone-and-gestures-can-have-different-c93ded7d ;
+  natcurric:includesStrandOrSubStrand nat:strand-languages-language-and-culture ;
+  natcurric:isContentGroupOf nat:scheme-ks3-languages ;
+  rdfs:label "Languages Key Stage 3 - Language and culture"@en .
+
+nat:contentgroup-ks3-languages-transcription-and-encoding-f4943b39
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-transcribe-spoken-language-with-increasing-accuracy-d4530513 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-transcription-and-encoding-f4943b39 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-languages ;
+  rdfs:label "Languages Key Stage 3 - Transcription and encoding"@en .
+
+nat:contentgroup-ks3-languages-verbs-768639cb
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-express-ability-obligation-permission-and-possibility-using-293ffff1 ,
+    nat:contentdescriptor-express-possibility-probability-and-obligation-by-extending-4f1aebbe ,
+    nat:contentdescriptor-extend-infinitive-structures-by-combining-high-utility-8c43a158 ,
+    nat:contentdescriptor-extend-use-of-the-present-tense-using-a-wider-range-of-high-e575ab7f ,
+    nat:contentdescriptor-say-what-will-happen-or-what-someone-is-going-to-do-by-8df6aae3 ,
+    nat:contentdescriptor-talk-about-future-events-and-intentions-by-using-near-c4720e3a ,
+    nat:contentdescriptor-talk-about-imagined-or-possible-situations-by-using-some-16702c8e ,
+    nat:contentdescriptor-talk-about-things-that-have-happened-by-using-the-perfect-c0d30489 ,
+    nat:contentdescriptor-use-a-range-of-high-utility-regular-and-irregular-verbs-to-8315d3be ,
+    nat:contentdescriptor-use-a-wider-range-of-negative-constructions-connect-4e8d64bd ,
+    nat:contentdescriptor-use-high-utility-reflexive-or-separable-verbs-in-single-3cb59574 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-verbs-768639cb ;
+  natcurric:isContentGroupOf nat:scheme-ks3-languages ;
+  rdfs:label "Languages Key Stage 3 - Verbs"@en .
+
+nat:contentgroup-ks3-languages-verbs-b99d3bb8
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-being-9abf5078 ,
+    nat:contentdescriptor-changing-6f30808a ,
+    nat:contentdescriptor-communicating-cea75f57 ,
+    nat:contentdescriptor-doing-f0d95a9d ,
+    nat:contentdescriptor-feeling-c26f757b ,
+    nat:contentdescriptor-having-7b2b2f4c ,
+    nat:contentdescriptor-moving-ec7379b3 ,
+    nat:contentdescriptor-perceiving-75706042 ,
+    nat:contentdescriptor-powerful-verbs-8de800be ,
+    nat:contentdescriptor-relating-6ff20fd1 ,
+    nat:contentdescriptor-thinking-cd0f615e ;
+  natcurric:includesStrandOrSubStrand nat:substrand-verbs-b99d3bb8 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-languages ;
+  rdfs:label "Languages Key Stage 3 - Verbs"@en .
+
+nat:contentgroup-ks3-languages-vowels-21cadaa2
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-a-4387714d ,
+    nat:contentdescriptor-a-939bc5fa ,
+    nat:contentdescriptor-a-explicit-focus-43f72657 ,
+    nat:contentdescriptor-e-157a41e1 ,
+    nat:contentdescriptor-e-77a78d43 ,
+    nat:contentdescriptor-e-eb9d53a2 ,
+    nat:contentdescriptor-e-explicit-focus-4a4bc85e ,
+    nat:contentdescriptor-e-explicit-focus-732d86e3 ,
+    nat:contentdescriptor-i-300134e7 ,
+    nat:contentdescriptor-i-edcfc511 ,
+    nat:contentdescriptor-i-ffa1a5c7 ,
+    nat:contentdescriptor-o-2324c64f ,
+    nat:contentdescriptor-o-4d8c2386 ,
+    nat:contentdescriptor-o-da288e57 ,
+    nat:contentdescriptor-o-explicit-focus-b74c7a1b ,
+    nat:contentdescriptor-o-explicit-focus-f0e2549c ,
+    nat:contentdescriptor-o-fe99910c ,
+    nat:contentdescriptor-oe-explicit-focus-b661ade0 ,
+    nat:contentdescriptor-oe-explicit-focus-c3835903 ,
+    nat:contentdescriptor-schwa-46355310 ,
+    nat:contentdescriptor-u-e0878d98 ,
+    nat:contentdescriptor-u-e736b853 ,
+    nat:contentdescriptor-y-explicit-focus-29d92e23 ,
+    nat:contentdescriptor-y-explicit-focus-659df288 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-vowels-21cadaa2 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-languages ;
+  rdfs:label "Languages Key Stage 3 - Vowels"@en .
+
+nat:contentgroup-ks3-languages-written-production-80c04f12
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-apply-vocabulary-grammatical-patterns-and-sentence-469fdaf8 ,
+    nat:contentdescriptor-develop-independent-use-of-language-with-less-reliance-on-14157004 ,
+    nat:contentdescriptor-produce-short-connected-texts-across-sentences-and-79433796 ,
+    nat:contentdescriptor-use-basic-punctuation-relevant-to-the-language-of-study-ca254c18 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-written-production-80c04f12 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-languages ;
+  rdfs:label "Languages Key Stage 3 - Written production"@en .
+
+nat:scheme-ks2-languages
+  a natcurric:Scheme ;
+  dcterms:description "Pupils learn to understand, speak, read and write in the target language, expressing ideas, thoughts and feelings through modelled practice and supported challenge. They are taught a carefully selected vocabulary built largely of frequently occurring words and learn basic grammatical forms and structures to support meaningful communication and comprehension. They are taught about the sound system of the language, developing comprehensible pronunciation and phonics to understand how sounds are represented and may differ across languages. They apply phonics to support reading and early writing. They begin to interact with other speakers of the language, building cultural awareness and connecting to the wider world."@en ;
+  natcurric:coversKeyStage nat:key-stage-2 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-languages ;
+  rdfs:label "KS2 Languages"@en .
+
+nat:scheme-ks3-languages
+  a natcurric:Scheme ;
+  dcterms:description "Pupils take increasingly independent control of spoken and written communication to make and refine meaning. They develop and retain a secure vocabulary of high-utility words and structures. Building on prior learning, they understand and express ideas in a wider range of contexts. Pupils manipulate vocabulary and grammar with growing precision, sustain communication, justify ideas, and adapt language for different audiences and purposes with increasing independence. They read widely, developing empathy and cultural understanding."@en ;
+  natcurric:coversKeyStage nat:key-stage-3 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-languages ;
+  rdfs:label "KS3 Languages"@en .
+
+nat:subject-languages
+  a natcurric:Subject ;
+  natcurric:coversStrand nat:strand-languages-grammar ,
+    nat:strand-languages-language-and-culture ,
+    nat:strand-languages-phonology-and-phonics ,
+    nat:strand-languages-spoken-language-speaking-and-listening ,
+    nat:strand-languages-vocabulary ,
+    nat:strand-languages-written-language-reading-and-writing ;
+  natcurric:hasAim nat:aim-languages-2ff2267b ,
+    nat:aim-languages-63f87d7d ,
+    nat:aim-languages-9500dde0 ,
+    nat:aim-languages-de55cf4e ,
+    nat:aim-languages-fe583f43 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSubjectPracticeGroup nat:subjectpracticegroup-languages ;
+  natcurric:isSubjectOf nat:subjectgroup-languages ;
+  natcurric:subjectRationale "Languages connect us to other cultures, deepening our understanding of the diverse and multilingual world around us. In an age shaped by rapid technological change, language learning develops what is uniquely human: communication, creativity, empathy, cultural understanding and social awareness. Building on the languages they already know, pupils learn to communicate confidently and to exchange ideas, thoughts, and feelings in speech and writing across a variety of media. They learn to listen and read for meaning, and to recognise and appreciate different cultures, perspectives and viewpoints. Languages education unlocks pupils’ potential and develops new ways of thinking, enabling pupils to use language as a means of creativity, self-expression, and connection with others. It enables pupils to navigate contemporary society, move between cultures, and engage with the wider world."@en ;
+  rdfs:label "Languages"@en .
+
+nat:subjectgroup-languages
+  a natcurric:SubjectGroup ;
+  natcurric:coversDiscipline nat:discipline-languages ;
+  natcurric:isSubjectGroupOf nat:national-curriculum ;
+  rdfs:label "Languages"@en .
+
+nat:subjectpractice-languages-choice-of-language
+  a natcurric:SubjectPractice ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSubjectPracticeStatement nat:subjectpracticestatement-649d8138 ,
+    nat:subjectpracticestatement-72d9a943 ,
+    nat:subjectpracticestatement-753fe19a ,
+    nat:subjectpracticestatement-86e472e3 ,
+    nat:subjectpracticestatement-eb14e38a ;
+  natcurric:subjectPracticePosition "1"^^xsd:positiveInteger ;
+  rdfs:label "Choice of language"@en .
+
+nat:subjectpractice-languages-grammar
+  a natcurric:SubjectPractice ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSubjectPracticeStatement nat:subjectpracticestatement-7d9391dd ,
+    nat:subjectpracticestatement-9d5fc7fd ,
+    nat:subjectpracticestatement-a62a554e ,
+    nat:subjectpracticestatement-d6140fa1 ,
+    nat:subjectpracticestatement-e0468a5f ,
+    nat:subjectpracticestatement-f39aa062 ;
+  natcurric:subjectPracticePosition "4"^^xsd:positiveInteger ;
+  rdfs:label "Grammar"@en .
+
+nat:subjectpractice-languages-key-points-for-french-german-and-spanish
+  a natcurric:SubjectPractice ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSubjectPracticeStatement nat:subjectpracticestatement-376bbb28 ,
+    nat:subjectpracticestatement-468429f6 ,
+    nat:subjectpracticestatement-587a3429 ,
+    nat:subjectpracticestatement-5b58a495 ,
+    nat:subjectpracticestatement-5ed973af ;
+  natcurric:subjectPracticePosition "5"^^xsd:positiveInteger ;
+  rdfs:label "Key points for French, German and Spanish"@en .
+
+nat:subjectpractice-languages-phonology-and-phonics
+  a natcurric:SubjectPractice ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSubjectPracticeStatement nat:subjectpracticestatement-785b0f32 ,
+    nat:subjectpracticestatement-8a5ee26a ,
+    nat:subjectpracticestatement-9b1aa6e2 ,
+    nat:subjectpracticestatement-a9612947 ,
+    nat:subjectpracticestatement-e97b49da ,
+    nat:subjectpracticestatement-ffbd36a6 ;
+  natcurric:subjectPracticePosition "2"^^xsd:positiveInteger ;
+  rdfs:label "Phonology and phonics"@en .
+
+nat:subjectpractice-languages-vocabulary
+  a natcurric:SubjectPractice ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSubjectPracticeStatement nat:subjectpracticestatement-14593e33 ,
+    nat:subjectpracticestatement-8cc2030a ,
+    nat:subjectpracticestatement-962ef193 ,
+    nat:subjectpracticestatement-d94ed967 ;
+  natcurric:subjectPracticePosition "3"^^xsd:positiveInteger ;
+  rdfs:label "Vocabulary"@en .
+
+nat:subjectpracticegroup-languages
+  a natcurric:SubjectPracticeGroup ;
+  dcterms:description "The programme of study is organised by cross-cutting strands and sub-strands for clarity and applies across key stages 2 and 3. Pupils should develop substantive knowledge of the defined minimum core of phonology and phonics, vocabulary, and grammar, and understand how these combine to create meaning in speech and writing. Pupils should develop systematic knowledge of these foundations through careful sequencing, planned practice, supported challenge, and frequent use. Listening, speaking, reading and writing should therefore be taught together wherever possible, with meanings made clear, so that pupils learn to use the language with increasing accuracy, confidence and independence. Pupils should learn about the culture of the countries and communities where the language is spoken and recognise that language and culture are interdependent."@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSubjectPractice nat:subjectpractice-languages-choice-of-language ,
+    nat:subjectpractice-languages-grammar ,
+    nat:subjectpractice-languages-key-points-for-french-german-and-spanish ,
+    nat:subjectpractice-languages-phonology-and-phonics ,
+    nat:subjectpractice-languages-vocabulary ;
+  rdfs:label "Minimum core content"@en .
+
+nat:subjectpracticestatement-14593e33
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "Translations are provided for French, German and Spanish only. For all other languages, pupils should be taught an equivalent vocabulary of a similar size and level of difficulty appropriate for the language being taught."@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "3"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 3"@en .
+
+nat:subjectpracticestatement-376bbb28
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "In French, Spanish and German, the letter h is very interesting and has its own patterns of behaviour. In French, h is never pronounced, but words beginning with h behave in two different ways: h muet (mute h) and h aspiré (aspirated h). Examples are in the words for the man: l’homme and the words for the hero: le héros. In Spanish, h is never pronounced, for example: hola, hablar, hombre. In German, h is pronounced at the beginning of words, such as Hund, Haus, Herr. When h appears in the middle of words, it is not pronounced but makes the preceding vowel longer such as in the words gehen, sehen, where the stress falls on the first syllable."@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "5"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 5"@en .
+
+nat:subjectpracticestatement-468429f6
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "French: In written French, a space must be left between the final word in a phrase before a two-part punctuation mark such as a question mark or an exclamation mark."@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "3"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 3"@en .
+
+nat:subjectpracticestatement-587a3429
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "French: In French, final consonants are normally silent (t, d, s, p, z, ps). There are some exceptions when the final consonant is pronounced (c, r, f). Pupils should be encouraged to listen carefully for liaison (linking sounds) between words when normally silent final consonants are sounded if they come before a word beginning with a vowel, such as mes amis."@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "4"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 4"@en .
+
+nat:subjectpracticestatement-5b58a495
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "Spanish: In written Spanish, questions and exclamations must be framed by inverted opening punctuation marks at the beginning of the phrase and corresponding standard punctuation marks at the end of the phrase to comply with the rules of correct Spanish punctuation."@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "2"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 2"@en .
+
+nat:subjectpracticestatement-5ed973af
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "German: In written German, every noun begins with a capital letter regardless of its position within a sentence; pupils must adhere to the orthographic rules for the German text to be grammatically correct."@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "1"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 1"@en .
+
+nat:subjectpracticestatement-649d8138
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "Where an ancient language is chosen at key stage 2, the focus will be to provide a linguistic foundation to support reading comprehension and an appreciation of classical civilisation."@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "5"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 5"@en .
+
+nat:subjectpracticestatement-72d9a943
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "At key stage 2, maintained primary schools must teach a modern or ancient language to pupils from the age of seven."@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "1"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 1"@en .
+
+nat:subjectpracticestatement-753fe19a
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "At key stage 3, pupils are required to begin or continue the study of a modern language."@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "2"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 2"@en .
+
+nat:subjectpracticestatement-785b0f32
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "At key stage 3, pupils deepen their understanding of the sound system, refining their pronunciation of familiar and unfamiliar language. They recognise patterns in rhythm, stress, and intonation and understand how these can affect meaning. They extend and apply their knowledge of sound-spelling correspondences to decode and pronounce new language and read aloud predictable and less predictable texts with increasing accuracy and independence."@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "2"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 2"@en .
+
+nat:subjectpracticestatement-7d9391dd
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "Grammar is detailed in a meaning-driven, spiral approach with exemplification in French, Spanish and German. Progression is as follows:"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "4"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 4"@en .
+
+nat:subjectpracticestatement-86e472e3
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "Schools may choose to teach any modern language, including logographic languages (languages where symbols rather than letters represent units of meaning such as Mandarin), and the teacher will need to amend the programme of study to suit the language being taught."@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "4"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 4"@en .
+
+nat:subjectpracticestatement-8a5ee26a
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "For all other languages, pupils should be taught an equivalent level of phonology and phonics appropriate for the language being taught."@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "4"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 4"@en .
+
+nat:subjectpracticestatement-8cc2030a
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "Pupils should be taught a carefully selected range of common, high-frequency and high-utility vocabulary to make meanings that matter to them. They should understand, practise and use the vocabulary across a range of different contexts and purposes."@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "1"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 1"@en .
+
+nat:subjectpracticestatement-962ef193
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "The vocabulary content represents a minimum entitlement and not a complete curriculum. It should be understood as a foundation for future language development and not a ceiling. Teachers may use their professional judgement to introduce additional vocabulary in response to pupils’ interests and to enable access to meaningful texts and cultural content."@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "4"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 4"@en .
+
+nat:subjectpracticestatement-9b1aa6e2
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "To support beginners across key stages 2 and 3, sound-spelling links that are new or most distinctly different from English and are likely to require explicit teaching, modelling, and practice are indicated for each of French, German, and Spanish with the term ‘explicit focus’."@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "6"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 6"@en .
+
+nat:subjectpracticestatement-9d5fc7fd
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "CONNECTING AND EXTENDING key stage 3\n\nPupils can connect ideas, add detail, express thoughts and feelings, talk about things that will happen and have happened, and imagine what could happen."@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "6"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 6"@en .
+
+nat:subjectpracticestatement-a62a554e
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "BUILDING FOUNDATIONS key stage 2\n\nPupils can build and understand simple sentences.\nPupils can combine ideas and express themselves."@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "5"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 5"@en .
+
+nat:subjectpracticestatement-a9612947
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "At key stage 2, pupils become familiar with the sound system of the new language and develop their ability to recognise and pronounce unfamiliar sounds. They identify and compare similarities and differences across the languages they know. They build phonics knowledge by making connections between sounds and their written representations. They apply sound-spelling correspondences to early reading and writing."@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "1"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 1"@en .
+
+nat:subjectpracticestatement-d6140fa1
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "Pupils should be taught to use their grammatical knowledge to convey meaning creatively in spoken and written language, with grammar supporting self-expression. They should be taught to apply their knowledge of grammar to understand written and spoken texts and recognise cultural references and perspectives."@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "2"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 2"@en .
+
+nat:subjectpracticestatement-d94ed967
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "Vocabulary is set out in two parts: essential and extended, providing a shared foundation for transition and progression across key stage 2 and key stage 3. Essential vocabulary is for key stage 2 learners and beginners at key stage 3. Extended vocabulary is for key stage 3 learners once they have mastered the Essential vocabulary. Selected for its utility, frequency, transferability, and salience, the vocabulary should be taught through an integrated skills approach in meaningful contexts over time."@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "2"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 2"@en .
+
+nat:subjectpracticestatement-e0468a5f
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "The grammar strand details the core grammar to be taught across key stage 2 and key stage 3. Grammar is a cross-cutting strand that supports an integrated approach to listening, speaking, reading, and writing. Pupils develop grammatical knowledge and understanding through recognising patterns, understanding how grammatical structures convey meaning, and applying them with increasing independence, flexibility, and accuracy. Pupils should understand, practise, and use grammar to communicate across a range of different contexts and purposes."@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "1"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 1"@en .
+
+nat:subjectpracticestatement-e97b49da
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "Speech sounds are represented by IPA (international phonetic alphabet) symbols, which are commonly used in dictionaries and pronunciation guides. This allows teachers to identify and compare pronunciation accurately, recognising that the same sound can be represented by different combinations of letters in different languages. The IPA symbols are provided to support teachers' understanding and are not intended to be taught directly to pupils."@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "5"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 5"@en .
+
+nat:subjectpracticestatement-eb14e38a
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "Across key stages 2 and 3, pupils may progress in the same modern language or learn one language at key stage 2 and then add a different language to their repertoire at key stage 3. The Programme of Study supports progression whether pupils continue with the same language at key stage 3 or begin a new one."@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "3"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 3"@en .
+
+nat:subjectpracticestatement-f39aa062
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "Grammar lists are provided for French, German and Spanish only. For all other languages, pupils should be taught an equivalent level of grammar appropriate for the language being taught."@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "3"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 3"@en .
+
+nat:subjectpracticestatement-ffbd36a6
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "A list of the sound system and phoneme-grapheme correspondences are provided for French, German and Spanish only. Pupils should be taught the sounds and sound-spelling correspondences set out in the list."@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "3"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 3"@en .

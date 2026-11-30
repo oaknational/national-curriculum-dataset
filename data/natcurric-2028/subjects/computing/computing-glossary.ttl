@@ -1,0 +1,1077 @@
+@prefix natcurric: <https://nationalcurriculum.uk/def/natcurric/> .
+@prefix nat: <https://nationalcurriculum.uk/id/2028/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+# ======================================================================
+# Draft national curriculum in England (2028) - Computing glossary
+# ======================================================================
+
+<https://nationalcurriculum.uk/id/2028/computing-glossary>
+  a owl:Ontology ;
+  dc:title "Draft national curriculum in England (2028) - Computing glossary"@en ;
+  dcterms:created "2026-11-30"^^xsd:date ;
+  dcterms:creator <https://www.gov.uk/government/organisations/department-for-education> ;
+  dcterms:description "Computing glossary of the draft national curriculum in England (2028). It holds the key terms of the subject's programme of study, with their definitions and, for some terms, examples. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isPartOf <https://nationalcurriculum.uk/id/dataset/2028/computing-glossary> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:license <http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> ;
+  dcterms:modified "2026-11-30T14:07:37Z"^^xsd:dateTime ;
+  dcterms:rights "Crown copyright"@en ;
+  owl:imports <https://nationalcurriculum.uk/def/natcurric> ;
+  owl:versionIRI <https://nationalcurriculum.uk/id/2028/computing-glossary/0.1.0> ;
+  owl:versionInfo "0.1.0" ;
+  rdfs:comment "Computing glossary of the draft national curriculum in England (2028). It holds the key terms of the subject's programme of study, with their definitions and, for some terms, examples. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  rdfs:label "Draft national curriculum in England (2028) - Computing glossary"@en .
+
+nat:glossary-computing
+  a natcurric:Glossary ,
+    skos:ConceptScheme ;
+  dcterms:description "Computing glossary: the key terms of the subject's programme of study, with their definitions. The terms form a flat list, so each term is a top concept."@en ;
+  skos:hasTopConcept nat:glossaryterm-computing-0859a47f ,
+    nat:glossaryterm-computing-0c1518bb ,
+    nat:glossaryterm-computing-0c74e80b ,
+    nat:glossaryterm-computing-0d01ef2e ,
+    nat:glossaryterm-computing-102e178e ,
+    nat:glossaryterm-computing-118d78fd ,
+    nat:glossaryterm-computing-125f4f08 ,
+    nat:glossaryterm-computing-1b223cd8 ,
+    nat:glossaryterm-computing-1c256b87 ,
+    nat:glossaryterm-computing-1e101e4d ,
+    nat:glossaryterm-computing-1f056214 ,
+    nat:glossaryterm-computing-20d593dd ,
+    nat:glossaryterm-computing-22e2d4c1 ,
+    nat:glossaryterm-computing-23dc3639 ,
+    nat:glossaryterm-computing-25347453 ,
+    nat:glossaryterm-computing-2a30a7fd ,
+    nat:glossaryterm-computing-2d75cca6 ,
+    nat:glossaryterm-computing-321df294 ,
+    nat:glossaryterm-computing-33d9d852 ,
+    nat:glossaryterm-computing-34e4e143 ,
+    nat:glossaryterm-computing-35f6e47b ,
+    nat:glossaryterm-computing-35fc6242 ,
+    nat:glossaryterm-computing-3c5b3fb5 ,
+    nat:glossaryterm-computing-3e67e430 ,
+    nat:glossaryterm-computing-3eaa5e40 ,
+    nat:glossaryterm-computing-3fb6e16d ,
+    nat:glossaryterm-computing-41235d0e ,
+    nat:glossaryterm-computing-494575fc ,
+    nat:glossaryterm-computing-4e7cc4f2 ,
+    nat:glossaryterm-computing-4f48703b ,
+    nat:glossaryterm-computing-4fa3d28e ,
+    nat:glossaryterm-computing-53268270 ,
+    nat:glossaryterm-computing-56df6905 ,
+    nat:glossaryterm-computing-5b49ad80 ,
+    nat:glossaryterm-computing-5bd7c253 ,
+    nat:glossaryterm-computing-5d2e78fa ,
+    nat:glossaryterm-computing-5f5a6387 ,
+    nat:glossaryterm-computing-5f905ec1 ,
+    nat:glossaryterm-computing-64909727 ,
+    nat:glossaryterm-computing-64929bb7 ,
+    nat:glossaryterm-computing-64c783c0 ,
+    nat:glossaryterm-computing-673cb725 ,
+    nat:glossaryterm-computing-6cbea0cc ,
+    nat:glossaryterm-computing-6cfc615b ,
+    nat:glossaryterm-computing-6ddf8d53 ,
+    nat:glossaryterm-computing-6ffa5bd1 ,
+    nat:glossaryterm-computing-6ffc4484 ,
+    nat:glossaryterm-computing-72763d51 ,
+    nat:glossaryterm-computing-72905e60 ,
+    nat:glossaryterm-computing-73ecd657 ,
+    nat:glossaryterm-computing-75690838 ,
+    nat:glossaryterm-computing-75d150a3 ,
+    nat:glossaryterm-computing-78e1b20e ,
+    nat:glossaryterm-computing-792d6de6 ,
+    nat:glossaryterm-computing-7c959172 ,
+    nat:glossaryterm-computing-8284a151 ,
+    nat:glossaryterm-computing-84b6d43d ,
+    nat:glossaryterm-computing-869ec9d2 ,
+    nat:glossaryterm-computing-86e460b0 ,
+    nat:glossaryterm-computing-882be1a3 ,
+    nat:glossaryterm-computing-8bcbebf0 ,
+    nat:glossaryterm-computing-8f9b8af6 ,
+    nat:glossaryterm-computing-9329e045 ,
+    nat:glossaryterm-computing-97074987 ,
+    nat:glossaryterm-computing-9c720bc3 ,
+    nat:glossaryterm-computing-9db5c87e ,
+    nat:glossaryterm-computing-9ef7c2ae ,
+    nat:glossaryterm-computing-a09236ba ,
+    nat:glossaryterm-computing-a4d69b43 ,
+    nat:glossaryterm-computing-a5c045ff ,
+    nat:glossaryterm-computing-a6dfadf6 ,
+    nat:glossaryterm-computing-a783b27d ,
+    nat:glossaryterm-computing-a7febd13 ,
+    nat:glossaryterm-computing-ad21b450 ,
+    nat:glossaryterm-computing-b0295582 ,
+    nat:glossaryterm-computing-b925fc2a ,
+    nat:glossaryterm-computing-b9a5324f ,
+    nat:glossaryterm-computing-bd1a472e ,
+    nat:glossaryterm-computing-be229411 ,
+    nat:glossaryterm-computing-be454a91 ,
+    nat:glossaryterm-computing-be6b6c79 ,
+    nat:glossaryterm-computing-bec20e4d ,
+    nat:glossaryterm-computing-c0e08e44 ,
+    nat:glossaryterm-computing-c8bb29f5 ,
+    nat:glossaryterm-computing-cda876b3 ,
+    nat:glossaryterm-computing-d042ce77 ,
+    nat:glossaryterm-computing-d1b9f564 ,
+    nat:glossaryterm-computing-d2659dfa ,
+    nat:glossaryterm-computing-d8410eb8 ,
+    nat:glossaryterm-computing-e02c292d ,
+    nat:glossaryterm-computing-edc3908f ,
+    nat:glossaryterm-computing-eed322d0 ,
+    nat:glossaryterm-computing-f1d1185f ,
+    nat:glossaryterm-computing-f27fcf47 ,
+    nat:glossaryterm-computing-f3198a13 ,
+    nat:glossaryterm-computing-f36c023a ,
+    nat:glossaryterm-computing-f43944bd ,
+    nat:glossaryterm-computing-f48bbb69 ,
+    nat:glossaryterm-computing-f50d10db ,
+    nat:glossaryterm-computing-f6d0e10b ,
+    nat:glossaryterm-computing-fc638221 ,
+    nat:glossaryterm-computing-fc990623 ,
+    nat:glossaryterm-computing-fd96fba4 ,
+    nat:glossaryterm-computing-fe21ffb0 ;
+  skos:prefLabel "Computing glossary"@en .
+
+nat:glossaryterm-computing-0859a47f
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "An incident where sensitive or protected information is accessed without permission."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Data breach"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-0c1518bb
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A named sequence of instructions that performs a task."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Procedures"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-0c74e80b
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "The physical parts of a computer system, such as the keyboard, processor, monitor, or memory."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Hardware"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-0d01ef2e
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Protecting children and young people from harm, including online harms."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Safeguarding"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-102e178e
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A precise sequence or set of instructions or rules designed to solve a problem or complete a task."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Algorithms"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-118d78fd
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A copy of digital files stored separately so data can be recovered if lost, damaged, or deleted."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Backup"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-125f4f08
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Connected computers or devices that share information and resources."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Networks"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-1b223cd8
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Designing programs as separate reusable sections or modules."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Modular programming"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-1c256b87
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A fundamental building block of programming such as loops, variables, or selection statements."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Programming construct"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-1e101e4d
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A way of describing how systems receive input, process it, and produce output."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Input-process-output model"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-1f056214
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "An algorithm written in a form that a computer can execute."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Computer programs"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-20d593dd
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Systematic unfairness or distortion caused by incomplete, unrepresentative, or prejudiced data or processes."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Bias (in AI or data)"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-22e2d4c1
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Using digital technology to deliberately hurt, threaten, or upset others."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Cyberbullying"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-23dc3639
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A system of logic using TRUE/FALSE conditions, often used in programming and decision-making."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Boolean logic"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-25347453
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Finding and correcting errors in algorithms or programs."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Debugging"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-2a30a7fd
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A collection of connected components working together to perform a function."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Systems"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-2d75cca6
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A number system using only 0s and 1s. Computers currently represent data and instructions in binary form."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Binary"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-321df294
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Reducing complexity by focusing on the important information and ignoring unnecessary detail. In programming, abstraction helps break problems into manageable parts."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Abstraction"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-33d9d852
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Hardware used to enter data into a computer, such as a keyboard, mouse, microphone, or touchscreen."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Input devices"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-34e4e143
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "The way information is stored and organised in digital form."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Data representation"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-35f6e47b
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "When an AI system generates incorrect, misleading, or fabricated information presented as if it were true."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Hallucination (AI)"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-35fc6242
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "An AI system that suggests content such as videos, music, or products based on user behaviour."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Media recommendation system"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-3c5b3fb5
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Instructions carried out in a specific order."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Sequence"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-3e67e430
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A set of coded instructions executed by a computer."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Programs"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-3eaa5e40
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Small files stored by websites on a device to remember information about users or their activity."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Cookies"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-3fb6e16d
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Economic activity based on collecting, analysing, and using digital data."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Data economy"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-41235d0e
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A programming structure where decisions are made based on conditions (e.g., IF statements)."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Selection"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-494575fc
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A set of coded instructions executed by a computer."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Program"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-4e7cc4f2
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A piece of digital hardware such as a computer, tablet, or smartphone."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Digital devices"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-4f48703b
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A data value that is very different from the others in a dataset."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Outlier"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-4fa3d28e
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Information that can identify a person, such as a name, address, or date of birth."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Personal data"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-53268270
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Facts, figures, measurements, or observations collected for reference or analysis."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Data"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-56df6905
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A value passed into a function or procedure to customise how it works."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Parameters"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-5b49ad80
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A named storage location in a program that can hold changing values."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Variable"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-5bd7c253
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Software that runs in a web browser rather than being installed locally."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Web applications"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-5d2e78fa
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "The tendency to attribute human qualities, emotions, or intentions to non-human things such as AI systems or robots."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Anthropomorphism"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-5f5a6387
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Programs and applications that run on computer hardware."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Software"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-5f905ec1
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Identifying repeated relationships or trends in data."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Pattern recognition"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-64909727
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Grouping data into categories based on identified patterns."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Classification"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-64929bb7
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "An online environment or service used for communication, collaboration, or sharing content."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Digital platform"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-64c783c0
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A piece of digital hardware such as a computer, tablet, or smartphone."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Digital device"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-673cb725
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A loop that repeats while or until a condition is met."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Condition-controlled loops"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-6cbea0cc
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "The effect digital technologies have on energy use, waste, resource consumption, and sustainability."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Environmental impact"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-6cfc615b
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "An instruction or input given to an AI system to generate a response."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Prompt"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-6ddf8d53
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A fundamental building block of programming such as loops, variables, or selection statements."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Programming constructs"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-6ffa5bd1
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Improving a solution through repeated cycles of testing, feedback, and refinement."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Iterative development"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-6ffc4484
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "When an AI model learns training data too closely and performs poorly on new data."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Overfitting"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-72763d51
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Instructions carried out in a specific order."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Sequences"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-72905e60
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "The ability to use digital technologies safely, effectively, critically, and responsibly."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Digital literacy"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-73ecd657
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Breaking a complex problem into smaller, more manageable parts."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Decomposition"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-75690838
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "The process of following a program step by step, recording how variables change and what instructions are executed, in order to understand how the program works and identify errors."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Tracing"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-75d150a3
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Legal protection giving creators control over how their work is used or shared."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Copyright"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-78e1b20e
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A data value that is very different from the others in a dataset."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Outliers"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-792d6de6
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A single binary digit (0 or 1), the smallest unit of digital data."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Bit"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-7c959172
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Questions about what is fair, responsible, or morally acceptable when using technology."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Ethical implications"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-8284a151
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Programming structures that determine the order in which instructions are carried out, including sequence, selection, and repetition."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Control structure"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-84b6d43d
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Multimedia content is information presented using a combination of different media, such as text, images, audio, video and animation, to communicate ideas, explain concepts and engage an audience."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Multi-media content"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-869ec9d2
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "An estimate or output generated by analysing patterns in data."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Prediction (AI)"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-86e460b0
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "An estimate or output generated by analysing patterns in data."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Predictions"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-882be1a3
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "An estimate or output generated by analysing patterns in data."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Prediction"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-8bcbebf0
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A loop that repeats a fixed number of times."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Count-controlled loop"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-8f9b8af6
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "The examples and information used to teach an AI system to recognise patterns."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Training data"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-9329e045
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Hardware used to enter data into a computer, such as a keyboard, mouse, microphone, or touchscreen."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Input device"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-97074987
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Any digital product created using technology, such as a presentation, image, video, spreadsheet, or program."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Digital artefacts"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-9c720bc3
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Numerical information that can be measured or counted."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Quantitative data"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-9db5c87e
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Software that manages hardware and software resources and allows programs to run."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Operating system"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-9ef7c2ae
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Computer systems designed to perform tasks that normally require human intelligence, such as recognising speech, generating text, or identifying patterns."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "AI"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-a09236ba
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "AI systems that create new content such as text, images, audio, or code based on patterns learned from data."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Generative AI"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-a4d69b43
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A structured collection of related data."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Dataset"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-a5c045ff
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A way of solving problems by breaking them down into smaller, manageable steps, spotting patterns, focusing on the important information, and developing clear, logical solutions that can be carried out by a person or a computer."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Computational thinking"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-a6dfadf6
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Descriptive, non-numerical information."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Qualitative data"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-a783b27d
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Working with others using digital technologies."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Digital collaboration"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-a7febd13
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "The extent to which information or systems can be trusted to work accurately and consistently."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Reliability (of data or systems)"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-ad21b450
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Software used to organise, calculate, analyse, and present data in tables."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Spreadsheet"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-b0295582
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Using systematic thinking to predict, explain, test, or debug algorithms and programs."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Logical reasoning"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-b925fc2a
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Computer systems designed to perform tasks that normally require human intelligence, such as recognising speech, generating text, or identifying patterns."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Artificial intelligence (AI)"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-b9a5324f
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "AI-generated or manipulated media designed to appear authentic."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Deepfake"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-bd1a472e
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "The global system of interconnected computer networks."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Internet"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-be229411
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "AI systems that can act independently toward goals, making decisions or taking actions without constant human instruction."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Agentic AI"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-be454a91
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "The practice of protecting digital systems, devices, networks, and data from attack or unauthorised access."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Cybersecurity"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-be6b6c79
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Any digital product created using technology, such as a presentation, image, video, spreadsheet, or program."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Digital artefact"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-bec20e4d
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A loop that repeats while or until a condition is met."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Condition-controlled loop"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-c0e08e44
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "How integers are stored digitally, often using binary."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Whole number representation"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-c8bb29f5
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A named sequence of instructions that performs a task."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Procedure"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-cda876b3
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Digital tools that allow people to work together, such as shared documents, messaging systems, or videoconferencing platforms."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Collaboration tools"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-d042ce77
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "The degree to which digital content or systems can be relied upon as accurate, fair, and credible."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Trustworthiness"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-d1b9f564
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A group of connected devices that can share data, resources, and services."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Computer network"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-d2659dfa
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "How effectively and pleasantly a person interacts with a digital product or system."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "User experience (UX)"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-d8410eb8
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A security method requiring more than one form of verification to access a system."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Multi-factor authentication (MFA)"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-e02c292d
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Repeating instructions within an algorithm or program."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Repetition"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-edc3908f
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A reusable block of code that performs a specific task."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Function"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-eed322d0
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Tracking and managing changes made to digital files or code over time."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Version control"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-f1d1185f
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Organising, naming, storing, and retrieving digital files efficiently."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "File management"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-f27fcf47
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A type of AI where systems learn patterns from data to make predictions or decisions."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Machine learning"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-f3198a13
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Designing digital systems and content so they can be used by people with a wide range of needs and abilities."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Accessibility"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-f36c023a
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Connected computers or devices that share information and resources."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Network"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-f43944bd
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Software that runs in a web browser rather than being installed locally."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Web application"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-f48bbb69
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "An algorithm written in a form that a computer can execute."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Computer program"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-f50d10db
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "The effect digital technologies have on energy use, waste, resource consumption, and sustainability."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Environmental impact (of technology)"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-f6d0e10b
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A value passed into a function or procedure to customise how it works."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Parameter"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-fc638221
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "An error or fault in a program that causes it to behave unexpectedly."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Bug"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-fc990623
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A programming structure that repeats instructions."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Loop"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-fd96fba4
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A collection of connected components working together to perform a function."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "System"@en ;
+  skos:topConceptOf nat:glossary-computing .
+
+nat:glossaryterm-computing-fe21ffb0
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A digital tool that helps users find information on the internet by searching for words or phrases and presenting relevant websites, images, videos and other resources in response to their query."@en ;
+  skos:inScheme nat:glossary-computing ;
+  skos:prefLabel "Search engine"@en ;
+  skos:topConceptOf nat:glossary-computing .

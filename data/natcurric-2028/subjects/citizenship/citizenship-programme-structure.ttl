@@ -1,0 +1,362 @@
+@prefix natcurric: <https://nationalcurriculum.uk/def/natcurric/> .
+@prefix nat: <https://nationalcurriculum.uk/id/2028/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+# =============================================================================
+# Draft national curriculum in England (2028) - Citizenship programme structure
+# =============================================================================
+
+<https://nationalcurriculum.uk/id/2028/citizenship-programme-structure>
+  a owl:Ontology ;
+  dc:title "Draft national curriculum in England (2028) - Citizenship programme structure"@en ;
+  dcterms:created "2026-11-30"^^xsd:date ;
+  dcterms:creator <https://www.gov.uk/government/organisations/department-for-education> ;
+  dcterms:description "Citizenship programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isPartOf <https://nationalcurriculum.uk/id/dataset/2028/citizenship-programme-structure> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:license <http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> ;
+  dcterms:modified "2026-11-30T14:07:37Z"^^xsd:dateTime ;
+  dcterms:rights "Crown copyright"@en ;
+  owl:imports <https://nationalcurriculum.uk/def/natcurric> ,
+    nat:citizenship-knowledge-taxonomy ,
+    nat:curriculum ,
+    nat:temporal-structure ;
+  owl:versionIRI <https://nationalcurriculum.uk/id/2028/citizenship-programme-structure/0.1.0> ;
+  owl:versionInfo "0.1.0" ;
+  rdfs:comment "Citizenship programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  rdfs:label "Draft national curriculum in England (2028) - Citizenship programme structure"@en .
+
+nat:aim-citizenship-16f75275
+  a natcurric:Aim ;
+  natcurric:aimPosition "7"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "make meaningful connections between core citizenship concepts when exploring issues in local to global contexts, and understand that there are multiple and contrasting perspectives"@en .
+
+nat:aim-citizenship-33463609
+  a natcurric:Aim ;
+  natcurric:aimPosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "develop and apply the citizenship subject vocabulary and reading, writing and communication skills needed to critically explore concepts and topical political and social questions, engaging in discussion and deliberation, explaining thinking and views, and making sense of the changing media and information landscape"@en .
+
+nat:aim-citizenship-3f21d6ce
+  a natcurric:Aim ;
+  natcurric:aimPosition "6"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "learn about financial and economic planning and decision-making, and how choices affect their own life, others in society and their environment"@en .
+
+nat:aim-citizenship-400f17a1
+  a natcurric:Aim ;
+  natcurric:aimPosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "deepen conceptual understanding of key terms such as power, authority, accountability, representation, active citizenship, rule of law, rights, justice, equity and sustainability"@en .
+
+nat:aim-citizenship-a1bfde96
+  a natcurric:Aim ;
+  natcurric:aimPosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "contribute as informed, active citizens, engaging with democratic processes and taking action with others to address issues in their school, community or local environment"@en .
+
+nat:aim-citizenship-cca11e35
+  a natcurric:Aim ;
+  natcurric:aimPosition "5"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "develop an understanding of different communities that make up UK society, how they change, and the importance of belonging, mutual respect and understanding in supporting cohesion"@en .
+
+nat:aim-citizenship-eba3a720
+  a natcurric:Aim ;
+  natcurric:aimPosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "explore what democracy is, how power, politics, justice and government work, and how citizens participate in shaping democratic society individually and collectively, including through voting"@en .
+
+nat:contentgroup-ks1-citizenship-citizenship-and-the-environment-b79e2101
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-how-to-look-after-nature-and-the-environment-including-12294f03 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-citizenship-and-the-environment-b79e2101 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-citizenship ;
+  rdfs:label "Citizenship Key Stage 1 - Citizenship and the environment"@en .
+
+nat:contentgroup-ks1-citizenship-citizenship-thinking-and-action-a08cb601
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-talk-about-citizenship-issues-listen-to-others-respond-to-1cc83a19 ,
+    nat:contentdescriptor-work-with-others-to-plan-and-take-part-in-simple-forms-of-3f02c921 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-citizenship-thinking-and-action-a08cb601 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-citizenship ;
+  rdfs:label "Citizenship Key Stage 1 - Citizenship thinking and action"@en .
+
+nat:contentgroup-ks1-citizenship-communities-and-belonging-5141645d
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-respecting-similarities-and-differences-and-how-we-are-f28154e3 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-communities-and-belonging-5141645d ;
+  natcurric:isContentGroupOf nat:scheme-ks1-citizenship ;
+  rdfs:label "Citizenship Key Stage 1 - Communities and belonging"@en .
+
+nat:contentgroup-ks1-citizenship-decision-making-democracy-and-politics-9577c91a
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-how-groups-make-decisions-the-role-of-decision-makers-and-b847cc9b ;
+  natcurric:includesStrandOrSubStrand nat:substrand-decision-making-democracy-and-politics-9577c91a ;
+  natcurric:isContentGroupOf nat:scheme-ks1-citizenship ;
+  rdfs:label "Citizenship Key Stage 1 - Decision-making, democracy and politics"@en .
+
+nat:contentgroup-ks1-citizenship-finance-work-and-the-economy-09c4bbe0
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-sharing-limited-resources-and-simple-ideas-of-borrowing-and-38b7cd8a ,
+    nat:contentdescriptor-what-money-is-and-how-people-earn-save-and-keep-money-safe-5afbdc2d ;
+  natcurric:includesStrandOrSubStrand nat:substrand-finance-work-and-the-economy-09c4bbe0 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-citizenship ;
+  rdfs:label "Citizenship Key Stage 1 - Finance, work and the economy"@en .
+
+nat:contentgroup-ks1-citizenship-media-and-information-literacy-5ddce9bc
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-different-forms-of-media-and-sources-of-news-and-how-these-9069d51f ;
+  natcurric:includesStrandOrSubStrand nat:substrand-media-and-information-literacy-5ddce9bc ;
+  natcurric:isContentGroupOf nat:scheme-ks1-citizenship ;
+  rdfs:label "Citizenship Key Stage 1 - Media and information literacy"@en .
+
+nat:contentgroup-ks1-citizenship-rights-and-the-law-8c438634
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-the-difference-between-needs-and-wants-and-how-all-people-c2189bae ,
+    nat:contentdescriptor-the-difference-between-right-and-wrong-and-fair-and-unfair-91e5aafe ;
+  natcurric:includesStrandOrSubStrand nat:substrand-rights-and-the-law-8c438634 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-citizenship ;
+  rdfs:label "Citizenship Key Stage 1 - Rights and the law"@en .
+
+nat:contentgroup-ks2-citizenship-citizenship-and-the-environment-b79e2101
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-the-impacts-of-environmental-change-on-children-s-rights-3ef0ecac ;
+  natcurric:includesStrandOrSubStrand nat:substrand-citizenship-and-the-environment-b79e2101 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-citizenship ;
+  rdfs:label "Citizenship Key Stage 2 - Citizenship and the environment"@en .
+
+nat:contentgroup-ks2-citizenship-citizenship-thinking-and-action-a08cb601
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-find-and-use-sources-for-investigating-citizenship-issues-d97ad9ca ,
+    nat:contentdescriptor-use-exploratory-talk-for-discussing-citizenship-issues-62d1d02c ,
+    nat:contentdescriptor-use-group-discussion-and-decision-making-to-identify-a-030d9ea6 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-citizenship-thinking-and-action-a08cb601 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-citizenship ;
+  rdfs:label "Citizenship Key Stage 2 - Citizenship thinking and action"@en .
+
+nat:contentgroup-ks2-citizenship-communities-and-belonging-5141645d
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-reflect-on-what-shapes-their-sense-of-community-belonging-c2908299 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-communities-and-belonging-5141645d ;
+  natcurric:isContentGroupOf nat:scheme-ks2-citizenship ;
+  rdfs:label "Citizenship Key Stage 2 - Communities and belonging"@en .
+
+nat:contentgroup-ks2-citizenship-decision-making-democracy-and-politics-9577c91a
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-how-citizens-in-the-uk-have-a-voice-and-can-shape-decisions-79cec3c2 ,
+    nat:contentdescriptor-what-democracy-is-who-represents-us-in-the-uk-parliament-d54689fc ;
+  natcurric:includesStrandOrSubStrand nat:substrand-decision-making-democracy-and-politics-9577c91a ;
+  natcurric:isContentGroupOf nat:scheme-ks2-citizenship ;
+  rdfs:label "Citizenship Key Stage 2 - Decision-making, democracy and politics"@en .
+
+nat:contentgroup-ks2-citizenship-finance-work-and-the-economy-09c4bbe0
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-budgeting-saving-and-planning-to-buy-things-we-need-and-ef41a8dc ,
+    nat:contentdescriptor-what-inflation-and-interest-are-and-how-they-affect-people-de27f590 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-finance-work-and-the-economy-09c4bbe0 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-citizenship ;
+  rdfs:label "Citizenship Key Stage 2 - Finance, work and the economy"@en .
+
+nat:contentgroup-ks2-citizenship-media-and-information-literacy-5ddce9bc
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-the-role-of-different-media-in-supporting-childrens-right-60c48ac7 ,
+    nat:contentdescriptor-what-misinformation-and-disinformation-are-and-how-to-check-74a89983 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-media-and-information-literacy-5ddce9bc ;
+  natcurric:isContentGroupOf nat:scheme-ks2-citizenship ;
+  rdfs:label "Citizenship Key Stage 2 - Media and information literacy"@en .
+
+nat:contentgroup-ks2-citizenship-rights-and-the-law-8c438634
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-different-kinds-of-rights-including-childrens-rights-why-06fb2015 ,
+    nat:contentdescriptor-responsibilities-that-governments-organisations-and-c02e2a6d ,
+    nat:contentdescriptor-the-different-people-who-work-in-the-justice-system-fb9d2d51 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-rights-and-the-law-8c438634 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-citizenship ;
+  rdfs:label "Citizenship Key Stage 2 - Rights and the law"@en .
+
+nat:contentgroup-ks3-citizenship-citizenship-and-the-environment-b79e2101
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-the-economic-and-social-impacts-of-environmental-and-585c005b ;
+  natcurric:includesStrandOrSubStrand nat:substrand-citizenship-and-the-environment-b79e2101 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-citizenship ;
+  rdfs:label "Citizenship Key Stage 3 - Citizenship and the environment"@en .
+
+nat:contentgroup-ks3-citizenship-citizenship-thinking-and-action-a08cb601
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-discuss-and-deliberate-citizenship-issues-and-problems-c85e1704 ,
+    nat:contentdescriptor-think-critically-about-democratic-society-and-the-ways-098a693c ,
+    nat:contentdescriptor-use-different-sources-and-research-methods-to-identify-df9c473b ,
+    nat:contentdescriptor-work-cooperatively-to-undertake-active-citizenship-taking-4746b2f0 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-citizenship-thinking-and-action-a08cb601 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-citizenship ;
+  rdfs:label "Citizenship Key Stage 3 - Citizenship thinking and action"@en .
+
+nat:contentgroup-ks3-citizenship-communities-and-belonging-5141645d
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-diverse-identities-the-meaning-of-equality-and-equity-and-15afc58e ,
+    nat:contentdescriptor-how-communities-are-shaped-and-change-and-different-ideas-a4538796 ,
+    nat:contentdescriptor-how-the-rights-of-people-with-disabilities-can-be-supported-513c3cb2 ,
+    nat:contentdescriptor-the-impacts-of-inequality-and-discrimination-on-individuals-1b307505 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-communities-and-belonging-5141645d ;
+  natcurric:isContentGroupOf nat:scheme-ks3-citizenship ;
+  rdfs:label "Citizenship Key Stage 3 - Communities and belonging"@en .
+
+nat:contentgroup-ks3-citizenship-decision-making-democracy-and-politics-9577c91a
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-compare-the-differing-roles-of-national-and-local-3dbafe60 ,
+    nat:contentdescriptor-how-elections-and-voting-work-including-registration-a8feda6c ,
+    nat:contentdescriptor-key-features-of-the-uks-democracy-and-decision-making-e91dd5e8 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-decision-making-democracy-and-politics-9577c91a ;
+  natcurric:isContentGroupOf nat:scheme-ks3-citizenship ;
+  rdfs:label "Citizenship Key Stage 3 - Decision-making, democracy and politics"@en .
+
+nat:contentgroup-ks3-citizenship-finance-work-and-the-economy-09c4bbe0
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-financial-responsibility-making-informed-consumer-choices-b3895971 ,
+    nat:contentdescriptor-the-uk-economy-including-the-use-of-resources-and-the-role-1cce5e93 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-finance-work-and-the-economy-09c4bbe0 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-citizenship ;
+  rdfs:label "Citizenship Key Stage 3 - Finance, work and the economy"@en .
+
+nat:contentgroup-ks3-citizenship-media-and-information-literacy-5ddce9bc
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-critically-read-and-evaluate-news-and-information-about-e0762f0d ,
+    nat:contentdescriptor-data-rights-privacy-the-law-and-age-verification-including-54c71b76 ,
+    nat:contentdescriptor-the-changing-nature-of-the-media-and-how-news-current-a3662eb5 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-media-and-information-literacy-5ddce9bc ;
+  natcurric:isContentGroupOf nat:scheme-ks3-citizenship ;
+  rdfs:label "Citizenship Key Stage 3 - Media and information literacy"@en .
+
+nat:contentgroup-ks3-citizenship-rights-and-the-law-8c438634
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-rights-freedoms-duties-and-equality-including-universal-1467ce1b ,
+    nat:contentdescriptor-the-role-and-purposes-of-laws-the-rule-of-law-the-justice-4a24c75d ;
+  natcurric:includesStrandOrSubStrand nat:substrand-rights-and-the-law-8c438634 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-citizenship ;
+  rdfs:label "Citizenship Key Stage 3 - Rights and the law"@en .
+
+nat:contentgroup-ks4-citizenship-citizenship-and-the-environment-b79e2101
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-how-governments-cooperate-internationally-to-formulate-56be6abf ,
+    nat:contentdescriptor-strategies-and-policies-used-by-governments-businesses-and-183ee8b5 ,
+    nat:contentdescriptor-the-unequal-socio-economic-impacts-of-environmental-and-2e632e5a ;
+  natcurric:includesStrandOrSubStrand nat:substrand-citizenship-and-the-environment-b79e2101 ;
+  natcurric:isContentGroupOf nat:scheme-ks4-citizenship ;
+  rdfs:label "Citizenship Key Stage 4 - Citizenship and the environment"@en .
+
+nat:contentgroup-ks4-citizenship-citizenship-thinking-and-action-a08cb601
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-communicate-a-balanced-persuasive-and-reasoned-argument-299e628f ,
+    nat:contentdescriptor-critically-evaluate-where-power-lies-and-how-people-and-2313d918 ,
+    nat:contentdescriptor-research-discuss-deliberate-and-explore-citizenship-ideas-1a47f8ad ,
+    nat:contentdescriptor-work-cooperatively-and-collaboratively-with-others-to-carry-05f7f6de ;
+  natcurric:includesStrandOrSubStrand nat:substrand-citizenship-thinking-and-action-a08cb601 ;
+  natcurric:isContentGroupOf nat:scheme-ks4-citizenship ;
+  rdfs:label "Citizenship Key Stage 4 - Citizenship thinking and action"@en .
+
+nat:contentgroup-ks4-citizenship-communities-and-belonging-5141645d
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-political-social-economic-and-cultural-interconnections-5d3450a4 ,
+    nat:contentdescriptor-the-changing-diversity-of-the-uk-the-reasons-for-and-017ba758 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-communities-and-belonging-5141645d ;
+  natcurric:isContentGroupOf nat:scheme-ks4-citizenship ;
+  rdfs:label "Citizenship Key Stage 4 - Communities and belonging"@en .
+
+nat:contentgroup-ks4-citizenship-decision-making-democracy-and-politics-9577c91a
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-compare-different-types-of-electoral-and-voting-systems-5204f2e6 ,
+    nat:contentdescriptor-contrast-democratic-and-non-democratic-governments-bb12ba76 ,
+    nat:contentdescriptor-the-operation-of-the-uks-political-system-and-government-e07e6caa ,
+    nat:contentdescriptor-the-uks-role-alongside-that-of-the-rest-of-europe-and-the-20b3b35f ;
+  natcurric:includesStrandOrSubStrand nat:substrand-decision-making-democracy-and-politics-9577c91a ;
+  natcurric:isContentGroupOf nat:scheme-ks4-citizenship ;
+  rdfs:label "Citizenship Key Stage 4 - Decision-making, democracy and politics"@en .
+
+nat:contentgroup-ks4-citizenship-finance-work-and-the-economy-09c4bbe0
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-different-beliefs-values-and-views-about-money-and-wealth-aed8b1ba ,
+    nat:contentdescriptor-financial-planning-managing-money-and-making-informed-cb3776d4 ,
+    nat:contentdescriptor-how-economic-growth-in-the-uk-can-be-uneven-across-the-80389ad9 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-finance-work-and-the-economy-09c4bbe0 ;
+  natcurric:isContentGroupOf nat:scheme-ks4-citizenship ;
+  rdfs:label "Citizenship Key Stage 4 - Finance, work and the economy"@en .
+
+nat:contentgroup-ks4-citizenship-media-and-information-literacy-5ddce9bc
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-a-free-and-fair-media-and-the-role-of-regulation-in-a-4e7dbb47 ,
+    nat:contentdescriptor-critically-evaluate-how-media-news-and-other-forms-of-3580b7d3 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-media-and-information-literacy-5ddce9bc ;
+  natcurric:isContentGroupOf nat:scheme-ks4-citizenship ;
+  rdfs:label "Citizenship Key Stage 4 - Media and information literacy"@en .
+
+nat:contentgroup-ks4-citizenship-rights-and-the-law-8c438634
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-how-and-why-laws-and-legal-ages-evolve-to-reflect-a-1c6a92d1 ,
+    nat:contentdescriptor-the-criminal-and-civil-justice-systems-including-types-of-51e17dc8 ,
+    nat:contentdescriptor-weigh-up-different-perspectives-on-human-social-e5ef21da ;
+  natcurric:includesStrandOrSubStrand nat:substrand-rights-and-the-law-8c438634 ;
+  natcurric:isContentGroupOf nat:scheme-ks4-citizenship ;
+  rdfs:label "Citizenship Key Stage 4 - Rights and the law"@en .
+
+nat:scheme-ks1-citizenship
+  a natcurric:Scheme ;
+  dcterms:description "Pupils develop foundational knowledge of democratic society and communities. They explore group decision-making, right and wrong, and how rules and laws help us live together safely and fairly. They identify the difference between needs and wants, and learn that everyone has basic rights and responsibilities. They consider how we are connected with communities, recognising that people have similarities and differences and that these should be respected. They are introduced to simple financial ideas about money and sharing resources, and find out about the importance of looking after nature and the environment. Pupils explore the use of different forms of information, media and news to find answers to questions. They engage with citizenship issues and take part in simple actions with others to improve their school, community or local environment."@en ;
+  natcurric:coversKeyStage nat:key-stage-1 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-citizenship ;
+  rdfs:label "KS1 Citizenship"@en .
+
+nat:scheme-ks2-citizenship
+  a natcurric:Scheme ;
+  dcterms:description "Pupils develop knowledge about democracy and representation locally and nationally in the UK, including how citizens have a voice. They explore rights, responsibilities, justice and how laws protect people. They consider their own sense of community, belonging and identity, recognising that it is important to respect different groups and that discrimination is wrong. They make basic connections between personal finance and the economy and between environmental change and people’s lives. They become more informed, critical users of media and information and engage in group discussion, problem-solving, consensus-building and decision-making. Pupils work collaboratively to carry out active citizenship and bring about positive change in their school, community or local environment."@en ;
+  natcurric:coversKeyStage nat:key-stage-2 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-citizenship ;
+  rdfs:label "KS2 Citizenship"@en .
+
+nat:scheme-ks3-citizenship
+  a natcurric:Scheme ;
+  dcterms:description "Pupils deepen their understanding of democracy in the UK, including the roles of local and national government and how elections and voting work. They make connections between rights, freedoms, justice, and responsibilities and learn how the law helps us solve problems such as the impact of discrimination on individuals, groups and society. They explore identities in UK society and how communities change over time. They build on their understanding of the economy and of personal and public finance. They think critically about the impacts of environmental and climate change and how these are being addressed through laws and policies. They develop skills in research, distinguishing facts and opinions, verifying information and evidence, and engaging in discussion, and deliberation, collaboration, problem-solving, decision-making, advocacy and evaluation. Having explored how individuals and groups bring about change through democratic and community-based action, pupils work together to plan and implement active citizenship that addresses an issue in their school, community or local environment."@en ;
+  natcurric:coversKeyStage nat:key-stage-3 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-citizenship ;
+  rdfs:label "KS3 Citizenship"@en .
+
+nat:scheme-ks4-citizenship
+  a natcurric:Scheme ;
+  dcterms:description "Pupils broaden their study of democracy and politics by comparing the UK’s political system with other democratic and non-democratic forms of governments, and by learning about political, social, economic and environmental interconnections between the UK, the rest of Europe and the international community. They make connections between representative government, rights and justice within a parliamentary democracy, and consider the effectiveness of legal frameworks in solving problems and upholding rights. They deepen their understanding of the economy, exploring different approaches to economic growth, wealth creation and money management. They investigate the unequal socio-economic impacts of climate change and strategies and policies being used to address these. Pupils research citizenship questions and use deliberation as they critically evaluate contrasting perspectives, weigh up different information sources and develop evidence-based, reasoned arguments and potential solutions. They work together to take democratic action to address issues, evaluating its scale and impact and building their sense of agency as informed, active citizens."@en ;
+  natcurric:coversKeyStage nat:key-stage-4 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-citizenship ;
+  rdfs:label "KS4 Citizenship"@en .
+
+nat:subject-citizenship
+  a natcurric:Subject ;
+  natcurric:coversStrand nat:strand-citizenship-citizenship-democracy-and-society ,
+    nat:strand-citizenship-citizenship-in-a-changing-world ;
+  natcurric:hasAim nat:aim-citizenship-16f75275 ,
+    nat:aim-citizenship-33463609 ,
+    nat:aim-citizenship-3f21d6ce ,
+    nat:aim-citizenship-400f17a1 ,
+    nat:aim-citizenship-a1bfde96 ,
+    nat:aim-citizenship-cca11e35 ,
+    nat:aim-citizenship-eba3a720 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSubjectOf nat:subjectgroup-citizenship ;
+  natcurric:subjectRationale "Citizenship education inspires curiosity about our society, equipping pupils to contribute to democracy as critical, informed, responsible and active citizens.\nPupils build understanding of UK society, power, government, financial responsibility, justice, equality, law and human rights by engaging with everyday politics, including through experiences of participation in everyday citizenship, politics, and civic life. They develop their sense of community and belonging, learning the importance of social cohesion and British values, including mutual respect.\nThey explore citizenship concepts, take part in active citizenship, develop oracy and learn to think critically about contemporary political and social issues. They discuss and deliberate, create and use different media and types of information, weigh up evidence, consider different perspectives, make informed decisions, seek compromise, cooperate and collaborate. They develop their understanding of issues affecting communities, society and the environment. Citizenship empowers pupils to participate in democratic processes, use their voice and take action to make a positive difference in the world."@en ;
+  rdfs:label "Citizenship"@en .
+
+nat:subjectgroup-citizenship
+  a natcurric:SubjectGroup ;
+  natcurric:coversDiscipline nat:discipline-citizenship ;
+  natcurric:isSubjectGroupOf nat:national-curriculum ;
+  rdfs:label "Citizenship"@en .

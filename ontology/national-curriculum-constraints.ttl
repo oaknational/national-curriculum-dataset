@@ -1,0 +1,2051 @@
+@prefix natcurric: <https://nationalcurriculum.uk/def/natcurric/> .
+@prefix natshapes: <https://nationalcurriculum.uk/def/natcurric-shapes/> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+# ==========================================================================
+# National curriculum ontology - SHACL constraints
+#
+# Every shape has an IRI: a node shape is {Class}Shape, a property shape
+# {Class}{Property}Shape, and a node shape on the subjects of a property
+# {Property}SubjectShape. A property shape on an inverse path is named after
+# the inverse property. A value shape, which describes one value for
+# sh:qualifiedValueShape and has no target, is {Value}Shape. SHACL Core
+# throughout, except six SPARQL constraints that compare values on
+# several nodes (temporal nesting, subject group label, one scheme per key
+# stage, a content group's year groups and strand); they target about 500
+# nodes.
+#
+# Validated without RDFS inference, with the ontology in the data graph:
+# sh:targetClass and sh:class follow rdfs:subClassOf, and a property's
+# range never satisfies sh:class on its own.
+# ==========================================================================
+
+# ----------------------------------------------------------------------
+# Ontology Declaration
+# ----------------------------------------------------------------------
+
+<https://nationalcurriculum.uk/def/natcurric-shapes>
+  a owl:Ontology ;
+  dc:title "National curriculum ontology - SHACL constraints"@en ;
+  dcterms:created "2026-11-30"^^xsd:date ;
+  dcterms:creator <https://www.gov.uk/government/organisations/department-for-education> ;
+  dcterms:description "SHACL shapes that check national curriculum data against rules beyond the ontology's definitions, such as required labels, links and age boundaries. The rules can change as policy changes, independently of the ontology. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:license <http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> ;
+  dcterms:modified "2026-11-27T00:00:00Z"^^xsd:dateTime ;
+  dcterms:rights "Crown copyright"@en ;
+  owl:versionIRI <https://nationalcurriculum.uk/def/natcurric-shapes/0.1.0> ;
+  owl:versionInfo "0.1.0" ;
+  rdfs:comment "SHACL shapes that check national curriculum data against rules beyond the ontology's definitions, such as required labels, links and age boundaries. The rules can change as policy changes, independently of the ontology. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  rdfs:label "National curriculum ontology - SHACL constraints"@en ;
+  vann:preferredNamespacePrefix "natshapes" ;
+  vann:preferredNamespaceUri "https://nationalcurriculum.uk/def/natcurric-shapes/" .
+
+# ----------------------------------------------------------------------
+# Shape: Curriculum
+# ----------------------------------------------------------------------
+
+natshapes:CurriculumShape
+  a sh:NodeShape ;
+  sh:targetClass natcurric:Curriculum ;
+  sh:property natshapes:CurriculumLabelShape ,
+    natshapes:CurriculumHasSubjectGroupShape .
+
+natshapes:CurriculumLabelShape
+  a sh:PropertyShape ;
+  sh:path rdfs:label ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "label" ;
+  sh:description "Every curriculum must have exactly one rdfs:label." ;
+  sh:message "Curricula must have exactly one rdfs:label with English language tag." .
+
+natshapes:CurriculumHasSubjectGroupShape
+  a sh:PropertyShape ;
+  sh:path [ sh:inversePath natcurric:isSubjectGroupOf ] ;
+  sh:class natcurric:SubjectGroup ;
+  sh:minCount 1 ;
+  sh:name "has subject group" ;
+  sh:description "Every curriculum must contain at least one subject group." ;
+  sh:message "Curriculum has no subject group." .
+
+# ----------------------------------------------------------------------
+# Shape: Phase
+# ----------------------------------------------------------------------
+
+natshapes:PhaseShape
+  a sh:NodeShape ;
+  sh:targetClass natcurric:Phase ;
+  sh:property natshapes:PhaseLabelShape ,
+    natshapes:PhaseCommentShape ,
+    natshapes:PhaseLowerAgeBoundaryShape ,
+    natshapes:PhaseUpperAgeBoundaryShape .
+
+natshapes:PhaseLabelShape
+  a sh:PropertyShape ;
+  sh:path rdfs:label ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "label" ;
+  sh:description "Every phase must have exactly one rdfs:label." ;
+  sh:message "Phases must have exactly one rdfs:label with English language tag." .
+
+natshapes:PhaseCommentShape
+  a sh:PropertyShape ;
+  sh:path rdfs:comment ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "comment" ;
+  sh:description "Every phase must have exactly one rdfs:comment." ;
+  sh:message "Phases must have exactly one rdfs:comment with English language tag." .
+
+natshapes:PhaseLowerAgeBoundaryShape
+  a sh:PropertyShape ;
+  sh:path natcurric:lowerAgeBoundary ;
+  sh:datatype xsd:nonNegativeInteger ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:minInclusive 0 ;
+  sh:lessThan natcurric:upperAgeBoundary ;
+  sh:name "lower age boundary" ;
+  sh:description "A phase must have exactly one lower age boundary, from 0 and below its upper age boundary." ;
+  sh:message "Every phase must specify exactly one lower age boundary, from 0 and below its upper age boundary." .
+
+natshapes:PhaseUpperAgeBoundaryShape
+  a sh:PropertyShape ;
+  sh:path natcurric:upperAgeBoundary ;
+  sh:datatype xsd:positiveInteger ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:maxInclusive 25 ;
+  sh:name "upper age boundary" ;
+  sh:description "A phase must have exactly one upper age boundary, at most 25." ;
+  sh:message "Every phase must specify exactly one upper age boundary, at most 25." .
+
+# ----------------------------------------------------------------------
+# Shape: KeyStage
+# ----------------------------------------------------------------------
+
+natshapes:KeyStageShape
+  a sh:NodeShape ;
+  sh:targetClass natcurric:KeyStage ;
+  sh:property natshapes:KeyStageLabelShape ,
+    natshapes:KeyStageCommentShape ,
+    natshapes:KeyStageNotationShape ,
+    natshapes:KeyStageIsKeyStageOfShape ,
+    natshapes:KeyStageLowerAgeBoundaryShape ,
+    natshapes:KeyStageUpperAgeBoundaryShape ;
+  sh:sparql natshapes:KeyStageWithinPhaseConstraint .
+
+natshapes:KeyStageLabelShape
+  a sh:PropertyShape ;
+  sh:path rdfs:label ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "label" ;
+  sh:description "Every key stage must have exactly one rdfs:label." ;
+  sh:message "Key stages must have exactly one rdfs:label with English language tag." .
+
+natshapes:KeyStageCommentShape
+  a sh:PropertyShape ;
+  sh:path rdfs:comment ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "comment" ;
+  sh:description "Every key stage must have exactly one rdfs:comment." ;
+  sh:message "Key stages must have exactly one rdfs:comment with English language tag." .
+
+natshapes:KeyStageNotationShape
+  a sh:PropertyShape ;
+  sh:path skos:notation ;
+  sh:datatype xsd:string ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "notation" ;
+  sh:description "Every key stage must have exactly one skos:notation, its code (e.g. \"KS1\")." ;
+  sh:message "Key stages must have exactly one skos:notation, a plain string." .
+
+natshapes:KeyStageIsKeyStageOfShape
+  a sh:PropertyShape ;
+  sh:path natcurric:isKeyStageOf ;
+  sh:class natcurric:Phase ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "is key stage of" ;
+  sh:description "Every key stage must be part of exactly one phase." ;
+  sh:message "Key stages must specify which phase they belong to." .
+
+natshapes:KeyStageLowerAgeBoundaryShape
+  a sh:PropertyShape ;
+  sh:path natcurric:lowerAgeBoundary ;
+  sh:datatype xsd:nonNegativeInteger ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:minInclusive 0 ;
+  sh:lessThan natcurric:upperAgeBoundary ;
+  sh:name "lower age boundary" ;
+  sh:description "A key stage must have exactly one lower age boundary, from 0 and below its upper age boundary." ;
+  sh:message "Every key stage must specify exactly one lower age boundary, from 0 and below its upper age boundary." .
+
+natshapes:KeyStageUpperAgeBoundaryShape
+  a sh:PropertyShape ;
+  sh:path natcurric:upperAgeBoundary ;
+  sh:datatype xsd:positiveInteger ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:maxInclusive 25 ;
+  sh:name "upper age boundary" ;
+  sh:description "A key stage must have exactly one upper age boundary, at most 25." ;
+  sh:message "Every key stage must specify exactly one upper age boundary, at most 25." .
+
+natshapes:KeyStageWithinPhaseConstraint
+  a sh:SPARQLConstraint ;
+  sh:message "Key stage age boundaries must fall within parent phase boundaries" ;
+  sh:select """
+      PREFIX natcurric: <https://nationalcurriculum.uk/def/natcurric/>
+      SELECT $this WHERE {
+        $this natcurric:isKeyStageOf ?phase ;
+              natcurric:lowerAgeBoundary ?childLower ;
+              natcurric:upperAgeBoundary ?childUpper .
+
+        ?phase natcurric:lowerAgeBoundary ?parentLower ;
+               natcurric:upperAgeBoundary ?parentUpper .
+
+        FILTER (?childLower < ?parentLower || ?childUpper > ?parentUpper)
+      }
+    """ .
+
+# ----------------------------------------------------------------------
+# Shape: YearGroup
+# ----------------------------------------------------------------------
+
+natshapes:YearGroupShape
+  a sh:NodeShape ;
+  sh:targetClass natcurric:YearGroup ;
+  sh:property natshapes:YearGroupLabelShape ,
+    natshapes:YearGroupCommentShape ,
+    natshapes:YearGroupNotationShape ,
+    natshapes:YearGroupIsYearGroupOfShape ,
+    natshapes:YearGroupLowerAgeBoundaryShape ,
+    natshapes:YearGroupUpperAgeBoundaryShape ;
+  sh:sparql natshapes:YearGroupWithinKeyStageConstraint .
+
+natshapes:YearGroupLabelShape
+  a sh:PropertyShape ;
+  sh:path rdfs:label ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "label" ;
+  sh:description "Every year group must have exactly one rdfs:label." ;
+  sh:message "Year groups must have exactly one rdfs:label with English language tag." .
+
+natshapes:YearGroupCommentShape
+  a sh:PropertyShape ;
+  sh:path rdfs:comment ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "comment" ;
+  sh:description "Every year group must have exactly one rdfs:comment." ;
+  sh:message "Year groups must have exactly one rdfs:comment with English language tag." .
+
+natshapes:YearGroupNotationShape
+  a sh:PropertyShape ;
+  sh:path skos:notation ;
+  sh:datatype xsd:string ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "notation" ;
+  sh:description "Every year group must have exactly one skos:notation, its code (e.g. \"Y1\")." ;
+  sh:message "Year groups must have exactly one skos:notation, a plain string." .
+
+natshapes:YearGroupIsYearGroupOfShape
+  a sh:PropertyShape ;
+  sh:path natcurric:isYearGroupOf ;
+  sh:class natcurric:KeyStage ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "is year group of" ;
+  sh:description "Every year group must be part of exactly one key stage." ;
+  sh:message "Year groups must specify which key stage they belong to." .
+
+natshapes:YearGroupLowerAgeBoundaryShape
+  a sh:PropertyShape ;
+  sh:path natcurric:lowerAgeBoundary ;
+  sh:datatype xsd:nonNegativeInteger ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:minInclusive 0 ;
+  sh:lessThan natcurric:upperAgeBoundary ;
+  sh:name "lower age boundary" ;
+  sh:description "A year group must have exactly one lower age boundary, from 0 and below its upper age boundary." ;
+  sh:message "Every year group must specify exactly one lower age boundary, from 0 and below its upper age boundary." .
+
+natshapes:YearGroupUpperAgeBoundaryShape
+  a sh:PropertyShape ;
+  sh:path natcurric:upperAgeBoundary ;
+  sh:datatype xsd:positiveInteger ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:maxInclusive 25 ;
+  sh:name "upper age boundary" ;
+  sh:description "A year group must have exactly one upper age boundary, at most 25." ;
+  sh:message "Every year group must specify exactly one upper age boundary, at most 25." .
+
+natshapes:YearGroupWithinKeyStageConstraint
+  a sh:SPARQLConstraint ;
+  sh:message "Year group age boundaries must fall within parent key stage boundaries" ;
+  sh:select """
+      PREFIX natcurric: <https://nationalcurriculum.uk/def/natcurric/>
+      SELECT $this WHERE {
+        $this natcurric:isYearGroupOf ?keystage ;
+              natcurric:lowerAgeBoundary ?childLower ;
+              natcurric:upperAgeBoundary ?childUpper .
+
+        ?keystage natcurric:lowerAgeBoundary ?parentLower ;
+                  natcurric:upperAgeBoundary ?parentUpper .
+
+        FILTER (?childLower < ?parentLower || ?childUpper > ?parentUpper)
+      }
+    """ .
+
+# ----------------------------------------------------------------------
+# Shape: SubjectGroup
+# ----------------------------------------------------------------------
+
+natshapes:SubjectGroupShape
+  a sh:NodeShape ;
+  sh:targetClass natcurric:SubjectGroup ;
+  sh:property natshapes:SubjectGroupLabelShape ,
+    natshapes:SubjectGroupCoversDisciplineShape ,
+    natshapes:SubjectGroupIsSubjectGroupOfShape ,
+    natshapes:SubjectGroupHasSubjectShape ;
+  sh:sparql natshapes:SubjectGroupLabelMatchesDisciplineConstraint .
+
+natshapes:SubjectGroupLabelShape
+  a sh:PropertyShape ;
+  sh:path rdfs:label ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "label" ;
+  sh:description "Every subject group must have exactly one rdfs:label." ;
+  sh:message "Subject groups must have exactly one rdfs:label with English language tag." .
+
+natshapes:SubjectGroupCoversDisciplineShape
+  a sh:PropertyShape ;
+  sh:path natcurric:coversDiscipline ;
+  sh:class natcurric:Discipline ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "covers discipline" ;
+  sh:description "Every subject group must relate to exactly one discipline." ;
+  sh:message "Subject groups must specify which discipline they relate to." .
+
+natshapes:SubjectGroupIsSubjectGroupOfShape
+  a sh:PropertyShape ;
+  sh:path natcurric:isSubjectGroupOf ;
+  sh:class natcurric:Curriculum ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "is subject group of" ;
+  sh:description "Every subject group must be part of exactly one curriculum." ;
+  sh:message "Subject groups must specify which curriculum they belong to." .
+
+natshapes:SubjectGroupHasSubjectShape
+  a sh:PropertyShape ;
+  sh:path [ sh:inversePath natcurric:isSubjectOf ] ;
+  sh:class natcurric:Subject ;
+  sh:minCount 1 ;
+  sh:severity sh:Warning ;
+  sh:name "has subject" ;
+  sh:description "A subject group should have at least one subject." ;
+  sh:message "Subject group has no subjects." .
+
+natshapes:SubjectGroupLabelMatchesDisciplineConstraint
+  a sh:SPARQLConstraint ;
+  sh:message "Subject group label must match its discipline's preferred label" ;
+  sh:select """
+      PREFIX natcurric: <https://nationalcurriculum.uk/def/natcurric/>
+      PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+      PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+      SELECT $this WHERE {
+        $this natcurric:coversDiscipline ?discipline ;
+              rdfs:label ?subjectGroupLabel .
+
+        ?discipline skos:prefLabel ?disciplineLabel .
+
+        FILTER (?subjectGroupLabel != ?disciplineLabel)
+      }
+    """ .
+
+# ----------------------------------------------------------------------
+# Shape: Subject
+# ----------------------------------------------------------------------
+
+natshapes:SubjectShape
+  a sh:NodeShape ;
+  sh:targetClass natcurric:Subject ;
+  sh:property natshapes:SubjectLabelShape ,
+    natshapes:SubjectSubjectRationaleShape ,
+    natshapes:SubjectTechnologicalToolsAndDataSetsShape ,
+    natshapes:SubjectHasAimShape ,
+    natshapes:SubjectIsSubjectOfShape ,
+    natshapes:SubjectCoversStrandShape ,
+    natshapes:SubjectHasSchemeShape ,
+    natshapes:SubjectHasGlossaryShape ,
+    natshapes:SubjectHasSubjectPracticeGroupShape ,
+    natshapes:SubjectHasStatutoryStatusShape .
+
+natshapes:SubjectHasStatutoryStatusShape
+  a sh:PropertyShape ;
+  sh:path natcurric:hasStatutoryStatus ;
+  sh:in ( natcurric:DraftStatutoryContent natcurric:DraftNonStatutoryContent natcurric:StatutoryContent natcurric:NonStatutoryContent ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "has statutory status" ;
+  sh:description "Every subject must state whether it is statutory content, as a draft value while the curriculum is a draft." ;
+  sh:message "Subjects must have exactly one natcurric:hasStatutoryStatus, a natcurric:StatutoryStatus." .
+
+natshapes:SubjectLabelShape
+  a sh:PropertyShape ;
+  sh:path rdfs:label ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "label" ;
+  sh:description "Every subject must have exactly one rdfs:label." ;
+  sh:message "Subjects must have exactly one rdfs:label with English language tag." .
+
+natshapes:SubjectSubjectRationaleShape
+  a sh:PropertyShape ;
+  sh:path natcurric:subjectRationale ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:maxCount 1 ;
+  sh:name "subject rationale" ;
+  sh:description "A subject may have one natcurric:subjectRationale." ;
+  sh:message "Subjects may have at most one natcurric:subjectRationale with English language tag." .
+
+natshapes:SubjectTechnologicalToolsAndDataSetsShape
+  a sh:PropertyShape ;
+  sh:path natcurric:technologicalToolsAndDataSets ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:maxCount 1 ;
+  sh:name "technological tools and data sets" ;
+  sh:description "A subject may have one natcurric:technologicalToolsAndDataSets." ;
+  sh:message "Subjects may have at most one natcurric:technologicalToolsAndDataSets with English language tag." .
+
+natshapes:SubjectHasAimShape
+  a sh:PropertyShape ;
+  sh:path natcurric:hasAim ;
+  sh:class natcurric:Aim ;
+  sh:minCount 1 ;
+  sh:severity sh:Warning ;
+  sh:name "has aim" ;
+  sh:description "Every subject should have at least one aim." ;
+  sh:message "Subject has no aims." .
+
+natshapes:SubjectIsSubjectOfShape
+  a sh:PropertyShape ;
+  sh:path natcurric:isSubjectOf ;
+  sh:class natcurric:SubjectGroup ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "is subject of" ;
+  sh:description "Every subject must be part of exactly one subject group." ;
+  sh:message "Subjects must specify which subject group they belong to." .
+
+natshapes:SubjectCoversStrandShape
+  a sh:PropertyShape ;
+  sh:path natcurric:coversStrand ;
+  sh:class natcurric:Strand ;
+  sh:minCount 1 ;
+  sh:severity sh:Warning ;
+  sh:name "covers strand" ;
+  sh:description "Every subject should cover at least one strand." ;
+  sh:message "Subject covers no strands." .
+
+natshapes:SubjectHasSchemeShape
+  a sh:PropertyShape ;
+  sh:path [ sh:inversePath natcurric:isSchemeOf ] ;
+  sh:class natcurric:Scheme ;
+  sh:minCount 1 ;
+  sh:severity sh:Warning ;
+  sh:name "has scheme" ;
+  sh:description "A subject should have at least one scheme." ;
+  sh:message "Subject has no schemes." .
+
+natshapes:SubjectHasGlossaryShape
+  a sh:PropertyShape ;
+  sh:path natcurric:hasGlossary ;
+  sh:class natcurric:Glossary ;
+  sh:maxCount 1 ;
+  sh:name "has glossary" ;
+  sh:description "A subject may have one glossary." ;
+  sh:message "Subjects may have at most one natcurric:Glossary via natcurric:hasGlossary." .
+
+natshapes:SubjectHasSubjectPracticeGroupShape
+  a sh:PropertyShape ;
+  sh:path natcurric:hasSubjectPracticeGroup ;
+  sh:class natcurric:SubjectPracticeGroup ;
+  sh:maxCount 1 ;
+  sh:name "has subject practice group" ;
+  sh:description "A subject may have one subject practice group." ;
+  sh:message "Subjects may have at most one natcurric:SubjectPracticeGroup via natcurric:hasSubjectPracticeGroup." .
+
+# ----------------------------------------------------------------------
+# Shape: Aim
+# ----------------------------------------------------------------------
+
+natshapes:AimShape
+  a sh:NodeShape ;
+  sh:targetClass natcurric:Aim ;
+  sh:property natshapes:AimLabelShape ,
+    natshapes:AimAimPositionShape ,
+    natshapes:AimIsAimOfShape ,
+    natshapes:AimHasStatutoryStatusShape .
+
+natshapes:AimHasStatutoryStatusShape
+  a sh:PropertyShape ;
+  sh:path natcurric:hasStatutoryStatus ;
+  sh:in ( natcurric:DraftStatutoryContent natcurric:DraftNonStatutoryContent natcurric:StatutoryContent natcurric:NonStatutoryContent ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "has statutory status" ;
+  sh:description "Every aim must state whether it is statutory content, as a draft value while the curriculum is a draft." ;
+  sh:message "Aims must have exactly one natcurric:hasStatutoryStatus, a natcurric:StatutoryStatus." .
+
+natshapes:AimLabelShape
+  a sh:PropertyShape ;
+  sh:path rdfs:label ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "label" ;
+  sh:description "Every aim must have exactly one rdfs:label." ;
+  sh:message "Aims must have exactly one rdfs:label with English language tag." .
+
+natshapes:AimAimPositionShape
+  a sh:PropertyShape ;
+  sh:path natcurric:aimPosition ;
+  sh:datatype xsd:positiveInteger ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "aim position" ;
+  sh:description "Every aim must have exactly one position in its subject's list of aims." ;
+  sh:message "Aims must have exactly one natcurric:aimPosition (a positive integer)." .
+
+natshapes:AimIsAimOfShape
+  a sh:PropertyShape ;
+  sh:path [ sh:inversePath natcurric:hasAim ] ;
+  sh:class natcurric:Subject ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "is aim of" ;
+  sh:description "Every aim must belong to exactly one subject." ;
+  sh:message "Aims must be linked from exactly one subject via natcurric:hasAim." .
+
+# ----------------------------------------------------------------------
+# Shape: SubjectPracticeGroup
+# ----------------------------------------------------------------------
+
+natshapes:SubjectPracticeGroupShape
+  a sh:NodeShape ;
+  sh:targetClass natcurric:SubjectPracticeGroup ;
+  sh:property natshapes:SubjectPracticeGroupLabelShape ,
+    natshapes:SubjectPracticeGroupDescriptionShape ,
+    natshapes:SubjectPracticeGroupNoteShape ,
+    natshapes:SubjectPracticeGroupHasSubjectPracticeShape ,
+    natshapes:SubjectPracticeGroupIsSubjectPracticeGroupOfShape ,
+    natshapes:SubjectPracticeGroupHasStatutoryStatusShape .
+
+natshapes:SubjectPracticeGroupHasStatutoryStatusShape
+  a sh:PropertyShape ;
+  sh:path natcurric:hasStatutoryStatus ;
+  sh:in ( natcurric:DraftStatutoryContent natcurric:DraftNonStatutoryContent natcurric:StatutoryContent natcurric:NonStatutoryContent ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "has statutory status" ;
+  sh:description "Every subject practice group must state whether it is statutory content, as a draft value while the curriculum is a draft." ;
+  sh:message "Subject practice groups must have exactly one natcurric:hasStatutoryStatus, a natcurric:StatutoryStatus." .
+
+natshapes:SubjectPracticeGroupLabelShape
+  a sh:PropertyShape ;
+  sh:path rdfs:label ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "label" ;
+  sh:description "Every subject practice group must have exactly one rdfs:label, its title." ;
+  sh:message "Subject practice groups must have exactly one rdfs:label with English language tag." .
+
+natshapes:SubjectPracticeGroupDescriptionShape
+  a sh:PropertyShape ;
+  sh:path dcterms:description ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "description" ;
+  sh:description "Every subject practice group must have exactly one dcterms:description, its introduction." ;
+  sh:message "Subject practice groups must have exactly one dcterms:description with English language tag." .
+
+natshapes:SubjectPracticeGroupNoteShape
+  a sh:PropertyShape ;
+  sh:path skos:note ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:maxCount 1 ;
+  sh:name "note" ;
+  sh:description "A subject practice group may have one skos:note, its notes." ;
+  sh:message "Subject practice groups may have at most one skos:note with English language tag." .
+
+natshapes:SubjectPracticeGroupHasSubjectPracticeShape
+  a sh:PropertyShape ;
+  sh:path natcurric:hasSubjectPractice ;
+  sh:class natcurric:SubjectPractice ;
+  sh:minCount 1 ;
+  sh:name "has subject practice" ;
+  sh:description "Every subject practice group must have at least one subject practice." ;
+  sh:message "Subject practice groups must have at least one natcurric:SubjectPractice via natcurric:hasSubjectPractice." .
+
+natshapes:SubjectPracticeGroupIsSubjectPracticeGroupOfShape
+  a sh:PropertyShape ;
+  sh:path [ sh:inversePath natcurric:hasSubjectPracticeGroup ] ;
+  sh:class natcurric:Subject ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "is subject practice group of" ;
+  sh:description "Every subject practice group must belong to exactly one subject." ;
+  sh:message "Subject practice groups must be linked from exactly one subject via natcurric:hasSubjectPracticeGroup." .
+
+# ----------------------------------------------------------------------
+# Shape: SubjectPractice
+# ----------------------------------------------------------------------
+
+natshapes:SubjectPracticeShape
+  a sh:NodeShape ;
+  sh:targetClass natcurric:SubjectPractice ;
+  sh:property natshapes:SubjectPracticeLabelShape ,
+    natshapes:SubjectPracticeSubjectPracticePositionShape ,
+    natshapes:SubjectPracticeHasSubjectPracticeStatementShape ,
+    natshapes:SubjectPracticeIsSubjectPracticeOfShape ,
+    natshapes:SubjectPracticeHasStatutoryStatusShape .
+
+natshapes:SubjectPracticeHasStatutoryStatusShape
+  a sh:PropertyShape ;
+  sh:path natcurric:hasStatutoryStatus ;
+  sh:in ( natcurric:DraftStatutoryContent natcurric:DraftNonStatutoryContent natcurric:StatutoryContent natcurric:NonStatutoryContent ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "has statutory status" ;
+  sh:description "Every subject practice must state whether it is statutory content, as a draft value while the curriculum is a draft." ;
+  sh:message "Subject practices must have exactly one natcurric:hasStatutoryStatus, a natcurric:StatutoryStatus." .
+
+natshapes:SubjectPracticeLabelShape
+  a sh:PropertyShape ;
+  sh:path rdfs:label ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "label" ;
+  sh:description "Every subject practice must have exactly one rdfs:label, its name." ;
+  sh:message "Subject practices must have exactly one rdfs:label with English language tag." .
+
+natshapes:SubjectPracticeSubjectPracticePositionShape
+  a sh:PropertyShape ;
+  sh:path natcurric:subjectPracticePosition ;
+  sh:datatype xsd:positiveInteger ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "subject practice position" ;
+  sh:description "Every subject practice must have exactly one position in its group." ;
+  sh:message "Subject practices must have exactly one natcurric:subjectPracticePosition (a positive integer)." .
+
+natshapes:SubjectPracticeHasSubjectPracticeStatementShape
+  a sh:PropertyShape ;
+  sh:path natcurric:hasSubjectPracticeStatement ;
+  sh:class natcurric:SubjectPracticeStatement ;
+  sh:minCount 1 ;
+  sh:name "has subject practice statement" ;
+  sh:description "Every subject practice must have at least one statement." ;
+  sh:message "Subject practices must have at least one natcurric:SubjectPracticeStatement via natcurric:hasSubjectPracticeStatement." .
+
+natshapes:SubjectPracticeIsSubjectPracticeOfShape
+  a sh:PropertyShape ;
+  sh:path [ sh:inversePath natcurric:hasSubjectPractice ] ;
+  sh:class natcurric:SubjectPracticeGroup ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "is subject practice of" ;
+  sh:description "Every subject practice must belong to exactly one subject practice group." ;
+  sh:message "Subject practices must be linked from exactly one natcurric:SubjectPracticeGroup via natcurric:hasSubjectPractice." .
+
+# ----------------------------------------------------------------------
+# Shape: SubjectPracticeStatement
+# ----------------------------------------------------------------------
+
+natshapes:SubjectPracticeStatementShape
+  a sh:NodeShape ;
+  sh:targetClass natcurric:SubjectPracticeStatement ;
+  sh:property natshapes:SubjectPracticeStatementLabelShape ,
+    natshapes:SubjectPracticeStatementDescriptionShape ,
+    natshapes:SubjectPracticeStatementSubjectPracticeStatementPositionShape ,
+    natshapes:SubjectPracticeStatementIsSubjectPracticeStatementOfShape ,
+    natshapes:SubjectPracticeStatementHasStatutoryStatusShape .
+
+natshapes:SubjectPracticeStatementHasStatutoryStatusShape
+  a sh:PropertyShape ;
+  sh:path natcurric:hasStatutoryStatus ;
+  sh:in ( natcurric:DraftStatutoryContent natcurric:DraftNonStatutoryContent natcurric:StatutoryContent natcurric:NonStatutoryContent ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "has statutory status" ;
+  sh:description "Every subject practice statement must state whether it is statutory content, as a draft value while the curriculum is a draft." ;
+  sh:message "Subject practice statements must have exactly one natcurric:hasStatutoryStatus, a natcurric:StatutoryStatus." .
+
+natshapes:SubjectPracticeStatementLabelShape
+  a sh:PropertyShape ;
+  sh:path rdfs:label ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "label" ;
+  sh:description "Every subject practice statement must have exactly one rdfs:label." ;
+  sh:message "Subject practice statements must have exactly one rdfs:label with English language tag." .
+
+natshapes:SubjectPracticeStatementDescriptionShape
+  a sh:PropertyShape ;
+  sh:path dcterms:description ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "description" ;
+  sh:description "Every subject practice statement must have exactly one dcterms:description, its text." ;
+  sh:message "Subject practice statements must have exactly one dcterms:description with English language tag." .
+
+natshapes:SubjectPracticeStatementSubjectPracticeStatementPositionShape
+  a sh:PropertyShape ;
+  sh:path natcurric:subjectPracticeStatementPosition ;
+  sh:datatype xsd:positiveInteger ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "subject practice statement position" ;
+  sh:description "Every subject practice statement must have exactly one position in its practice." ;
+  sh:message "Subject practice statements must have exactly one natcurric:subjectPracticeStatementPosition (a positive integer)." .
+
+natshapes:SubjectPracticeStatementIsSubjectPracticeStatementOfShape
+  a sh:PropertyShape ;
+  sh:path [ sh:inversePath natcurric:hasSubjectPracticeStatement ] ;
+  sh:class natcurric:SubjectPractice ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "is subject practice statement of" ;
+  sh:description "Every subject practice statement must belong to exactly one subject practice." ;
+  sh:message "Subject practice statements must be linked from exactly one natcurric:SubjectPractice via natcurric:hasSubjectPracticeStatement." .
+
+# ----------------------------------------------------------------------
+# Shape: Scheme
+# ----------------------------------------------------------------------
+
+natshapes:SchemeShape
+  a sh:NodeShape ;
+  sh:targetClass natcurric:Scheme ;
+  sh:property natshapes:SchemeLabelShape ,
+    natshapes:SchemeDescriptionShape ,
+    natshapes:SchemeIsSchemeOfShape ,
+    natshapes:SchemeCoversKeyStageShape ,
+    natshapes:SchemeHasContentGroupShape ,
+    natshapes:SchemeHasStatutoryStatusShape ;
+  sh:sparql natshapes:SchemeOnePerKeyStageConstraint .
+
+natshapes:SchemeHasStatutoryStatusShape
+  a sh:PropertyShape ;
+  sh:path natcurric:hasStatutoryStatus ;
+  sh:in ( natcurric:DraftStatutoryContent natcurric:DraftNonStatutoryContent natcurric:StatutoryContent natcurric:NonStatutoryContent ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "has statutory status" ;
+  sh:description "Every scheme must state whether it is statutory content, as a draft value while the curriculum is a draft." ;
+  sh:message "Schemes must have exactly one natcurric:hasStatutoryStatus, a natcurric:StatutoryStatus." .
+
+natshapes:SchemeOnePerKeyStageConstraint
+  a sh:SPARQLConstraint ;
+  sh:message "A subject must have at most one scheme for each key stage" ;
+  sh:select """
+      PREFIX natcurric: <https://nationalcurriculum.uk/def/natcurric/>
+      SELECT $this ?value WHERE {
+        $this natcurric:isSchemeOf ?subject ;
+              natcurric:coversKeyStage ?value .
+
+        ?other natcurric:isSchemeOf ?subject ;
+               natcurric:coversKeyStage ?value .
+
+        FILTER (?other != $this)
+      }
+    """ .
+
+natshapes:SchemeLabelShape
+  a sh:PropertyShape ;
+  sh:path rdfs:label ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "label" ;
+  sh:description "Every scheme must have exactly one rdfs:label." ;
+  sh:message "Schemes must have exactly one rdfs:label with English language tag." .
+
+natshapes:SchemeDescriptionShape
+  a sh:PropertyShape ;
+  sh:path dcterms:description ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:maxCount 1 ;
+  sh:name "description" ;
+  sh:description "A scheme may have one dcterms:description." ;
+  sh:message "Schemes may have at most one dcterms:description with English language tag." .
+
+natshapes:SchemeIsSchemeOfShape
+  a sh:PropertyShape ;
+  sh:path natcurric:isSchemeOf ;
+  sh:class natcurric:Subject ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "is scheme of" ;
+  sh:description "Every scheme must be part of exactly one subject." ;
+  sh:message "Schemes must specify exactly one subject they belong to." .
+
+natshapes:SchemeCoversKeyStageShape
+  a sh:PropertyShape ;
+  sh:path natcurric:coversKeyStage ;
+  sh:class natcurric:KeyStage ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "covers key stage" ;
+  sh:description "A scheme must cover exactly one key stage." ;
+  sh:message "Schemes must specify exactly which key stage they cover." .
+
+natshapes:SchemeHasContentGroupShape
+  a sh:PropertyShape ;
+  sh:path [ sh:inversePath natcurric:isContentGroupOf ] ;
+  sh:class natcurric:ContentGroup ;
+  sh:minCount 1 ;
+  sh:name "has content group" ;
+  sh:description "Every scheme must have at least one content group." ;
+  sh:message "Scheme has no content groups." .
+
+# ----------------------------------------------------------------------
+# Shape: ContentGroup
+# ----------------------------------------------------------------------
+
+natshapes:ContentGroupShape
+  a sh:NodeShape ;
+  sh:targetClass natcurric:ContentGroup ;
+  sh:property natshapes:ContentGroupLabelShape ,
+    natshapes:ContentGroupIsContentGroupOfShape ,
+    natshapes:ContentGroupSubjectShape ,
+    natshapes:ContentGroupCoversYearGroupShape ,
+    natshapes:ContentGroupIncludesStrandOrSubStrandShape ,
+    natshapes:ContentGroupIncludesContentDescriptorShape ,
+    natshapes:ContentGroupContentDescriptorBroaderShape ;
+  sh:sparql natshapes:ContentGroupYearGroupInKeyStageConstraint ,
+    natshapes:ContentGroupSubjectCoversStrandConstraint .
+
+natshapes:ContentGroupYearGroupInKeyStageConstraint
+  a sh:SPARQLConstraint ;
+  sh:message "A content group's year group must belong to the key stage of one of its schemes" ;
+  sh:select """
+      PREFIX natcurric: <https://nationalcurriculum.uk/def/natcurric/>
+      SELECT $this ?value WHERE {
+        $this natcurric:coversYearGroup ?value .
+
+        FILTER NOT EXISTS {
+          $this natcurric:isContentGroupOf ?scheme .
+          ?scheme natcurric:coversKeyStage ?keyStage .
+          ?value natcurric:isYearGroupOf ?keyStage .
+        }
+      }
+    """ .
+
+natshapes:ContentGroupSubjectCoversStrandConstraint
+  a sh:SPARQLConstraint ;
+  sh:message "A content group's subject must cover the strand it includes, or the strand of the sub-strand it includes" ;
+  sh:select """
+      PREFIX natcurric: <https://nationalcurriculum.uk/def/natcurric/>
+      PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+      SELECT $this ?value WHERE {
+        $this natcurric:includesStrandOrSubStrand ?value ;
+              natcurric:isContentGroupOf/natcurric:isSchemeOf ?subject .
+
+        FILTER NOT EXISTS {
+          ?value skos:broader? ?strand .
+          ?subject natcurric:coversStrand ?strand .
+        }
+      }
+    """ .
+
+natshapes:ContentGroupLabelShape
+  a sh:PropertyShape ;
+  sh:path rdfs:label ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "label" ;
+  sh:description "Every content group must have exactly one rdfs:label." ;
+  sh:message "Content groups must have exactly one rdfs:label with English language tag." .
+
+natshapes:ContentGroupIsContentGroupOfShape
+  a sh:PropertyShape ;
+  sh:path natcurric:isContentGroupOf ;
+  sh:class natcurric:Scheme ;
+  sh:minCount 1 ;
+  sh:name "is content group of" ;
+  sh:description "Every content group must be part of at least one scheme (several where content is taught once across key stages, e.g. RSHE)." ;
+  sh:message "Content groups must specify which scheme they belong to." .
+
+natshapes:ContentGroupSubjectShape
+  a sh:PropertyShape ;
+  sh:path ( natcurric:isContentGroupOf natcurric:isSchemeOf ) ;
+  sh:class natcurric:Subject ;
+  sh:maxCount 1 ;
+  sh:name "subject" ;
+  sh:description "The schemes of a content group all belong to one subject: where several subjects teach a sub-strand, each has its own content groups." ;
+  sh:message "When a ContentGroup is part of more than one Scheme, all those Schemes must belong to the same Subject." .
+
+natshapes:ContentGroupCoversYearGroupShape
+  a sh:PropertyShape ;
+  sh:path natcurric:coversYearGroup ;
+  sh:class natcurric:YearGroup ;
+  sh:name "covers year group" ;
+  sh:description "A content group may cover any number of year groups; without any, its scope is that of its schemes." ;
+  sh:message "Content groups may only cover year groups via natcurric:coversYearGroup." .
+
+natshapes:ContentGroupIncludesStrandOrSubStrandShape
+  a sh:PropertyShape ;
+  sh:path natcurric:includesStrandOrSubStrand ;
+  sh:or ( natshapes:StrandValueShape natshapes:SubStrandValueShape ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "includes strand or sub-strand" ;
+  sh:description "Every content group must include exactly one strand or sub-strand." ;
+  sh:message "Content groups must specify exactly one strand or sub-strand via natcurric:includesStrandOrSubStrand." .
+
+natshapes:ContentGroupContentDescriptorBroaderShape
+  a sh:PropertyShape ;
+  sh:path ( natcurric:includesContentDescriptor skos:broader ) ;
+  sh:equals natcurric:includesStrandOrSubStrand ;
+  sh:name "content descriptor broader" ;
+  sh:description "The strand or sub-strand a content group includes is the parent of every content descriptor it includes." ;
+  sh:message "Every content descriptor of a content group must be in the strand or sub-strand it includes." .
+
+natshapes:ContentGroupIncludesContentDescriptorShape
+  a sh:PropertyShape ;
+  sh:path natcurric:includesContentDescriptor ;
+  sh:class natcurric:ContentDescriptor ;
+  sh:minCount 1 ;
+  sh:name "includes content descriptor" ;
+  sh:description "Every content group must include at least one content descriptor." ;
+  sh:message "Content group includes no content descriptors." .
+
+# ----------------------------------------------------------------------
+# Shape: KnowledgeTaxonomy
+# ----------------------------------------------------------------------
+
+natshapes:KnowledgeTaxonomyShape
+  a sh:NodeShape ;
+  sh:targetClass natcurric:KnowledgeTaxonomy ;
+  sh:property natshapes:KnowledgeTaxonomyPrefLabelShape ,
+    natshapes:KnowledgeTaxonomyHasTopConceptShape .
+
+natshapes:KnowledgeTaxonomyPrefLabelShape
+  a sh:PropertyShape ;
+  sh:path skos:prefLabel ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "preferred label" ;
+  sh:description "Every knowledge taxonomy must have exactly one skos:prefLabel." ;
+  sh:message "Knowledge taxonomies must have exactly one skos:prefLabel with English language tag." .
+
+natshapes:KnowledgeTaxonomyHasTopConceptShape
+  a sh:PropertyShape ;
+  sh:path skos:hasTopConcept ;
+  sh:class natcurric:Discipline ;
+  sh:minCount 1 ;
+  sh:name "has top concept" ;
+  sh:description "Every knowledge taxonomy must have at least one Discipline as its top concept." ;
+  sh:message "Knowledge taxonomies must have at least one Discipline via skos:hasTopConcept." .
+
+# ----------------------------------------------------------------------
+# Shape: Discipline
+# ----------------------------------------------------------------------
+
+natshapes:DisciplineShape
+  a sh:NodeShape ;
+  sh:targetClass natcurric:Discipline ;
+  sh:property natshapes:DisciplinePrefLabelShape ,
+    natshapes:DisciplineDefinitionShape ,
+    natshapes:DisciplineInSchemeShape ,
+    natshapes:DisciplineTopConceptOfShape ,
+    natshapes:DisciplineNarrowerShape .
+
+natshapes:DisciplinePrefLabelShape
+  a sh:PropertyShape ;
+  sh:path skos:prefLabel ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "preferred label" ;
+  sh:description "Every discipline must have exactly one skos:prefLabel." ;
+  sh:message "Disciplines must have exactly one skos:prefLabel with English language tag." .
+
+natshapes:DisciplineDefinitionShape
+  a sh:PropertyShape ;
+  sh:path skos:definition ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:maxCount 1 ;
+  sh:name "definition" ;
+  sh:description "A discipline may have one skos:definition." ;
+  sh:message "Disciplines may have at most one skos:definition with English language tag." .
+
+natshapes:DisciplineTopConceptOfShape
+  a sh:PropertyShape ;
+  sh:path skos:topConceptOf ;
+  sh:class natcurric:KnowledgeTaxonomy ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "top concept of" ;
+  sh:description "Every discipline must be a top concept of exactly one knowledge taxonomy." ;
+  sh:message "Disciplines must be a top concept of exactly one natcurric:KnowledgeTaxonomy via skos:topConceptOf." .
+
+natshapes:DisciplineInSchemeShape
+  a sh:PropertyShape ;
+  sh:path skos:inScheme ;
+  sh:class natcurric:KnowledgeTaxonomy ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "in scheme" ;
+  sh:description "Every discipline must be in exactly one knowledge taxonomy." ;
+  sh:message "Disciplines must be in exactly one natcurric:KnowledgeTaxonomy via skos:inScheme." .
+
+natshapes:DisciplineNarrowerShape
+  a sh:PropertyShape ;
+  sh:path skos:narrower ;
+  sh:class natcurric:Strand ;
+  sh:minCount 1 ;
+  sh:name "narrower" ;
+  sh:description "A discipline must have at least one child strand." ;
+  sh:message "Disciplines must have at least one strand." .
+
+# ----------------------------------------------------------------------
+# Shape: Strand
+# ----------------------------------------------------------------------
+
+natshapes:StrandShape
+  a sh:NodeShape ;
+  sh:targetClass natcurric:Strand ;
+  sh:property natshapes:StrandPrefLabelShape ,
+    natshapes:StrandDefinitionShape ,
+    natshapes:StrandInSchemeShape ,
+    natshapes:StrandBroaderShape ,
+    natshapes:StrandNarrowerShape ,
+    natshapes:StrandIsStrandCoveredByShape ,
+    natshapes:StrandSubjectGroupShape ,
+    natshapes:StrandDescriptorStemShape ,
+    natshapes:StrandHasStatutoryStatusShape .
+
+natshapes:StrandHasStatutoryStatusShape
+  a sh:PropertyShape ;
+  sh:path natcurric:hasStatutoryStatus ;
+  sh:in ( natcurric:DraftStatutoryContent natcurric:DraftNonStatutoryContent natcurric:StatutoryContent natcurric:NonStatutoryContent ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "has statutory status" ;
+  sh:description "Every strand must state whether it is statutory content, as a draft value while the curriculum is a draft." ;
+  sh:message "Strands must have exactly one natcurric:hasStatutoryStatus, a natcurric:StatutoryStatus." .
+
+natshapes:StrandPrefLabelShape
+  a sh:PropertyShape ;
+  sh:path skos:prefLabel ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "preferred label" ;
+  sh:description "Every strand must have exactly one skos:prefLabel." ;
+  sh:message "Strands must have exactly one skos:prefLabel with English language tag." .
+
+natshapes:StrandDefinitionShape
+  a sh:PropertyShape ;
+  sh:path skos:definition ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:maxCount 1 ;
+  sh:name "definition" ;
+  sh:description "A strand may have one skos:definition." ;
+  sh:message "Strands may have at most one skos:definition with English language tag." .
+
+natshapes:StrandInSchemeShape
+  a sh:PropertyShape ;
+  sh:path skos:inScheme ;
+  sh:class natcurric:KnowledgeTaxonomy ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "in scheme" ;
+  sh:description "Every strand must be in exactly one knowledge taxonomy." ;
+  sh:message "Strands must be in exactly one natcurric:KnowledgeTaxonomy via skos:inScheme." .
+
+natshapes:StrandBroaderShape
+  a sh:PropertyShape ;
+  sh:path skos:broader ;
+  sh:class natcurric:Discipline ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "broader" ;
+  sh:description "Every strand must belong to exactly one discipline." ;
+  sh:message "Strands must specify which discipline they belong to via skos:broader." .
+
+natshapes:StrandNarrowerShape
+  a sh:PropertyShape ;
+  sh:path skos:narrower ;
+  sh:or ( natshapes:SubStrandValueShape natshapes:ContentDescriptorValueShape ) ;
+  sh:minCount 1 ;
+  sh:name "narrower" ;
+  sh:description "A strand must have at least one child sub-strand or content descriptor." ;
+  sh:message "Strands must have at least one sub-strand or content descriptor, and nothing else, via skos:narrower." .
+
+natshapes:StrandDescriptorStemShape
+  a sh:PropertyShape ;
+  sh:path natcurric:descriptorStem ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:maxCount 1 ;
+  sh:name "descriptor stem" ;
+  sh:description "A strand may have one natcurric:descriptorStem." ;
+  sh:message "Strands may have at most one natcurric:descriptorStem with English language tag." .
+
+natshapes:StrandIsStrandCoveredByShape
+  a sh:PropertyShape ;
+  sh:path [ sh:inversePath natcurric:coversStrand ] ;
+  sh:class natcurric:Subject ;
+  sh:minCount 1 ;
+  sh:severity sh:Warning ;
+  sh:name "is strand covered by" ;
+  sh:description "A strand should be covered by at least one subject." ;
+  sh:message "No subject covers this strand." .
+
+natshapes:StrandSubjectGroupShape
+  a sh:PropertyShape ;
+  sh:path ( [ sh:inversePath natcurric:coversStrand ] natcurric:isSubjectOf ) ;
+  sh:class natcurric:SubjectGroup ;
+  sh:maxCount 1 ;
+  sh:name "subject group" ;
+  sh:description "The subjects covering a strand all belong to one subject group." ;
+  sh:message "When a Strand is covered by more than one Subject, all those Subjects must belong to the same SubjectGroup." .
+
+# ----------------------------------------------------------------------
+# Shape: SubStrand
+# ----------------------------------------------------------------------
+
+natshapes:SubStrandShape
+  a sh:NodeShape ;
+  sh:targetClass natcurric:SubStrand ;
+  sh:property natshapes:SubStrandPrefLabelShape ,
+    natshapes:SubStrandDefinitionShape ,
+    natshapes:SubStrandDescriptorStemShape ,
+    natshapes:SubStrandInSchemeShape ,
+    natshapes:SubStrandBroaderShape ,
+    natshapes:SubStrandBroaderNarrowerShape ,
+    natshapes:SubStrandNarrowerShape ,
+    natshapes:SubStrandHasStatutoryStatusShape .
+
+natshapes:SubStrandHasStatutoryStatusShape
+  a sh:PropertyShape ;
+  sh:path natcurric:hasStatutoryStatus ;
+  sh:in ( natcurric:DraftStatutoryContent natcurric:DraftNonStatutoryContent natcurric:StatutoryContent natcurric:NonStatutoryContent ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "has statutory status" ;
+  sh:description "Every sub-strand must state whether it is statutory content, as a draft value while the curriculum is a draft." ;
+  sh:message "Sub-strands must have exactly one natcurric:hasStatutoryStatus, a natcurric:StatutoryStatus." .
+
+natshapes:SubStrandPrefLabelShape
+  a sh:PropertyShape ;
+  sh:path skos:prefLabel ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "preferred label" ;
+  sh:description "Every sub-strand must have exactly one skos:prefLabel." ;
+  sh:message "Sub-strands must have exactly one skos:prefLabel with English language tag." .
+
+natshapes:SubStrandDefinitionShape
+  a sh:PropertyShape ;
+  sh:path skos:definition ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:maxCount 1 ;
+  sh:name "definition" ;
+  sh:description "A sub-strand may have one skos:definition." ;
+  sh:message "Sub-strands may have at most one skos:definition with English language tag." .
+
+natshapes:SubStrandDescriptorStemShape
+  a sh:PropertyShape ;
+  sh:path natcurric:descriptorStem ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:maxCount 1 ;
+  sh:name "descriptor stem" ;
+  sh:description "A sub-strand may have one natcurric:descriptorStem." ;
+  sh:message "Sub-strands may have at most one natcurric:descriptorStem with English language tag." .
+
+natshapes:SubStrandInSchemeShape
+  a sh:PropertyShape ;
+  sh:path skos:inScheme ;
+  sh:class natcurric:KnowledgeTaxonomy ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "in scheme" ;
+  sh:description "Every sub-strand must be in exactly one knowledge taxonomy." ;
+  sh:message "Sub-strands must be in exactly one natcurric:KnowledgeTaxonomy via skos:inScheme." .
+
+natshapes:SubStrandBroaderShape
+  a sh:PropertyShape ;
+  sh:path skos:broader ;
+  sh:class natcurric:Strand ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "broader" ;
+  sh:description "Every sub-strand must belong to exactly one strand." ;
+  sh:message "Sub-strands must specify which strand they belong to via skos:broader." .
+
+natshapes:SubStrandBroaderNarrowerShape
+  a sh:PropertyShape ;
+  sh:path ( skos:broader skos:narrower ) ;
+  sh:class natcurric:SubStrand ;
+  sh:name "broader narrower" ;
+  sh:description "A strand that has a sub-strand has only sub-strands: a strand holds either sub-strands or content descriptors, never both." ;
+  sh:message "The strand of a sub-strand must not also hold content descriptors directly." .
+
+natshapes:SubStrandNarrowerShape
+  a sh:PropertyShape ;
+  sh:path skos:narrower ;
+  sh:class natcurric:ContentDescriptor ;
+  sh:minCount 1 ;
+  sh:name "narrower" ;
+  sh:description "A sub-strand must have at least one child content descriptor." ;
+  sh:message "Sub-strands must have at least one content descriptor via skos:narrower." .
+
+# ----------------------------------------------------------------------
+# Shape: ContentDescriptor
+# ----------------------------------------------------------------------
+
+natshapes:ContentDescriptorShape
+  a sh:NodeShape ;
+  sh:targetClass natcurric:ContentDescriptor ;
+  sh:property natshapes:ContentDescriptorPrefLabelShape ,
+    natshapes:ContentDescriptorDescriptorConnectorShape ,
+    natshapes:ContentDescriptorHasSupportingGuidanceShape ,
+    natshapes:ContentDescriptorHasExampleShape ,
+    natshapes:ContentDescriptorInSchemeShape ,
+    natshapes:ContentDescriptorHasPupilTierShape ,
+    natshapes:ContentDescriptorHasStatutoryStatusShape ,
+    natshapes:ContentDescriptorHasContentSelectionGuidanceShape ,
+    natshapes:ContentDescriptorBroaderShape ,
+    natshapes:ContentDescriptorNarrowerShape ,
+    natshapes:ContentDescriptorIsContentDescriptorIncludedByShape .
+
+natshapes:ContentDescriptorPrefLabelShape
+  a sh:PropertyShape ;
+  sh:path skos:prefLabel ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "preferred label" ;
+  sh:description "Every content descriptor must have exactly one skos:prefLabel." ;
+  sh:message "Content descriptors must have exactly one skos:prefLabel with English language tag." .
+
+natshapes:ContentDescriptorDescriptorConnectorShape
+  a sh:PropertyShape ;
+  sh:path natcurric:descriptorConnector ;
+  sh:in ( "to"@en "how to"@en "about"@en ) ;
+  sh:maxCount 1 ;
+  sh:name "descriptor connector" ;
+  sh:description "A content descriptor may have one natcurric:descriptorConnector: to, how to or about." ;
+  sh:message "Content descriptors may have at most one natcurric:descriptorConnector, one of to, how to or about with English language tag." .
+
+natshapes:ContentDescriptorHasSupportingGuidanceShape
+  a sh:PropertyShape ;
+  sh:path natcurric:hasSupportingGuidance ;
+  sh:class natcurric:SupportingGuidance ;
+  sh:name "has supporting guidance" ;
+  sh:description "A content descriptor may have any number of supporting guidance entries." ;
+  sh:message "Content descriptors may only link to supporting guidance entries via natcurric:hasSupportingGuidance." .
+
+natshapes:ContentDescriptorHasExampleShape
+  a sh:PropertyShape ;
+  sh:path natcurric:hasExample ;
+  sh:class natcurric:Example ;
+  sh:name "has example" ;
+  sh:description "A content descriptor may have any number of examples." ;
+  sh:message "Content descriptors may only link to examples via natcurric:hasExample." .
+
+natshapes:ContentDescriptorInSchemeShape
+  a sh:PropertyShape ;
+  sh:path skos:inScheme ;
+  sh:class natcurric:KnowledgeTaxonomy ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "in scheme" ;
+  sh:description "Every content descriptor must be in exactly one knowledge taxonomy." ;
+  sh:message "Content descriptors must be in exactly one natcurric:KnowledgeTaxonomy via skos:inScheme." .
+
+natshapes:ContentDescriptorHasPupilTierShape
+  a sh:PropertyShape ;
+  sh:path natcurric:hasPupilTier ;
+  sh:class natcurric:PupilTier ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "has pupil tier" ;
+  sh:description "Every content descriptor must state which pupils it is for." ;
+  sh:message "Content descriptors must have exactly one natcurric:hasPupilTier, a natcurric:PupilTier." .
+
+natshapes:ContentDescriptorHasStatutoryStatusShape
+  a sh:PropertyShape ;
+  sh:path natcurric:hasStatutoryStatus ;
+  sh:in ( natcurric:DraftStatutoryContent natcurric:DraftNonStatutoryContent natcurric:StatutoryContent natcurric:NonStatutoryContent ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "has statutory status" ;
+  sh:description "Every content descriptor must state whether it is statutory content, as a draft value while the curriculum is a draft." ;
+  sh:message "Content descriptors must have exactly one natcurric:hasStatutoryStatus, a natcurric:StatutoryStatus." .
+
+natshapes:ContentDescriptorHasContentSelectionGuidanceShape
+  a sh:PropertyShape ;
+  sh:path natcurric:hasContentSelectionGuidance ;
+  sh:class natcurric:ContentSelectionGuidance ;
+  sh:maxCount 1 ;
+  sh:name "has content selection guidance" ;
+  sh:description "A content descriptor may have one piece of guidance on selecting from its non-statutory sub-content descriptors." ;
+  sh:message "Content descriptors may have at most one natcurric:hasContentSelectionGuidance, a natcurric:ContentSelectionGuidance." .
+
+natshapes:ContentDescriptorBroaderShape
+  a sh:PropertyShape ;
+  sh:path skos:broader ;
+  sh:or ( natshapes:StrandValueShape natshapes:SubStrandValueShape ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "broader" ;
+  sh:description "Every content descriptor must belong to exactly one strand or sub-strand." ;
+  sh:message "Content descriptors must specify which strand or sub-strand they belong to via skos:broader." .
+
+natshapes:ContentDescriptorNarrowerShape
+  a sh:PropertyShape ;
+  sh:path skos:narrower ;
+  sh:class natcurric:SubContentDescriptor ;
+  sh:name "narrower" ;
+  sh:description "A content descriptor may have sub-content descriptors, only where they add content." ;
+  sh:message "Content descriptors may only have sub-content descriptors via skos:narrower." .
+
+natshapes:ContentDescriptorIsContentDescriptorIncludedByShape
+  a sh:PropertyShape ;
+  sh:path [ sh:inversePath natcurric:includesContentDescriptor ] ;
+  sh:class natcurric:ContentGroup ;
+  sh:minCount 1 ;
+  sh:severity sh:Warning ;
+  sh:name "is content descriptor included by" ;
+  sh:description "A content descriptor should be included in at least one content group." ;
+  sh:message "No content group includes this content descriptor." .
+
+# ----------------------------------------------------------------------
+# Shape: SubContentDescriptor
+# ----------------------------------------------------------------------
+
+natshapes:SubContentDescriptorShape
+  a sh:NodeShape ;
+  sh:targetClass natcurric:SubContentDescriptor ;
+  sh:property natshapes:SubContentDescriptorPrefLabelShape ,
+    natshapes:SubContentDescriptorEnglishPrefLabelShape ,
+    natshapes:SubContentDescriptorDescriptorConnectorShape ,
+    natshapes:SubContentDescriptorHasSupportingGuidanceShape ,
+    natshapes:SubContentDescriptorHasExampleShape ,
+    natshapes:SubContentDescriptorInSchemeShape ,
+    natshapes:SubContentDescriptorHasPupilTierShape ,
+    natshapes:SubContentDescriptorHasStatutoryStatusShape ,
+    natshapes:SubContentDescriptorBroaderShape .
+
+natshapes:SubContentDescriptorPrefLabelShape
+  a sh:PropertyShape ;
+  sh:path skos:prefLabel ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" "fr" "es" "de" ) ;
+  sh:uniqueLang true ;
+  sh:minCount 1 ;
+  sh:name "preferred label" ;
+  sh:description "Every sub-content descriptor must have a skos:prefLabel in English, and may have one in each of French, Spanish and German: its translations, where it is a word list item." ;
+  sh:message "Sub-content descriptors must have skos:prefLabels in English, French, Spanish or German only, at most one per language." .
+
+natshapes:SubContentDescriptorEnglishPrefLabelShape
+  a sh:PropertyShape ;
+  sh:path skos:prefLabel ;
+  sh:qualifiedValueShape natshapes:EnglishTextShape ;
+  sh:qualifiedMinCount 1 ;
+  sh:qualifiedMaxCount 1 ;
+  sh:name "English preferred label" ;
+  sh:description "Every sub-content descriptor must have exactly one skos:prefLabel in English." ;
+  sh:message "Sub-content descriptors must have exactly one skos:prefLabel with English language tag." .
+
+natshapes:SubContentDescriptorDescriptorConnectorShape
+  a sh:PropertyShape ;
+  sh:path natcurric:descriptorConnector ;
+  sh:in ( "to"@en "how to"@en "about"@en ) ;
+  sh:maxCount 1 ;
+  sh:name "descriptor connector" ;
+  sh:description "A sub-content descriptor may have one natcurric:descriptorConnector: to, how to or about." ;
+  sh:message "Sub-content descriptors may have at most one natcurric:descriptorConnector, one of to, how to or about with English language tag." .
+
+natshapes:SubContentDescriptorHasSupportingGuidanceShape
+  a sh:PropertyShape ;
+  sh:path natcurric:hasSupportingGuidance ;
+  sh:class natcurric:SupportingGuidance ;
+  sh:name "has supporting guidance" ;
+  sh:description "A sub-content descriptor may have any number of supporting guidance entries." ;
+  sh:message "Sub-content descriptors may only link to supporting guidance entries via natcurric:hasSupportingGuidance." .
+
+natshapes:SubContentDescriptorHasExampleShape
+  a sh:PropertyShape ;
+  sh:path natcurric:hasExample ;
+  sh:class natcurric:Example ;
+  sh:name "has example" ;
+  sh:description "A sub-content descriptor may have any number of examples." ;
+  sh:message "Sub-content descriptors may only link to examples via natcurric:hasExample." .
+
+natshapes:SubContentDescriptorInSchemeShape
+  a sh:PropertyShape ;
+  sh:path skos:inScheme ;
+  sh:class natcurric:KnowledgeTaxonomy ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "in scheme" ;
+  sh:description "Every sub-content descriptor must be in exactly one knowledge taxonomy." ;
+  sh:message "Sub-content descriptors must be in exactly one natcurric:KnowledgeTaxonomy via skos:inScheme." .
+
+natshapes:SubContentDescriptorHasPupilTierShape
+  a sh:PropertyShape ;
+  sh:path natcurric:hasPupilTier ;
+  sh:class natcurric:PupilTier ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "has pupil tier" ;
+  sh:description "Every sub-content descriptor must state which pupils it is for." ;
+  sh:message "Sub-content descriptors must have exactly one natcurric:hasPupilTier, a natcurric:PupilTier." .
+
+natshapes:SubContentDescriptorHasStatutoryStatusShape
+  a sh:PropertyShape ;
+  sh:path natcurric:hasStatutoryStatus ;
+  sh:in ( natcurric:DraftStatutoryContent natcurric:DraftNonStatutoryContent natcurric:StatutoryContent natcurric:NonStatutoryContent ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "has statutory status" ;
+  sh:description "Every sub-content descriptor must state whether it is statutory content, as a draft value while the curriculum is a draft." ;
+  sh:message "Sub-content descriptors must have exactly one natcurric:hasStatutoryStatus, a natcurric:StatutoryStatus." .
+
+natshapes:SubContentDescriptorBroaderShape
+  a sh:PropertyShape ;
+  sh:path skos:broader ;
+  sh:class natcurric:ContentDescriptor ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "broader" ;
+  sh:description "Every sub-content descriptor must belong to exactly one content descriptor." ;
+  sh:message "Sub-content descriptors must specify which content descriptor they belong to via skos:broader." .
+
+# ----------------------------------------------------------------------
+# Shape: WordList
+# ----------------------------------------------------------------------
+
+natshapes:WordListShape
+  a sh:NodeShape ;
+  sh:targetClass natcurric:WordList ;
+  sh:property natshapes:WordListNarrowerShape .
+
+natshapes:WordListNarrowerShape
+  a sh:PropertyShape ;
+  sh:path skos:narrower ;
+  sh:class natcurric:WordListItem ;
+  sh:minCount 1 ;
+  sh:name "narrower" ;
+  sh:description "Every word list must have at least one entry, and each of its sub-content descriptors must be a word list item." ;
+  sh:message "Word lists must have at least one sub-content descriptor via skos:narrower, each a natcurric:WordListItem." .
+
+# ----------------------------------------------------------------------
+# Shape: Phoneme
+# ----------------------------------------------------------------------
+
+natshapes:PhonemeShape
+  a sh:NodeShape ;
+  sh:targetClass natcurric:Phoneme ;
+  sh:property natshapes:PhonemeGraphemesShape ,
+    natshapes:PhonemeHasExampleShape .
+
+natshapes:PhonemeGraphemesShape
+  a sh:PropertyShape ;
+  sh:path natcurric:graphemes ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "fr" "es" "de" ) ;
+  sh:uniqueLang true ;
+  sh:minCount 1 ;
+  sh:name "graphemes" ;
+  sh:description "Every phoneme must have its graphemes in at least one of French, Spanish and German, and at most one value per language." ;
+  sh:message "Phonemes must have natcurric:graphemes in French, Spanish or German, at most one per language." .
+
+natshapes:PhonemeHasExampleShape
+  a sh:PropertyShape ;
+  sh:path natcurric:hasExample ;
+  sh:minCount 1 ;
+  sh:severity sh:Warning ;
+  sh:name "has example" ;
+  sh:description "Every phoneme should have at least one example: its example words in a language that has it." ;
+  sh:message "Phoneme has no examples." .
+
+# ----------------------------------------------------------------------
+# Shape: WordListItem
+# ----------------------------------------------------------------------
+
+natshapes:WordListItemShape
+  a sh:NodeShape ;
+  sh:targetClass natcurric:WordListItem ;
+  sh:property natshapes:WordListItemPrefLabelShape .
+
+natshapes:WordListItemPrefLabelShape
+  a sh:PropertyShape ;
+  sh:path skos:prefLabel ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" "fr" "es" "de" ) ;
+  sh:uniqueLang true ;
+  sh:minCount 4 ;
+  sh:name "preferred label" ;
+  sh:description "Every word list item must have exactly one skos:prefLabel in each of English, French, Spanish and German: at least four labels, from those four languages, no two in the same language." ;
+  sh:message "Word list items must have exactly one skos:prefLabel in each of English, French, Spanish and German." .
+
+# ----------------------------------------------------------------------
+# Value shapes: each describes one value, for sh:qualifiedValueShape
+# or sh:or.
+# They have no target.
+# ----------------------------------------------------------------------
+
+natshapes:EnglishTextShape
+  a sh:NodeShape ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:name "English text" ;
+  sh:description "A literal in English." .
+
+natshapes:SubjectValueShape
+  a sh:NodeShape ;
+  sh:class natcurric:Subject ;
+  sh:name "subject" ;
+  sh:description "A subject." .
+
+natshapes:AimValueShape
+  a sh:NodeShape ;
+  sh:class natcurric:Aim ;
+  sh:name "aim" ;
+  sh:description "An aim." .
+
+natshapes:SchemeValueShape
+  a sh:NodeShape ;
+  sh:class natcurric:Scheme ;
+  sh:name "scheme" ;
+  sh:description "A scheme." .
+
+natshapes:SubjectPracticeGroupValueShape
+  a sh:NodeShape ;
+  sh:class natcurric:SubjectPracticeGroup ;
+  sh:name "subject practice group" ;
+  sh:description "A subject practice group." .
+
+natshapes:SubjectPracticeValueShape
+  a sh:NodeShape ;
+  sh:class natcurric:SubjectPractice ;
+  sh:name "subject practice" ;
+  sh:description "A subject practice." .
+
+natshapes:SubjectPracticeStatementValueShape
+  a sh:NodeShape ;
+  sh:class natcurric:SubjectPracticeStatement ;
+  sh:name "subject practice statement" ;
+  sh:description "A subject practice statement." .
+
+natshapes:ContentSelectionGuidanceValueShape
+  a sh:NodeShape ;
+  sh:class natcurric:ContentSelectionGuidance ;
+  sh:name "content selection guidance" ;
+  sh:description "Guidance on selecting content." .
+
+natshapes:SupportingGuidanceValueShape
+  a sh:NodeShape ;
+  sh:class natcurric:SupportingGuidance ;
+  sh:name "supporting guidance entry" ;
+  sh:description "A supporting guidance entry." .
+
+natshapes:ExampleValueShape
+  a sh:NodeShape ;
+  sh:class natcurric:Example ;
+  sh:name "example" ;
+  sh:description "An example." .
+
+natshapes:StrandValueShape
+  a sh:NodeShape ;
+  sh:class natcurric:Strand ;
+  sh:name "strand" ;
+  sh:description "A strand." .
+
+natshapes:SubStrandValueShape
+  a sh:NodeShape ;
+  sh:class natcurric:SubStrand ;
+  sh:name "sub-strand" ;
+  sh:description "A sub-strand." .
+
+natshapes:ContentDescriptorValueShape
+  a sh:NodeShape ;
+  sh:class natcurric:ContentDescriptor ;
+  sh:name "content descriptor" ;
+  sh:description "A content descriptor." .
+
+natshapes:SubContentDescriptorValueShape
+  a sh:NodeShape ;
+  sh:class natcurric:SubContentDescriptor ;
+  sh:name "sub-content descriptor" ;
+  sh:description "A sub-content descriptor." .
+
+natshapes:GlossaryTermValueShape
+  a sh:NodeShape ;
+  sh:class natcurric:GlossaryTerm ;
+  sh:name "glossary term" ;
+  sh:description "A glossary term." .
+
+# ----------------------------------------------------------------------
+# Shape: SupportingGuidance
+# ----------------------------------------------------------------------
+
+natshapes:SupportingGuidanceShape
+  a sh:NodeShape ;
+  sh:targetClass natcurric:SupportingGuidance ;
+  sh:property natshapes:SupportingGuidanceLabelShape ,
+    natshapes:SupportingGuidanceDescriptionShape ,
+    natshapes:SupportingGuidanceGuidancePositionShape ,
+    natshapes:SupportingGuidanceIsSupportingGuidanceOfShape ,
+    natshapes:SupportingGuidanceHasStatutoryStatusShape .
+
+natshapes:SupportingGuidanceLabelShape
+  a sh:PropertyShape ;
+  sh:path rdfs:label ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "label" ;
+  sh:description "Every supporting guidance entry must have exactly one rdfs:label." ;
+  sh:message "Supporting guidance entries must have exactly one rdfs:label with English language tag." .
+
+natshapes:SupportingGuidanceDescriptionShape
+  a sh:PropertyShape ;
+  sh:path dcterms:description ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "description" ;
+  sh:description "Every supporting guidance entry must have exactly one dcterms:description, its text." ;
+  sh:message "Supporting guidance entries must have exactly one dcterms:description with English language tag." .
+
+natshapes:SupportingGuidanceGuidancePositionShape
+  a sh:PropertyShape ;
+  sh:path natcurric:guidancePosition ;
+  sh:datatype xsd:positiveInteger ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "guidance position" ;
+  sh:description "Every supporting guidance entry must have exactly one position in its list." ;
+  sh:message "Supporting guidance entries must have exactly one natcurric:guidancePosition (a positive integer)." .
+
+natshapes:SupportingGuidanceIsSupportingGuidanceOfShape
+  a sh:PropertyShape ;
+  sh:path [ sh:inversePath natcurric:hasSupportingGuidance ] ;
+  sh:or ( natshapes:ContentDescriptorValueShape natshapes:SubContentDescriptorValueShape ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "is supporting guidance of" ;
+  sh:description "Every supporting guidance entry must belong to exactly one content descriptor or sub-content descriptor." ;
+  sh:message "Supporting guidance entries must be linked from exactly one content descriptor or sub-content descriptor via natcurric:hasSupportingGuidance." .
+
+natshapes:SupportingGuidanceHasStatutoryStatusShape
+  a sh:PropertyShape ;
+  sh:path natcurric:hasStatutoryStatus ;
+  sh:in ( natcurric:DraftStatutoryContent natcurric:DraftNonStatutoryContent natcurric:StatutoryContent natcurric:NonStatutoryContent ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "has statutory status" ;
+  sh:description "Every supporting guidance entry must state whether it is statutory content, as a draft value while the curriculum is a draft." ;
+  sh:message "Supporting guidance entries must have exactly one natcurric:hasStatutoryStatus, a natcurric:StatutoryStatus." .
+
+# ----------------------------------------------------------------------
+# Shape: Example
+# ----------------------------------------------------------------------
+
+natshapes:ExampleShape
+  a sh:NodeShape ;
+  sh:targetClass natcurric:Example ;
+  sh:property natshapes:ExampleLabelShape ,
+    natshapes:ExampleDescriptionShape ,
+    natshapes:ExampleExamplePositionShape ,
+    natshapes:ExampleIsExampleOfShape ,
+    natshapes:ExampleHasStatutoryStatusShape .
+
+natshapes:ExampleLabelShape
+  a sh:PropertyShape ;
+  sh:path rdfs:label ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "label" ;
+  sh:description "Every example must have exactly one rdfs:label." ;
+  sh:message "Examples must have exactly one rdfs:label with English language tag." .
+
+natshapes:ExampleDescriptionShape
+  a sh:PropertyShape ;
+  sh:path dcterms:description ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" "fr" "es" "de" ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "description" ;
+  sh:description "Every example must have exactly one dcterms:description, its text, in English or, on languages content, in French, Spanish or German." ;
+  sh:message "Examples must have exactly one dcterms:description with an English, French, Spanish or German language tag." .
+
+natshapes:ExampleExamplePositionShape
+  a sh:PropertyShape ;
+  sh:path natcurric:examplePosition ;
+  sh:datatype xsd:positiveInteger ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "example position" ;
+  sh:description "Every example must have exactly one position in its list." ;
+  sh:message "Examples must have exactly one natcurric:examplePosition (a positive integer)." .
+
+natshapes:ExampleIsExampleOfShape
+  a sh:PropertyShape ;
+  sh:path [ sh:inversePath natcurric:hasExample ] ;
+  sh:or ( natshapes:ContentDescriptorValueShape natshapes:SubContentDescriptorValueShape natshapes:GlossaryTermValueShape ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "is example of" ;
+  sh:description "Every example must belong to exactly one content descriptor, sub-content descriptor or glossary term." ;
+  sh:message "Examples must be linked from exactly one content descriptor, sub-content descriptor or glossary term via natcurric:hasExample." .
+
+natshapes:ExampleHasStatutoryStatusShape
+  a sh:PropertyShape ;
+  sh:path natcurric:hasStatutoryStatus ;
+  sh:in ( natcurric:DraftStatutoryContent natcurric:DraftNonStatutoryContent natcurric:StatutoryContent natcurric:NonStatutoryContent ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "has statutory status" ;
+  sh:description "Every example must state whether it is statutory content, as a draft value while the curriculum is a draft." ;
+  sh:message "Examples must have exactly one natcurric:hasStatutoryStatus, a natcurric:StatutoryStatus." .
+
+# ----------------------------------------------------------------------
+# Shape: ContentSelectionGuidance
+# ----------------------------------------------------------------------
+
+natshapes:ContentSelectionGuidanceShape
+  a sh:NodeShape ;
+  sh:targetClass natcurric:ContentSelectionGuidance ;
+  sh:property natshapes:ContentSelectionGuidanceLabelShape ,
+    natshapes:ContentSelectionGuidanceDescriptionShape ,
+    natshapes:ContentSelectionGuidanceIsContentSelectionGuidanceOfShape ,
+    natshapes:ContentSelectionGuidanceHasStatutoryStatusShape .
+
+natshapes:ContentSelectionGuidanceHasStatutoryStatusShape
+  a sh:PropertyShape ;
+  sh:path natcurric:hasStatutoryStatus ;
+  sh:in ( natcurric:DraftStatutoryContent natcurric:DraftNonStatutoryContent natcurric:StatutoryContent natcurric:NonStatutoryContent ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "has statutory status" ;
+  sh:description "Every piece of content selection guidance must state whether it is statutory content, as a draft value while the curriculum is a draft." ;
+  sh:message "Content selection guidance must have exactly one natcurric:hasStatutoryStatus, a natcurric:StatutoryStatus." .
+
+natshapes:ContentSelectionGuidanceLabelShape
+  a sh:PropertyShape ;
+  sh:path rdfs:label ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "label" ;
+  sh:description "Every piece of guidance on selecting content must have exactly one rdfs:label." ;
+  sh:message "Content selection guidance must have exactly one rdfs:label with English language tag." .
+
+natshapes:ContentSelectionGuidanceDescriptionShape
+  a sh:PropertyShape ;
+  sh:path dcterms:description ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "description" ;
+  sh:description "Every piece of guidance on selecting content must have exactly one dcterms:description, its text." ;
+  sh:message "Content selection guidance must have exactly one dcterms:description with English language tag." .
+
+natshapes:ContentSelectionGuidanceIsContentSelectionGuidanceOfShape
+  a sh:PropertyShape ;
+  sh:path [ sh:inversePath natcurric:hasContentSelectionGuidance ] ;
+  sh:class natcurric:ContentDescriptor ;
+  sh:minCount 1 ;
+  sh:name "is content selection guidance of" ;
+  sh:description "Every piece of guidance on selecting content must belong to at least one content descriptor." ;
+  sh:message "Content selection guidance must be linked from at least one content descriptor via natcurric:hasContentSelectionGuidance." .
+
+# ----------------------------------------------------------------------
+# Shape: what states a statutory status
+# ----------------------------------------------------------------------
+
+natshapes:HasStatutoryStatusSubjectShape
+  a sh:NodeShape ;
+  sh:targetSubjectsOf natcurric:hasStatutoryStatus ;
+  sh:or ( natshapes:SubjectValueShape natshapes:AimValueShape natshapes:SchemeValueShape natshapes:SubjectPracticeGroupValueShape natshapes:SubjectPracticeValueShape natshapes:SubjectPracticeStatementValueShape natshapes:StrandValueShape natshapes:SubStrandValueShape natshapes:ContentDescriptorValueShape natshapes:SubContentDescriptorValueShape natshapes:ContentSelectionGuidanceValueShape natshapes:SupportingGuidanceValueShape natshapes:ExampleValueShape natshapes:GlossaryTermValueShape ) ;
+  sh:name "states a statutory status" ;
+  sh:description "Only curriculum content states a statutory status: a subject, aim, scheme, subject practice group, subject practice, subject practice statement, strand, sub-strand, content descriptor, sub-content descriptor, content selection guidance, supporting guidance entry, example or glossary term. What only organises the content states none." ;
+  sh:message "Only curriculum content may state a natcurric:hasStatutoryStatus." .
+
+# ----------------------------------------------------------------------
+# Shape: what has graphemes
+# ----------------------------------------------------------------------
+
+natshapes:GraphemesSubjectShape
+  a sh:NodeShape ;
+  sh:targetSubjectsOf natcurric:graphemes ;
+  sh:class natcurric:Phoneme ;
+  sh:name "has graphemes" ;
+  sh:description "Only a phoneme has graphemes: the spellings of a speech sound in French, Spanish or German." ;
+  sh:message "Only a natcurric:Phoneme may have natcurric:graphemes." .
+
+# ----------------------------------------------------------------------
+# Shape: StatutoryStatus
+# ----------------------------------------------------------------------
+
+natshapes:StatutoryStatusShape
+  a sh:NodeShape ;
+  sh:targetClass natcurric:StatutoryStatus ;
+  sh:property natshapes:StatutoryStatusPrefLabelShape ,
+    natshapes:StatutoryStatusDefinitionShape .
+
+natshapes:StatutoryStatusPrefLabelShape
+  a sh:PropertyShape ;
+  sh:path skos:prefLabel ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "preferred label" ;
+  sh:description "Every statutory status must have exactly one skos:prefLabel." ;
+  sh:message "Statutory statuses must have exactly one skos:prefLabel with English language tag." .
+
+natshapes:StatutoryStatusDefinitionShape
+  a sh:PropertyShape ;
+  sh:path skos:definition ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "definition" ;
+  sh:description "Every statutory status must have exactly one skos:definition." ;
+  sh:message "Statutory statuses must have exactly one skos:definition with English language tag." .
+
+# ----------------------------------------------------------------------
+# Shape: PupilTier
+# ----------------------------------------------------------------------
+
+natshapes:PupilTierShape
+  a sh:NodeShape ;
+  sh:targetClass natcurric:PupilTier ;
+  sh:property natshapes:PupilTierPrefLabelShape ,
+    natshapes:PupilTierDefinitionShape .
+
+natshapes:PupilTierPrefLabelShape
+  a sh:PropertyShape ;
+  sh:path skos:prefLabel ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "preferred label" ;
+  sh:description "Every pupil tier must have exactly one skos:prefLabel." ;
+  sh:message "Pupil tiers must have exactly one skos:prefLabel with English language tag." .
+
+natshapes:PupilTierDefinitionShape
+  a sh:PropertyShape ;
+  sh:path skos:definition ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "definition" ;
+  sh:description "Every pupil tier must have exactly one skos:definition." ;
+  sh:message "Pupil tiers must have exactly one skos:definition with English language tag." .
+
+# ----------------------------------------------------------------------
+# Shape: Glossary
+# ----------------------------------------------------------------------
+
+natshapes:GlossaryShape
+  a sh:NodeShape ;
+  sh:targetClass natcurric:Glossary ;
+  sh:property natshapes:GlossaryPrefLabelShape ,
+    natshapes:GlossaryHasTopConceptShape ,
+    natshapes:GlossaryIsGlossaryOfShape .
+
+natshapes:GlossaryPrefLabelShape
+  a sh:PropertyShape ;
+  sh:path skos:prefLabel ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "preferred label" ;
+  sh:description "Every glossary must have exactly one skos:prefLabel." ;
+  sh:message "Glossaries must have exactly one skos:prefLabel with English language tag." .
+
+natshapes:GlossaryHasTopConceptShape
+  a sh:PropertyShape ;
+  sh:path skos:hasTopConcept ;
+  sh:class natcurric:GlossaryTerm ;
+  sh:minCount 1 ;
+  sh:name "has top concept" ;
+  sh:description "Every glossary must have at least one glossary term, each a top concept." ;
+  sh:message "Glossaries must have at least one GlossaryTerm via skos:hasTopConcept, and no other top concept." .
+
+natshapes:GlossaryIsGlossaryOfShape
+  a sh:PropertyShape ;
+  sh:path [ sh:inversePath natcurric:hasGlossary ] ;
+  sh:class natcurric:Subject ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "is glossary of" ;
+  sh:description "Every glossary must belong to exactly one subject." ;
+  sh:message "Glossaries must be linked from exactly one subject via natcurric:hasGlossary." .
+
+# ----------------------------------------------------------------------
+# Shape: GlossaryTerm
+# ----------------------------------------------------------------------
+
+natshapes:GlossaryTermShape
+  a sh:NodeShape ;
+  sh:targetClass natcurric:GlossaryTerm ;
+  sh:property natshapes:GlossaryTermPrefLabelShape ,
+    natshapes:GlossaryTermDefinitionShape ,
+    natshapes:GlossaryTermInSchemeShape ,
+    natshapes:GlossaryTermTopConceptOfShape ,
+    natshapes:GlossaryTermHasExampleShape ,
+    natshapes:GlossaryTermHasStatutoryStatusShape .
+
+natshapes:GlossaryTermHasStatutoryStatusShape
+  a sh:PropertyShape ;
+  sh:path natcurric:hasStatutoryStatus ;
+  sh:in ( natcurric:DraftStatutoryContent natcurric:DraftNonStatutoryContent natcurric:StatutoryContent natcurric:NonStatutoryContent ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "has statutory status" ;
+  sh:description "Every glossary term must state whether it is statutory content, as a draft value while the curriculum is a draft." ;
+  sh:message "Glossary terms must have exactly one natcurric:hasStatutoryStatus, a natcurric:StatutoryStatus." .
+
+natshapes:GlossaryTermPrefLabelShape
+  a sh:PropertyShape ;
+  sh:path skos:prefLabel ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "preferred label" ;
+  sh:description "Every glossary term must have exactly one skos:prefLabel, its name." ;
+  sh:message "Glossary terms must have exactly one skos:prefLabel with English language tag." .
+
+natshapes:GlossaryTermDefinitionShape
+  a sh:PropertyShape ;
+  sh:path skos:definition ;
+  sh:datatype rdf:langString ;
+  sh:languageIn ( "en" ) ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "definition" ;
+  sh:description "Every glossary term must have exactly one skos:definition." ;
+  sh:message "Glossary terms must have exactly one skos:definition with English language tag." .
+
+natshapes:GlossaryTermInSchemeShape
+  a sh:PropertyShape ;
+  sh:path skos:inScheme ;
+  sh:class natcurric:Glossary ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "in scheme" ;
+  sh:description "Every glossary term must be part of exactly one glossary." ;
+  sh:message "Glossary terms must specify the one glossary they belong to via skos:inScheme." .
+
+natshapes:GlossaryTermTopConceptOfShape
+  a sh:PropertyShape ;
+  sh:path skos:topConceptOf ;
+  sh:class natcurric:Glossary ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:name "top concept of" ;
+  sh:description "Every glossary term must be a top concept of exactly one glossary." ;
+  sh:message "Glossary terms must be a top concept of exactly one glossary via skos:topConceptOf." .
+
+natshapes:GlossaryTermHasExampleShape
+  a sh:PropertyShape ;
+  sh:path natcurric:hasExample ;
+  sh:class natcurric:Example ;
+  sh:name "has example" ;
+  sh:description "A glossary term may have any number of examples." ;
+  sh:message "Glossary terms may only link to examples via natcurric:hasExample." .

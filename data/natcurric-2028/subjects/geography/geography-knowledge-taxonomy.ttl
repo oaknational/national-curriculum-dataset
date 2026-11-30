@@ -1,0 +1,1473 @@
+@prefix natcurric: <https://nationalcurriculum.uk/def/natcurric/> .
+@prefix nat: <https://nationalcurriculum.uk/id/2028/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+# ==========================================================================
+# Draft national curriculum in England (2028) - Geography knowledge taxonomy
+# ==========================================================================
+
+<https://nationalcurriculum.uk/id/2028/geography-knowledge-taxonomy>
+  a owl:Ontology ;
+  dc:title "Draft national curriculum in England (2028) - Geography knowledge taxonomy"@en ;
+  dcterms:created "2026-11-30"^^xsd:date ;
+  dcterms:creator <https://www.gov.uk/government/organisations/department-for-education> ;
+  dcterms:description "Geography knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isPartOf <https://nationalcurriculum.uk/id/dataset/2028/geography-knowledge-taxonomy> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:license <http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> ;
+  dcterms:modified "2026-11-30T14:07:37Z"^^xsd:dateTime ;
+  dcterms:rights "Crown copyright"@en ;
+  owl:imports <https://nationalcurriculum.uk/def/natcurric> ;
+  owl:versionIRI <https://nationalcurriculum.uk/id/2028/geography-knowledge-taxonomy/0.1.0> ;
+  owl:versionInfo "0.1.0" ;
+  rdfs:comment "Geography knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  rdfs:label "Draft national curriculum in England (2028) - Geography knowledge taxonomy"@en .
+
+nat:contentdescriptor-analyse-and-interpret-different-sets-of-geographical-data-ffd9f90c
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-geographical-skills-71d3d2a0 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-studying-correlation-or-causation-in-relation-to-different-455a9aba ,
+    nat:subcontentdescriptor-using-geo-located-data-within-geographical-information-07225b6e ;
+  skos:prefLabel "analyse and interpret different sets of geographical data, including by:"@en .
+
+nat:contentdescriptor-ask-geographical-questions-about-places-features-and-4d4c54bb
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-5e209686 ,
+    nat:example-6fc00bce ,
+    nat:example-86a0ad94 ,
+    nat:example-d4f77483 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-geographical-enquiry-ead57b55 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "ask geographical questions about places, features and processes in this key stage, and use geographical knowledge, data and information, to answer geographical enquiries"@en .
+
+nat:contentdescriptor-begin-to-develop-an-understanding-of-concepts-such-as-place-8e3d2703
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-00df0198 ,
+    nat:example-0b028870 ,
+    nat:example-23c55cfd ,
+    nat:example-48a58bee ,
+    nat:example-f58d0cd5 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-geographical-concepts-dc218a96 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "begin to develop an understanding of concepts such as place, scale, diversity, change, interconnections, earth systems and sustainability. Concepts should be studied through the places and features taught, rather than as separate elements"@en .
+
+nat:contentdescriptor-changing-economic-activity-in-the-uk-and-trade-and-cultural-d680b4c7
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-3e38142f ,
+    nat:example-b7be90e0 ,
+    nat:example-b8617a9f ,
+    nat:example-f630ac00 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-human-geography-d0d94ab6 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "changing economic activity in the UK, and trade and cultural links between the UK and the wider world, in overview"@en .
+
+nat:contentdescriptor-develop-and-apply-their-understanding-of-concepts-such-as-0c2558de
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-2e40a762 ,
+    nat:example-4ac0f0f1 ,
+    nat:example-6f5c3fe8 ,
+    nat:example-e5835c8a ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-geographical-concepts-dc218a96 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "develop and apply their understanding of concepts such as place, scale, diversity, change, interconnection, earth systems and sustainability. Concepts should be studied through the places and features taught, rather than as separate elements"@en .
+
+nat:contentdescriptor-develop-their-locational-knowledge-through-up-to-date-place-20b0ddf2
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-1a31722d ,
+    nat:example-e39d5187 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-509ae343 ;
+  skos:broader nat:substrand-place-knowledge-5359823b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "develop their locational knowledge through up-to-date place-based case studies of different environments and human and physical interactions, including at least one case study chosen from Africa and Asia, which illustrate how human and physical features combine to form distinctive places"@en .
+
+nat:contentdescriptor-earth-systems-climate-geological-tectonic-weathering-and-12b20f91
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-c05a7823 ,
+    nat:example-da0a5847 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-physical-geography-b08548ec ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "earth systems - climate, geological, tectonic, weathering and erosion, at different scales, including in relation to the atmosphere, biosphere, hydrosphere, lithosphere (rocks, minerals and land surfaces) and cryosphere (ice sheets, glaciers, sea ice and permafrost)"@en .
+
+nat:contentdescriptor-how-an-areas-physical-features-can-influence-people-s-lives-3a3744d7
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-5f02d0ce ,
+    nat:example-f7febce2 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-people-environment-interactions-eb698e4e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how an area’s physical features can influence people's lives and how people's actions can impact on the environment"@en .
+
+nat:contentdescriptor-how-earth-systems-the-physical-processes-that-form-and-40c74c26
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-physical-geography-b08548ec ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how earth systems, the physical processes that form and change landscapes, bring about change in either a coastal, or glaciated or river landscape"@en .
+
+nat:contentdescriptor-how-landscapes-form-and-change-through-comparison-made-f56179e8
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-697d84e2 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-physical-geography-b08548ec ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-the-formation-of-mountains-earthquakes-and-volcanoes-68d8bae7 ,
+    nat:subcontentdescriptor-the-impact-of-the-water-cycle-and-rivers-and-weathering-and-864d16b4 ;
+  skos:prefLabel "how landscapes form and change, through comparison made between the UK and elsewhere"@en .
+
+nat:contentdescriptor-how-people-in-the-uk-are-responding-in-different-ways-to-535372c1
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-11e500ab ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-people-environment-interactions-eb698e4e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how people in the UK are responding in different ways to changes to the UK’s climate, including the implications of these changes on people's lives, environmental risks, and how people adapt to and mitigate these changes"@en .
+
+nat:contentdescriptor-how-people-use-land-in-different-ways-including-how-d515295d
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-3e5756e3 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-people-environment-interactions-eb698e4e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how people use land in different ways, including how different uses might be more or less sustainable"@en .
+
+nat:contentdescriptor-how-the-global-climate-system-is-being-changed-through-437fd206
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-physical-geography-b08548ec ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-evidence-for-rising-global-temperatures-and-their-spatial-35fdb547 ,
+    nat:subcontentdescriptor-evidence-for-the-increase-in-greenhouse-gas-emissions-1e47ff40 ,
+    nat:subcontentdescriptor-impact-of-rising-temperatures-on-the-frequency-and-ebf58afe ;
+  skos:prefLabel "how the global climate system is being changed through anthropogenic climate change, including"@en .
+
+nat:contentdescriptor-human-processes-that-exemplify-diversity-and-change-in-2370f958
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-440081ad ,
+    nat:example-4d23dc72 ,
+    nat:example-8114c6a8 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-human-geography-d0d94ab6 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "human processes that exemplify diversity and change in relation to population, migration and urbanisation (in the UK and beyond) including use of the UK’s Census data, and other authoritative sources of data, to provide up-to-date information about these issues"@en .
+
+nat:contentdescriptor-identify-the-human-and-physical-features-of-their-local-95f41c6d
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-c37f9fbd ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-place-knowledge-5359823b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "identify the human and physical features of their local area and its UK location"@en .
+
+nat:contentdescriptor-identify-the-location-of-places-using-maps-atlases-globes-27174976
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-0193f725 ,
+    nat:example-575adbc0 ,
+    nat:example-8afe0da5 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-geographical-skills-71d3d2a0 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "identify the location of places using maps, atlases, globes, digital mapping and compass directions, and draw and use maps to locate landmarks and identify routes"@en .
+
+nat:contentdescriptor-identify-the-uks-four-seasons-and-its-daily-seasonal-321dec80
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-2222698a ,
+    nat:example-8377de6a ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-physical-geography-b08548ec ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "identify the UK’s four seasons and its daily/seasonal weather patterns"@en .
+
+nat:contentdescriptor-locate-and-understand-the-significance-of-the-equator-32a4895d
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-place-knowledge-5359823b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "locate and understand the significance of the Equator, Tropics, Antarctic and Arctic Circles, Northern and Southern Hemispheres, latitude and longitude, and the Prime/Greenwich Meridian"@en .
+
+nat:contentdescriptor-locate-significant-countries-and-locate-some-of-their-key-7c7ec936
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-03e33281 ;
+  skos:broader nat:substrand-place-knowledge-5359823b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "locate significant countries and locate some of their key human and physical features selected from Africa, Asia, Europe, North and South America"@en .
+
+nat:contentdescriptor-name-and-locate-selected-uk-towns-cities-and-their-home-5a61c392
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-20df37e6 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-place-knowledge-5359823b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "name and locate selected UK towns, cities and their home county and locate the nearest city/town and selected cities or towns"@en .
+
+nat:contentdescriptor-name-and-locate-the-seven-continents-five-oceans-the-north-47fa36a9
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-place-knowledge-5359823b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-africa-antarctica-asia-australia-europe-north-america-and-221ad9d4 ,
+    nat:subcontentdescriptor-the-arctic-atlantic-indian-pacific-and-southern-oceans-da5cbbd0 ;
+  skos:prefLabel "name and locate the seven continents, five oceans, the North and South Poles, including"@en .
+
+nat:contentdescriptor-name-locate-and-identify-key-features-of-the-uks-four-92d83c89
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-4b8e8c52 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-place-knowledge-5359823b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "name, locate and identify key features of the UK’s four countries including their capital cities and the surrounding seas"@en .
+
+nat:contentdescriptor-peoples-management-of-natural-systems-including-how-the-ed728dc8
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-092ecd64 ,
+    nat:example-ceed593e ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-people-environment-interactions-eb698e4e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "people’s management of natural systems, including how the unsustainable use of natural systems can cause environmental damage and the actions that can conserve or restore natural systems, their biodiversity and promote sustainability"@en .
+
+nat:contentdescriptor-places-locations-and-similarities-and-differences-through-85431034
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-67f96fbf ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-place-knowledge-5359823b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "places’ locations, and similarities and differences through comparing the human and physical geography of the local area and another area, of a similar size, located outside of the UK"@en .
+
+nat:contentdescriptor-places-similarities-and-differences-through-comparing-the-20a02dc6
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-916ea928 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-place-knowledge-5359823b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "places’ similarities and differences through comparing the human and physical geography of one regional case study located in the UK and one similarly sized overseas regional case study located in either North or South America (including Central America and the Caribbean) or Europe"@en .
+
+nat:contentdescriptor-social-environmental-and-economic-inequality-and-levels-of-85e3df7f
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-03b59346 ,
+    nat:example-28b9ba2a ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-human-geography-d0d94ab6 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "social, environmental and economic inequality and levels of development within and between countries, including use of different indicators to explore how development varies between places and how and why inequality changes over time"@en .
+
+nat:contentdescriptor-the-distribution-and-key-features-of-polar-temperate-arid-205ce5a5
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-59904c25 ,
+    nat:example-5c72fdf4 ,
+    nat:example-7273077c ,
+    nat:example-7335d16b ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-physical-geography-b08548ec ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the distribution and key features of polar, temperate, arid (desert), mountainous and tropical climates. Compare the features of one of these climates to the UK’s temperate climate"@en .
+
+nat:contentdescriptor-the-distribution-and-use-of-at-least-one-natural-resource-ad9070ac
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-92ad17d5 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-people-environment-interactions-eb698e4e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the distribution and use of at least one natural resource chosen from either food or water"@en .
+
+nat:contentdescriptor-the-functioning-of-natural-systems-including-understanding-78790693
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-physical-geography-b08548ec ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-soils-value-to-agriculture-and-biodiversity-as-a-carbon-f1b29711 ,
+    nat:subcontentdescriptor-the-importance-of-natural-systems-to-food-security-and-40275fb9 ;
+  skos:prefLabel "the functioning of natural systems, including understanding the value and composition and different types of soil, including"@en .
+
+nat:contentdescriptor-the-human-and-physical-features-of-at-least-one-uk-region-9b0f862d
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-place-knowledge-5359823b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the human and physical features of at least one UK region"@en .
+
+nat:contentdescriptor-the-implications-and-impacts-of-climate-change-on-peoples-3b8d772b
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-people-environment-interactions-eb698e4e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-how-climate-change-in-different-places-is-impacting-on-6cff8a20 ,
+    nat:subcontentdescriptor-how-different-societies-respond-to-climate-change-and-how-acc80fc9 ,
+    nat:subcontentdescriptor-the-main-sources-of-anthropogenic-greenhouse-gases-1617f410 ;
+  skos:prefLabel "the implications and impacts of climate change on people’s lives, their livelihoods and the environment, and actions taken (in the UK and beyond) to mitigate and adapt to the changes, including"@en .
+
+nat:contentdescriptor-the-location-and-nature-of-economic-activity-including-3b19fa59
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-human-geography-d0d94ab6 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the location and nature of economic activity including study of change, at a global scale, in the location of one type of economic activity"@en .
+
+nat:contentdescriptor-the-nature-and-diversity-of-the-uks-population-and-where-1913c689
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-d7233eea ,
+    nat:example-d7b2388a ,
+    nat:example-ec268bf9 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-d365229f ;
+  skos:broader nat:substrand-human-geography-d0d94ab6 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the nature and diversity of the UK’s population and where people live, in overview"@en .
+
+nat:contentdescriptor-the-uks-temperate-climate-its-daily-weather-patterns-and-9879e622
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-2870a948 ,
+    nat:example-aafd615f ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-physical-geography-b08548ec ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the UK’s temperate climate - its daily weather patterns and seasons, and how this climate is changing, including how the release of greenhouse gas emissions into the atmosphere from human activities is leading to the UK’s climate having warmer, wetter winters and hotter, drier summers"@en .
+
+nat:contentdescriptor-understand-and-apply-concepts-such-as-place-scale-diversity-81a09460
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-3677d7e0 ,
+    nat:example-8afff927 ,
+    nat:example-c80a4850 ,
+    nat:example-d5b38085 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-geographical-concepts-dc218a96 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "understand and apply concepts such as place, scale, diversity, change, interconnection, earth systems and sustainability to organise knowledge and develop geographical understanding. Concepts should be studied and further developed through the places and features taught, rather than as separate elements"@en .
+
+nat:contentdescriptor-undertake-fieldwork-throughout-this-key-stage-in-locations-f1411db4
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-5216540b ;
+  skos:broader nat:substrand-fieldwork-7430314d ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "undertake fieldwork throughout this key stage in locations and contexts to collect, record, analyse and evaluate geographical data, using a range of methods, including mapping and digital tools; using geo-located information, and where appropriate, Geographical Information Systems (GIS)"@en .
+
+nat:contentdescriptor-undertake-fieldwork-throughout-this-key-stage-to-draw-a4f5fb62
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-3ca38328 ,
+    nat:example-8bfce662 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-d0f36555 ;
+  skos:broader nat:substrand-fieldwork-7430314d ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "undertake fieldwork throughout this key stage to draw sketch maps of their school, its surrounding environment and any other locations visited"@en .
+
+nat:contentdescriptor-undertake-fieldwork-throughout-this-key-stage-to-observe-a0a85c15
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-926a5a56 ;
+  skos:broader nat:substrand-fieldwork-7430314d ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "undertake fieldwork throughout this key stage to observe and study the human and physical features of places including collecting, measuring, recording and presenting geographical data using a range of methods including sketch maps, other types of maps, annotated diagrams, graphs and charts and digital technology"@en .
+
+nat:contentdescriptor-undertake-geographical-enquiries-into-the-places-and-73a2d0db
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-0916f37e ,
+    nat:example-2a52ed19 ,
+    nat:example-bd643d26 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-geographical-enquiry-ead57b55 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "undertake geographical enquiries into the places and processes studied, including through collecting, analysing and evaluating geographical data, including using geo-located information and data collected through fieldwork;\ndrawing on people’s different perspectives about and experiences of geographical issues and the resulting changes"@en .
+
+nat:contentdescriptor-use-different-types-of-geographical-information-and-adeb02c8
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-7ad25310 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-geographical-enquiry-ead57b55 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "use different types of geographical information and vocabulary to ask and answer geographical questions about the places and features studied"@en .
+
+nat:contentdescriptor-use-different-types-of-maps-at-different-scales-and-in-524eb4e7
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-6ec52018 ,
+    nat:example-831c9b8d ,
+    nat:example-b10d7daf ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-geographical-skills-71d3d2a0 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "use different types of maps at different scales and in digital forms, and geographical data to locate and understand the features, places and countries studied, including: \nusing sketch maps, atlases, globes, digital mapping and Ordnance Survey maps;\nusing compass points, grid references, scale, distance, symbols and key;\nplanning and following routes"@en .
+
+nat:contentdescriptor-use-geographical-vocabulary-to-describe-features-including-06bad660
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-human-geography-d0d94ab6 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "use geographical vocabulary to describe features, including: city, town, village, factory, farm, field, house, flat, office, shop, park, bus stop, railway, airport, port, footpath, road and motorway"@en .
+
+nat:contentdescriptor-use-geographical-vocabulary-to-describe-features-including-af75c1c2
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-physical-geography-b08548ec ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "use geographical vocabulary to describe features including: beach, cliff, coast, forest, hill, mountain, sea, ocean, river, lake, countryside, soil, valley, vegetation, season and weather"@en .
+
+nat:contentdescriptor-use-mapping-digital-and-data-skills-to-locate-analyse-and-265130c8
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-30fd96a2 ,
+    nat:example-56d8a9d9 ,
+    nat:example-f5e10d91 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-geographical-skills-71d3d2a0 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "use mapping, digital and data skills to locate, analyse and interpret the places and human and physical processes studied, and apply these skills, including:\nOrdnance Survey maps, different map projections, digital mapping and digital applications;\naerial photography, satellite imagery and earth observation;\ngeo-located data, spatial analysis and Geographical Information Systems (GIS)"@en .
+
+nat:discipline-geography
+  a natcurric:Discipline ,
+    skos:Concept ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:strand-geography-disciplinary-knowledge-in-geography ,
+    nat:strand-geography-substantive-knowledge-in-geography ;
+  skos:prefLabel "Geography"@en ;
+  skos:topConceptOf nat:knowledge-taxonomy .
+
+nat:example-00df0198
+  a natcurric:Example ;
+  dcterms:description "interconnection and sustainability in people’s impact on the environment"@en ;
+  natcurric:examplePosition "5"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 5"@en .
+
+nat:example-0193f725
+  a natcurric:Example ;
+  dcterms:description "Locational and directional language."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-03b59346
+  a natcurric:Example ;
+  dcterms:description "Gross Domestic Product, GDP/capita, Human Development Index and/or the Sustainable Development Goals."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-0916f37e
+  a natcurric:Example ;
+  dcterms:description "Studying people’s different experiences of and responses to environmental hazards."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-092ecd64
+  a natcurric:Example ;
+  dcterms:description "Examples of environmental damage might include pollution in rivers and the oceans, or air quality."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-0b028870
+  a natcurric:Example ;
+  dcterms:description "earth systems in weather and the seasons"@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-11e500ab
+  a natcurric:Example ;
+  dcterms:description "How people in the UK respond to environmental risks such as floods in coastal or river environments, heat waves, droughts or wildfires."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-1a31722d
+  a natcurric:Example ;
+  dcterms:description "Case studies could demonstrate connections between places such as through the flow of goods, services, people and ideas."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-20df37e6
+  a natcurric:Example ;
+  dcterms:description "The choice of cities or towns to be located might be by their population size; regional importance (for example a county town); whether a school has links with them or might visit these areas."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-2222698a
+  a natcurric:Example ;
+  dcterms:description "Weather forecasts, at different times of the year, of the local area and of other places."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-23c55cfd
+  a natcurric:Example ;
+  dcterms:description "Concepts could be introduced through case studies, such as:"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-2870a948
+  a natcurric:Example ;
+  dcterms:description "Evidence for rising UK temperatures."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-28b9ba2a
+  a natcurric:Example ;
+  dcterms:description "Progress made in people’s standard of living and quality of life."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-2a52ed19
+  a natcurric:Example ;
+  dcterms:description "Investigating processes, how they bring change and their consequences."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-2e40a762
+  a natcurric:Example ;
+  dcterms:description "Concepts could be incorporated through case studies, such as:"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-30fd96a2
+  a natcurric:Example ;
+  dcterms:description "Using different types of maps and digital applications to plan and follow routes."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-319dcc22
+  a natcurric:Example ;
+  dcterms:description "Greater intensity of monsoons and tropical cyclones (globally) and more frequent heatwaves or more intense rainfall (in the UK)."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-3677d7e0
+  a natcurric:Example ;
+  dcterms:description "Concepts could be embedded through case studies, such as:"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-3ca38328
+  a natcurric:Example ;
+  dcterms:description "Describing the human and physical features observed."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-3e38142f
+  a natcurric:Example ;
+  dcterms:description "How goods are imported or exported from the UK and how this connects with other countries."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-3e5756e3
+  a natcurric:Example ;
+  dcterms:description "The proportion of green space, areas of water and wetlands, urban areas, National Parks and farming land in the UK. How these areas can be protected."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-440081ad
+  a natcurric:Example ;
+  dcterms:description "The growth of towns and cities and its implications."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-47320dfc
+  a natcurric:Example ;
+  dcterms:description "Comparing countries’ overall and per-capita greenhouse gas emissions."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-48a58bee
+  a natcurric:Example ;
+  dcterms:description "place and scale in study of the UK and wider world"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-4ac0f0f1
+  a natcurric:Example ;
+  dcterms:description "place and diversity through regional case studies in the UK and overseas"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-4b8e8c52
+  a natcurric:Example ;
+  dcterms:description "The countries’ highest mountains, longest rivers, coastal features, major cities or towns, economic activity and distinctive physical and human landmarks."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-4d23dc72
+  a natcurric:Example ;
+  dcterms:description "How populations vary in size, structure, diversity and distribution."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-5262e56d
+  a natcurric:Example ;
+  dcterms:description "The seven continents' highest peaks and global distribution of mountain ranges, volcanoes and earthquakes."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-56d8a9d9
+  a natcurric:Example ;
+  dcterms:description "Understanding how map projections represent the world in different ways."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-575adbc0
+  a natcurric:Example ;
+  dcterms:description "Aerial photographs and plan perspective."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-59904c25
+  a natcurric:Example ;
+  dcterms:description "Maximum and minimum temperatures, types and amounts of precipitation, cloud types, wind speed and seasons."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-5c72fdf4
+  a natcurric:Example ;
+  dcterms:description "The biodiversity of these climates such as temperate and tropical forests."@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-5e209686
+  a natcurric:Example ;
+  dcterms:description "Comparing similarities and differences."@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-5eb3f7d5
+  a natcurric:Example ;
+  dcterms:description "Age profiles and household sizes."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-5f02d0ce
+  a natcurric:Example ;
+  dcterms:description "The impact of weather on people's lives."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-67f96fbf
+  a natcurric:Example ;
+  dcterms:description "Study of a local area outside of the UK which has a different climate or landscape to the pupils’ home area."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-697d84e2
+  a natcurric:Example ;
+  dcterms:description "Features of a UK coastline or river, which might be visited through fieldwork."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-6ec52018
+  a natcurric:Example ;
+  dcterms:description "For example, using information from different types of thematic maps to show:"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-6f5c3fe8
+  a natcurric:Example ;
+  dcterms:description "scale, change and earth systems through climate change in the UK or how the rivers change landscapes"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-6fc00bce
+  a natcurric:Example ;
+  dcterms:description "Identifying the location and characteristics of places."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-7273077c
+  a natcurric:Example ;
+  dcterms:description "Observation and recording UK weather at different times of the year and comparing it to the weather experienced in other places."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-7335d16b
+  a natcurric:Example ;
+  dcterms:description "How the timing and extent of their seasons differ depending on their location in relation to the Equator and Poles."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-7ad25310
+  a natcurric:Example ;
+  dcterms:description "Identifying and describing places and their key features, describing who lives in a place and their jobs."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-8114c6a8
+  a natcurric:Example ;
+  dcterms:description "Migration within and between countries."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-831c9b8d
+  a natcurric:Example ;
+  dcterms:description "human features: countries and borders, settlements, and transport routes"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-8377de6a
+  a natcurric:Example ;
+  dcterms:description "Rain, snow, hail, frost, sunshine, clouds, fog, wind and temperature."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-86a0ad94
+  a natcurric:Example ;
+  dcterms:description "Explaining how and why places change."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-8afe0da5
+  a natcurric:Example ;
+  dcterms:description "Drawing and following maps of the route to school and of routes between other places."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-8afff927
+  a natcurric:Example ;
+  dcterms:description "diversity, place and interconnection through use of geo-located data about social and cultural diversity"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-8bfce662
+  a natcurric:Example ;
+  dcterms:description "Collecting, recording and presenting geographical data."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-916ea928
+  a natcurric:Example ;
+  dcterms:description "Case studies could include up-to-date information and imagery about the regions’ climates, landscapes, environments, biodiversity, settlements and people."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-92ad17d5
+  a natcurric:Example ;
+  dcterms:description "How the use of the natural resource can be made more sustainable and the impacts of its unsustainable use."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-94b05ab7
+  a natcurric:Example ;
+  dcterms:description "The characteristics of global atmospheric circulation and how it redistributes heat and moisture, creates weather patterns and influences climate."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-a4ee3828
+  a natcurric:Example ;
+  dcterms:description "How actions at the local, national and international levels contribute to reducing greenhouse gas emissions."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-aafd615f
+  a natcurric:Example ;
+  dcterms:description "The different sources of greenhouse gas emissions, such as energy, travel, industry and farming."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-b10d7daf
+  a natcurric:Example ;
+  dcterms:description "physical features: climate zones, real-time maps showing precipitation and temperature, and physical features such as rivers, uplands and coasts"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-b7be90e0
+  a natcurric:Example ;
+  dcterms:description "How people and places are connected through cultural and social links (such as through tourism, family connections, and other cultural activities)."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-b8617a9f
+  a natcurric:Example ;
+  dcterms:description "Types of economic activity in the UK, such as people’s jobs and businesses."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-bb85e1fd
+  a natcurric:Example ;
+  dcterms:description "More severe and/or frequent heatwaves, wildfires, droughts, storms or floods; the impacts of rising sea levels; and reduced snow cover and glacial retreat."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-bd643d26
+  a natcurric:Example ;
+  dcterms:description "Interpreting environmental, social and economic indicators to understand inequality within and between countries."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-c05a7823
+  a natcurric:Example ;
+  dcterms:description "Microclimates in the local environment."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-c37f9fbd
+  a natcurric:Example ;
+  dcterms:description "Rivers, coast, hills, green spaces, weather; how land is used for housing, shops or businesses; who lives there; types of homes, links between areas and use of local maps."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-c80a4850
+  a natcurric:Example ;
+  dcterms:description "change, earth systems and interconnections through study of a coastal, glacial or river environment"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-c827c23c
+  a natcurric:Example ;
+  dcterms:description "The impacts of feedback loops on the global climate system, such as the melting of Arctic sea ice."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-ceed593e
+  a natcurric:Example ;
+  dcterms:description "Restoration of natural systems, protection of biodiversity and rewilding, and the benefits that these can provide."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-d4f77483
+  a natcurric:Example ;
+  dcterms:description "Describing connections between places."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-d5b38085
+  a natcurric:Example ;
+  dcterms:description "scale, place and sustainability through societies’ responses to climate change"@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-d7233eea
+  a natcurric:Example ;
+  dcterms:description "The diversity of people in the local community (such as age, disability, ethnicity, religion, sex, language, size of household and wealth)."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-d7b2388a
+  a natcurric:Example ;
+  dcterms:description "Different types of settlements (such as city, town, village, suburb, estate)."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-da0a5847
+  a natcurric:Example ;
+  dcterms:description "Local evidence of weathering and erosion."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-dc3d6aa9
+  a natcurric:Example ;
+  dcterms:description "Housing and availability of green space."@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-e39d5187
+  a natcurric:Example ;
+  dcterms:description "Case studies could illustrate how geographical processes shape places and environments and how physical and human features interact."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-e5835c8a
+  a natcurric:Example ;
+  dcterms:description "interconnections and sustainability through study of one natural resource"@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-ec268bf9
+  a natcurric:Example ;
+  dcterms:description "Reasons why people choose to live in different places."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-f0be5e44
+  a natcurric:Example ;
+  dcterms:description "The availability of electric vehicle (EV) charging points to different people."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-f3a5ffff
+  a natcurric:Example ;
+  dcterms:description "New housing and land-use change."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-f58d0cd5
+  a natcurric:Example ;
+  dcterms:description "change and diversity in a UK and a non-European case study"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-f5e10d91
+  a natcurric:Example ;
+  dcterms:description "Using satellite imagery and earth observation to examine geographical change and features."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-f630ac00
+  a natcurric:Example ;
+  dcterms:description "Links with the wider world found through local businesses and the items people buy."@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-f7febce2
+  a natcurric:Example ;
+  dcterms:description "How people can act more sustainably such as protecting green spaces, rivers or lakes."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:guidance-03e33281
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Countries, to be located in each continent, could be selected in relation to their size by population or area; their connections to the UK; their distinctive geographical characteristics or cultural, economic, religious or political importance and/or countries that feature in current events. Pupils could locate several countries in each of the continents."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-24e920da
+  a natcurric:SupportingGuidance ;
+  dcterms:description "‘Australia’ can be considered a continent. Australasia or Oceania are also acceptable terms."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-509ae343
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Place-based case studies can include substantive knowledge drawn from human geography, physical geography, and people-environment interactions."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-5216540b
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Fieldwork could take place in the school grounds, the local area, or further afield in a contrasting environment."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-926a5a56
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Fieldwork could take place in the school grounds; local area; or, if practical, further afield in an area that contrasts with the local area."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-d0f36555
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Fieldwork could take place in the school grounds; local area; or, if practical, further afield in an area that contrasts with the local area."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-d365229f
+  a natcurric:SupportingGuidance ;
+  dcterms:description "The UK-based regional case study and case studies of cities and towns from the UK in place knowledge can be used to support this overview study."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:knowledge-taxonomy
+  a natcurric:KnowledgeTaxonomy ,
+    skos:ConceptScheme ;
+  dcterms:description "The concept scheme of the knowledge taxonomy of the national curriculum in England. Each discipline is a top concept, above its strands, sub-strands, content descriptors and sub-content descriptors."@en ;
+  skos:hasTopConcept nat:discipline-geography ;
+  skos:prefLabel "Knowledge taxonomy of the national curriculum in England"@en .
+
+nat:strand-geography-disciplinary-knowledge-in-geography
+  a natcurric:Strand ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:discipline-geography ;
+  skos:definition "This is how geographers think and use key approaches to investigate and understand the world. It is the ‘how’ of geography: how geographers apply concepts to their studies; use enquiry to study places, features and processes; and develop their understanding through fieldwork and geographical skills. Combining geography’s ‘how’ (disciplinary knowledge) with its ‘what’ (substantive knowledge) enables pupils to study the world from a geographer’s perspective."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:substrand-fieldwork-7430314d ,
+    nat:substrand-geographical-concepts-dc218a96 ,
+    nat:substrand-geographical-enquiry-ead57b55 ,
+    nat:substrand-geographical-skills-71d3d2a0 ;
+  skos:prefLabel "Disciplinary knowledge in geography"@en .
+
+nat:strand-geography-substantive-knowledge-in-geography
+  a natcurric:Strand ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:discipline-geography ;
+  skos:definition "Pupils acquire the core knowledge base for studying geography, the subject’s ‘what’. It includes study of geographical features (such as countries, cities, rivers and coasts) and processes (such as settlement, trade, and weather and climate)."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:substrand-human-geography-d0d94ab6 ,
+    nat:substrand-people-environment-interactions-eb698e4e ,
+    nat:substrand-physical-geography-b08548ec ,
+    nat:substrand-place-knowledge-5359823b ;
+  skos:prefLabel "Substantive knowledge in geography"@en .
+
+nat:subcontentdescriptor-africa-antarctica-asia-australia-europe-north-america-and-221ad9d4
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-24e920da ;
+  skos:broader nat:contentdescriptor-name-and-locate-the-seven-continents-five-oceans-the-north-47fa36a9 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "Africa, Antarctica, Asia, Australia, Europe, North America and South America"@en .
+
+nat:subcontentdescriptor-evidence-for-rising-global-temperatures-and-their-spatial-35fdb547
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-94b05ab7 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-how-the-global-climate-system-is-being-changed-through-437fd206 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "evidence for rising global temperatures and their spatial variations at the global scale"@en .
+
+nat:subcontentdescriptor-evidence-for-the-increase-in-greenhouse-gas-emissions-1e47ff40
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-c827c23c ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-how-the-global-climate-system-is-being-changed-through-437fd206 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "evidence for the increase in greenhouse gas emissions"@en .
+
+nat:subcontentdescriptor-how-climate-change-in-different-places-is-impacting-on-6cff8a20
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-bb85e1fd ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-the-implications-and-impacts-of-climate-change-on-peoples-3b8d772b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how climate change, in different places, is impacting on people’s lives and their exposure to environmental hazards"@en .
+
+nat:subcontentdescriptor-how-different-societies-respond-to-climate-change-and-how-acc80fc9
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-a4ee3828 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-the-implications-and-impacts-of-climate-change-on-peoples-3b8d772b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how different societies respond to climate change and how different economic and environmental circumstances influence how communities respond"@en .
+
+nat:subcontentdescriptor-impact-of-rising-temperatures-on-the-frequency-and-ebf58afe
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-319dcc22 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-how-the-global-climate-system-is-being-changed-through-437fd206 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "impact of rising temperatures on the frequency and intensity of extreme weather events"@en .
+
+nat:subcontentdescriptor-soils-value-to-agriculture-and-biodiversity-as-a-carbon-f1b29711
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-the-functioning-of-natural-systems-including-understanding-78790693 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "soil’s value to agriculture and biodiversity, as a carbon store and to natural flood management"@en .
+
+nat:subcontentdescriptor-studying-correlation-or-causation-in-relation-to-different-455a9aba
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-analyse-and-interpret-different-sets-of-geographical-data-ffd9f90c ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "studying correlation or causation in relation to different sets of geographical data"@en .
+
+nat:subcontentdescriptor-the-arctic-atlantic-indian-pacific-and-southern-oceans-da5cbbd0
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-name-and-locate-the-seven-continents-five-oceans-the-north-47fa36a9 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "The Arctic, Atlantic, Indian, Pacific and Southern Oceans"@en .
+
+nat:subcontentdescriptor-the-formation-of-mountains-earthquakes-and-volcanoes-68d8bae7
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-5262e56d ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-how-landscapes-form-and-change-through-comparison-made-f56179e8 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the formation of mountains, earthquakes and volcanoes"@en .
+
+nat:subcontentdescriptor-the-impact-of-the-water-cycle-and-rivers-and-weathering-and-864d16b4
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-how-landscapes-form-and-change-through-comparison-made-f56179e8 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the impact of the water cycle and rivers, and weathering and erosion on landscapes"@en .
+
+nat:subcontentdescriptor-the-importance-of-natural-systems-to-food-security-and-40275fb9
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-the-functioning-of-natural-systems-including-understanding-78790693 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the importance of natural systems to food security and water supply"@en .
+
+nat:subcontentdescriptor-the-main-sources-of-anthropogenic-greenhouse-gases-1617f410
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-47320dfc ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-the-implications-and-impacts-of-climate-change-on-peoples-3b8d772b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the main sources of anthropogenic greenhouse gases"@en .
+
+nat:subcontentdescriptor-using-geo-located-data-within-geographical-information-07225b6e
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-5eb3f7d5 ,
+    nat:example-dc3d6aa9 ,
+    nat:example-f0be5e44 ,
+    nat:example-f3a5ffff ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-analyse-and-interpret-different-sets-of-geographical-data-ffd9f90c ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "using geo-located data within Geographical Information Systems (GIS)"@en .
+
+nat:substrand-fieldwork-7430314d
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-geography-disciplinary-knowledge-in-geography ;
+  skos:definition "Pupils work together to use fieldwork to study human and physical processes in the real world. Fieldwork takes place outdoors in the school grounds, in the local area or further afield. Pupils work together to use fieldwork in different environments to collect, critically analyse and present real-world data. They learn to engage in fieldwork that is inclusive, accessible, considers sustainability and is undertaken ethically."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-undertake-fieldwork-throughout-this-key-stage-in-locations-f1411db4 ,
+    nat:contentdescriptor-undertake-fieldwork-throughout-this-key-stage-to-draw-a4f5fb62 ,
+    nat:contentdescriptor-undertake-fieldwork-throughout-this-key-stage-to-observe-a0a85c15 ;
+  skos:prefLabel "Fieldwork"@en .
+
+nat:substrand-geographical-concepts-dc218a96
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-geography-disciplinary-knowledge-in-geography ;
+  skos:definition "Pupils develop their understanding of geographical concepts including place, scale, diversity, change, interconnections, earth systems (physical processes that form and change landforms, landscapes and environments) and sustainability. These concepts help pupils organise, interpret and apply their geographical knowledge, supporting geographical understanding across the substantive content studied."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-begin-to-develop-an-understanding-of-concepts-such-as-place-8e3d2703 ,
+    nat:contentdescriptor-develop-and-apply-their-understanding-of-concepts-such-as-0c2558de ,
+    nat:contentdescriptor-understand-and-apply-concepts-such-as-place-scale-diversity-81a09460 ;
+  skos:prefLabel "Geographical concepts"@en .
+
+nat:substrand-geographical-enquiry-ead57b55
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-geography-disciplinary-knowledge-in-geography ;
+  skos:definition "Pupils learn to use enquiry to investigate the world and to recognise and ask geographical questions; collect and use geographical data; undertake fieldwork; critique sources and reflect on what they have learned and the methods used. To become proficient in enquiry, pupils need secure substantive knowledge, sufficient instruction and support."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-ask-geographical-questions-about-places-features-and-4d4c54bb ,
+    nat:contentdescriptor-undertake-geographical-enquiries-into-the-places-and-73a2d0db ,
+    nat:contentdescriptor-use-different-types-of-geographical-information-and-adeb02c8 ;
+  skos:prefLabel "Geographical enquiry"@en .
+
+nat:substrand-geographical-skills-71d3d2a0
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-geography-disciplinary-knowledge-in-geography ;
+  skos:definition "Pupils use mapping skills, different types of maps and globes, including applied digital and data skills through use of digital mapping, aerial photography, satellite imagery and earth observation, to view, analyse and interpret places and processes."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-analyse-and-interpret-different-sets-of-geographical-data-ffd9f90c ,
+    nat:contentdescriptor-identify-the-location-of-places-using-maps-atlases-globes-27174976 ,
+    nat:contentdescriptor-use-different-types-of-maps-at-different-scales-and-in-524eb4e7 ,
+    nat:contentdescriptor-use-mapping-digital-and-data-skills-to-locate-analyse-and-265130c8 ;
+  skos:prefLabel "Geographical skills"@en .
+
+nat:substrand-human-geography-d0d94ab6
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-geography-substantive-knowledge-in-geography ;
+  skos:definition "Pupils learn about where and how people live; how their lives shape and are shaped by their surroundings; how people’s circumstances differ within and between places; their connections with other places; and their varied experiences and perspectives about places."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-changing-economic-activity-in-the-uk-and-trade-and-cultural-d680b4c7 ,
+    nat:contentdescriptor-human-processes-that-exemplify-diversity-and-change-in-2370f958 ,
+    nat:contentdescriptor-social-environmental-and-economic-inequality-and-levels-of-85e3df7f ,
+    nat:contentdescriptor-the-location-and-nature-of-economic-activity-including-3b19fa59 ,
+    nat:contentdescriptor-the-nature-and-diversity-of-the-uks-population-and-where-1913c689 ,
+    nat:contentdescriptor-use-geographical-vocabulary-to-describe-features-including-06bad660 ;
+  skos:prefLabel "Human geography"@en .
+
+nat:substrand-people-environment-interactions-eb698e4e
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-geography-substantive-knowledge-in-geography ;
+  skos:definition "Pupils learn about how physical processes influence people’s lives and their use of resources, and how people impact and change their environment. They study how human activity contributes to change in the environment and climate and explore people’s responses to these changes."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-how-an-areas-physical-features-can-influence-people-s-lives-3a3744d7 ,
+    nat:contentdescriptor-how-people-in-the-uk-are-responding-in-different-ways-to-535372c1 ,
+    nat:contentdescriptor-how-people-use-land-in-different-ways-including-how-d515295d ,
+    nat:contentdescriptor-peoples-management-of-natural-systems-including-how-the-ed728dc8 ,
+    nat:contentdescriptor-the-distribution-and-use-of-at-least-one-natural-resource-ad9070ac ,
+    nat:contentdescriptor-the-implications-and-impacts-of-climate-change-on-peoples-3b8d772b ;
+  skos:prefLabel "People – environment interactions"@en .
+
+nat:substrand-physical-geography-b08548ec
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-geography-substantive-knowledge-in-geography ;
+  skos:definition "Pupils learn about the physical features in different environments and landscapes and how they were formed. This includes how landscapes are shaped by weather and climate, rivers, coastal and other processes and how these impact on people’s lives."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-earth-systems-climate-geological-tectonic-weathering-and-12b20f91 ,
+    nat:contentdescriptor-how-earth-systems-the-physical-processes-that-form-and-40c74c26 ,
+    nat:contentdescriptor-how-landscapes-form-and-change-through-comparison-made-f56179e8 ,
+    nat:contentdescriptor-how-the-global-climate-system-is-being-changed-through-437fd206 ,
+    nat:contentdescriptor-identify-the-uks-four-seasons-and-its-daily-seasonal-321dec80 ,
+    nat:contentdescriptor-the-distribution-and-key-features-of-polar-temperate-arid-205ce5a5 ,
+    nat:contentdescriptor-the-functioning-of-natural-systems-including-understanding-78790693 ,
+    nat:contentdescriptor-the-uks-temperate-climate-its-daily-weather-patterns-and-9879e622 ,
+    nat:contentdescriptor-use-geographical-vocabulary-to-describe-features-including-af75c1c2 ;
+  skos:prefLabel "Physical geography"@en .
+
+nat:substrand-place-knowledge-5359823b
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-geography-substantive-knowledge-in-geography ;
+  skos:definition "Pupils learn about places’ features, locations and diverse characteristics; how they were formed and change; their similarities and differences; and connections between them. This provides a framework for the distribution and comparison of places including continents, oceans, countries, towns and cities, weather and climate and landscapes."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-develop-their-locational-knowledge-through-up-to-date-place-20b0ddf2 ,
+    nat:contentdescriptor-identify-the-human-and-physical-features-of-their-local-95f41c6d ,
+    nat:contentdescriptor-locate-and-understand-the-significance-of-the-equator-32a4895d ,
+    nat:contentdescriptor-locate-significant-countries-and-locate-some-of-their-key-7c7ec936 ,
+    nat:contentdescriptor-name-and-locate-selected-uk-towns-cities-and-their-home-5a61c392 ,
+    nat:contentdescriptor-name-and-locate-the-seven-continents-five-oceans-the-north-47fa36a9 ,
+    nat:contentdescriptor-name-locate-and-identify-key-features-of-the-uks-four-92d83c89 ,
+    nat:contentdescriptor-places-locations-and-similarities-and-differences-through-85431034 ,
+    nat:contentdescriptor-places-similarities-and-differences-through-comparing-the-20a02dc6 ,
+    nat:contentdescriptor-the-human-and-physical-features-of-at-least-one-uk-region-9b0f862d ;
+  skos:prefLabel "Place knowledge"@en .

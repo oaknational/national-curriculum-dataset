@@ -1,0 +1,1270 @@
+@prefix natcurric: <https://nationalcurriculum.uk/def/natcurric/> .
+@prefix nat: <https://nationalcurriculum.uk/id/2028/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix spdx: <http://spdx.org/rdf/terms#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+# ======================================================================
+# Draft national curriculum in England (2028) - dataset catalog
+# ======================================================================
+
+<https://nationalcurriculum.uk/id/2028/catalog>
+  a owl:Ontology ;
+  dc:title "Draft national curriculum in England (2028) - dataset catalog"@en ;
+  dcterms:creator <https://www.thenational.academy> ;
+  dcterms:description "The releases of the draft national curriculum in England (2028) dataset, the version of each component that each release holds, the files of each version with their checksums, and the database the data comes from. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:license <http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> ;
+  dcterms:modified "2026-11-30T14:07:37Z"^^xsd:dateTime ;
+  dcterms:rights "Copyright © 2026 Oak National Academy."@en ;
+  owl:versionIRI <https://nationalcurriculum.uk/id/2028/catalog/0.1.0> ;
+  owl:versionInfo "0.1.0" ;
+  rdfs:comment "The releases of the draft national curriculum in England (2028) dataset, the version of each component that each release holds, the files of each version with their checksums, and the database the data comes from. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  rdfs:label "Draft national curriculum in England (2028) - dataset catalog"@en .
+
+<http://publications.europa.eu/resource/authority/dataset-status/DEVELOP>
+  a skos:Concept ;
+  skos:inScheme <http://publications.europa.eu/resource/authority/dataset-status> ;
+  skos:prefLabel "under development"@en .
+
+<http://publications.europa.eu/resource/authority/distribution-status/COMPLETED>
+  a skos:Concept ;
+  skos:inScheme <http://publications.europa.eu/resource/authority/distribution-status> ;
+  skos:prefLabel "completed"@en .
+
+<http://publications.europa.eu/resource/authority/language/ENG>
+  a dcterms:LinguisticSystem ;
+  rdfs:label "English"@en .
+
+<http://statistics.data.gov.uk/id/statistical-geography/E92000001>
+  a dcterms:Location ;
+  rdfs:label "England"@en .
+
+<http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/>
+  a dcterms:LicenseDocument ;
+  rdfs:label "Open Government Licence v3.0"@en .
+
+<https://github.com/oaknational/national-curriculum-dataset>
+  a foaf:Document .
+
+<https://nationalcurriculum.uk/def/natcurric-shapes/0.1.0>
+  a dcterms:Standard ;
+  rdfs:label "National curriculum ontology - SHACL constraints, version 0.1.0"@en .
+
+<https://nationalcurriculum.uk/def/natcurric/0.1.0>
+  a dcterms:Standard ;
+  rdfs:label "National curriculum ontology, version 0.1.0"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/art-and-design-knowledge-taxonomy>
+  a dcat:Dataset ;
+  dcat:hasCurrentVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/art-and-design-knowledge-taxonomy> ;
+  dcat:hasVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/art-and-design-knowledge-taxonomy> ;
+  dcterms:description "Art and design knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:title "Draft national curriculum in England (2028) - Art and design knowledge taxonomy"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/art-and-design-programme-structure>
+  a dcat:Dataset ;
+  dcat:hasCurrentVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/art-and-design-programme-structure> ;
+  dcat:hasVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/art-and-design-programme-structure> ;
+  dcterms:description "Art and design programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:title "Draft national curriculum in England (2028) - Art and design programme structure"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/biology-programme-structure>
+  a dcat:Dataset ;
+  dcat:hasCurrentVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/biology-programme-structure> ;
+  dcat:hasVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/biology-programme-structure> ;
+  dcterms:description "Biology programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:title "Draft national curriculum in England (2028) - Biology programme structure"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/chemistry-programme-structure>
+  a dcat:Dataset ;
+  dcat:hasCurrentVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/chemistry-programme-structure> ;
+  dcat:hasVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/chemistry-programme-structure> ;
+  dcterms:description "Chemistry programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:title "Draft national curriculum in England (2028) - Chemistry programme structure"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/citizenship-knowledge-taxonomy>
+  a dcat:Dataset ;
+  dcat:hasCurrentVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/citizenship-knowledge-taxonomy> ;
+  dcat:hasVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/citizenship-knowledge-taxonomy> ;
+  dcterms:description "Citizenship knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:title "Draft national curriculum in England (2028) - Citizenship knowledge taxonomy"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/citizenship-programme-structure>
+  a dcat:Dataset ;
+  dcat:hasCurrentVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/citizenship-programme-structure> ;
+  dcat:hasVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/citizenship-programme-structure> ;
+  dcterms:description "Citizenship programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:title "Draft national curriculum in England (2028) - Citizenship programme structure"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/computing-glossary>
+  a dcat:Dataset ;
+  dcat:hasCurrentVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/computing-glossary> ;
+  dcat:hasVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/computing-glossary> ;
+  dcterms:description "Computing glossary of the draft national curriculum in England (2028). It holds the key terms of the subject's programme of study, with their definitions and, for some terms, examples. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:title "Draft national curriculum in England (2028) - Computing glossary"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/computing-knowledge-taxonomy>
+  a dcat:Dataset ;
+  dcat:hasCurrentVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/computing-knowledge-taxonomy> ;
+  dcat:hasVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/computing-knowledge-taxonomy> ;
+  dcterms:description "Computing knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:title "Draft national curriculum in England (2028) - Computing knowledge taxonomy"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/computing-programme-structure>
+  a dcat:Dataset ;
+  dcat:hasCurrentVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/computing-programme-structure> ;
+  dcat:hasVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/computing-programme-structure> ;
+  dcterms:description "Computing programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:title "Draft national curriculum in England (2028) - Computing programme structure"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/curriculum>
+  a dcat:Dataset ;
+  dcat:hasCurrentVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/curriculum> ;
+  dcat:hasVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/curriculum> ;
+  dcterms:description "The draft national curriculum in England (2028) as a whole. Each subject group of the programme structure is part of it. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:title "Draft national curriculum in England (2028) - the curriculum"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/design-and-technology-knowledge-taxonomy>
+  a dcat:Dataset ;
+  dcat:hasCurrentVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/design-and-technology-knowledge-taxonomy> ;
+  dcat:hasVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/design-and-technology-knowledge-taxonomy> ;
+  dcterms:description "Design and technology knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:title "Draft national curriculum in England (2028) - Design and technology knowledge taxonomy"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/design-and-technology-programme-structure>
+  a dcat:Dataset ;
+  dcat:hasCurrentVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/design-and-technology-programme-structure> ;
+  dcat:hasVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/design-and-technology-programme-structure> ;
+  dcterms:description "Design and technology programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:title "Draft national curriculum in England (2028) - Design and technology programme structure"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/drama-programme-structure>
+  a dcat:Dataset ;
+  dcat:hasCurrentVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/drama-programme-structure> ;
+  dcat:hasVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/drama-programme-structure> ;
+  dcterms:description "Drama programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:title "Draft national curriculum in England (2028) - Drama programme structure"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/english-glossary>
+  a dcat:Dataset ;
+  dcat:hasCurrentVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/english-glossary> ;
+  dcat:hasVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/english-glossary> ;
+  dcterms:description "English glossary of the draft national curriculum in England (2028). It holds the key terms of the subject's programme of study, with their definitions and, for some terms, examples. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:title "Draft national curriculum in England (2028) - English glossary"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/english-knowledge-taxonomy>
+  a dcat:Dataset ;
+  dcat:hasCurrentVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/english-knowledge-taxonomy> ;
+  dcat:hasVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/english-knowledge-taxonomy> ;
+  dcterms:description "English knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:title "Draft national curriculum in England (2028) - English knowledge taxonomy"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/english-programme-structure>
+  a dcat:Dataset ;
+  dcat:hasCurrentVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/english-programme-structure> ;
+  dcat:hasVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/english-programme-structure> ;
+  dcterms:description "English programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:title "Draft national curriculum in England (2028) - English programme structure"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/food-and-nutrition-programme-structure>
+  a dcat:Dataset ;
+  dcat:hasCurrentVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/food-and-nutrition-programme-structure> ;
+  dcat:hasVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/food-and-nutrition-programme-structure> ;
+  dcterms:description "Food and nutrition programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:title "Draft national curriculum in England (2028) - Food and nutrition programme structure"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/geography-knowledge-taxonomy>
+  a dcat:Dataset ;
+  dcat:hasCurrentVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/geography-knowledge-taxonomy> ;
+  dcat:hasVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/geography-knowledge-taxonomy> ;
+  dcterms:description "Geography knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:title "Draft national curriculum in England (2028) - Geography knowledge taxonomy"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/geography-programme-structure>
+  a dcat:Dataset ;
+  dcat:hasCurrentVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/geography-programme-structure> ;
+  dcat:hasVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/geography-programme-structure> ;
+  dcterms:description "Geography programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:title "Draft national curriculum in England (2028) - Geography programme structure"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/history-knowledge-taxonomy>
+  a dcat:Dataset ;
+  dcat:hasCurrentVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/history-knowledge-taxonomy> ;
+  dcat:hasVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/history-knowledge-taxonomy> ;
+  dcterms:description "History knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:title "Draft national curriculum in England (2028) - History knowledge taxonomy"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/history-programme-structure>
+  a dcat:Dataset ;
+  dcat:hasCurrentVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/history-programme-structure> ;
+  dcat:hasVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/history-programme-structure> ;
+  dcterms:description "History programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:title "Draft national curriculum in England (2028) - History programme structure"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/languages-knowledge-taxonomy>
+  a dcat:Dataset ;
+  dcat:hasCurrentVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/languages-knowledge-taxonomy> ;
+  dcat:hasVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/languages-knowledge-taxonomy> ;
+  dcterms:description "Languages knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:title "Draft national curriculum in England (2028) - Languages knowledge taxonomy"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/languages-programme-structure>
+  a dcat:Dataset ;
+  dcat:hasCurrentVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/languages-programme-structure> ;
+  dcat:hasVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/languages-programme-structure> ;
+  dcterms:description "Languages programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:title "Draft national curriculum in England (2028) - Languages programme structure"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/mathematics-knowledge-taxonomy>
+  a dcat:Dataset ;
+  dcat:hasCurrentVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/mathematics-knowledge-taxonomy> ;
+  dcat:hasVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/mathematics-knowledge-taxonomy> ;
+  dcterms:description "Mathematics knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:title "Draft national curriculum in England (2028) - Mathematics knowledge taxonomy"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/mathematics-programme-structure>
+  a dcat:Dataset ;
+  dcat:hasCurrentVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/mathematics-programme-structure> ;
+  dcat:hasVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/mathematics-programme-structure> ;
+  dcterms:description "Mathematics programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:title "Draft national curriculum in England (2028) - Mathematics programme structure"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/music-knowledge-taxonomy>
+  a dcat:Dataset ;
+  dcat:hasCurrentVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/music-knowledge-taxonomy> ;
+  dcat:hasVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/music-knowledge-taxonomy> ;
+  dcterms:description "Music knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:title "Draft national curriculum in England (2028) - Music knowledge taxonomy"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/music-programme-structure>
+  a dcat:Dataset ;
+  dcat:hasCurrentVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/music-programme-structure> ;
+  dcat:hasVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/music-programme-structure> ;
+  dcterms:description "Music programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:title "Draft national curriculum in England (2028) - Music programme structure"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/physical-education-knowledge-taxonomy>
+  a dcat:Dataset ;
+  dcat:hasCurrentVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/physical-education-knowledge-taxonomy> ;
+  dcat:hasVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/physical-education-knowledge-taxonomy> ;
+  dcterms:description "Physical education knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:title "Draft national curriculum in England (2028) - Physical education knowledge taxonomy"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/physical-education-programme-structure>
+  a dcat:Dataset ;
+  dcat:hasCurrentVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/physical-education-programme-structure> ;
+  dcat:hasVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/physical-education-programme-structure> ;
+  dcterms:description "Physical education programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:title "Draft national curriculum in England (2028) - Physical education programme structure"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/physics-programme-structure>
+  a dcat:Dataset ;
+  dcat:hasCurrentVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/physics-programme-structure> ;
+  dcat:hasVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/physics-programme-structure> ;
+  dcterms:description "Physics programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:title "Draft national curriculum in England (2028) - Physics programme structure"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/art-and-design-knowledge-taxonomy/art-and-design-knowledge-taxonomy/checksum>
+  a spdx:Checksum ;
+  spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+  spdx:checksumValue "872727adff6512437975abe0c3f8c5e29339a4142689ff20e49d158b76ff44c2"^^xsd:hexBinary .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/art-and-design-knowledge-taxonomy/art-and-design-knowledge-taxonomy>
+  a dcat:Distribution ;
+  adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
+  dcat:accessURL <https://nationalcurriculum.uk/id/2028/art-and-design-knowledge-taxonomy/0.1.0> ;
+  dcat:downloadURL <https://nationalcurriculum.uk/id/2028/art-and-design-knowledge-taxonomy/0.1.0> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+  dcterms:title "art-and-design-knowledge-taxonomy.ttl" ;
+  spdx:checksum <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/art-and-design-knowledge-taxonomy/art-and-design-knowledge-taxonomy/checksum> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/art-and-design-knowledge-taxonomy>
+  a dcat:Dataset ;
+  adms:versionNotes "First release."@en ;
+  dcat:distribution <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/art-and-design-knowledge-taxonomy/art-and-design-knowledge-taxonomy> ;
+  dcat:version "0.1.0" ;
+  dcterms:description "Art and design knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isVersionOf <https://nationalcurriculum.uk/id/dataset/2028/art-and-design-knowledge-taxonomy> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:title "Draft national curriculum in England (2028) - Art and design knowledge taxonomy"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/art-and-design-programme-structure/art-and-design-programme-structure/checksum>
+  a spdx:Checksum ;
+  spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+  spdx:checksumValue "5df2087713660394a14462704930367699dda02f5da4b8e09ce22c5024b91fab"^^xsd:hexBinary .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/art-and-design-programme-structure/art-and-design-programme-structure>
+  a dcat:Distribution ;
+  adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
+  dcat:accessURL <https://nationalcurriculum.uk/id/2028/art-and-design-programme-structure/0.1.0> ;
+  dcat:downloadURL <https://nationalcurriculum.uk/id/2028/art-and-design-programme-structure/0.1.0> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+  dcterms:title "art-and-design-programme-structure.ttl" ;
+  spdx:checksum <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/art-and-design-programme-structure/art-and-design-programme-structure/checksum> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/art-and-design-programme-structure>
+  a dcat:Dataset ;
+  adms:versionNotes "First release."@en ;
+  dcat:distribution <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/art-and-design-programme-structure/art-and-design-programme-structure> ;
+  dcat:version "0.1.0" ;
+  dcterms:description "Art and design programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isVersionOf <https://nationalcurriculum.uk/id/dataset/2028/art-and-design-programme-structure> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:title "Draft national curriculum in England (2028) - Art and design programme structure"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/biology-programme-structure/biology-programme-structure/checksum>
+  a spdx:Checksum ;
+  spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+  spdx:checksumValue "3fb4a2a01838a166511d2d050008ee059cae7bd724cb0890a81eb20998f476d9"^^xsd:hexBinary .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/biology-programme-structure/biology-programme-structure>
+  a dcat:Distribution ;
+  adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
+  dcat:accessURL <https://nationalcurriculum.uk/id/2028/biology-programme-structure/0.1.0> ;
+  dcat:downloadURL <https://nationalcurriculum.uk/id/2028/biology-programme-structure/0.1.0> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+  dcterms:title "biology-programme-structure.ttl" ;
+  spdx:checksum <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/biology-programme-structure/biology-programme-structure/checksum> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/biology-programme-structure>
+  a dcat:Dataset ;
+  adms:versionNotes "First release."@en ;
+  dcat:distribution <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/biology-programme-structure/biology-programme-structure> ;
+  dcat:version "0.1.0" ;
+  dcterms:description "Biology programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isVersionOf <https://nationalcurriculum.uk/id/dataset/2028/biology-programme-structure> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:title "Draft national curriculum in England (2028) - Biology programme structure"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/chemistry-programme-structure/chemistry-programme-structure/checksum>
+  a spdx:Checksum ;
+  spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+  spdx:checksumValue "b5fe91b46e962f98ec25c2f422e7e6c33cac7bf0099d85725b320fd511b33ed7"^^xsd:hexBinary .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/chemistry-programme-structure/chemistry-programme-structure>
+  a dcat:Distribution ;
+  adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
+  dcat:accessURL <https://nationalcurriculum.uk/id/2028/chemistry-programme-structure/0.1.0> ;
+  dcat:downloadURL <https://nationalcurriculum.uk/id/2028/chemistry-programme-structure/0.1.0> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+  dcterms:title "chemistry-programme-structure.ttl" ;
+  spdx:checksum <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/chemistry-programme-structure/chemistry-programme-structure/checksum> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/chemistry-programme-structure>
+  a dcat:Dataset ;
+  adms:versionNotes "First release."@en ;
+  dcat:distribution <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/chemistry-programme-structure/chemistry-programme-structure> ;
+  dcat:version "0.1.0" ;
+  dcterms:description "Chemistry programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isVersionOf <https://nationalcurriculum.uk/id/dataset/2028/chemistry-programme-structure> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:title "Draft national curriculum in England (2028) - Chemistry programme structure"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/citizenship-knowledge-taxonomy/citizenship-knowledge-taxonomy/checksum>
+  a spdx:Checksum ;
+  spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+  spdx:checksumValue "a8c2b6db5111c568fefc25fd585400aaa3abe419f9c68a91e2657883acbccd67"^^xsd:hexBinary .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/citizenship-knowledge-taxonomy/citizenship-knowledge-taxonomy>
+  a dcat:Distribution ;
+  adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
+  dcat:accessURL <https://nationalcurriculum.uk/id/2028/citizenship-knowledge-taxonomy/0.1.0> ;
+  dcat:downloadURL <https://nationalcurriculum.uk/id/2028/citizenship-knowledge-taxonomy/0.1.0> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+  dcterms:title "citizenship-knowledge-taxonomy.ttl" ;
+  spdx:checksum <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/citizenship-knowledge-taxonomy/citizenship-knowledge-taxonomy/checksum> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/citizenship-knowledge-taxonomy>
+  a dcat:Dataset ;
+  adms:versionNotes "First release."@en ;
+  dcat:distribution <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/citizenship-knowledge-taxonomy/citizenship-knowledge-taxonomy> ;
+  dcat:version "0.1.0" ;
+  dcterms:description "Citizenship knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isVersionOf <https://nationalcurriculum.uk/id/dataset/2028/citizenship-knowledge-taxonomy> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:title "Draft national curriculum in England (2028) - Citizenship knowledge taxonomy"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/citizenship-programme-structure/citizenship-programme-structure/checksum>
+  a spdx:Checksum ;
+  spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+  spdx:checksumValue "b580c317755d8cf3a6bc507a6ac2d6d435c8014f1ca5f286e61ad8c984a60271"^^xsd:hexBinary .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/citizenship-programme-structure/citizenship-programme-structure>
+  a dcat:Distribution ;
+  adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
+  dcat:accessURL <https://nationalcurriculum.uk/id/2028/citizenship-programme-structure/0.1.0> ;
+  dcat:downloadURL <https://nationalcurriculum.uk/id/2028/citizenship-programme-structure/0.1.0> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+  dcterms:title "citizenship-programme-structure.ttl" ;
+  spdx:checksum <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/citizenship-programme-structure/citizenship-programme-structure/checksum> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/citizenship-programme-structure>
+  a dcat:Dataset ;
+  adms:versionNotes "First release."@en ;
+  dcat:distribution <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/citizenship-programme-structure/citizenship-programme-structure> ;
+  dcat:version "0.1.0" ;
+  dcterms:description "Citizenship programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isVersionOf <https://nationalcurriculum.uk/id/dataset/2028/citizenship-programme-structure> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:title "Draft national curriculum in England (2028) - Citizenship programme structure"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/computing-glossary/computing-glossary/checksum>
+  a spdx:Checksum ;
+  spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+  spdx:checksumValue "761413f37f94d9c5bdc8cd4760e0bb3217029bbb2ededd09038bdedf2ff2113a"^^xsd:hexBinary .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/computing-glossary/computing-glossary>
+  a dcat:Distribution ;
+  adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
+  dcat:accessURL <https://nationalcurriculum.uk/id/2028/computing-glossary/0.1.0> ;
+  dcat:downloadURL <https://nationalcurriculum.uk/id/2028/computing-glossary/0.1.0> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+  dcterms:title "computing-glossary.ttl" ;
+  spdx:checksum <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/computing-glossary/computing-glossary/checksum> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/computing-glossary>
+  a dcat:Dataset ;
+  adms:versionNotes "First release."@en ;
+  dcat:distribution <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/computing-glossary/computing-glossary> ;
+  dcat:version "0.1.0" ;
+  dcterms:description "Computing glossary of the draft national curriculum in England (2028). It holds the key terms of the subject's programme of study, with their definitions and, for some terms, examples. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isVersionOf <https://nationalcurriculum.uk/id/dataset/2028/computing-glossary> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:title "Draft national curriculum in England (2028) - Computing glossary"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/computing-knowledge-taxonomy/computing-knowledge-taxonomy/checksum>
+  a spdx:Checksum ;
+  spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+  spdx:checksumValue "b335bd4c87f8b3abeaeb7d5f564e02da39a6a78bcbb8a4cbbe7c3d2987cdbec7"^^xsd:hexBinary .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/computing-knowledge-taxonomy/computing-knowledge-taxonomy>
+  a dcat:Distribution ;
+  adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
+  dcat:accessURL <https://nationalcurriculum.uk/id/2028/computing-knowledge-taxonomy/0.1.0> ;
+  dcat:downloadURL <https://nationalcurriculum.uk/id/2028/computing-knowledge-taxonomy/0.1.0> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+  dcterms:title "computing-knowledge-taxonomy.ttl" ;
+  spdx:checksum <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/computing-knowledge-taxonomy/computing-knowledge-taxonomy/checksum> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/computing-knowledge-taxonomy>
+  a dcat:Dataset ;
+  adms:versionNotes "First release."@en ;
+  dcat:distribution <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/computing-knowledge-taxonomy/computing-knowledge-taxonomy> ;
+  dcat:version "0.1.0" ;
+  dcterms:description "Computing knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isVersionOf <https://nationalcurriculum.uk/id/dataset/2028/computing-knowledge-taxonomy> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:title "Draft national curriculum in England (2028) - Computing knowledge taxonomy"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/computing-programme-structure/computing-programme-structure/checksum>
+  a spdx:Checksum ;
+  spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+  spdx:checksumValue "e38db95f0e15014601484c07c4b235d8126e5ad6cde6d7dd76166ba221b76599"^^xsd:hexBinary .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/computing-programme-structure/computing-programme-structure>
+  a dcat:Distribution ;
+  adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
+  dcat:accessURL <https://nationalcurriculum.uk/id/2028/computing-programme-structure/0.1.0> ;
+  dcat:downloadURL <https://nationalcurriculum.uk/id/2028/computing-programme-structure/0.1.0> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+  dcterms:title "computing-programme-structure.ttl" ;
+  spdx:checksum <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/computing-programme-structure/computing-programme-structure/checksum> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/computing-programme-structure>
+  a dcat:Dataset ;
+  adms:versionNotes "First release."@en ;
+  dcat:distribution <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/computing-programme-structure/computing-programme-structure> ;
+  dcat:version "0.1.0" ;
+  dcterms:description "Computing programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isVersionOf <https://nationalcurriculum.uk/id/dataset/2028/computing-programme-structure> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:title "Draft national curriculum in England (2028) - Computing programme structure"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/curriculum/curriculum/checksum>
+  a spdx:Checksum ;
+  spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+  spdx:checksumValue "44477b2fb4013804c158c6d603d2eb72341431dba364797583024bacdb225852"^^xsd:hexBinary .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/curriculum/curriculum>
+  a dcat:Distribution ;
+  adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
+  dcat:accessURL <https://nationalcurriculum.uk/id/2028/curriculum/0.1.0> ;
+  dcat:downloadURL <https://nationalcurriculum.uk/id/2028/curriculum/0.1.0> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+  dcterms:title "curriculum.ttl" ;
+  spdx:checksum <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/curriculum/curriculum/checksum> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/curriculum>
+  a dcat:Dataset ;
+  adms:versionNotes "First release."@en ;
+  dcat:distribution <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/curriculum/curriculum> ;
+  dcat:version "0.1.0" ;
+  dcterms:description "The draft national curriculum in England (2028) as a whole. Each subject group of the programme structure is part of it. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isVersionOf <https://nationalcurriculum.uk/id/dataset/2028/curriculum> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:title "Draft national curriculum in England (2028) - the curriculum"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/design-and-technology-knowledge-taxonomy/design-and-technology-knowledge-taxonomy/checksum>
+  a spdx:Checksum ;
+  spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+  spdx:checksumValue "734ace5a372d5c28fc8fa36115bb4c619c47b39c8c0939715181d69cd642d114"^^xsd:hexBinary .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/design-and-technology-knowledge-taxonomy/design-and-technology-knowledge-taxonomy>
+  a dcat:Distribution ;
+  adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
+  dcat:accessURL <https://nationalcurriculum.uk/id/2028/design-and-technology-knowledge-taxonomy/0.1.0> ;
+  dcat:downloadURL <https://nationalcurriculum.uk/id/2028/design-and-technology-knowledge-taxonomy/0.1.0> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+  dcterms:title "design-and-technology-knowledge-taxonomy.ttl" ;
+  spdx:checksum <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/design-and-technology-knowledge-taxonomy/design-and-technology-knowledge-taxonomy/checksum> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/design-and-technology-knowledge-taxonomy>
+  a dcat:Dataset ;
+  adms:versionNotes "First release."@en ;
+  dcat:distribution <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/design-and-technology-knowledge-taxonomy/design-and-technology-knowledge-taxonomy> ;
+  dcat:version "0.1.0" ;
+  dcterms:description "Design and technology knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isVersionOf <https://nationalcurriculum.uk/id/dataset/2028/design-and-technology-knowledge-taxonomy> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:title "Draft national curriculum in England (2028) - Design and technology knowledge taxonomy"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/design-and-technology-programme-structure/design-and-technology-programme-structure/checksum>
+  a spdx:Checksum ;
+  spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+  spdx:checksumValue "4e26628065f4e9fa6b7d74f138b03386e48a41b54c63b51ca06f3973c184eb67"^^xsd:hexBinary .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/design-and-technology-programme-structure/design-and-technology-programme-structure>
+  a dcat:Distribution ;
+  adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
+  dcat:accessURL <https://nationalcurriculum.uk/id/2028/design-and-technology-programme-structure/0.1.0> ;
+  dcat:downloadURL <https://nationalcurriculum.uk/id/2028/design-and-technology-programme-structure/0.1.0> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+  dcterms:title "design-and-technology-programme-structure.ttl" ;
+  spdx:checksum <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/design-and-technology-programme-structure/design-and-technology-programme-structure/checksum> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/design-and-technology-programme-structure>
+  a dcat:Dataset ;
+  adms:versionNotes "First release."@en ;
+  dcat:distribution <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/design-and-technology-programme-structure/design-and-technology-programme-structure> ;
+  dcat:version "0.1.0" ;
+  dcterms:description "Design and technology programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isVersionOf <https://nationalcurriculum.uk/id/dataset/2028/design-and-technology-programme-structure> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:title "Draft national curriculum in England (2028) - Design and technology programme structure"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/drama-programme-structure/drama-programme-structure/checksum>
+  a spdx:Checksum ;
+  spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+  spdx:checksumValue "988d354213816693de11d41a9d7d685a8fb48329d356cfb51a85dddb066f843e"^^xsd:hexBinary .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/drama-programme-structure/drama-programme-structure>
+  a dcat:Distribution ;
+  adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
+  dcat:accessURL <https://nationalcurriculum.uk/id/2028/drama-programme-structure/0.1.0> ;
+  dcat:downloadURL <https://nationalcurriculum.uk/id/2028/drama-programme-structure/0.1.0> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+  dcterms:title "drama-programme-structure.ttl" ;
+  spdx:checksum <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/drama-programme-structure/drama-programme-structure/checksum> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/drama-programme-structure>
+  a dcat:Dataset ;
+  adms:versionNotes "First release."@en ;
+  dcat:distribution <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/drama-programme-structure/drama-programme-structure> ;
+  dcat:version "0.1.0" ;
+  dcterms:description "Drama programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isVersionOf <https://nationalcurriculum.uk/id/dataset/2028/drama-programme-structure> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:title "Draft national curriculum in England (2028) - Drama programme structure"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/english-glossary/english-glossary/checksum>
+  a spdx:Checksum ;
+  spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+  spdx:checksumValue "f9bea82f8cc327936712f843bc14c5f53d1949e9fb73e32f3cb7c5f8bab25b9a"^^xsd:hexBinary .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/english-glossary/english-glossary>
+  a dcat:Distribution ;
+  adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
+  dcat:accessURL <https://nationalcurriculum.uk/id/2028/english-glossary/0.1.0> ;
+  dcat:downloadURL <https://nationalcurriculum.uk/id/2028/english-glossary/0.1.0> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+  dcterms:title "english-glossary.ttl" ;
+  spdx:checksum <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/english-glossary/english-glossary/checksum> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/english-glossary>
+  a dcat:Dataset ;
+  adms:versionNotes "First release."@en ;
+  dcat:distribution <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/english-glossary/english-glossary> ;
+  dcat:version "0.1.0" ;
+  dcterms:description "English glossary of the draft national curriculum in England (2028). It holds the key terms of the subject's programme of study, with their definitions and, for some terms, examples. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isVersionOf <https://nationalcurriculum.uk/id/dataset/2028/english-glossary> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:title "Draft national curriculum in England (2028) - English glossary"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/english-knowledge-taxonomy/english-knowledge-taxonomy/checksum>
+  a spdx:Checksum ;
+  spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+  spdx:checksumValue "4c7326ac42b865ef5fbadf68ce0fd819ec4d90c131c36168978e904fa96b7723"^^xsd:hexBinary .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/english-knowledge-taxonomy/english-knowledge-taxonomy>
+  a dcat:Distribution ;
+  adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
+  dcat:accessURL <https://nationalcurriculum.uk/id/2028/english-knowledge-taxonomy/0.1.0> ;
+  dcat:downloadURL <https://nationalcurriculum.uk/id/2028/english-knowledge-taxonomy/0.1.0> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+  dcterms:title "english-knowledge-taxonomy.ttl" ;
+  spdx:checksum <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/english-knowledge-taxonomy/english-knowledge-taxonomy/checksum> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/english-knowledge-taxonomy>
+  a dcat:Dataset ;
+  adms:versionNotes "First release."@en ;
+  dcat:distribution <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/english-knowledge-taxonomy/english-knowledge-taxonomy> ;
+  dcat:version "0.1.0" ;
+  dcterms:description "English knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isVersionOf <https://nationalcurriculum.uk/id/dataset/2028/english-knowledge-taxonomy> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:title "Draft national curriculum in England (2028) - English knowledge taxonomy"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/english-programme-structure/english-programme-structure/checksum>
+  a spdx:Checksum ;
+  spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+  spdx:checksumValue "89fce94c717d24bf61da508ef0ea441962de3ee595f54360c4d62b698502924b"^^xsd:hexBinary .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/english-programme-structure/english-programme-structure>
+  a dcat:Distribution ;
+  adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
+  dcat:accessURL <https://nationalcurriculum.uk/id/2028/english-programme-structure/0.1.0> ;
+  dcat:downloadURL <https://nationalcurriculum.uk/id/2028/english-programme-structure/0.1.0> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+  dcterms:title "english-programme-structure.ttl" ;
+  spdx:checksum <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/english-programme-structure/english-programme-structure/checksum> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/english-programme-structure>
+  a dcat:Dataset ;
+  adms:versionNotes "First release."@en ;
+  dcat:distribution <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/english-programme-structure/english-programme-structure> ;
+  dcat:version "0.1.0" ;
+  dcterms:description "English programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isVersionOf <https://nationalcurriculum.uk/id/dataset/2028/english-programme-structure> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:title "Draft national curriculum in England (2028) - English programme structure"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/food-and-nutrition-programme-structure/food-and-nutrition-programme-structure/checksum>
+  a spdx:Checksum ;
+  spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+  spdx:checksumValue "2dd3e9ad2b449a30ae35be4e8e86bc4686c23c3af55b74cef6e0de884e532a82"^^xsd:hexBinary .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/food-and-nutrition-programme-structure/food-and-nutrition-programme-structure>
+  a dcat:Distribution ;
+  adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
+  dcat:accessURL <https://nationalcurriculum.uk/id/2028/food-and-nutrition-programme-structure/0.1.0> ;
+  dcat:downloadURL <https://nationalcurriculum.uk/id/2028/food-and-nutrition-programme-structure/0.1.0> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+  dcterms:title "food-and-nutrition-programme-structure.ttl" ;
+  spdx:checksum <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/food-and-nutrition-programme-structure/food-and-nutrition-programme-structure/checksum> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/food-and-nutrition-programme-structure>
+  a dcat:Dataset ;
+  adms:versionNotes "First release."@en ;
+  dcat:distribution <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/food-and-nutrition-programme-structure/food-and-nutrition-programme-structure> ;
+  dcat:version "0.1.0" ;
+  dcterms:description "Food and nutrition programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isVersionOf <https://nationalcurriculum.uk/id/dataset/2028/food-and-nutrition-programme-structure> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:title "Draft national curriculum in England (2028) - Food and nutrition programme structure"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/geography-knowledge-taxonomy/geography-knowledge-taxonomy/checksum>
+  a spdx:Checksum ;
+  spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+  spdx:checksumValue "bebf077c33f3cab282baff7d313010b5f3d3f4699e822911e3c0d423fbb11eeb"^^xsd:hexBinary .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/geography-knowledge-taxonomy/geography-knowledge-taxonomy>
+  a dcat:Distribution ;
+  adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
+  dcat:accessURL <https://nationalcurriculum.uk/id/2028/geography-knowledge-taxonomy/0.1.0> ;
+  dcat:downloadURL <https://nationalcurriculum.uk/id/2028/geography-knowledge-taxonomy/0.1.0> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+  dcterms:title "geography-knowledge-taxonomy.ttl" ;
+  spdx:checksum <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/geography-knowledge-taxonomy/geography-knowledge-taxonomy/checksum> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/geography-knowledge-taxonomy>
+  a dcat:Dataset ;
+  adms:versionNotes "First release."@en ;
+  dcat:distribution <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/geography-knowledge-taxonomy/geography-knowledge-taxonomy> ;
+  dcat:version "0.1.0" ;
+  dcterms:description "Geography knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isVersionOf <https://nationalcurriculum.uk/id/dataset/2028/geography-knowledge-taxonomy> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:title "Draft national curriculum in England (2028) - Geography knowledge taxonomy"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/geography-programme-structure/geography-programme-structure/checksum>
+  a spdx:Checksum ;
+  spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+  spdx:checksumValue "32d452361d66b30cadca52eb81ded905ff2b02a93ec5c47fcc9e39338df94836"^^xsd:hexBinary .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/geography-programme-structure/geography-programme-structure>
+  a dcat:Distribution ;
+  adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
+  dcat:accessURL <https://nationalcurriculum.uk/id/2028/geography-programme-structure/0.1.0> ;
+  dcat:downloadURL <https://nationalcurriculum.uk/id/2028/geography-programme-structure/0.1.0> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+  dcterms:title "geography-programme-structure.ttl" ;
+  spdx:checksum <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/geography-programme-structure/geography-programme-structure/checksum> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/geography-programme-structure>
+  a dcat:Dataset ;
+  adms:versionNotes "First release."@en ;
+  dcat:distribution <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/geography-programme-structure/geography-programme-structure> ;
+  dcat:version "0.1.0" ;
+  dcterms:description "Geography programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isVersionOf <https://nationalcurriculum.uk/id/dataset/2028/geography-programme-structure> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:title "Draft national curriculum in England (2028) - Geography programme structure"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/history-knowledge-taxonomy/history-knowledge-taxonomy/checksum>
+  a spdx:Checksum ;
+  spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+  spdx:checksumValue "838508fae82b36dde9bf2a83a1f55ae340224c8210b81cfc5ff89cfd776d98bb"^^xsd:hexBinary .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/history-knowledge-taxonomy/history-knowledge-taxonomy>
+  a dcat:Distribution ;
+  adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
+  dcat:accessURL <https://nationalcurriculum.uk/id/2028/history-knowledge-taxonomy/0.1.0> ;
+  dcat:downloadURL <https://nationalcurriculum.uk/id/2028/history-knowledge-taxonomy/0.1.0> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+  dcterms:title "history-knowledge-taxonomy.ttl" ;
+  spdx:checksum <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/history-knowledge-taxonomy/history-knowledge-taxonomy/checksum> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/history-knowledge-taxonomy>
+  a dcat:Dataset ;
+  adms:versionNotes "First release."@en ;
+  dcat:distribution <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/history-knowledge-taxonomy/history-knowledge-taxonomy> ;
+  dcat:version "0.1.0" ;
+  dcterms:description "History knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isVersionOf <https://nationalcurriculum.uk/id/dataset/2028/history-knowledge-taxonomy> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:title "Draft national curriculum in England (2028) - History knowledge taxonomy"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/history-programme-structure/history-programme-structure/checksum>
+  a spdx:Checksum ;
+  spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+  spdx:checksumValue "13677fb9bd9abcf0e6127522df13682b614605161369ab94ca70dae44c57ce15"^^xsd:hexBinary .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/history-programme-structure/history-programme-structure>
+  a dcat:Distribution ;
+  adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
+  dcat:accessURL <https://nationalcurriculum.uk/id/2028/history-programme-structure/0.1.0> ;
+  dcat:downloadURL <https://nationalcurriculum.uk/id/2028/history-programme-structure/0.1.0> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+  dcterms:title "history-programme-structure.ttl" ;
+  spdx:checksum <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/history-programme-structure/history-programme-structure/checksum> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/history-programme-structure>
+  a dcat:Dataset ;
+  adms:versionNotes "First release."@en ;
+  dcat:distribution <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/history-programme-structure/history-programme-structure> ;
+  dcat:version "0.1.0" ;
+  dcterms:description "History programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isVersionOf <https://nationalcurriculum.uk/id/dataset/2028/history-programme-structure> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:title "Draft national curriculum in England (2028) - History programme structure"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/languages-knowledge-taxonomy/languages-knowledge-taxonomy/checksum>
+  a spdx:Checksum ;
+  spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+  spdx:checksumValue "a51b32a430423343b5c53b198099ec616c920c10064fb3cff6d14443d53b5162"^^xsd:hexBinary .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/languages-knowledge-taxonomy/languages-knowledge-taxonomy>
+  a dcat:Distribution ;
+  adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
+  dcat:accessURL <https://nationalcurriculum.uk/id/2028/languages-knowledge-taxonomy/0.1.0> ;
+  dcat:downloadURL <https://nationalcurriculum.uk/id/2028/languages-knowledge-taxonomy/0.1.0> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+  dcterms:title "languages-knowledge-taxonomy.ttl" ;
+  spdx:checksum <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/languages-knowledge-taxonomy/languages-knowledge-taxonomy/checksum> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/languages-knowledge-taxonomy>
+  a dcat:Dataset ;
+  adms:versionNotes "First release."@en ;
+  dcat:distribution <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/languages-knowledge-taxonomy/languages-knowledge-taxonomy> ;
+  dcat:version "0.1.0" ;
+  dcterms:description "Languages knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isVersionOf <https://nationalcurriculum.uk/id/dataset/2028/languages-knowledge-taxonomy> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:title "Draft national curriculum in England (2028) - Languages knowledge taxonomy"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/languages-programme-structure/languages-programme-structure/checksum>
+  a spdx:Checksum ;
+  spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+  spdx:checksumValue "d07e19c94d7f31a2e0a2ed8a4b071f116ac05da79ed9eea2b3a3a55142c51e5b"^^xsd:hexBinary .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/languages-programme-structure/languages-programme-structure>
+  a dcat:Distribution ;
+  adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
+  dcat:accessURL <https://nationalcurriculum.uk/id/2028/languages-programme-structure/0.1.0> ;
+  dcat:downloadURL <https://nationalcurriculum.uk/id/2028/languages-programme-structure/0.1.0> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+  dcterms:title "languages-programme-structure.ttl" ;
+  spdx:checksum <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/languages-programme-structure/languages-programme-structure/checksum> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/languages-programme-structure>
+  a dcat:Dataset ;
+  adms:versionNotes "First release."@en ;
+  dcat:distribution <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/languages-programme-structure/languages-programme-structure> ;
+  dcat:version "0.1.0" ;
+  dcterms:description "Languages programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isVersionOf <https://nationalcurriculum.uk/id/dataset/2028/languages-programme-structure> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:title "Draft national curriculum in England (2028) - Languages programme structure"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/mathematics-knowledge-taxonomy/mathematics-knowledge-taxonomy/checksum>
+  a spdx:Checksum ;
+  spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+  spdx:checksumValue "f42a22879ad4b4e35e5635ad6d77e2f5c8e94bd99e470e1b578a95b981698ffd"^^xsd:hexBinary .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/mathematics-knowledge-taxonomy/mathematics-knowledge-taxonomy>
+  a dcat:Distribution ;
+  adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
+  dcat:accessURL <https://nationalcurriculum.uk/id/2028/mathematics-knowledge-taxonomy/0.1.0> ;
+  dcat:downloadURL <https://nationalcurriculum.uk/id/2028/mathematics-knowledge-taxonomy/0.1.0> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+  dcterms:title "mathematics-knowledge-taxonomy.ttl" ;
+  spdx:checksum <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/mathematics-knowledge-taxonomy/mathematics-knowledge-taxonomy/checksum> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/mathematics-knowledge-taxonomy>
+  a dcat:Dataset ;
+  adms:versionNotes "First release."@en ;
+  dcat:distribution <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/mathematics-knowledge-taxonomy/mathematics-knowledge-taxonomy> ;
+  dcat:version "0.1.0" ;
+  dcterms:description "Mathematics knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isVersionOf <https://nationalcurriculum.uk/id/dataset/2028/mathematics-knowledge-taxonomy> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:title "Draft national curriculum in England (2028) - Mathematics knowledge taxonomy"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/mathematics-programme-structure/mathematics-programme-structure/checksum>
+  a spdx:Checksum ;
+  spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+  spdx:checksumValue "007bb9b9cf1ad9032231eafa8009513397d39359f4e6fa03f287296747da169a"^^xsd:hexBinary .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/mathematics-programme-structure/mathematics-programme-structure>
+  a dcat:Distribution ;
+  adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
+  dcat:accessURL <https://nationalcurriculum.uk/id/2028/mathematics-programme-structure/0.1.0> ;
+  dcat:downloadURL <https://nationalcurriculum.uk/id/2028/mathematics-programme-structure/0.1.0> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+  dcterms:title "mathematics-programme-structure.ttl" ;
+  spdx:checksum <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/mathematics-programme-structure/mathematics-programme-structure/checksum> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/mathematics-programme-structure>
+  a dcat:Dataset ;
+  adms:versionNotes "First release."@en ;
+  dcat:distribution <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/mathematics-programme-structure/mathematics-programme-structure> ;
+  dcat:version "0.1.0" ;
+  dcterms:description "Mathematics programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isVersionOf <https://nationalcurriculum.uk/id/dataset/2028/mathematics-programme-structure> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:title "Draft national curriculum in England (2028) - Mathematics programme structure"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/music-knowledge-taxonomy/music-knowledge-taxonomy/checksum>
+  a spdx:Checksum ;
+  spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+  spdx:checksumValue "ee621cd1221050fd35ad04edacc12b308007f12a596716d982831b5a5a58cea8"^^xsd:hexBinary .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/music-knowledge-taxonomy/music-knowledge-taxonomy>
+  a dcat:Distribution ;
+  adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
+  dcat:accessURL <https://nationalcurriculum.uk/id/2028/music-knowledge-taxonomy/0.1.0> ;
+  dcat:downloadURL <https://nationalcurriculum.uk/id/2028/music-knowledge-taxonomy/0.1.0> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+  dcterms:title "music-knowledge-taxonomy.ttl" ;
+  spdx:checksum <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/music-knowledge-taxonomy/music-knowledge-taxonomy/checksum> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/music-knowledge-taxonomy>
+  a dcat:Dataset ;
+  adms:versionNotes "First release."@en ;
+  dcat:distribution <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/music-knowledge-taxonomy/music-knowledge-taxonomy> ;
+  dcat:version "0.1.0" ;
+  dcterms:description "Music knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isVersionOf <https://nationalcurriculum.uk/id/dataset/2028/music-knowledge-taxonomy> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:title "Draft national curriculum in England (2028) - Music knowledge taxonomy"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/music-programme-structure/music-programme-structure/checksum>
+  a spdx:Checksum ;
+  spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+  spdx:checksumValue "c04a6c1165cb056032ff52314f63d53914d8a887b6a608214c41177182f72050"^^xsd:hexBinary .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/music-programme-structure/music-programme-structure>
+  a dcat:Distribution ;
+  adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
+  dcat:accessURL <https://nationalcurriculum.uk/id/2028/music-programme-structure/0.1.0> ;
+  dcat:downloadURL <https://nationalcurriculum.uk/id/2028/music-programme-structure/0.1.0> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+  dcterms:title "music-programme-structure.ttl" ;
+  spdx:checksum <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/music-programme-structure/music-programme-structure/checksum> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/music-programme-structure>
+  a dcat:Dataset ;
+  adms:versionNotes "First release."@en ;
+  dcat:distribution <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/music-programme-structure/music-programme-structure> ;
+  dcat:version "0.1.0" ;
+  dcterms:description "Music programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isVersionOf <https://nationalcurriculum.uk/id/dataset/2028/music-programme-structure> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:title "Draft national curriculum in England (2028) - Music programme structure"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/physical-education-knowledge-taxonomy/physical-education-knowledge-taxonomy/checksum>
+  a spdx:Checksum ;
+  spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+  spdx:checksumValue "5832aa9d3dc6b771b2045897186ee7a19f946ce20d095cb66beb35d9bc0576f6"^^xsd:hexBinary .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/physical-education-knowledge-taxonomy/physical-education-knowledge-taxonomy>
+  a dcat:Distribution ;
+  adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
+  dcat:accessURL <https://nationalcurriculum.uk/id/2028/physical-education-knowledge-taxonomy/0.1.0> ;
+  dcat:downloadURL <https://nationalcurriculum.uk/id/2028/physical-education-knowledge-taxonomy/0.1.0> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+  dcterms:title "physical-education-knowledge-taxonomy.ttl" ;
+  spdx:checksum <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/physical-education-knowledge-taxonomy/physical-education-knowledge-taxonomy/checksum> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/physical-education-knowledge-taxonomy>
+  a dcat:Dataset ;
+  adms:versionNotes "First release."@en ;
+  dcat:distribution <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/physical-education-knowledge-taxonomy/physical-education-knowledge-taxonomy> ;
+  dcat:version "0.1.0" ;
+  dcterms:description "Physical education knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isVersionOf <https://nationalcurriculum.uk/id/dataset/2028/physical-education-knowledge-taxonomy> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:title "Draft national curriculum in England (2028) - Physical education knowledge taxonomy"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/physical-education-programme-structure/physical-education-programme-structure/checksum>
+  a spdx:Checksum ;
+  spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+  spdx:checksumValue "ec54bad3f177326a5c4eeac5040d56ce80cfb8c61bf86c7cf884043b6fd05c8a"^^xsd:hexBinary .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/physical-education-programme-structure/physical-education-programme-structure>
+  a dcat:Distribution ;
+  adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
+  dcat:accessURL <https://nationalcurriculum.uk/id/2028/physical-education-programme-structure/0.1.0> ;
+  dcat:downloadURL <https://nationalcurriculum.uk/id/2028/physical-education-programme-structure/0.1.0> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+  dcterms:title "physical-education-programme-structure.ttl" ;
+  spdx:checksum <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/physical-education-programme-structure/physical-education-programme-structure/checksum> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/physical-education-programme-structure>
+  a dcat:Dataset ;
+  adms:versionNotes "First release."@en ;
+  dcat:distribution <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/physical-education-programme-structure/physical-education-programme-structure> ;
+  dcat:version "0.1.0" ;
+  dcterms:description "Physical education programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isVersionOf <https://nationalcurriculum.uk/id/dataset/2028/physical-education-programme-structure> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:title "Draft national curriculum in England (2028) - Physical education programme structure"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/physics-programme-structure/physics-programme-structure/checksum>
+  a spdx:Checksum ;
+  spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+  spdx:checksumValue "a30d3322e86771b71c80821e9ef724f7da808d69f65e266a2e113a560bb33206"^^xsd:hexBinary .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/physics-programme-structure/physics-programme-structure>
+  a dcat:Distribution ;
+  adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
+  dcat:accessURL <https://nationalcurriculum.uk/id/2028/physics-programme-structure/0.1.0> ;
+  dcat:downloadURL <https://nationalcurriculum.uk/id/2028/physics-programme-structure/0.1.0> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+  dcterms:title "physics-programme-structure.ttl" ;
+  spdx:checksum <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/physics-programme-structure/physics-programme-structure/checksum> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/physics-programme-structure>
+  a dcat:Dataset ;
+  adms:versionNotes "First release."@en ;
+  dcat:distribution <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/physics-programme-structure/physics-programme-structure> ;
+  dcat:version "0.1.0" ;
+  dcterms:description "Physics programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isVersionOf <https://nationalcurriculum.uk/id/dataset/2028/physics-programme-structure> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:title "Draft national curriculum in England (2028) - Physics programme structure"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/relationships-sex-and-health-education-knowledge-taxonomy/relationships-sex-and-health-education-knowledge-taxonomy/checksum>
+  a spdx:Checksum ;
+  spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+  spdx:checksumValue "7a6a2610943eb1b96363f05af5cc3205f05807ead1840e7a1fb8082a3025ac22"^^xsd:hexBinary .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/relationships-sex-and-health-education-knowledge-taxonomy/relationships-sex-and-health-education-knowledge-taxonomy>
+  a dcat:Distribution ;
+  adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
+  dcat:accessURL <https://nationalcurriculum.uk/id/2028/relationships-sex-and-health-education-knowledge-taxonomy/0.1.0> ;
+  dcat:downloadURL <https://nationalcurriculum.uk/id/2028/relationships-sex-and-health-education-knowledge-taxonomy/0.1.0> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+  dcterms:title "relationships-sex-and-health-education-knowledge-taxonomy.ttl" ;
+  spdx:checksum <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/relationships-sex-and-health-education-knowledge-taxonomy/relationships-sex-and-health-education-knowledge-taxonomy/checksum> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/relationships-sex-and-health-education-knowledge-taxonomy>
+  a dcat:Dataset ;
+  adms:versionNotes "First release."@en ;
+  dcat:distribution <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/relationships-sex-and-health-education-knowledge-taxonomy/relationships-sex-and-health-education-knowledge-taxonomy> ;
+  dcat:version "0.1.0" ;
+  dcterms:description "Relationships, sex and health education knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isVersionOf <https://nationalcurriculum.uk/id/dataset/2028/relationships-sex-and-health-education-knowledge-taxonomy> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:title "Draft national curriculum in England (2028) - Relationships, sex and health education knowledge taxonomy"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/relationships-sex-and-health-education-programme-structure/relationships-sex-and-health-education-programme-structure/checksum>
+  a spdx:Checksum ;
+  spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+  spdx:checksumValue "1cb2e240cab415db5f59d29eb74ea23034f31b5e5f2639aba914fcc6d3616e80"^^xsd:hexBinary .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/relationships-sex-and-health-education-programme-structure/relationships-sex-and-health-education-programme-structure>
+  a dcat:Distribution ;
+  adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
+  dcat:accessURL <https://nationalcurriculum.uk/id/2028/relationships-sex-and-health-education-programme-structure/0.1.0> ;
+  dcat:downloadURL <https://nationalcurriculum.uk/id/2028/relationships-sex-and-health-education-programme-structure/0.1.0> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+  dcterms:title "relationships-sex-and-health-education-programme-structure.ttl" ;
+  spdx:checksum <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/relationships-sex-and-health-education-programme-structure/relationships-sex-and-health-education-programme-structure/checksum> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/relationships-sex-and-health-education-programme-structure>
+  a dcat:Dataset ;
+  adms:versionNotes "First release."@en ;
+  dcat:distribution <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/relationships-sex-and-health-education-programme-structure/relationships-sex-and-health-education-programme-structure> ;
+  dcat:version "0.1.0" ;
+  dcterms:description "Relationships, sex and health education programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isVersionOf <https://nationalcurriculum.uk/id/dataset/2028/relationships-sex-and-health-education-programme-structure> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:title "Draft national curriculum in England (2028) - Relationships, sex and health education programme structure"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/source>
+  a prov:Entity ;
+  dcterms:title "Snapshot of the Department for Education's curriculum database"@en ;
+  prov:generatedAtTime "2026-11-30T14:07:37Z"^^xsd:dateTime ;
+  prov:wasAttributedTo <https://www.gov.uk/government/organisations/department-for-education> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/temporal-structure/temporal-structure/checksum>
+  a spdx:Checksum ;
+  spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+  spdx:checksumValue "d6804d7ce834ad9d3d4954cfbd13434e9ebe84f5f4205f101b824cdb9fb61e19"^^xsd:hexBinary .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/temporal-structure/temporal-structure>
+  a dcat:Distribution ;
+  adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
+  dcat:accessURL <https://nationalcurriculum.uk/id/2028/temporal-structure/0.1.0> ;
+  dcat:downloadURL <https://nationalcurriculum.uk/id/2028/temporal-structure/0.1.0> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+  dcterms:title "temporal-structure.ttl" ;
+  spdx:checksum <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/temporal-structure/temporal-structure/checksum> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/temporal-structure>
+  a dcat:Dataset ;
+  adms:versionNotes "First release."@en ;
+  dcat:distribution <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/temporal-structure/temporal-structure> ;
+  dcat:version "0.1.0" ;
+  dcterms:description "Phases, key stages and year groups of school education in England: the primary and secondary phases, key stages 1 to 4 and years 1 to 11, with the ages each covers and how they nest (years within key stages, key stages within phases). This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isVersionOf <https://nationalcurriculum.uk/id/dataset/2028/temporal-structure> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:title "Draft national curriculum in England (2028) - phases, key stages and year groups"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/the-sciences-knowledge-taxonomy/the-sciences-knowledge-taxonomy/checksum>
+  a spdx:Checksum ;
+  spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+  spdx:checksumValue "da8e4a3424cbaf475844e37b82de14db75169ba4ff6c407fc30f2558d395fbfb"^^xsd:hexBinary .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/the-sciences-knowledge-taxonomy/the-sciences-knowledge-taxonomy>
+  a dcat:Distribution ;
+  adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
+  dcat:accessURL <https://nationalcurriculum.uk/id/2028/the-sciences-knowledge-taxonomy/0.1.0> ;
+  dcat:downloadURL <https://nationalcurriculum.uk/id/2028/the-sciences-knowledge-taxonomy/0.1.0> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+  dcterms:title "the-sciences-knowledge-taxonomy.ttl" ;
+  spdx:checksum <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/the-sciences-knowledge-taxonomy/the-sciences-knowledge-taxonomy/checksum> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/the-sciences-knowledge-taxonomy>
+  a dcat:Dataset ;
+  adms:versionNotes "First release."@en ;
+  dcat:distribution <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/the-sciences-knowledge-taxonomy/the-sciences-knowledge-taxonomy> ;
+  dcat:version "0.1.0" ;
+  dcterms:description "The sciences knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isVersionOf <https://nationalcurriculum.uk/id/dataset/2028/the-sciences-knowledge-taxonomy> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:title "Draft national curriculum in England (2028) - The sciences knowledge taxonomy"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30>
+  a dcat:Catalog ;
+  adms:status <http://publications.europa.eu/resource/authority/dataset-status/DEVELOP> ;
+  dcat:dataset <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/art-and-design-knowledge-taxonomy> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/art-and-design-programme-structure> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/biology-programme-structure> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/chemistry-programme-structure> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/citizenship-knowledge-taxonomy> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/citizenship-programme-structure> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/computing-glossary> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/computing-knowledge-taxonomy> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/computing-programme-structure> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/curriculum> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/design-and-technology-knowledge-taxonomy> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/design-and-technology-programme-structure> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/drama-programme-structure> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/english-glossary> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/english-knowledge-taxonomy> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/english-programme-structure> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/food-and-nutrition-programme-structure> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/geography-knowledge-taxonomy> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/geography-programme-structure> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/history-knowledge-taxonomy> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/history-programme-structure> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/languages-knowledge-taxonomy> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/languages-programme-structure> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/mathematics-knowledge-taxonomy> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/mathematics-programme-structure> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/music-knowledge-taxonomy> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/music-programme-structure> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/physical-education-knowledge-taxonomy> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/physical-education-programme-structure> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/physics-programme-structure> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/relationships-sex-and-health-education-knowledge-taxonomy> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/relationships-sex-and-health-education-programme-structure> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/temporal-structure> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/the-sciences-knowledge-taxonomy> ;
+  dcat:version "0.1.0" ;
+  dcterms:conformsTo <https://nationalcurriculum.uk/def/natcurric-shapes/0.1.0> ,
+    <https://nationalcurriculum.uk/def/natcurric/0.1.0> ;
+  dcterms:description "The draft national curriculum in England (2028) as a machine-readable dataset: its programme structure, temporal structure, knowledge taxonomy and subject glossaries. It is generated from the Department for Education's curriculum database."@en ;
+  dcterms:isVersionOf <https://nationalcurriculum.uk/id/dataset/2028> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:language <http://publications.europa.eu/resource/authority/language/ENG> ;
+  dcterms:license <http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> ;
+  dcterms:publisher <https://www.thenational.academy> ;
+  dcterms:rights <https://nationalcurriculum.uk/id/dataset/2028/rights> ;
+  dcterms:spatial <http://statistics.data.gov.uk/id/statistical-geography/E92000001> ;
+  dcterms:title "Draft national curriculum in England (2028): machine-readable dataset, release 0.1.0"@en ;
+  prov:wasDerivedFrom <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/source> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/relationships-sex-and-health-education-knowledge-taxonomy>
+  a dcat:Dataset ;
+  dcat:hasCurrentVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/relationships-sex-and-health-education-knowledge-taxonomy> ;
+  dcat:hasVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/relationships-sex-and-health-education-knowledge-taxonomy> ;
+  dcterms:description "Relationships, sex and health education knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:title "Draft national curriculum in England (2028) - Relationships, sex and health education knowledge taxonomy"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/relationships-sex-and-health-education-programme-structure>
+  a dcat:Dataset ;
+  dcat:hasCurrentVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/relationships-sex-and-health-education-programme-structure> ;
+  dcat:hasVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/relationships-sex-and-health-education-programme-structure> ;
+  dcterms:description "Relationships, sex and health education programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:title "Draft national curriculum in England (2028) - Relationships, sex and health education programme structure"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/rights>
+  a dcterms:RightsStatement ;
+  rdfs:label "Crown copyright"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/source>
+  a prov:Entity ;
+  dcterms:title "Snapshot of the Department for Education's curriculum database"@en ;
+  prov:generatedAtTime "2026-11-30T14:07:37Z"^^xsd:dateTime ;
+  prov:wasAttributedTo <https://www.gov.uk/government/organisations/department-for-education> .
+
+<https://nationalcurriculum.uk/id/dataset/2028/temporal-structure>
+  a dcat:Dataset ;
+  dcat:hasCurrentVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/temporal-structure> ;
+  dcat:hasVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/temporal-structure> ;
+  dcterms:description "Phases, key stages and year groups of school education in England: the primary and secondary phases, key stages 1 to 4 and years 1 to 11, with the ages each covers and how they nest (years within key stages, key stages within phases). This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:title "Draft national curriculum in England (2028) - phases, key stages and year groups"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028/the-sciences-knowledge-taxonomy>
+  a dcat:Dataset ;
+  dcat:hasCurrentVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/the-sciences-knowledge-taxonomy> ;
+  dcat:hasVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30/the-sciences-knowledge-taxonomy> ;
+  dcterms:description "The sciences knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:title "Draft national curriculum in England (2028) - The sciences knowledge taxonomy"@en .
+
+<https://nationalcurriculum.uk/id/dataset/2028>
+  a dcat:Catalog ;
+  adms:status <http://publications.europa.eu/resource/authority/dataset-status/DEVELOP> ;
+  dcat:dataset <https://nationalcurriculum.uk/id/dataset/2028/art-and-design-knowledge-taxonomy> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/art-and-design-programme-structure> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/biology-programme-structure> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/chemistry-programme-structure> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/citizenship-knowledge-taxonomy> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/citizenship-programme-structure> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/computing-glossary> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/computing-knowledge-taxonomy> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/computing-programme-structure> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/curriculum> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/design-and-technology-knowledge-taxonomy> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/design-and-technology-programme-structure> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/drama-programme-structure> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/english-glossary> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/english-knowledge-taxonomy> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/english-programme-structure> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/food-and-nutrition-programme-structure> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/geography-knowledge-taxonomy> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/geography-programme-structure> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/history-knowledge-taxonomy> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/history-programme-structure> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/languages-knowledge-taxonomy> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/languages-programme-structure> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/mathematics-knowledge-taxonomy> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/mathematics-programme-structure> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/music-knowledge-taxonomy> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/music-programme-structure> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/physical-education-knowledge-taxonomy> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/physical-education-programme-structure> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/physics-programme-structure> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/relationships-sex-and-health-education-knowledge-taxonomy> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/relationships-sex-and-health-education-programme-structure> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/temporal-structure> ,
+    <https://nationalcurriculum.uk/id/dataset/2028/the-sciences-knowledge-taxonomy> ;
+  dcat:hasCurrentVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30> ;
+  dcat:hasVersion <https://nationalcurriculum.uk/id/dataset/2028/r/2026-11-30> ;
+  dcat:keyword "curriculum"@en ,
+    "education"@en ,
+    "england"@en ,
+    "linked-data"@en ,
+    "machine-readable"@en ,
+    "national-curriculum"@en ,
+    "ontology"@en ,
+    "open-data"@en ,
+    "open-source"@en ,
+    "owl"@en ,
+    "rdf"@en ,
+    "semantic-web"@en ,
+    "shacl"@en ,
+    "skos"@en ,
+    "uk-education"@en ;
+  dcat:version "0.1.0" ;
+  dcterms:description "The draft national curriculum in England (2028) as a machine-readable dataset: its programme structure, temporal structure, knowledge taxonomy and subject glossaries. It is generated from the Department for Education's curriculum database."@en ;
+  dcterms:language <http://publications.europa.eu/resource/authority/language/ENG> ;
+  dcterms:license <http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> ;
+  dcterms:modified "2026-11-30T14:07:37Z"^^xsd:dateTime ;
+  dcterms:publisher <https://www.thenational.academy> ;
+  dcterms:rights <https://nationalcurriculum.uk/id/dataset/2028/rights> ;
+  dcterms:spatial <http://statistics.data.gov.uk/id/statistical-geography/E92000001> ;
+  dcterms:subject nat:national-curriculum ;
+  dcterms:title "Draft national curriculum in England (2028): machine-readable dataset"@en ;
+  foaf:homepage <https://github.com/oaknational/national-curriculum-dataset> ;
+  prov:wasDerivedFrom <https://nationalcurriculum.uk/id/dataset/2028/source> ;
+  void:uriSpace "https://nationalcurriculum.uk/id/2028/" .
+
+<https://www.gov.uk/government/organisations/department-for-education>
+  a foaf:Agent ;
+  foaf:name "Department for Education"@en .
+
+<https://www.iana.org/assignments/media-types/text/turtle>
+  a dcterms:MediaType ;
+  rdfs:label "text/turtle" .
+
+<https://www.thenational.academy>
+  a foaf:Agent ;
+  foaf:name "Oak National Academy"@en .
+
+spdx:checksumAlgorithm_sha256
+  a spdx:ChecksumAlgorithm ;
+  rdfs:label "SHA-256" .

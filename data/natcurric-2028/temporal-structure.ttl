@@ -1,0 +1,179 @@
+@prefix natcurric: <https://nationalcurriculum.uk/def/natcurric/> .
+@prefix nat: <https://nationalcurriculum.uk/id/2028/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# ================================================================================
+# Draft national curriculum in England (2028) - phases, key stages and year groups
+# ================================================================================
+
+<https://nationalcurriculum.uk/id/2028/temporal-structure>
+  a owl:Ontology ;
+  dc:title "Draft national curriculum in England (2028) - phases, key stages and year groups"@en ;
+  dcterms:created "2026-11-30"^^xsd:date ;
+  dcterms:creator <https://www.gov.uk/government/organisations/department-for-education> ;
+  dcterms:description "Phases, key stages and year groups of school education in England: the primary and secondary phases, key stages 1 to 4 and years 1 to 11, with the ages each covers and how they nest (years within key stages, key stages within phases). This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isPartOf <https://nationalcurriculum.uk/id/dataset/2028/temporal-structure> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:license <http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> ;
+  dcterms:modified "2026-11-25T00:00:00Z"^^xsd:dateTime ;
+  dcterms:rights "Crown copyright"@en ;
+  owl:imports <https://nationalcurriculum.uk/def/natcurric> ;
+  owl:versionIRI <https://nationalcurriculum.uk/id/2028/temporal-structure/0.1.0> ;
+  owl:versionInfo "0.1.0" ;
+  rdfs:comment "Phases, key stages and year groups of school education in England: the primary and secondary phases, key stages 1 to 4 and years 1 to 11, with the ages each covers and how they nest (years within key stages, key stages within phases). This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  rdfs:label "Draft national curriculum in England (2028) - phases, key stages and year groups"@en .
+
+nat:key-stage-1
+  a natcurric:KeyStage ;
+  natcurric:isKeyStageOf nat:phase-primary ;
+  natcurric:lowerAgeBoundary "5"^^xsd:nonNegativeInteger ;
+  natcurric:upperAgeBoundary "7"^^xsd:positiveInteger ;
+  rdfs:comment "Key stage 1: years 1 and 2 (ages 5 to 7)."@en ;
+  rdfs:label "Key Stage 1"@en ;
+  skos:notation "KS1" .
+
+nat:key-stage-2
+  a natcurric:KeyStage ;
+  natcurric:isKeyStageOf nat:phase-primary ;
+  natcurric:lowerAgeBoundary "7"^^xsd:nonNegativeInteger ;
+  natcurric:upperAgeBoundary "11"^^xsd:positiveInteger ;
+  rdfs:comment "Key stage 2: years 3 to 6 (ages 7 to 11)."@en ;
+  rdfs:label "Key Stage 2"@en ;
+  skos:notation "KS2" .
+
+nat:key-stage-3
+  a natcurric:KeyStage ;
+  natcurric:isKeyStageOf nat:phase-secondary ;
+  natcurric:lowerAgeBoundary "11"^^xsd:nonNegativeInteger ;
+  natcurric:upperAgeBoundary "14"^^xsd:positiveInteger ;
+  rdfs:comment "Key stage 3: years 7 to 9 (ages 11 to 14)."@en ;
+  rdfs:label "Key Stage 3"@en ;
+  skos:notation "KS3" .
+
+nat:key-stage-4
+  a natcurric:KeyStage ;
+  natcurric:isKeyStageOf nat:phase-secondary ;
+  natcurric:lowerAgeBoundary "14"^^xsd:nonNegativeInteger ;
+  natcurric:upperAgeBoundary "16"^^xsd:positiveInteger ;
+  rdfs:comment "Key stage 4: years 10 and 11 (ages 14 to 16), the GCSE years."@en ;
+  rdfs:label "Key Stage 4"@en ;
+  skos:notation "KS4" .
+
+nat:phase-primary
+  a natcurric:Phase ;
+  natcurric:lowerAgeBoundary "5"^^xsd:nonNegativeInteger ;
+  natcurric:upperAgeBoundary "11"^^xsd:positiveInteger ;
+  rdfs:comment "The primary phase: key stages 1 and 2, years 1 to 6 (ages 5 to 11)."@en ;
+  rdfs:label "Primary"@en .
+
+nat:phase-secondary
+  a natcurric:Phase ;
+  natcurric:lowerAgeBoundary "11"^^xsd:nonNegativeInteger ;
+  natcurric:upperAgeBoundary "16"^^xsd:positiveInteger ;
+  rdfs:comment "The secondary phase: key stages 3 and 4, years 7 to 11 (ages 11 to 16)."@en ;
+  rdfs:label "Secondary"@en .
+
+nat:year-1
+  a natcurric:YearGroup ;
+  natcurric:isYearGroupOf nat:key-stage-1 ;
+  natcurric:lowerAgeBoundary "5"^^xsd:nonNegativeInteger ;
+  natcurric:upperAgeBoundary "6"^^xsd:positiveInteger ;
+  rdfs:comment "Year 1 (ages 5 to 6)."@en ;
+  rdfs:label "Year 1"@en ;
+  skos:notation "Y1" .
+
+nat:year-10
+  a natcurric:YearGroup ;
+  natcurric:isYearGroupOf nat:key-stage-4 ;
+  natcurric:lowerAgeBoundary "14"^^xsd:nonNegativeInteger ;
+  natcurric:upperAgeBoundary "15"^^xsd:positiveInteger ;
+  rdfs:comment "Year 10 (ages 14 to 15), the first year of GCSE study."@en ;
+  rdfs:label "Year 10"@en ;
+  skos:notation "Y10" .
+
+nat:year-11
+  a natcurric:YearGroup ;
+  natcurric:isYearGroupOf nat:key-stage-4 ;
+  natcurric:lowerAgeBoundary "15"^^xsd:nonNegativeInteger ;
+  natcurric:upperAgeBoundary "16"^^xsd:positiveInteger ;
+  rdfs:comment "Year 11 (ages 15 to 16), the final year of GCSE study."@en ;
+  rdfs:label "Year 11"@en ;
+  skos:notation "Y11" .
+
+nat:year-2
+  a natcurric:YearGroup ;
+  natcurric:isYearGroupOf nat:key-stage-1 ;
+  natcurric:lowerAgeBoundary "6"^^xsd:nonNegativeInteger ;
+  natcurric:upperAgeBoundary "7"^^xsd:positiveInteger ;
+  rdfs:comment "Year 2 (ages 6 to 7)."@en ;
+  rdfs:label "Year 2"@en ;
+  skos:notation "Y2" .
+
+nat:year-3
+  a natcurric:YearGroup ;
+  natcurric:isYearGroupOf nat:key-stage-2 ;
+  natcurric:lowerAgeBoundary "7"^^xsd:nonNegativeInteger ;
+  natcurric:upperAgeBoundary "8"^^xsd:positiveInteger ;
+  rdfs:comment "Year 3 (ages 7 to 8)."@en ;
+  rdfs:label "Year 3"@en ;
+  skos:notation "Y3" .
+
+nat:year-4
+  a natcurric:YearGroup ;
+  natcurric:isYearGroupOf nat:key-stage-2 ;
+  natcurric:lowerAgeBoundary "8"^^xsd:nonNegativeInteger ;
+  natcurric:upperAgeBoundary "9"^^xsd:positiveInteger ;
+  rdfs:comment "Year 4 (ages 8 to 9)."@en ;
+  rdfs:label "Year 4"@en ;
+  skos:notation "Y4" .
+
+nat:year-5
+  a natcurric:YearGroup ;
+  natcurric:isYearGroupOf nat:key-stage-2 ;
+  natcurric:lowerAgeBoundary "9"^^xsd:nonNegativeInteger ;
+  natcurric:upperAgeBoundary "10"^^xsd:positiveInteger ;
+  rdfs:comment "Year 5 (ages 9 to 10)."@en ;
+  rdfs:label "Year 5"@en ;
+  skos:notation "Y5" .
+
+nat:year-6
+  a natcurric:YearGroup ;
+  natcurric:isYearGroupOf nat:key-stage-2 ;
+  natcurric:lowerAgeBoundary "10"^^xsd:nonNegativeInteger ;
+  natcurric:upperAgeBoundary "11"^^xsd:positiveInteger ;
+  rdfs:comment "Year 6 (ages 10 to 11)."@en ;
+  rdfs:label "Year 6"@en ;
+  skos:notation "Y6" .
+
+nat:year-7
+  a natcurric:YearGroup ;
+  natcurric:isYearGroupOf nat:key-stage-3 ;
+  natcurric:lowerAgeBoundary "11"^^xsd:nonNegativeInteger ;
+  natcurric:upperAgeBoundary "12"^^xsd:positiveInteger ;
+  rdfs:comment "Year 7 (ages 11 to 12)."@en ;
+  rdfs:label "Year 7"@en ;
+  skos:notation "Y7" .
+
+nat:year-8
+  a natcurric:YearGroup ;
+  natcurric:isYearGroupOf nat:key-stage-3 ;
+  natcurric:lowerAgeBoundary "12"^^xsd:nonNegativeInteger ;
+  natcurric:upperAgeBoundary "13"^^xsd:positiveInteger ;
+  rdfs:comment "Year 8 (ages 12 to 13)."@en ;
+  rdfs:label "Year 8"@en ;
+  skos:notation "Y8" .
+
+nat:year-9
+  a natcurric:YearGroup ;
+  natcurric:isYearGroupOf nat:key-stage-3 ;
+  natcurric:lowerAgeBoundary "13"^^xsd:nonNegativeInteger ;
+  natcurric:upperAgeBoundary "14"^^xsd:positiveInteger ;
+  rdfs:comment "Year 9 (ages 13 to 14)."@en ;
+  rdfs:label "Year 9"@en ;
+  skos:notation "Y9" .

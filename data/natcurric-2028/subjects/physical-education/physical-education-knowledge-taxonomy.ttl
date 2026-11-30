@@ -1,0 +1,1616 @@
+@prefix natcurric: <https://nationalcurriculum.uk/def/natcurric/> .
+@prefix nat: <https://nationalcurriculum.uk/id/2028/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+# ===================================================================================
+# Draft national curriculum in England (2028) - Physical education knowledge taxonomy
+# ===================================================================================
+
+<https://nationalcurriculum.uk/id/2028/physical-education-knowledge-taxonomy>
+  a owl:Ontology ;
+  dc:title "Draft national curriculum in England (2028) - Physical education knowledge taxonomy"@en ;
+  dcterms:created "2026-11-30"^^xsd:date ;
+  dcterms:creator <https://www.gov.uk/government/organisations/department-for-education> ;
+  dcterms:description "Physical education knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isPartOf <https://nationalcurriculum.uk/id/dataset/2028/physical-education-knowledge-taxonomy> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:license <http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> ;
+  dcterms:modified "2026-11-30T14:07:37Z"^^xsd:dateTime ;
+  dcterms:rights "Crown copyright"@en ;
+  owl:imports <https://nationalcurriculum.uk/def/natcurric> ;
+  owl:versionIRI <https://nationalcurriculum.uk/id/2028/physical-education-knowledge-taxonomy/0.1.0> ;
+  owl:versionInfo "0.1.0" ;
+  rdfs:comment "Physical education knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  rdfs:label "Draft national curriculum in England (2028) - Physical education knowledge taxonomy"@en .
+
+nat:contentdescriptor-actively-assist-in-the-organisation-of-activities-c3a46eb0
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-c3cb4631 ;
+  skos:broader nat:substrand-teamwork-and-leadership-41bee6fe ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "actively assist in the organisation of activities"@en .
+
+nat:contentdescriptor-actively-find-solutions-to-adventurous-activity-challenges-6b77fa3f
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-3db45b1b ;
+  skos:broader nat:substrand-creativity-and-problem-solving-54921471 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "actively find solutions to adventurous activity challenges"@en .
+
+nat:contentdescriptor-actively-plan-apply-and-adapt-activity-specific-preparation-96a67d6d
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-developing-active-habits-dd6154da ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "actively plan, apply and adapt activity-specific preparation and recovery strategies in support of participation, performance and wellbeing"@en .
+
+nat:contentdescriptor-actively-plan-facilitate-lead-or-officiate-safe-and-dd55a982
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-a8f2fc71 ;
+  skos:broader nat:substrand-teamwork-and-leadership-41bee6fe ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "actively plan, facilitate, lead or officiate safe and purposeful activities making decisions and adaptations during participation"@en .
+
+nat:contentdescriptor-actively-plan-facilitate-lead-or-officiate-safe-purposeful-06b5b692
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-998d2623 ,
+    nat:guidance-abbcc44b ;
+  skos:broader nat:substrand-teamwork-and-leadership-41bee6fe ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "actively plan, facilitate, lead or officiate safe, purposeful and engaging activity sessions or events"@en .
+
+nat:contentdescriptor-actively-plan-facilitate-or-lead-safe-small-group-ae3d5a8f
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-1ee2a42d ,
+    nat:guidance-6a3bbcc6 ,
+    nat:guidance-fe9a7d2e ;
+  skos:broader nat:substrand-teamwork-and-leadership-41bee6fe ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "actively plan, facilitate or lead safe small group activities, demonstrating respectful, fair, and inclusive behaviour"@en .
+
+nat:contentdescriptor-actively-promote-inclusion-as-a-performer-leader-or-official-0b1cdb9e
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-62681a5f ;
+  skos:broader nat:substrand-teamwork-and-leadership-41bee6fe ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "actively promote inclusion as a performer, leader or official"@en .
+
+nat:contentdescriptor-analyse-the-intent-creativity-and-quality-of-performances-e2c0880a
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-7a50ca55 ,
+    nat:guidance-f71559e6 ;
+  skos:broader nat:substrand-creativity-and-problem-solving-54921471 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "analyse the intent, creativity and quality of performances"@en .
+
+nat:contentdescriptor-apply-and-adapt-movements-to-respond-to-new-changing-or-6893c975
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-developing-movement-skills-e6c22dd2 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "apply and adapt movements to respond to new, changing or complex physical challenges"@en .
+
+nat:contentdescriptor-apply-and-sequence-skills-and-actions-with-increasing-ed7bc1b8
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-46ed4a81 ;
+  skos:broader nat:substrand-developing-movement-skills-e6c22dd2 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "apply and sequence skills and actions with increasing fluency, intent and quality"@en .
+
+nat:contentdescriptor-apply-evaluation-and-analysis-of-previous-performances-for-d3a451a7
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-e966aca8 ;
+  skos:broader nat:substrand-participation-performance-and-competition-6245746e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "apply evaluation and analysis of previous performances for improving future performance"@en .
+
+nat:contentdescriptor-apply-personal-bests-and-review-progress-between-d14dd0cc
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-participation-performance-and-competition-6245746e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "apply personal bests and review progress between performances for improving future participation and performance"@en .
+
+nat:contentdescriptor-apply-tactics-and-strategies-including-the-principles-of-82dfbc49
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-b20c3a22 ,
+    nat:guidance-c9f15831 ;
+  skos:broader nat:substrand-creativity-and-problem-solving-54921471 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "apply tactics and strategies including the principles of attacking and defending, maximising success"@en .
+
+nat:contentdescriptor-assess-risks-and-apply-protective-actions-during-physical-23eb7d59
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-developing-active-habits-dd6154da ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "assess risks and apply protective actions during physical activity"@en .
+
+nat:contentdescriptor-communicate-and-collaborate-during-team-and-group-16c3934b
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-teamwork-and-leadership-41bee6fe ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "communicate and collaborate during team and group activities, sharing and applying ideas to improve performance"@en .
+
+nat:contentdescriptor-communicate-respectfully-and-cooperate-with-others-during-0c8b0566
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-teamwork-and-leadership-41bee6fe ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "communicate respectfully and cooperate with others during small group activities"@en .
+
+nat:contentdescriptor-construct-and-undertake-activities-and-adapt-strategies-to-e5d75468
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-creativity-and-problem-solving-54921471 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "construct and undertake activities and adapt strategies to ensure a supportive environment and improve performance outcomes"@en .
+
+nat:contentdescriptor-create-and-organise-dance-sequences-to-communicate-ideas-509e77b6
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-6b01e127 ,
+    nat:guidance-d36751fe ;
+  skos:broader nat:substrand-creativity-and-problem-solving-54921471 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-interpret-and-perform-dances-from-a-range-of-different-ac634e58 ,
+    nat:subcontentdescriptor-use-changes-to-actions-space-dynamics-and-relationships-487240c8 ;
+  skos:prefLabel "create and organise dance sequences to communicate ideas, moods or themes"@en .
+
+nat:contentdescriptor-create-and-refine-strategies-maximising-effectiveness-in-66bddd1f
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-creativity-and-problem-solving-54921471 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "create and refine strategies, maximising effectiveness in challenging physical situations"@en .
+
+nat:contentdescriptor-create-and-select-dance-actions-in-response-to-different-e95dff98
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-9e73308e ;
+  skos:broader nat:substrand-creativity-and-problem-solving-54921471 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "create and select dance actions in response to different stimuli and describe associated ideas and feelings"@en .
+
+nat:contentdescriptor-create-rehearse-refine-and-evaluate-choreography-explaining-e5f4b142
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-d2833e40 ;
+  skos:broader nat:substrand-creativity-and-problem-solving-54921471 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "create, rehearse, refine and evaluate choreography, explaining how dance choices communicate ideas and meaning"@en .
+
+nat:contentdescriptor-demonstrate-an-understanding-of-the-short-term-effects-and-8cdd0af4
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-d9b14f0f ,
+    nat:guidance-f8966674 ;
+  skos:broader nat:substrand-valuing-physical-activity-65f83769 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "demonstrate an understanding of the short-term effects and long-term health and wellbeing benefits of frequent activity"@en .
+
+nat:contentdescriptor-demonstrate-focus-self-regulation-and-resilience-when-e67a5524
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-participation-performance-and-competition-6245746e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "demonstrate focus, self-regulation and resilience when participating, performing or competing"@en .
+
+nat:contentdescriptor-demonstrate-increasing-endurance-strength-and-flexibility-e4d066cd
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-developing-active-habits-dd6154da ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "demonstrate increasing endurance, strength and flexibility when participating in physical activities"@en .
+
+nat:contentdescriptor-demonstrate-safe-practices-during-activities-88e86e10
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-developing-active-habits-dd6154da ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "demonstrate safe practices during activities"@en .
+
+nat:contentdescriptor-design-implement-and-adapt-a-personalised-activity-0d2ec592
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-developing-active-habits-dd6154da ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "design, implement and adapt a personalised activity programme for developing and sustaining fitness for life"@en .
+
+nat:contentdescriptor-develop-fitness-for-life-6bae97b7
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-4b3d2b8a ,
+    nat:guidance-85441e0f ,
+    nat:guidance-9f7d5334 ,
+    nat:guidance-a360d03d ,
+    nat:guidance-cd7a5078 ;
+  skos:broader nat:substrand-valuing-physical-activity-65f83769 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "develop fitness for life"@en .
+
+nat:contentdescriptor-develop-fundamental-movement-skills-13d9e35e
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-7d15ac77 ,
+    nat:guidance-c41f7706 ;
+  skos:broader nat:substrand-developing-movement-skills-e6c22dd2 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "develop fundamental movement skills"@en .
+
+nat:contentdescriptor-develop-select-and-justify-solutions-to-complex-physical-fa72dd16
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-4035f094 ,
+    nat:guidance-7ba6ff2b ;
+  skos:broader nat:substrand-creativity-and-problem-solving-54921471 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "develop, select and justify solutions to complex physical problems"@en .
+
+nat:contentdescriptor-follow-and-understand-the-basic-rules-of-different-e9bc6d40
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-1f55961b ;
+  skos:broader nat:substrand-participation-performance-and-competition-6245746e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "follow and understand the basic rules of different activities they are participating in"@en .
+
+nat:contentdescriptor-identify-and-minimise-risk-when-active-92d86727
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-0dcb6990 ,
+    nat:guidance-5b28ab46 ;
+  skos:broader nat:substrand-developing-active-habits-dd6154da ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "identify and minimise risk when active"@en .
+
+nat:contentdescriptor-identify-and-utilise-positive-influences-on-activity-6701adb4
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-valuing-physical-activity-65f83769 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "identify and utilise positive influences on activity participation and address barriers to participation"@en .
+
+nat:contentdescriptor-identify-places-and-spaces-to-be-active-6c1bc4f4
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-valuing-physical-activity-65f83769 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "identify places and spaces to be active"@en .
+
+nat:contentdescriptor-identify-strengths-and-use-reflection-feedback-and-personal-079516f5
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-15e9cf7c ,
+    nat:guidance-e825866e ;
+  skos:broader nat:substrand-participation-performance-and-competition-6245746e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "identify strengths and use reflection, feedback and personal bests to challenge themselves and support improvement in their own and others’ performance"@en .
+
+nat:contentdescriptor-implement-awareness-of-how-active-to-be-each-day-and-where-f3c5e869
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-682ee5a2 ,
+    nat:guidance-b2d4ad2f ,
+    nat:guidance-e1d3bf15 ;
+  skos:broader nat:substrand-valuing-physical-activity-65f83769 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "implement awareness of how active to be each day and where to be active at home, in school and in the local community"@en .
+
+nat:contentdescriptor-link-fundamental-movement-skills-developing-agility-balance-5cc57a78
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-2b926afe ,
+    nat:guidance-dee981f4 ,
+    nat:guidance-f415ae79 ;
+  skos:broader nat:substrand-developing-movement-skills-e6c22dd2 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "link fundamental movement skills, developing agility, balance and coordination"@en .
+
+nat:contentdescriptor-meet-the-activity-for-health-recommendation-and-monitor-a86d2665
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-0c530864 ,
+    nat:guidance-3dee808d ,
+    nat:guidance-645fab9b ,
+    nat:guidance-8058ee6e ,
+    nat:guidance-8200c778 ;
+  skos:broader nat:substrand-valuing-physical-activity-65f83769 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "meet the activity for health recommendation and monitor activity levels"@en .
+
+nat:contentdescriptor-model-respectful-fair-and-inclusive-behaviour-when-5e6d2daf
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-7c01f99b ,
+    nat:guidance-e10651b9 ,
+    nat:guidance-f19e54bb ;
+  skos:broader nat:substrand-teamwork-and-leadership-41bee6fe ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "model respectful, fair and inclusive behaviour when performing, leading or officiating"@en .
+
+nat:contentdescriptor-monitor-and-maintain-activity-and-health-related-fitness-to-076fc943
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-valuing-physical-activity-65f83769 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "monitor and maintain activity and health-related fitness to support a healthy lifestyle and enhance success in learning and life"@en .
+
+nat:contentdescriptor-monitor-and-manage-personal-safety-health-and-wellbeing-46ba319c
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-developing-active-habits-dd6154da ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "monitor and manage personal safety, health and wellbeing during participation in physical activity"@en .
+
+nat:contentdescriptor-participate-and-perform-short-dance-sequences-and-gymnastic-67a0803a
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-355b7af3 ,
+    nat:guidance-5ba59461 ,
+    nat:guidance-9e437142 ;
+  skos:broader nat:substrand-participation-performance-and-competition-6245746e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "participate and perform short dance sequences and gymnastic sequences"@en .
+
+nat:contentdescriptor-participate-perform-and-compete-in-a-wide-range-of-age-7ad3c771
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-2627c532 ,
+    nat:guidance-7347c1ad ;
+  skos:broader nat:substrand-participation-performance-and-competition-6245746e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "participate, perform and compete in a wide range of age-appropriate individual and team activities with increasing focus and control"@en .
+
+nat:contentdescriptor-perform-dance-with-increasing-confidence-control-and-b9e25c59
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-5cbb885b ;
+  skos:broader nat:substrand-participation-performance-and-competition-6245746e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "perform dance with increasing confidence, control and expression"@en .
+
+nat:contentdescriptor-perform-safe-self-rescue-including-3b131959
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-b8dcb99d ;
+  skos:broader nat:substrand-developing-movement-skills-e6c22dd2 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-floating-on-the-back-continuously-for-60-90-seconds-1372beeb ,
+    nat:subcontentdescriptor-rolling-turning-and-changing-direction-while-moving-through-4aef9b4b ,
+    nat:subcontentdescriptor-swimming-in-the-deep-end-of-a-pool-controlled-deep-water-d41c6b34 ,
+    nat:subcontentdescriptor-treading-water-in-the-deep-end-of-a-pool-0a496640 ;
+  skos:prefLabel "perform safe self-rescue, including:"@en .
+
+nat:contentdescriptor-prepare-for-and-recover-from-activity-effectively-9dc355a4
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-01fe5e7e ,
+    nat:guidance-79ca0f49 ,
+    nat:guidance-95ffd351 ,
+    nat:guidance-97f8d200 ;
+  skos:broader nat:substrand-developing-active-habits-dd6154da ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "prepare for and recover from activity effectively"@en .
+
+nat:contentdescriptor-recognise-the-basic-effects-of-activity-on-their-body-while-4b25c4d5
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-440f7cf4 ,
+    nat:guidance-5362f5b8 ,
+    nat:guidance-6bbab0b4 ;
+  skos:broader nat:substrand-valuing-physical-activity-65f83769 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "recognise the basic effects of activity on their body while moving"@en .
+
+nat:contentdescriptor-refine-activity-and-sport-specific-skills-with-control-and-421019e3
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-developing-movement-skills-e6c22dd2 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "refine activity and sport specific skills with control and accuracy"@en .
+
+nat:contentdescriptor-refine-and-modify-skills-develop-advanced-techniques-and-85c6bc84
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasExample nat:example-3e163048 ,
+    nat:example-65c32d8d ,
+    nat:example-83380f63 ,
+    nat:example-942e4c5c ,
+    nat:example-97b9b4c3 ,
+    nat:example-d1184797 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-426fa4a1 ;
+  skos:broader nat:substrand-developing-movement-skills-e6c22dd2 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "refine and modify skills, develop advanced techniques and improve efficiency and effectiveness of performance"@en .
+
+nat:contentdescriptor-reflect-on-experiences-during-and-after-participation-by-b3e18a44
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-4b9ed5a3 ,
+    nat:guidance-7528c8c4 ,
+    nat:guidance-e9c3b004 ;
+  skos:broader nat:substrand-valuing-physical-activity-65f83769 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "reflect on experiences during and after participation by recognising and explaining the broad health and wellbeing benefits of regular physical activity"@en .
+
+nat:contentdescriptor-rehearse-and-practise-in-order-to-perform-and-compete-557a0578
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-participation-performance-and-competition-6245746e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "rehearse and practise in order to perform and compete effectively in pressurised conditions"@en .
+
+nat:contentdescriptor-rehearse-refine-and-perform-dance-with-increasing-technical-f37159ee
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-43f153ff ,
+    nat:guidance-cd09059e ;
+  skos:broader nat:substrand-participation-performance-and-competition-6245746e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "rehearse, refine and perform dance with increasing technical and expressive quality across a range of styles and contexts"@en .
+
+nat:contentdescriptor-respond-to-physical-challenges-by-selecting-solutions-and-5f7b4cc2
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-creativity-and-problem-solving-54921471 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "respond to physical challenges by selecting solutions and explaining the reasons for their choices"@en .
+
+nat:contentdescriptor-respond-to-simple-challenges-within-adventurous-activities-096f1ae6
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-160bb907 ;
+  skos:broader nat:substrand-creativity-and-problem-solving-54921471 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "respond to simple challenges within adventurous activities by sharing ideas and using them to find solutions"@en .
+
+nat:contentdescriptor-select-and-engage-in-activities-that-develop-endurance-de16b578
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-developing-active-habits-dd6154da ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "select and engage in activities that develop endurance, strength and flexibility"@en .
+
+nat:contentdescriptor-select-combine-and-adapt-fundamental-movement-skills-to-4165fdeb
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasExample nat:example-2bb79559 ,
+    nat:example-4d54841b ,
+    nat:example-bcc4612f ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-babc2ea7 ,
+    nat:guidance-f797c793 ,
+    nat:guidance-fa1a69b6 ;
+  skos:broader nat:substrand-developing-movement-skills-e6c22dd2 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "select, combine and adapt fundamental movement skills to suit different activity and sport contexts"@en .
+
+nat:contentdescriptor-sustain-activity-and-show-strength-and-flexibility-when-9d23d411
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-developing-active-habits-dd6154da ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "sustain activity and show strength and flexibility when participating in games, gymnastics and dance"@en .
+
+nat:contentdescriptor-swim-at-least-25m-without-flotation-aids-in-a-safe-and-7545c56f
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-5528cd39 ,
+    nat:guidance-81b6ae70 ,
+    nat:guidance-f0c082c1 ;
+  skos:broader nat:substrand-developing-movement-skills-e6c22dd2 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "swim at least 25m without flotation aids, in a safe and controlled manner"@en .
+
+nat:contentdescriptor-take-part-in-a-range-of-competitive-and-cooperative-c65c88d8
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-8c5a788d ;
+  skos:broader nat:substrand-participation-performance-and-competition-6245746e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "take part in a range of competitive and cooperative activities"@en .
+
+nat:contentdescriptor-transfer-physical-competence-from-one-activity-to-another-28b4e82a
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-cca393fd ,
+    nat:guidance-dbec99c6 ;
+  skos:broader nat:substrand-developing-movement-skills-e6c22dd2 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "transfer physical competence from one activity to another"@en .
+
+nat:contentdescriptor-use-challenging-goals-to-sustain-effort-overcome-setbacks-319a51e6
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-participation-performance-and-competition-6245746e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "use challenging goals to sustain effort, overcome setbacks and improve performance"@en .
+
+nat:contentdescriptor-use-participation-experiences-to-review-and-adapt-a-b05c3e08
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "how to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-developing-active-habits-dd6154da ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "use participation experiences to review and adapt a personalised activity plan based on individual goals and interests"@en .
+
+nat:discipline-physical-education
+  a natcurric:Discipline ,
+    skos:Concept ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:strand-physical-education-developing-wider-skills-through-physical-activity ,
+    nat:strand-physical-education-physical-activity-for-health-and-wellbeing ,
+    nat:strand-physical-education-physical-competence-and-confidence ;
+  skos:prefLabel "Physical education"@en ;
+  skos:topConceptOf nat:knowledge-taxonomy .
+
+nat:example-2bb79559
+  a natcurric:Example ;
+  dcterms:description "Mirroring and matching spatial positioning with a partner."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-3e163048
+  a natcurric:Example ;
+  dcterms:description "Reverse pivot in netball and basketball."@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-4d54841b
+  a natcurric:Example ;
+  dcterms:description "Accelerating and decelerating when running."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-65c32d8d
+  a natcurric:Example ;
+  dcterms:description "Split leap in dance."@en ;
+  natcurric:examplePosition "5"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 5"@en .
+
+nat:example-83380f63
+  a natcurric:Example ;
+  dcterms:description "Reverse stick strike in hockey."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-942e4c5c
+  a natcurric:Example ;
+  dcterms:description "Jump set in volleyball."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-97b9b4c3
+  a natcurric:Example ;
+  dcterms:description "Hitch kick in long jump."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-bcc4612f
+  a natcurric:Example ;
+  dcterms:description "Travelling high and low on apparatus or a climbing wall."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-d1184797
+  a natcurric:Example ;
+  dcterms:description "Tumble turn in swimming."@en ;
+  natcurric:examplePosition "6"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 6"@en .
+
+nat:guidance-01fe5e7e
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Preparation could include mobility exercises for the joints and whole-body activities which reflect the activity to follow, and which gradually increase in intensity and warm the body."@en ;
+  natcurric:guidancePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 2"@en .
+
+nat:guidance-0c530864
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could use activity diaries to record all physical activities they engage in during a week including active travel, physical education lessons and activities in and beyond the school setting. They could state the type, intensity and duration of each activity. They could calculate the average volume of moderate to vigorous intensity activity they do each day and over the course of a week. They could compare their activity levels with the activity for health recommendation and become aware of how much time they are sedentary during a day."@en ;
+  natcurric:guidancePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 4"@en .
+
+nat:guidance-0dcb6990
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could consider the risks involved in different activities which might lead to accidents or injuries. They could be encouraged to think of ways of minimising risk such as wearing appropriate clothing, removing jewellery, following instructions, and preparing for and recovering from activity."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-117865f4
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Changes to relationships might involve dancing alone, with a partner or in a group; matching and mirroring; leading and following; moving close and apart; creating shapes and connecting."@en ;
+  natcurric:guidancePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 4"@en .
+
+nat:guidance-15e9cf7c
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could be encouraged to recognise their strengths and identify ways to improve their performance, including through developing their skills, tactical understanding, teamwork or resilience. They could apply these approaches to improve their own and others’ performance. \nFor example, pupils could compete against:\ntheir own best attempt for distance\nhow far they can travel within a period of time\nhow many repetitions of a skill they can perform without error\nhow many goals they can score in a game\nhow many successful saves they can make"@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-160bb907
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could be involved in following trails, undertaking pair and group challenges, following clues, basic navigation around the school grounds, communication and trust games."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-1ee2a42d
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could demonstrate fair behaviour by following agreed conventions such as waiting for a start signal, respecting boundaries, taking turns, accepting decisions and acknowledging when rules have been broken."@en ;
+  natcurric:guidancePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 3"@en .
+
+nat:guidance-1f55961b
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could consider why rules and conventions matter for different activities including how it helps them and others to keep safe and supports fairness and inclusion. Pupils could recognise that rules help with structure and organisation such as knowing how to start, play, pause, score and finish activities."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-2627c532
+  a natcurric:SupportingGuidance ;
+  dcterms:description "It is important that activities reflect age-appropriate formats of the activity/sport, in line with the relevant national governing body guidance."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-2b926afe
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Balance is the ability to adjust and control the body during movement, for example landing and stopping (dynamic balance) or holding a wide, tucked or narrow body shape still (static balance)."@en ;
+  natcurric:guidancePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 2"@en .
+
+nat:guidance-355b7af3
+  a natcurric:SupportingGuidance ;
+  dcterms:description "In gymnastics this could include: \npropel, balance (tucked body shape)\npropel, balance (wide body shape)\npropel, balance (narrow body shape)"@en ;
+  natcurric:guidancePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 3"@en .
+
+nat:guidance-3db45b1b
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could be involved in activities such as team orienteering challenges that progress from familiar to unfamiliar environments, trust building activities, navigating different environmental spaces and obstacles, hiking and simple camp craft skills."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-3dee808d
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Teachers could check pupils’ understanding of the Chief Medical Officers’ activity for health recommendations."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-4035f094
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could be asked to develop and select solutions to complex physical problems and to justify their solutions. Examples might include creating an overload in games; including a specific number of phases of play/performance; only using half the available space; moving an object from one place to another without using hands; or improving the audience experience."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-426fa4a1
+  a natcurric:SupportingGuidance ;
+  dcterms:description "An advanced technique refers to a refined, highly coordinated, and context-specific application of a physical skill."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-43f153ff
+  a natcurric:SupportingGuidance ;
+  dcterms:description "This could include rehearsing and refining performances individually and with others; improving technical and expressive qualities, coordination, focus and communication of intent; and performing movement from a range of styles and contexts including folk and social dance, dance theatre, contact work, lifts and counterbalances, circus arts, parkour-inspired movement and culturally specific dance styles."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-440f7cf4
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could also consider how they feel during different activities such as feeling good, enjoying playing with others, connecting with nature and enjoying being outside."@en ;
+  natcurric:guidancePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 3"@en .
+
+nat:guidance-46ed4a81
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could sequence movements across a range of activities, for example to:\nOvercome obstacles through travel and flight in gymnastic activities.\nApproach run, take off, and landing in athletics.\nDribbling, dodging, catching, pivoting and sending to maintain possession in games such as basketball, football, hockey or handball."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-4b3d2b8a
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could perform exercises that develop strength (for example, jumping, climbing)."@en ;
+  natcurric:guidancePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 3"@en .
+
+nat:guidance-4b9ed5a3
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could be guided to identify the cognitive benefits, including sustained focus and concentration and effective learning."@en ;
+  natcurric:guidancePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 2"@en .
+
+nat:guidance-5362f5b8
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could become aware that activity helps the heart and lungs to work more effectively and helps muscles and bones to grow strong."@en ;
+  natcurric:guidancePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 2"@en .
+
+nat:guidance-54155534
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Different styles might include contemporary, urban, ballet, jazz, folk, ballroom, swing, or hip hop. Each style could have a different cultural, social or historical significance. A style might be used alongside a chosen stimulus to create the context for the dance, for example, the use of music, images or stories, or a theme (for example, friendship, bravery, environment), mood (for example, excitement, fear, frustration) or topic (for example, space, celebrations, technology)."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-5528cd39
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could develop pushing and gliding in water on front and back."@en ;
+  natcurric:guidancePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 2"@en .
+
+nat:guidance-5b28ab46
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could also be guided to apply the principles of safe back care when lifting, carrying and lowering equipment and apparatus. These principles include keeping the object close to the body, bending the knees, using the leg muscles, avoiding twisting the back, not walking backwards when carrying and lifting and lowering objects with control."@en ;
+  natcurric:guidancePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 2"@en .
+
+nat:guidance-5ba59461
+  a natcurric:SupportingGuidance ;
+  dcterms:description "In dance this could include travelling, turning, jumping and stillness combined to communicate an idea, character, mood or feeling; or a simple repeated sequence such as galloping forwards, hopping sideways and skipping backwards performed with changes in direction, level, speed or shape."@en ;
+  natcurric:guidancePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 2"@en .
+
+nat:guidance-5cbb885b
+  a natcurric:SupportingGuidance ;
+  dcterms:description "This could include performing on their own and with others; moving with increasing confidence by committing to movements and performing in front of others; showing control through balance, coordination, timing and posture; developing and refining movement skills; communicating ideas, feelings and themes through movement; and performing for different audiences."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-60bd38f7
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Changes to actions might involve altering a jump into a hop or a walk into a skip, making a turn bigger, smaller or faster."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-62681a5f
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could be encouraged to demonstrate and actively support ethical participation which involves behaving with honesty, integrity, fairness and in ‘true spirit’. This includes acknowledging mistakes, respecting decisions, encouraging fair play, supporting others and prioritising the safety and enjoyment of all participants."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-645fab9b
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could be encouraged to strive to find ways of gradually building more activity into their everyday life and reducing the time they are sedentary."@en ;
+  natcurric:guidancePosition "5"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 5"@en .
+
+nat:guidance-682ee5a2
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils begin to understand that moderate and vigorous activity provides the greatest health benefits, but any physical activity is beneficial, even in small amounts."@en ;
+  natcurric:guidancePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 3"@en .
+
+nat:guidance-6a3bbcc6
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could be guided to demonstrate respectful behaviour such as listening when others are speaking and using polite, encouraging language, and valuing the contributions and achievements of others."@en ;
+  natcurric:guidancePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 2"@en .
+
+nat:guidance-6b01e127
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could create, select and organise dance actions into sequences to communicate ideas (for example, victory, defeat) moods (for example, excited, sad) or themes (for example, space, nature)."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-6bbab0b4
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could take part in activities of varying intensity noticing how their breathing and heart rate changes and they could compare how they feel during different types of activity for example, running, jumping, dancing compared with less energetic ones for example, walking."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-7347c1ad
+  a natcurric:SupportingGuidance ;
+  dcterms:description "This might include experiencing games across a range of activity contexts including invasion, net/wall, target and striking and fielding games, and in different environments including on the field and court, or in water."@en ;
+  natcurric:guidancePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 2"@en .
+
+nat:guidance-7528c8c4
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could be guided to identify how they feel when being active including increased motivation to adopt an active lifestyle."@en ;
+  natcurric:guidancePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 3"@en .
+
+nat:guidance-79ca0f49
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could be shown whole-body stretches or stretches for parts of the body that can assist flexibility of the muscles and mobility of the joints."@en ;
+  natcurric:guidancePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 4"@en .
+
+nat:guidance-7a50ca55
+  a natcurric:SupportingGuidance ;
+  dcterms:description "In dance this could include analysing and interpreting choreographic ideas, expressive qualities, and cultural context."@en ;
+  natcurric:guidancePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 2"@en .
+
+nat:guidance-7ba6ff2b
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could be asked to justify why a solution, even if not perfectly executed, was original, or why a simple solution may have been the most effective."@en ;
+  natcurric:guidancePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 2"@en .
+
+nat:guidance-7c01f99b
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could model respect in a range of roles including acknowledging decisions, accepting outcomes and maintaining positive conduct in competitive and cooperative situations."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-7d15ac77
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Fundamental movement skills could include:\nhow the body travels (locomotor skills) such as walking, running, self-propulsion, skipping, climbing, galloping, dodging, jumping, hopping and leaping\nhow the body maintains balance (stability skills) including balancing, turning, twisting, stretching, landing, stopping and rolling\nhow the body manipulates equipment (object control skills) such as throwing, catching, striking, dribbling, kicking, trapping, stopping and ball rolling"@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-8058ee6e
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Teachers could make pupils aware of the need to do activities that strengthen muscles and bones at least three days a week.\nTeachers could support pupils to understand how to minimise the amount of time spent sedentary."@en ;
+  natcurric:guidancePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 3"@en .
+
+nat:guidance-81b6ae70
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could develop a range of swimming strokes, including breaststroke, front crawl and backstroke."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-8200c778
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Teachers could support pupils to understand what moderate to vigorous intensity physical activity is and how to be active for at least 60 minutes every day."@en ;
+  natcurric:guidancePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 2"@en .
+
+nat:guidance-85441e0f
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Teachers could introduce pupils to the FITT principle which represents a basic framework for designing an effective personalised activity plan by adjusting four variables: frequency (how often), intensity (how much effort is required), time (the duration involved) and type (of activity)."@en ;
+  natcurric:guidancePosition "5"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 5"@en .
+
+nat:guidance-8c5a788d
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could be guided to work towards a shared outcome (cooperative), an individual challenge against their own targets/goals, or with the intention to improve performances (competitive), or against others in direct competition (competitive). Games could be small-sided and modified versions."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-95ffd351
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could be guided to prepare for activity to aid preparation and improve performance. The emphasis is on building habits and learning the routines for preparing for and recovering from activity."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-97f8d200
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could be guided to cool down their body after activity, using whole-body activities which gradually decrease in intensity and calm the mind."@en ;
+  natcurric:guidancePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 3"@en .
+
+nat:guidance-998d2623
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Adaptations might include adjusting the space or equipment, modifying rules, altering task difficulty or placing conditions on group numbers."@en ;
+  natcurric:guidancePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 2"@en .
+
+nat:guidance-9e437142
+  a natcurric:SupportingGuidance ;
+  dcterms:description "A short dance sequence and gymnastic sequence might include 3-to-5 actions showing a clear start, middle, and finish. Pupils might explore sequences on the floor and on low-level apparatus."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-9e73308e
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could create and select dance actions to perform short sequences in response to different stimuli including music (instrumental, percussion or vocal), images (pictures, photographs or drawings), or words (stories or poems)."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-9f7d5334
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could perform exercises that develop flexibility such as mobility exercises for the joints and stretches for major muscle groups."@en ;
+  natcurric:guidancePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 4"@en .
+
+nat:guidance-a360d03d
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could ensure fitness for life by developing their endurance, strength and flexibility in order to cope well with everyday activities and enhance their quality of life."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-a8f2fc71
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could be provided with opportunities to take on facilitating, leading or officiating roles during which they develop and demonstrate leadership qualities such as clear communication, good organisation, inclusive and fair behaviour, sound decision making and the ability to adapt when situations change."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-abbcc44b
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could plan safe, purposeful and engaging activity sessions or events that take account of participant abilities, needs and interests."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-b20c3a22
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could be guided to select and apply tactics and strategies, individually or in a group, to successfully complete a performance. In orienteering, this might include using attacking strategies such as planning quick and efficient routes to control points and defensive strategies such as checking their position regularly and using navigation features to avoid errors that could cost time."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-b2d4ad2f
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could be made aware of the Chief Medical Officer’s recommendation to achieve an average of 60 minutes of moderate to vigorous intensity activity each day and understand how this could be built up through active play and travel, physical education lessons and activities within and beyond school."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-b8dcb99d
+  a natcurric:SupportingGuidance ;
+  dcterms:description "To ensure safety and enjoyment in the water, pupils should develop survival strokes and water skills such as sculling, sidestroke, survival backstroke, entering and exiting the water."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-babc2ea7
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Fundamental movement skills could progress into activity and sport specific actions, to include:\nadapting a throwing technique into a bowling action in cricket, softball or baseball\ndeveloping a jumping technique to achieve distance in athletics,\nsequencing a jump, roll, weight on hands and balance into a gymnastics sequence."@en ;
+  natcurric:guidancePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 2"@en .
+
+nat:guidance-c0720cf1
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Changes to space might involve travelling in a curved pathway instead of a straight line; performing movements at high, middle or low level; moving in a large or small space."@en ;
+  natcurric:guidancePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 2"@en .
+
+nat:guidance-c3cb4631
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could identify what equipment is needed for an activity, where it should be placed before and during the activity, how to organise spaces for tasks and how to help tidy away afterwards."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-c41f7706
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Fundamental movement skills could be adapted through:\nhow a movement is performed (effort) including time, force, flow,\nwhere the body moves (space), including directions, pathways, levels, location and extensions\nwho and what the body moves with (relationships), including people, objects, and parts of the body"@en ;
+  natcurric:guidancePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 2"@en .
+
+nat:guidance-c9f15831
+  a natcurric:SupportingGuidance ;
+  dcterms:description "In games, this could include using basic attacking principles such as how to create space and get free from a defender in basketball, football, rugby or hockey, and basic defending principles such as how to close down space and mark a player."@en ;
+  natcurric:guidancePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 2"@en .
+
+nat:guidance-cba40120
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Changes to dynamics might involve performing the same movement slowly, quickly or sharply, performing a movement with strong or light energy."@en ;
+  natcurric:guidancePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 3"@en .
+
+nat:guidance-cca393fd
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Transferring physical competence from one activity to another could include:\nstriking using a racket, bat, stick and paddle such as in tennis, rounders or cricket\nflight when jumping to rebound, vaulting or hurdling\nbody rolling in gymnastics, martial arts and swimming"@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-cd09059e
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could experience a broad range of dance and movement practices that challenge stereotypes and misconceptions about dance."@en ;
+  natcurric:guidancePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 2"@en .
+
+nat:guidance-cd7a5078
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could participate in aerobic activities that develop endurance such as brisk walking, jogging, dancing, stepping, exercise to music and running."@en ;
+  natcurric:guidancePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 2"@en .
+
+nat:guidance-d2833e40
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could create and develop movement individually and with others, making choices about actions, space, dynamics and relationships to communicate ideas and meaning. They could refine their choreography by selecting, adapting and organising movement. When responding to dance, pupils could interpret how movement choices communicate ideas and meaning and explain how these choices contribute to the impact of the dance. Pupils could draw on a range of dance styles, stimuli and cultural contexts."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-d36751fe
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could develop their choreographic skills by changing pathways (where they move), formations (how dancers are arranged) and dynamics (how movements are performed, including speed, energy and force) to communicate different ideas, moods and themes."@en ;
+  natcurric:guidancePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 2"@en .
+
+nat:guidance-d9b14f0f
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could be helped to understand the short-term effects of activity on the body, including changes to their breathing, heart rate, body temperature, appearance, ability to talk, and how they feel."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-dbec99c6
+  a natcurric:SupportingGuidance ;
+  dcterms:description "It might also include changes to effort; the force that is applied to an object when striking, or how hard to take off and land from in-flight;\nspace: how far, how high, or where to pass the ball and relationships: working independently, with others, or against others."@en ;
+  natcurric:guidancePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 2"@en .
+
+nat:guidance-dee981f4
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Agility is the ability to perform movements quickly, with a change of direction and while maintaining balance, for example running/propelling or changing direction to catch a ball in games."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-e10651b9
+  a natcurric:SupportingGuidance ;
+  dcterms:description "A range of communication methods could be encouraged such as verbal instructions, demonstrations, questioning, agreed signals or summarising key points to ensure that all participants understand goals and responsibilities."@en ;
+  natcurric:guidancePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 3"@en .
+
+nat:guidance-e1d3bf15
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could perform activities at different intensities of light, moderate and vigorous intensity. Light intensity activities feel easy to perform. Moderate intensity activities are energetic and increase breathing and heart rate. Vigorous intensity activities are very energetic and result in fast breathing and heart rate and feeling hot."@en ;
+  natcurric:guidancePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 2"@en .
+
+nat:guidance-e825866e
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Where pupils demonstrate particular strengths or aptitude in physical activity, dance or sport, teachers should signpost them to appropriate opportunities within and beyond the curriculum to further develop their skills and potential."@en ;
+  natcurric:guidancePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 2"@en .
+
+nat:guidance-e966aca8
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could judge how good, effective or successful their performance was, giving reasons why.\nPupils could break down their performance into parts and explain how or why it worked. Evaluations and analysis could be used to help improve future performances."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-e9c3b004
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could be guided to identify, understand and explain how frequent activity enhances the cardiorespiratory system (heart and lungs working effectively, improved endurance) and the musculoskeletal system (strong bones, muscle endurance, flexible joints)."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-f0c082c1
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could be encouraged to participate in a water-based game or an artistic swimming routine."@en ;
+  natcurric:guidancePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 3"@en .
+
+nat:guidance-f19e54bb
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils should apply rules fairly and consistently, recognising when mistakes have been made and acting with integrity."@en ;
+  natcurric:guidancePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 2"@en .
+
+nat:guidance-f415ae79
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Coordination is the ability for different body parts to work together to execute a movement or skill smoothly and accurately, for example climbing and jumping with a controlled landing when negotiating obstacles."@en ;
+  natcurric:guidancePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 3"@en .
+
+nat:guidance-f71559e6
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could be asked to critically analyse performances, considering the creative choices and evaluating the aesthetic and emotional impact. Examples might include analysing the use of silence as a dramatic pause in dance, or the use of deception in a one-on-one sporting situation, such as a ‘Cruyff Turn’ in football."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-f797c793
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Fundamental movement skills could be adapted through changes to speed, force, direction, level, size, flow, timing and relationships for activity specific contexts."@en ;
+  natcurric:guidancePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 3"@en .
+
+nat:guidance-f8966674
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could be helped to understand the long-term health and wellbeing benefits of frequent activity including increased endurance, strength and flexibility which improves the ability to perform daily activities more easily, the ability to focus, concentrate and learn effectively supporting communication and cooperation with others."@en ;
+  natcurric:guidancePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 2"@en .
+
+nat:guidance-fa1a69b6
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Fundamental movement skills could be combined by, for example: dribbling and stopping to shoot a ball in football, basketball or hockey; body rolling to standing; and running, ball rolling and trapping."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-fe9a7d2e
+  a natcurric:SupportingGuidance ;
+  dcterms:description "The STEP (space, task, equipment, participants) framework could be used to help plan, facilitate or lead safe small group activities effectively. For example:\nspace could be increased or reduced\ntasks could be simplified or extended\nequipment size or quantity could be changed\nparticipant group numbers could be adjusted"@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:knowledge-taxonomy
+  a natcurric:KnowledgeTaxonomy ,
+    skos:ConceptScheme ;
+  dcterms:description "The concept scheme of the knowledge taxonomy of the national curriculum in England. Each discipline is a top concept, above its strands, sub-strands, content descriptors and sub-content descriptors."@en ;
+  skos:hasTopConcept nat:discipline-physical-education ;
+  skos:prefLabel "Knowledge taxonomy of the national curriculum in England"@en .
+
+nat:strand-physical-education-developing-wider-skills-through-physical-activity
+  a natcurric:Strand ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:discipline-physical-education ;
+  skos:definition "As pupils develop and refine movement skills through physical activity, they also learn to think, collaborate and participate effectively. By applying rules, tactics and strategies, solving problems, making decisions, working with others and showing leadership, they use their physical competence in meaningful contexts. These shared experiences build confidence, resilience, creativity and self-awareness, supporting success in physical activity, learning and wider life."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:substrand-creativity-and-problem-solving-54921471 ,
+    nat:substrand-teamwork-and-leadership-41bee6fe ;
+  skos:prefLabel "Developing wider skills through physical activity"@en .
+
+nat:strand-physical-education-physical-activity-for-health-and-wellbeing
+  a natcurric:Strand ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:discipline-physical-education ;
+  skos:definition "This strand focuses on experiencing, understanding and valuing the benefits of physical activity to inform active living and fitness for life. Building on the movement competence and confidence developed through the physical competence and confidence strand, and the social, emotional, cognitive and creative skills developed through the wider skills through physical activity strand, it helps pupils understand how and why physical activity contributes to healthy, active and fulfilling lives."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:substrand-developing-active-habits-dd6154da ,
+    nat:substrand-valuing-physical-activity-65f83769 ;
+  skos:prefLabel "Physical activity for health and wellbeing"@en .
+
+nat:strand-physical-education-physical-competence-and-confidence
+  a natcurric:Strand ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:discipline-physical-education ;
+  skos:definition "This strand focuses on developing and applying movement skills across a range of activity, sport, dance or outdoor settings. It includes acquiring and refining techniques, and adapting movements using the concepts of effort, space and relationships. Frequent opportunities to practise, develop and apply movement skills improve efficiency, consistency and fluency, enabling movements to be applied with increasing confidence and competence in performance and competitive situations."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:substrand-developing-movement-skills-e6c22dd2 ,
+    nat:substrand-participation-performance-and-competition-6245746e ;
+  skos:prefLabel "Physical competence and confidence"@en .
+
+nat:subcontentdescriptor-floating-on-the-back-continuously-for-60-90-seconds-1372beeb
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-perform-safe-self-rescue-including-3b131959 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "floating on the back continuously for 60 - 90 seconds"@en .
+
+nat:subcontentdescriptor-interpret-and-perform-dances-from-a-range-of-different-ac634e58
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-54155534 ;
+  skos:broader nat:contentdescriptor-create-and-organise-dance-sequences-to-communicate-ideas-509e77b6 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "interpret and perform dances from a range of different styles and contexts"@en .
+
+nat:subcontentdescriptor-rolling-turning-and-changing-direction-while-moving-through-4aef9b4b
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-perform-safe-self-rescue-including-3b131959 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "rolling, turning and changing direction while moving through the water"@en .
+
+nat:subcontentdescriptor-swimming-in-the-deep-end-of-a-pool-controlled-deep-water-d41c6b34
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-perform-safe-self-rescue-including-3b131959 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "swimming in the deep end of a pool/controlled deep water environment"@en .
+
+nat:subcontentdescriptor-treading-water-in-the-deep-end-of-a-pool-0a496640
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-perform-safe-self-rescue-including-3b131959 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "treading water in the deep end of a pool"@en .
+
+nat:subcontentdescriptor-use-changes-to-actions-space-dynamics-and-relationships-487240c8
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-117865f4 ,
+    nat:guidance-60bd38f7 ,
+    nat:guidance-c0720cf1 ,
+    nat:guidance-cba40120 ;
+  skos:broader nat:contentdescriptor-create-and-organise-dance-sequences-to-communicate-ideas-509e77b6 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "use changes to actions, space, dynamics and relationships when creating, performing and appreciating dance"@en .
+
+nat:substrand-creativity-and-problem-solving-54921471
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-physical-education-developing-wider-skills-through-physical-activity ;
+  skos:definition "This sub-strand develops creative and critical thinking through physical activity, sport, dance and outdoor experiences. Pupils develop understanding and appreciation of movement by exploring, creating, selecting and applying movement choices, and analysing their effects. Within these activities, problem-solving involves identifying a physical challenge, exploring possible solutions and selecting and adapting a response. This develops versatility and adaptability as a participant, performer and leader."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-actively-find-solutions-to-adventurous-activity-challenges-6b77fa3f ,
+    nat:contentdescriptor-analyse-the-intent-creativity-and-quality-of-performances-e2c0880a ,
+    nat:contentdescriptor-apply-tactics-and-strategies-including-the-principles-of-82dfbc49 ,
+    nat:contentdescriptor-construct-and-undertake-activities-and-adapt-strategies-to-e5d75468 ,
+    nat:contentdescriptor-create-and-organise-dance-sequences-to-communicate-ideas-509e77b6 ,
+    nat:contentdescriptor-create-and-refine-strategies-maximising-effectiveness-in-66bddd1f ,
+    nat:contentdescriptor-create-and-select-dance-actions-in-response-to-different-e95dff98 ,
+    nat:contentdescriptor-create-rehearse-refine-and-evaluate-choreography-explaining-e5f4b142 ,
+    nat:contentdescriptor-develop-select-and-justify-solutions-to-complex-physical-fa72dd16 ,
+    nat:contentdescriptor-respond-to-physical-challenges-by-selecting-solutions-and-5f7b4cc2 ,
+    nat:contentdescriptor-respond-to-simple-challenges-within-adventurous-activities-096f1ae6 ;
+  skos:prefLabel "Creativity and problem-solving"@en .
+
+nat:substrand-developing-active-habits-dd6154da
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-physical-education-physical-activity-for-health-and-wellbeing ;
+  skos:definition "This sub-strand focuses on the behaviours, routines and self-management skills that support lifelong physical activity. Pupils learn to develop and maintain fitness, prepare for and recover from activity, manage risk, and plan, monitor and evaluate participation against their goals and interests. By taking increasing responsibility for their safety, health and wellbeing, they develop the confidence, independence and habits needed to maintain an active lifestyle."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-actively-plan-apply-and-adapt-activity-specific-preparation-96a67d6d ,
+    nat:contentdescriptor-assess-risks-and-apply-protective-actions-during-physical-23eb7d59 ,
+    nat:contentdescriptor-demonstrate-increasing-endurance-strength-and-flexibility-e4d066cd ,
+    nat:contentdescriptor-demonstrate-safe-practices-during-activities-88e86e10 ,
+    nat:contentdescriptor-design-implement-and-adapt-a-personalised-activity-0d2ec592 ,
+    nat:contentdescriptor-identify-and-minimise-risk-when-active-92d86727 ,
+    nat:contentdescriptor-monitor-and-manage-personal-safety-health-and-wellbeing-46ba319c ,
+    nat:contentdescriptor-prepare-for-and-recover-from-activity-effectively-9dc355a4 ,
+    nat:contentdescriptor-select-and-engage-in-activities-that-develop-endurance-de16b578 ,
+    nat:contentdescriptor-sustain-activity-and-show-strength-and-flexibility-when-9d23d411 ,
+    nat:contentdescriptor-use-participation-experiences-to-review-and-adapt-a-b05c3e08 ;
+  skos:prefLabel "Developing active habits"@en .
+
+nat:substrand-developing-movement-skills-e6c22dd2
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-physical-education-physical-competence-and-confidence ;
+  skos:definition "This sub-strand focuses on developing the movement skills that underpin participation in physical activity, sport, dance or outdoor settings. Pupils develop locomotor, stability and object control skills, and learn to combine and adapt these movements. Over time, they apply these foundations with increasing coordination, control, fluency and confidence across a range of physical contexts."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-apply-and-adapt-movements-to-respond-to-new-changing-or-6893c975 ,
+    nat:contentdescriptor-apply-and-sequence-skills-and-actions-with-increasing-ed7bc1b8 ,
+    nat:contentdescriptor-develop-fundamental-movement-skills-13d9e35e ,
+    nat:contentdescriptor-link-fundamental-movement-skills-developing-agility-balance-5cc57a78 ,
+    nat:contentdescriptor-perform-safe-self-rescue-including-3b131959 ,
+    nat:contentdescriptor-refine-activity-and-sport-specific-skills-with-control-and-421019e3 ,
+    nat:contentdescriptor-refine-and-modify-skills-develop-advanced-techniques-and-85c6bc84 ,
+    nat:contentdescriptor-select-combine-and-adapt-fundamental-movement-skills-to-4165fdeb ,
+    nat:contentdescriptor-swim-at-least-25m-without-flotation-aids-in-a-safe-and-7545c56f ,
+    nat:contentdescriptor-transfer-physical-competence-from-one-activity-to-another-28b4e82a ;
+  skos:prefLabel "Developing movement skills"@en .
+
+nat:substrand-participation-performance-and-competition-6245746e
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-physical-education-physical-competence-and-confidence ;
+  skos:definition "This sub-strand explores how frequent opportunities to participate, perform and compete with and against others support the development of movement skills and the achievement of specific personal, social and emotional goals and outcomes. It involves setting goals, regulating effort and managing the experiences of winning and losing in pressurised, competitive situations. Frequent participation develops the quality of performances and enhances achievement."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-apply-evaluation-and-analysis-of-previous-performances-for-d3a451a7 ,
+    nat:contentdescriptor-apply-personal-bests-and-review-progress-between-d14dd0cc ,
+    nat:contentdescriptor-demonstrate-focus-self-regulation-and-resilience-when-e67a5524 ,
+    nat:contentdescriptor-follow-and-understand-the-basic-rules-of-different-e9bc6d40 ,
+    nat:contentdescriptor-identify-strengths-and-use-reflection-feedback-and-personal-079516f5 ,
+    nat:contentdescriptor-participate-and-perform-short-dance-sequences-and-gymnastic-67a0803a ,
+    nat:contentdescriptor-participate-perform-and-compete-in-a-wide-range-of-age-7ad3c771 ,
+    nat:contentdescriptor-perform-dance-with-increasing-confidence-control-and-b9e25c59 ,
+    nat:contentdescriptor-rehearse-and-practise-in-order-to-perform-and-compete-557a0578 ,
+    nat:contentdescriptor-rehearse-refine-and-perform-dance-with-increasing-technical-f37159ee ,
+    nat:contentdescriptor-take-part-in-a-range-of-competitive-and-cooperative-c65c88d8 ,
+    nat:contentdescriptor-use-challenging-goals-to-sustain-effort-overcome-setbacks-319a51e6 ;
+  skos:prefLabel "Participation, performance and competition"@en .
+
+nat:substrand-teamwork-and-leadership-41bee6fe
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-physical-education-developing-wider-skills-through-physical-activity ;
+  skos:definition "This sub-strand develops the ability to cooperate effectively with others to achieve shared goals across a range of physical activity, sport, dance or outdoor settings. It involves planning safe, purposeful and engaging activities and develops the capacity to facilitate, lead and officiate activities."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-actively-assist-in-the-organisation-of-activities-c3a46eb0 ,
+    nat:contentdescriptor-actively-plan-facilitate-lead-or-officiate-safe-and-dd55a982 ,
+    nat:contentdescriptor-actively-plan-facilitate-lead-or-officiate-safe-purposeful-06b5b692 ,
+    nat:contentdescriptor-actively-plan-facilitate-or-lead-safe-small-group-ae3d5a8f ,
+    nat:contentdescriptor-actively-promote-inclusion-as-a-performer-leader-or-official-0b1cdb9e ,
+    nat:contentdescriptor-communicate-and-collaborate-during-team-and-group-16c3934b ,
+    nat:contentdescriptor-communicate-respectfully-and-cooperate-with-others-during-0c8b0566 ,
+    nat:contentdescriptor-model-respectful-fair-and-inclusive-behaviour-when-5e6d2daf ;
+  skos:prefLabel "Teamwork and leadership"@en .
+
+nat:substrand-valuing-physical-activity-65f83769
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-physical-education-physical-activity-for-health-and-wellbeing ;
+  skos:definition "This sub-strand teaches the physical, cognitive, social and emotional benefits of frequent physical activity. It involves identifying activity opportunities and understanding how to maintain and monitor activity and fitness for life. It emphasises the importance of making active choices and understanding influences on activity participation."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-demonstrate-an-understanding-of-the-short-term-effects-and-8cdd0af4 ,
+    nat:contentdescriptor-develop-fitness-for-life-6bae97b7 ,
+    nat:contentdescriptor-identify-and-utilise-positive-influences-on-activity-6701adb4 ,
+    nat:contentdescriptor-identify-places-and-spaces-to-be-active-6c1bc4f4 ,
+    nat:contentdescriptor-implement-awareness-of-how-active-to-be-each-day-and-where-f3c5e869 ,
+    nat:contentdescriptor-meet-the-activity-for-health-recommendation-and-monitor-a86d2665 ,
+    nat:contentdescriptor-monitor-and-maintain-activity-and-health-related-fitness-to-076fc943 ,
+    nat:contentdescriptor-recognise-the-basic-effects-of-activity-on-their-body-while-4b25c4d5 ,
+    nat:contentdescriptor-reflect-on-experiences-during-and-after-participation-by-b3e18a44 ;
+  skos:prefLabel "Valuing physical activity"@en .

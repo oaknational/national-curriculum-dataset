@@ -1,0 +1,536 @@
+@prefix natcurric: <https://nationalcurriculum.uk/def/natcurric/> .
+@prefix nat: <https://nationalcurriculum.uk/id/2028/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+# =========================================================================
+# Draft national curriculum in England (2028) - Physics programme structure
+# =========================================================================
+
+<https://nationalcurriculum.uk/id/2028/physics-programme-structure>
+  a owl:Ontology ;
+  dc:title "Draft national curriculum in England (2028) - Physics programme structure"@en ;
+  dcterms:created "2026-11-30"^^xsd:date ;
+  dcterms:creator <https://www.gov.uk/government/organisations/department-for-education> ;
+  dcterms:description "Physics programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isPartOf <https://nationalcurriculum.uk/id/dataset/2028/physics-programme-structure> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:license <http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> ;
+  dcterms:modified "2026-11-30T14:07:37Z"^^xsd:dateTime ;
+  dcterms:rights "Crown copyright"@en ;
+  owl:imports <https://nationalcurriculum.uk/def/natcurric> ,
+    nat:curriculum ,
+    nat:temporal-structure ,
+    nat:the-sciences-knowledge-taxonomy ;
+  owl:versionIRI <https://nationalcurriculum.uk/id/2028/physics-programme-structure/0.1.0> ;
+  owl:versionInfo "0.1.0" ;
+  rdfs:comment "Physics programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  rdfs:label "Draft national curriculum in England (2028) - Physics programme structure"@en .
+
+nat:aim-physics-29e097af
+  a natcurric:Aim ;
+  natcurric:aimPosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "engage in practical and investigative physics to explore physical systems, interactions and change, developing confidence in using equipment safely and effectively"@en .
+
+nat:aim-physics-2c9339b5
+  a natcurric:Aim ;
+  natcurric:aimPosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "develop understanding of how the science of physics is carried out, including how physicists investigate and explore different natural phenomena, ranging from light to electricity, from radiation to the movement of the planets, to deepen our understanding of these phenomena"@en .
+
+nat:aim-physics-42d44b74
+  a natcurric:Aim ;
+  natcurric:aimPosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "build strong understanding of important ideas and explanations from physics which explain universal forces and processes, enabling pupils to use this knowledge to interpret evidence and make sense of the universe. In doing so, they will develop their understanding of how these ideas and explanations have both evolved over time and survived rigorous testing"@en .
+
+nat:aim-physics-609a1a29
+  a natcurric:Aim ;
+  natcurric:aimPosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "recognise the applicability of physics to real life contexts, and consider how physicists collaborate across disciplines to address complex challenges or create new opportunities, including clean electricity generation, space exploration, and an understanding of wider universal forces"@en .
+
+nat:aim-physics-9b3a16be
+  a natcurric:Aim ;
+  natcurric:aimPosition "5"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "reason with scientific knowledge, recognising how discussion and evidence-informed debate contribute to building and evaluating scientific understanding, and use critical thinking to distinguish evidence from opinion and to challenge misinformation when considering the personal, local and global applications of scientific knowledge"@en .
+
+nat:contentgroup-ks1-physics-experimental-skills-and-strategies-e54a52ba
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-add-data-to-pre-prepared-charts-and-tables-and-use-these-to-b609fc15 ,
+    nat:contentdescriptor-carry-out-controlled-tests-making-simple-comparisons-by-f8bd8897 ,
+    nat:contentdescriptor-make-predictions-and-suggest-simple-approaches-to-gather-18df71e1 ,
+    nat:contentdescriptor-use-equipment-safely-and-use-simple-information-sources-to-1668a40e ;
+  natcurric:includesStrandOrSubStrand nat:substrand-experimental-skills-and-strategies-e54a52ba ;
+  natcurric:isContentGroupOf nat:scheme-ks1-physics ;
+  rdfs:label "Physics Key Stage 1 - Experimental skills and strategies"@en .
+
+nat:contentgroup-ks1-physics-scientific-attitudes-language-and-ways-of-thinking-and-02a18f04
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-ask-simple-scientific-questions-based-on-everyday-c63d5481 ,
+    nat:contentdescriptor-distinguish-between-the-meaning-of-scientific-vocabulary-e655c414 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-scientific-attitudes-language-and-ways-of-thinking-and-02a18f04 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-physics ;
+  rdfs:label "Physics Key Stage 1 - Scientific attitudes, language and ways of thinking and reasoning"@en .
+
+nat:contentgroup-ks1-physics-year-1-strand-the-sciences-forces-and-motion
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-1 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-describe-a-push-or-a-pull-as-a-force-fc852c92 ,
+    nat:contentdescriptor-observe-that-forces-can-change-movement-of-everyday-solid-a1242a39 ,
+    nat:contentdescriptor-observe-that-forces-can-change-shape-of-everyday-solid-22dc5eb2 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-forces-and-motion ;
+  natcurric:isContentGroupOf nat:scheme-ks1-physics ;
+  rdfs:label "Physics Year 1 - Forces and motion"@en .
+
+nat:contentgroup-ks1-physics-year-2-strand-the-sciences-sound-light-and-waves
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-2 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-identify-sources-of-sound-68cc8e2a ,
+    nat:contentdescriptor-recognise-that-some-sounds-are-louder-than-others-5f46706c ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-sound-light-and-waves ;
+  natcurric:isContentGroupOf nat:scheme-ks1-physics ;
+  rdfs:label "Physics Year 2 - Sound, light and waves"@en .
+
+nat:contentgroup-ks2-physics-experimental-skills-and-strategies-e54a52ba
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-carry-out-controlled-tests-making-simple-comparisons-by-ad45d3ea ,
+    nat:contentdescriptor-identify-strengths-and-limitations-of-the-approach-used-9a89f56d ,
+    nat:contentdescriptor-plan-approaches-based-on-prior-knowledge-including-by-e4c9a63c ,
+    nat:contentdescriptor-record-and-represent-data-using-tables-venn-and-carroll-3701d4f7 ,
+    nat:contentdescriptor-use-equipment-safely-and-use-information-sources-5b2aa24d ;
+  natcurric:includesStrandOrSubStrand nat:substrand-experimental-skills-and-strategies-e54a52ba ;
+  natcurric:isContentGroupOf nat:scheme-ks2-physics ;
+  rdfs:label "Physics Key Stage 2 - Experimental skills and strategies"@en .
+
+nat:contentgroup-ks2-physics-mathematical-skills-and-techniques-691db0dd
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-choose-suitable-units-and-simple-representations-for-c390a90b ;
+  natcurric:includesStrandOrSubStrand nat:substrand-mathematical-skills-and-techniques-691db0dd ;
+  natcurric:isContentGroupOf nat:scheme-ks2-physics ;
+  rdfs:label "Physics Key Stage 2 - Mathematical skills and techniques"@en .
+
+nat:contentgroup-ks2-physics-scientific-attitudes-language-and-ways-of-thinking-and-02a18f04
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-ask-scientific-questions-and-make-predictions-based-on-54bd644a ,
+    nat:contentdescriptor-contemporary-scientists-and-others-who-use-scientific-97976949 ,
+    nat:contentdescriptor-make-connections-across-the-sciences-and-with-other-5c330848 ,
+    nat:contentdescriptor-review-simply-presented-information-and-claims-related-to-ef7a91c7 ,
+    nat:contentdescriptor-understand-how-scientific-ideas-have-developed-over-time-b5b18eac ,
+    nat:contentdescriptor-use-evidence-models-diagrams-data-and-observations-to-9712e48a ,
+    nat:contentdescriptor-use-scientific-vocabulary-with-confidence-fluency-accuracy-6fc4af87 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-scientific-attitudes-language-and-ways-of-thinking-and-02a18f04 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-physics ;
+  rdfs:label "Physics Key Stage 2 - Scientific attitudes, language and ways of thinking and reasoning"@en .
+
+nat:contentgroup-ks2-physics-year-3-strand-the-sciences-forces-and-motion
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-3 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-describe-magnets-as-having-two-poles-north-and-south-and-22c1171f ,
+    nat:contentdescriptor-identify-magnetism-static-electricity-and-gravity-as-non-c13013a9 ,
+    nat:contentdescriptor-observe-and-group-solid-materials-based-on-whether-they-are-789d9618 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-forces-and-motion ;
+  natcurric:isContentGroupOf nat:scheme-ks2-physics ;
+  rdfs:label "Physics Year 3 - Forces and motion"@en .
+
+nat:contentgroup-ks2-physics-year-3-strand-the-sciences-sound-light-and-waves
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-3 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-observe-that-darkness-is-the-absence-of-light-3d55d408 ,
+    nat:contentdescriptor-observe-that-shadows-form-when-light-is-blocked-eaa75cb4 ,
+    nat:contentdescriptor-recognise-that-light-from-a-light-source-is-needed-to-see-6953abc7 ,
+    nat:contentdescriptor-recognise-that-reflective-objects-are-visible-in-low-light-f8a4c52c ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-sound-light-and-waves ;
+  natcurric:isContentGroupOf nat:scheme-ks2-physics ;
+  rdfs:label "Physics Year 3 - Sound, light and waves"@en .
+
+nat:contentgroup-ks2-physics-year-4-strand-the-sciences-electricity-and-magnetism
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-4 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-basic-electrical-safety-b26cf5c9 ,
+    nat:contentdescriptor-compare-the-key-basic-differences-between-battery-and-mains-cc0aa93a ,
+    nat:contentdescriptor-construct-a-simple-electrical-circuit-identifying-and-0c3fc3ef ,
+    nat:contentdescriptor-identify-common-appliances-that-run-on-electricity-and-cd89054a ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-electricity-and-magnetism ;
+  natcurric:isContentGroupOf nat:scheme-ks2-physics ;
+  rdfs:label "Physics Year 4 - Electricity and magnetism"@en .
+
+nat:contentgroup-ks2-physics-year-4-strand-the-sciences-sound-light-and-waves
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-4 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-describe-how-pitch-relates-to-the-properties-of-the-source-823ab246 ,
+    nat:contentdescriptor-describe-how-volume-relates-to-the-strength-of-vibrations-c8b3b155 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-sound-light-and-waves ;
+  natcurric:isContentGroupOf nat:scheme-ks2-physics ;
+  rdfs:label "Physics Year 4 - Sound, light and waves"@en .
+
+nat:contentgroup-ks2-physics-year-5-strand-the-sciences-earth-and-space
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-5 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-explain-day-and-night-in-terms-of-the-earths-rotation-f44a61fc ,
+    nat:contentdescriptor-how-the-earth-and-other-planets-orbit-the-sun-and-that-the-4f36d421 ,
+    nat:contentdescriptor-the-earth-being-one-of-eight-planets-in-our-solar-system-68b30046 ,
+    nat:contentdescriptor-the-movement-of-the-earth-and-planets-relative-to-the-sun-542cfb7c ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-earth-and-space ;
+  natcurric:isContentGroupOf nat:scheme-ks2-physics ;
+  rdfs:label "Physics Year 5 - Earth and space"@en .
+
+nat:contentgroup-ks2-physics-year-5-strand-the-sciences-forces-and-motion
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-5 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-compare-contact-and-non-contact-forces-c7710941 ,
+    nat:contentdescriptor-describe-how-these-forces-affect-the-movement-of-objects-cfb3c9e9 ,
+    nat:contentdescriptor-identify-friction-air-resistance-and-water-resistance-as-c590d65f ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-forces-and-motion ;
+  natcurric:isContentGroupOf nat:scheme-ks2-physics ;
+  rdfs:label "Physics Year 5 - Forces and motion"@en .
+
+nat:contentgroup-ks2-physics-year-6-strand-the-sciences-sound-light-and-waves
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-6 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-explain-how-non-luminous-objects-are-seen-when-light-from-a-66340685 ,
+    nat:contentdescriptor-observe-that-light-is-reflected-from-mirrors-447b37d9 ,
+    nat:contentdescriptor-observe-that-light-travels-in-straight-lines-96ed58eb ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-sound-light-and-waves ;
+  natcurric:isContentGroupOf nat:scheme-ks2-physics ;
+  rdfs:label "Physics Year 6 - Sound, light and waves"@en .
+
+nat:contentgroup-ks3-physics-experimental-skills-and-strategies-e54a52ba
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-follow-procedures-and-methods-to-answer-questions-explore-38cb2b05 ,
+    nat:contentdescriptor-identify-independent-dependent-and-control-variables-decide-5339dcab ,
+    nat:contentdescriptor-interpret-findings-draw-conclusions-and-develop-379ef226 ,
+    nat:contentdescriptor-make-and-record-observations-and-measurements-objectively-caf2c1d6 ,
+    nat:contentdescriptor-review-techniques-data-and-results-and-identify-anomalies-11655c9f ,
+    nat:contentdescriptor-use-appropriate-apparatus-materials-and-instruments-to-0482ca34 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-experimental-skills-and-strategies-e54a52ba ;
+  natcurric:isContentGroupOf nat:scheme-ks3-physics ;
+  rdfs:label "Physics Key Stage 3 - Experimental skills and strategies"@en .
+
+nat:contentgroup-ks3-physics-mathematical-skills-and-techniques-691db0dd
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-calculate-unknown-values-in-proportional-relationships-f0a3065c ,
+    nat:contentdescriptor-make-sense-of-and-use-various-types-of-relationships-d0effda3 ,
+    nat:contentdescriptor-plot-graphs-from-scientific-data-choosing-appropriate-b26dc91a ,
+    nat:contentdescriptor-select-appropriate-units-for-physical-quantities-including-c41b32b3 ,
+    nat:contentdescriptor-think-with-2-d-or-3-d-representations-of-systems-or-objects-3fe31ab2 ,
+    nat:contentdescriptor-use-estimates-to-check-measurements-and-calculated-values-01e3e3e0 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-mathematical-skills-and-techniques-691db0dd ;
+  natcurric:isContentGroupOf nat:scheme-ks3-physics ;
+  rdfs:label "Physics Key Stage 3 - Mathematical skills and techniques"@en .
+
+nat:contentgroup-ks3-physics-scientific-attitudes-language-and-ways-of-thinking-and-02a18f04
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-apply-general-scientific-principles-to-specific-cases-to-16851271 ,
+    nat:contentdescriptor-apply-scientific-ideas-processes-and-ways-of-thinking-in-a273a64e ,
+    nat:contentdescriptor-collaborate-constructively-and-resiliently-with-others-in-a5a69c76 ,
+    nat:contentdescriptor-describe-systems-in-terms-of-parts-interactions-and-4835d46d ,
+    nat:contentdescriptor-interpret-data-to-identify-patterns-and-trends-present-10c3551a ,
+    nat:contentdescriptor-recognise-and-use-simple-physical-diagrammatic-or-1d060e83 ,
+    nat:contentdescriptor-review-information-and-claims-related-to-scientific-issues-d06f1ef0 ,
+    nat:contentdescriptor-understand-that-scientific-ideas-developed-across-cultures-d66e21aa ,
+    nat:contentdescriptor-use-data-and-observations-to-identify-patterns-and-develop-ec305121 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-scientific-attitudes-language-and-ways-of-thinking-and-02a18f04 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-physics ;
+  rdfs:label "Physics Key Stage 3 - Scientific attitudes, language and ways of thinking and reasoning"@en .
+
+nat:contentgroup-ks3-physics-strand-the-sciences-earth-and-space
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-absorbing-radiation-raising-the-temperature-of-the-e34cd31c ,
+    nat:contentdescriptor-how-the-equilibrium-between-the-suns-electromagnetic-c3688d8f ,
+    nat:contentdescriptor-seasons-in-terms-of-the-earths-tilt-and-orbit-a8781f14 ,
+    nat:contentdescriptor-the-earth-and-moon-explaining-the-apparent-motion-and-bcb7dee1 ,
+    nat:contentdescriptor-the-need-to-reduce-greenhouse-gas-emissions-and-ways-to-ebe3a6fa ,
+    nat:contentdescriptor-the-solar-system-explaining-the-apparent-motion-of-the-sun-8ab02932 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-earth-and-space ;
+  natcurric:isContentGroupOf nat:scheme-ks3-physics ;
+  rdfs:label "Physics Key Stage 3 - Earth and space"@en .
+
+nat:contentgroup-ks3-physics-strand-the-sciences-electricity-and-magnetism
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-current-being-the-same-throughout-a-series-circuit-and-73c1d4d0 ,
+    nat:contentdescriptor-electric-current-measured-in-amperes-a-as-a-flow-of-charge-4ad0b992 ,
+    nat:contentdescriptor-interpret-and-draw-circuit-diagrams-using-standard-symbols-3434254a ,
+    nat:contentdescriptor-magnetic-interactions-between-poles-of-magnets-559c3b97 ,
+    nat:contentdescriptor-resistance-measured-in-ohms-o-as-a-measure-of-how-much-a-20caeee5 ,
+    nat:contentdescriptor-static-charge-measured-in-coulombs-c-and-interactions-805395b5 ,
+    nat:contentdescriptor-supply-voltage-measured-in-volts-v-as-the-driver-of-a-82e55eb6 ,
+    nat:contentdescriptor-the-earth-having-a-magnetic-field-c14b8342 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-electricity-and-magnetism ;
+  natcurric:isContentGroupOf nat:scheme-ks3-physics ;
+  rdfs:label "Physics Key Stage 3 - Electricity and magnetism"@en .
+
+nat:contentgroup-ks3-physics-strand-the-sciences-energy-and-thermal-physics
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-compare-energy-costs-of-different-activities-including-3827da25 ,
+    nat:contentdescriptor-energy-as-a-quantity-measured-in-joules-j-that-enables-756e16f4 ,
+    nat:contentdescriptor-energy-being-dissipated-in-mechanical-changes-and-when-hot-a6bc2a66 ,
+    nat:contentdescriptor-energy-being-transferred-by-heating-from-hotter-to-cooler-3d9a623a ,
+    nat:contentdescriptor-energy-transferred-by-working-mechanically-as-the-total-a3448ea5 ,
+    nat:contentdescriptor-storing-energy-gravitationally-kinetically-and-elastically-762e1242 ,
+    nat:contentdescriptor-storing-energy-thermally-cb94cbc6 ,
+    nat:contentdescriptor-systems-storing-energy-in-different-ways-the-total-energy-6da48216 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-energy-and-thermal-physics ;
+  natcurric:isContentGroupOf nat:scheme-ks3-physics ;
+  rdfs:label "Physics Key Stage 3 - Energy and thermal physics"@en .
+
+nat:contentgroup-ks3-physics-strand-the-sciences-forces-and-motion
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-analyse-and-represent-forces-measured-in-newtons-n-using-ebd8b123 ,
+    nat:contentdescriptor-distinguish-between-balanced-and-unbalanced-forces-f988067e ,
+    nat:contentdescriptor-elastic-and-inelastic-changes-61bd9b73 ,
+    nat:contentdescriptor-fields-as-regions-in-space-where-an-object-experiences-a-2e6ac8e2 ,
+    nat:contentdescriptor-how-distance-is-accumulated-by-an-object-travelling-at-a-2229e3b1 ,
+    nat:contentdescriptor-measure-forces-using-a-newton-meter-26dbf392 ,
+    nat:contentdescriptor-pressure-on-a-surface-due-to-two-objects-in-contact-as-the-26ba05ab ,
+    nat:contentdescriptor-recognise-that-the-two-forces-in-an-interaction-pair-are-of-70492344 ,
+    nat:contentdescriptor-recognise-that-there-is-a-uniform-gravitational-field-close-09678515 ,
+    nat:contentdescriptor-represent-motion-using-distance-time-graphs-db7c57fc ,
+    nat:contentdescriptor-speed-measured-in-metres-per-second-m-s-as-the-rate-at-10a1973e ,
+    nat:contentdescriptor-the-difference-between-variation-of-extension-with-load-for-4e7cf6cb ,
+    nat:contentdescriptor-unbalanced-forces-causing-a-change-in-motion-moving-objects-ab464d4b ,
+    nat:contentdescriptor-understand-that-interactions-between-objects-result-in-a-f70e8cf7 ,
+    nat:contentdescriptor-understand-that-motion-does-not-require-a-force-to-be-ebad848e ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-forces-and-motion ;
+  natcurric:isContentGroupOf nat:scheme-ks3-physics ;
+  rdfs:label "Physics Key Stage 3 - Forces and motion"@en .
+
+nat:contentgroup-ks3-physics-strand-the-sciences-properties-of-matter-and-atoms
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-density-of-a-material-measured-in-kg-m3-or-g-cm3-as-how-ec8be763 ,
+    nat:contentdescriptor-floating-in-terms-of-density-47533f9d ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-properties-of-matter-and-atoms ;
+  natcurric:isContentGroupOf nat:scheme-ks3-physics ;
+  rdfs:label "Physics Key Stage 3 - Properties of matter and atoms"@en .
+
+nat:contentgroup-ks3-physics-strand-the-sciences-sound-light-and-waves
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-amplitude-and-how-it-relates-to-perceived-loudness-of-a-abc92e5d ,
+    nat:contentdescriptor-distinguish-between-transverse-and-longitudinal-waves-4770b611 ,
+    nat:contentdescriptor-frequency-and-how-it-relates-to-perceived-pitch-of-a-sound-123585c0 ,
+    nat:contentdescriptor-how-light-travels-as-a-wave-through-a-vacuum-at-the-speed-cdbad3f9 ,
+    nat:contentdescriptor-how-waves-transfer-energy-without-permanently-affecting-the-463d3f3b ,
+    nat:contentdescriptor-sound-waves-being-radiated-by-vibrating-objects-and-how-a55fe875 ,
+    nat:contentdescriptor-the-law-of-reflection-and-about-scattering-2ef92f67 ,
+    nat:contentdescriptor-the-source-medium-detector-model-of-waves-applied-to-water-9663f64e ,
+    nat:contentdescriptor-wavelength-and-how-it-relates-to-frequency-d68f50cf ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-sound-light-and-waves ;
+  natcurric:isContentGroupOf nat:scheme-ks3-physics ;
+  rdfs:label "Physics Key Stage 3 - Sound, light and waves"@en .
+
+nat:contentgroup-ks3-physics-strand-the-sciences-thinking-and-working-scientifically-in-physics
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-acknowledge-preconceptions-step-outside-immediate-350cea49 ,
+    nat:contentdescriptor-conservation-that-the-amount-of-some-quantities-are-the-b1bc15a3 ,
+    nat:contentdescriptor-difference-causing-change-physical-changes-are-often-driven-050d9557 ,
+    nat:contentdescriptor-equilibrium-explain-how-change-in-physical-systems-slows-4d9b88a2 ,
+    nat:contentdescriptor-reducibility-explaining-complex-observable-physical-4bb80bb5 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-thinking-and-working-scientifically-in-physics ;
+  natcurric:isContentGroupOf nat:scheme-ks3-physics ;
+  rdfs:label "Physics Key Stage 3 - Thinking and working scientifically in physics"@en .
+
+nat:contentgroup-ks4-physics-experimental-skills-and-strategies-e54a52ba
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-follow-plan-and-adapt-procedures-including-investigations-3e191f63 ,
+    nat:contentdescriptor-interpret-observations-and-data-to-identify-patterns-trends-e058759e ,
+    nat:contentdescriptor-make-observations-and-measurements-including-repeat-1afe9fdd ,
+    nat:contentdescriptor-review-data-and-methods-in-terms-of-accuracy-precision-667b29cf ,
+    nat:contentdescriptor-set-up-and-manipulate-apparatus-and-consider-risk-and-fa2639c6 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-experimental-skills-and-strategies-e54a52ba ;
+  natcurric:isContentGroupOf nat:scheme-ks4-physics ;
+  rdfs:label "Physics Key Stage 4 - Experimental skills and strategies"@en .
+
+nat:contentgroup-ks4-physics-mathematical-skills-and-techniques-691db0dd
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-perform-multi-step-calculations-including-negative-numbers-069594b1 ,
+    nat:contentdescriptor-plot-appropriate-graphs-of-data-to-identify-trends-and-134ee7a4 ,
+    nat:contentdescriptor-recognise-calculate-and-use-rates-of-change-quantity-per-e76ccf59 ,
+    nat:contentdescriptor-recognise-relationships-that-express-proportion-and-inverse-f02f84d8 ,
+    nat:contentdescriptor-use-estimation-to-verify-that-calculated-values-are-of-the-a5ea164e ,
+    nat:contentdescriptor-use-precise-scientific-definitions-si-units-prefixes-powers-6ff25c4e ,
+    nat:contentdescriptor-use-spreadsheets-or-equivalent-to-predict-values-and-78da9878 ,
+    nat:contentdescriptor-use-statistical-methods-to-handle-scientific-data-6d58cb65 ,
+    nat:contentdescriptor-use-symbols-and-numbers-in-decimal-form-substitute-values-a77fd4ff ;
+  natcurric:includesStrandOrSubStrand nat:substrand-mathematical-skills-and-techniques-691db0dd ;
+  natcurric:isContentGroupOf nat:scheme-ks4-physics ;
+  rdfs:label "Physics Key Stage 4 - Mathematical skills and techniques"@en .
+
+nat:contentgroup-ks4-physics-scientific-attitudes-language-and-ways-of-thinking-and-02a18f04
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-critically-evaluate-explanations-counterclaims-reasoning-404f21a0 ,
+    nat:contentdescriptor-evaluate-the-personal-social-economic-and-environmental-d11e1c69 ,
+    nat:contentdescriptor-interpret-patterns-trends-and-relationships-in-observations-e9b3779d ,
+    nat:contentdescriptor-present-scientific-methods-data-ideas-and-implications-in-a-54a1d0e9 ,
+    nat:contentdescriptor-understand-how-the-sciences-address-societal-challenges-48a42286 ,
+    nat:contentdescriptor-understand-that-scientific-explanations-are-developed-8b4d3ef8 ,
+    nat:contentdescriptor-use-inductive-deductive-and-abductive-reasoning-to-reach-ddc79eda ,
+    nat:contentdescriptor-use-physical-descriptive-diagrammatic-abstract-numerical-3ac36649 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-scientific-attitudes-language-and-ways-of-thinking-and-02a18f04 ;
+  natcurric:isContentGroupOf nat:scheme-ks4-physics ;
+  rdfs:label "Physics Key Stage 4 - Scientific attitudes, language and ways of thinking and reasoning"@en .
+
+nat:contentgroup-ks4-physics-strand-the-sciences-earth-and-space
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-all-matter-emitting-electromagnetic-waves-with-a-frequency-7f419e23 ,
+    nat:contentdescriptor-cosmology-and-our-place-in-the-universe-001bd7e9 ,
+    nat:contentdescriptor-ethical-environmental-and-economic-considerations-of-human-aa226b97 ,
+    nat:contentdescriptor-exploring-space-and-how-this-contributes-to-our-21a091e7 ,
+    nat:contentdescriptor-factors-that-influence-design-and-use-of-telescopes-and-5c31861e ,
+    nat:contentdescriptor-satellites-and-how-their-features-and-location-relate-to-f843b4c8 ,
+    nat:contentdescriptor-the-evidence-that-the-universe-is-expanding-including-5dc8cee1 ,
+    nat:contentdescriptor-the-life-cycle-of-stars-including-the-end-states-of-white-678cec21 ,
+    nat:contentdescriptor-the-light-year-and-use-it-to-compare-scales-in-the-universe-46d8d137 ,
+    nat:contentdescriptor-use-advanced-ideas-to-explain-the-rise-in-the-earths-4b782cea ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-earth-and-space ;
+  natcurric:isContentGroupOf nat:scheme-ks4-physics ;
+  rdfs:label "Physics Key Stage 4 - Earth and space"@en .
+
+nat:contentgroup-ks4-physics-strand-the-sciences-electricity-and-magnetism
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-an-electric-current-producing-a-magnetic-field-that-can-b5c09bb4 ,
+    nat:contentdescriptor-circuit-diagrams-and-how-to-draw-them-for-components-in-e81d9573 ,
+    nat:contentdescriptor-compare-traditional-fossil-fuel-power-stations-and-f4cafdd3 ,
+    nat:contentdescriptor-comparing-electricity-generation-with-the-power-f4649d87 ,
+    nat:contentdescriptor-current-through-a-series-component-being-proportional-to-b1c055bd ,
+    nat:contentdescriptor-dynamos-and-electrical-generators-being-the-reverse-of-7b9822d0 ,
+    nat:contentdescriptor-electric-current-measured-in-amperes-a-as-the-rate-at-which-12fe61d2 ,
+    nat:contentdescriptor-electrical-power-as-the-rate-at-which-an-appliance-39cd791e ,
+    nat:contentdescriptor-generating-and-distributing-electricity-sustainably-using-9461d204 ,
+    nat:contentdescriptor-how-adding-components-in-parallel-increases-the-total-c13a4f4c ,
+    nat:contentdescriptor-how-nuclear-reactors-take-advantage-of-nuclear-fuelled-99578fbf ,
+    nat:contentdescriptor-how-the-strength-of-magnetic-field-produced-can-be-enhanced-02a60d4d ,
+    nat:contentdescriptor-parallel-circuits-that-contain-two-or-more-loops-the-size-875c713a ,
+    nat:contentdescriptor-placing-a-current-carrying-loop-in-an-external-magnetic-9b62876f ,
+    nat:contentdescriptor-the-kilowatt-hour-as-a-unit-of-energy-used-in-practical-a76cba7f ,
+    nat:contentdescriptor-the-relationship-electrical-power-voltage-x-current-8811e87c ,
+    nat:contentdescriptor-the-resistance-of-a-wire-or-any-material-being-proportional-f0ba48bb ,
+    nat:contentdescriptor-transferring-energy-by-working-electrically-measured-in-6510f883 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-electricity-and-magnetism ;
+  natcurric:isContentGroupOf nat:scheme-ks4-physics ;
+  rdfs:label "Physics Key Stage 4 - Electricity and magnetism"@en .
+
+nat:contentgroup-ks4-physics-strand-the-sciences-energy-and-thermal-physics
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-cooling-by-evaporation-as-a-process-that-can-be-explained-96877a93 ,
+    nat:contentdescriptor-efficiency-as-a-measure-of-how-much-useful-energy-remains-852e4792 ,
+    nat:contentdescriptor-energy-being-dissipated-in-nearly-all-mechanical-and-1d97f5d1 ,
+    nat:contentdescriptor-power-measured-in-watts-w-as-a-measure-of-the-rate-of-a08469da ,
+    nat:contentdescriptor-raising-the-temperature-of-an-object-or-a-system-by-working-6a5ab85e ,
+    nat:contentdescriptor-set-up-and-perform-calculations-and-predictions-based-on-3a9eed40 ,
+    nat:contentdescriptor-systems-storing-energy-thermally-through-changes-in-the-2e94f6c7 ,
+    nat:contentdescriptor-the-rate-at-which-energy-is-transferred-by-heating-from-543d7715 ,
+    nat:contentdescriptor-understand-and-use-the-relationship-energy-stored-5d6b4871 ,
+    nat:contentdescriptor-understand-and-use-the-relationship-energy-stored-5e3bc34c ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-energy-and-thermal-physics ;
+  natcurric:isContentGroupOf nat:scheme-ks4-physics ;
+  rdfs:label "Physics Key Stage 4 - Energy and thermal physics"@en .
+
+nat:contentgroup-ks4-physics-strand-the-sciences-forces-and-motion
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-acceleration-resulting-from-an-unbalanced-force-98e86f59 ,
+    nat:contentdescriptor-analyse-motion-using-graphs-including-speed-time-and-ae98c4e0 ,
+    nat:contentdescriptor-field-strength-g-measured-in-newtons-per-kilogram-n-kg-as-041214dd ,
+    nat:contentdescriptor-stopping-distances-and-factors-affecting-them-including-efe3015f ,
+    nat:contentdescriptor-velocity-as-speed-in-a-given-direction-and-acceleration-27b43062 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-forces-and-motion ;
+  natcurric:isContentGroupOf nat:scheme-ks4-physics ;
+  rdfs:label "Physics Key Stage 4 - Forces and motion"@en .
+
+nat:contentgroup-ks4-physics-strand-the-sciences-properties-of-matter-and-atoms
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-ionising-radiations-used-in-many-applications-including-f209dc08 ,
+    nat:contentdescriptor-nuclear-decay-as-a-random-process-and-how-the-half-life-of-9fd81960 ,
+    nat:contentdescriptor-pressure-in-fluids-increasing-with-depth-to-support-the-40abdb69 ,
+    nat:contentdescriptor-some-isotopes-having-unstable-nuclei-which-emit-ionising-f22851a4 ,
+    nat:contentdescriptor-the-atmosphere-as-a-collection-of-particles-that-exerts-b7719883 ,
+    nat:contentdescriptor-the-difference-between-contamination-and-irradiation-ab199fbd ,
+    nat:contentdescriptor-the-force-exerted-by-a-fluid-on-a-surface-increasing-160b7d33 ,
+    nat:contentdescriptor-the-nuclear-atom-the-positively-charged-nucleus-comprising-fc85e405 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-properties-of-matter-and-atoms ;
+  natcurric:isContentGroupOf nat:scheme-ks4-physics ;
+  rdfs:label "Physics Key Stage 4 - Properties of matter and atoms"@en .
+
+nat:contentgroup-ks4-physics-strand-the-sciences-sound-light-and-waves
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-light-being-part-of-a-larger-spectrum-of-waves-the-73343010 ,
+    nat:contentdescriptor-the-uses-of-different-parts-of-the-electromagnetic-spectrum-6985ae7f ,
+    nat:contentdescriptor-the-wavelength-of-a-wave-depending-on-its-speed-and-the-ac457c1b ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-sound-light-and-waves ;
+  natcurric:isContentGroupOf nat:scheme-ks4-physics ;
+  rdfs:label "Physics Key Stage 4 - Sound, light and waves"@en .
+
+nat:contentgroup-ks4-physics-strand-the-sciences-thinking-and-working-scientifically-in-physics
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-evaluate-strengths-and-limitations-of-models-and-cbe912c9 ,
+    nat:contentdescriptor-seek-consistency-by-checking-that-explanations-fit-the-7157baef ,
+    nat:contentdescriptor-seek-deep-understanding-by-connecting-multiple-ideas-from-97f7aadd ,
+    nat:contentdescriptor-use-well-defined-quantities-and-relationships-to-make-test-d5215507 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-thinking-and-working-scientifically-in-physics ;
+  natcurric:isContentGroupOf nat:scheme-ks4-physics ;
+  rdfs:label "Physics Key Stage 4 - Thinking and working scientifically in physics"@en .
+
+nat:scheme-ks1-physics
+  a natcurric:Scheme ;
+  dcterms:description "Pupils learn that physics helps them to describe and explain everyday phenomena that they can observe directly in the world around them. Through first-hand experiences, they notice how pushes and pulls can change the movement and shape of objects and they learn to describe sounds. They begin to use simple scientific language to talk about these ideas, ask questions about what they notice, and explore physical phenomena through observation, comparison and simple tests. In doing so, they start to connect what they see, hear and feel with early scientific explanations of how things work."@en ;
+  natcurric:coversKeyStage nat:key-stage-1 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-physics ;
+  rdfs:label "KS1 Physics"@en .
+
+nat:scheme-ks2-physics
+  a natcurric:Scheme ;
+  dcterms:description "Pupils develop a broader understanding of physical phenomena by explaining and comparing a wider range of effects that can be observed in everyday life and in the wider world. They learn that forces may act through contact, such as friction, air resistance and water resistance, or at a distance, such as magnetism. They learn that light travels in straight lines and enables objects to be seen. They deepen their understanding by testing ideas, recognising relationships and using evidence to explain patterns and interactions, including the behaviour of magnets, and the effects of the Earth’s rotation and orbit. With increasing independence, they use scientific language, observations and simple data to justify their explanations and communicate their understanding clearly."@en ;
+  natcurric:coversKeyStage nat:key-stage-2 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-physics ;
+  rdfs:label "KS2 Physics"@en .
+
+nat:scheme-ks3-physics
+  a natcurric:Scheme ;
+  dcterms:description "Pupils learn that physics provides explanations of physical phenomena using models of systems that identify their constituent parts and describe how those parts behave. They develop an understanding of relationships between defined quantities, including relationships based on proportionality and rates; they use these ideas to make predictions and carry out simple calculations. They discover that some changes, such as current and acceleration, increase with the size of the push that causes them and are reduced by resistance. They start to make simple calculations. Some of the ideas, such as Newton’s first law, will be counter-intuitive; they will learn to set aside preconceptions, stepping outside immediate experience and critically consider the consequences and implications of theories and evidence, even when they go against ideas from everyday experience."@en ;
+  natcurric:coversKeyStage nat:key-stage-3 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-physics ;
+  rdfs:label "KS3 Physics"@en .
+
+nat:scheme-ks4-physics
+  a natcurric:Scheme ;
+  dcterms:description "Pupils develop their ability to provide explanations of physical phenomena, at a range of scales, using established models and laws. They develop their use of mathematical relationships to reason quantitatively about the physical world and make predictions. They learn to perform calculations using proportion and inverse proportion and to make sense of relationships. Pupils recognise connections between different areas of physics and identify common patterns in relationships: those that describe a rate of change, those that constrain a change in terms of a push and resistance, and those that involve sharing one quantity over another. They use evidence and reasoning to evaluate explanations, recognising both the power and the limitations of physics models, including the probabilistic nature of some physical processes."@en ;
+  natcurric:coversKeyStage nat:key-stage-4 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-physics ;
+  rdfs:label "KS4 Physics"@en .
+
+nat:subject-physics
+  a natcurric:Subject ;
+  natcurric:coversStrand nat:strand-the-sciences-earth-and-space ,
+    nat:strand-the-sciences-electricity-and-magnetism ,
+    nat:strand-the-sciences-energy-and-thermal-physics ,
+    nat:strand-the-sciences-forces-and-motion ,
+    nat:strand-the-sciences-properties-of-matter-and-atoms ,
+    nat:strand-the-sciences-sound-light-and-waves ,
+    nat:strand-the-sciences-thinking-and-working-scientifically-in-physics ,
+    nat:strand-the-sciences-thinking-and-working-scientifically-in-the-sciences ;
+  natcurric:hasAim nat:aim-physics-29e097af ,
+    nat:aim-physics-2c9339b5 ,
+    nat:aim-physics-42d44b74 ,
+    nat:aim-physics-609a1a29 ,
+    nat:aim-physics-9b3a16be ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSubjectOf nat:subjectgroup-the-sciences ;
+  natcurric:subjectRationale "Physics enables pupils to experience the beauty and simplicity of the universe. By understanding the underlying theories and laws of physics and discovering how they can be used to describe and explain behaviours at different scales, pupils will get a sense of the precise, predictive power of numerical models and appreciate that these have survived and thrived over centuries of testing. \nPupils will see how these ideas and explanations underpin much of modern technology and are essential for solving many of the big problems facing the world. As pupils gain confidence in using physics ideas and ways of thinking, they will be able to engage critically with how this knowledge can be used for the benefit of wider society, and the advancement of new technological and scientific ideas.\nBiology, Chemistry and Physics are interconnected. They share key methodologies, such as evidence-based reasoning and evaluation, but also the shared goal of promoting our collective understanding and appreciation of the world around us, from the smallest cell to the wider universe. Science should be engaging, inspiring and practical, so that all pupils develop the knowledge, skills and curiosity to understand the world, make informed decisions and engage confidently with science in their lives, further study and work."@en ;
+  rdfs:label "Physics"@en .
+
+nat:subjectgroup-the-sciences
+  a natcurric:SubjectGroup ;
+  natcurric:coversDiscipline nat:discipline-the-sciences ;
+  natcurric:isSubjectGroupOf nat:national-curriculum ;
+  rdfs:label "The sciences"@en .

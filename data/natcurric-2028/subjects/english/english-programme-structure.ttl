@@ -1,0 +1,727 @@
+@prefix natcurric: <https://nationalcurriculum.uk/def/natcurric/> .
+@prefix nat: <https://nationalcurriculum.uk/id/2028/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+# =========================================================================
+# Draft national curriculum in England (2028) - English programme structure
+# =========================================================================
+
+<https://nationalcurriculum.uk/id/2028/english-programme-structure>
+  a owl:Ontology ;
+  dc:title "Draft national curriculum in England (2028) - English programme structure"@en ;
+  dcterms:created "2026-11-30"^^xsd:date ;
+  dcterms:creator <https://www.gov.uk/government/organisations/department-for-education> ;
+  dcterms:description "English programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isPartOf <https://nationalcurriculum.uk/id/dataset/2028/english-programme-structure> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:license <http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> ;
+  dcterms:modified "2026-11-30T14:07:37Z"^^xsd:dateTime ;
+  dcterms:rights "Crown copyright"@en ;
+  owl:imports <https://nationalcurriculum.uk/def/natcurric> ,
+    nat:curriculum ,
+    nat:english-glossary ,
+    nat:english-knowledge-taxonomy ,
+    nat:temporal-structure ;
+  owl:versionIRI <https://nationalcurriculum.uk/id/2028/english-programme-structure/0.1.0> ;
+  owl:versionInfo "0.1.0" ;
+  rdfs:comment "English programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  rdfs:label "Draft national curriculum in England (2028) - English programme structure"@en .
+
+nat:aim-english-387fa3ba
+  a natcurric:Aim ;
+  natcurric:aimPosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "acquire a wide vocabulary and an understanding of how to use language features, structure and grammar to create meaning in reading, writing and spoken language"@en .
+
+nat:aim-english-3a2ddcb5
+  a natcurric:Aim ;
+  natcurric:aimPosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "develop the habit of reading widely and often, for pleasure and information"@en .
+
+nat:aim-english-46aface7
+  a natcurric:Aim ;
+  natcurric:aimPosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "appreciate the richness and variety of our collective literary heritage"@en .
+
+nat:aim-english-94fbc255
+  a natcurric:Aim ;
+  natcurric:aimPosition "6"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "write clearly, accurately, fluently and coherently, adapting language and style in a range of contexts, and for a variety of purposes and audiences"@en .
+
+nat:aim-english-99539f4d
+  a natcurric:Aim ;
+  natcurric:aimPosition "5"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "develop critical thinking to understand how different types of media present information, how to recognise bias and how language can be used to persuade"@en .
+
+nat:aim-english-9e59bc2f
+  a natcurric:Aim ;
+  natcurric:aimPosition "8"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "build knowledge and understanding of how spoken language is used in a range of formal and informal contexts, including presentations, performance, classroom discussions, conversations and storytelling"@en .
+
+nat:aim-english-ee769a9c
+  a natcurric:Aim ;
+  natcurric:aimPosition "7"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "speak, listen and communicate effectively and confidently across a range of contexts and for different purposes and audiences, using discussion as a tool for thinking and learning"@en .
+
+nat:aim-english-fe217065
+  a natcurric:Aim ;
+  natcurric:aimPosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "read easily, fluently and with good understanding"@en .
+
+nat:contentgroup-ks1-english-year-1-composition-237d545e
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-1 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-plan-what-they-are-going-to-write-by-e6831924 ,
+    nat:contentdescriptor-review-and-revise-their-draft-by-ec2894fb ,
+    nat:contentdescriptor-share-what-they-have-written-so-that-others-can-read-or-6429f68e ,
+    nat:contentdescriptor-turn-their-ideas-or-plans-into-writing-draft-by-b6f0f171 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-composition-237d545e ;
+  natcurric:isContentGroupOf nat:scheme-ks1-english ;
+  rdfs:label "English Year 1 - Composition"@en .
+
+nat:contentgroup-ks1-english-year-1-comprehension-32fd76b5
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-1 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-check-that-the-text-makes-sense-to-them-as-they-read-and-ad79d396 ,
+    nat:contentdescriptor-understand-the-texts-they-read-and-those-read-to-them-by-8030336d ;
+  natcurric:includesStrandOrSubStrand nat:substrand-comprehension-32fd76b5 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-english ;
+  rdfs:label "English Year 1 - Comprehension"@en .
+
+nat:contentgroup-ks1-english-year-1-fluency-7290dd0d
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-1 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-build-their-reading-fluency-by-a0bf49d1 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-fluency-7290dd0d ;
+  natcurric:isContentGroupOf nat:scheme-ks1-english ;
+  rdfs:label "English Year 1 - Fluency"@en .
+
+nat:contentgroup-ks1-english-year-1-knowledge-about-speaking-listening-and-communicating-e43a3399
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-1 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-variation-in-spoken-language-noticing-that-people-speak-in-40aee5ab ;
+  natcurric:includesStrandOrSubStrand nat:substrand-knowledge-about-speaking-listening-and-communicating-e43a3399 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-english ;
+  rdfs:label "English Year 1 - Knowledge about speaking, listening and communicating"@en .
+
+nat:contentgroup-ks1-english-year-1-language-and-grammar-in-use-d3b6a998
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-1 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-express-themselves-clearly-and-effectively-using-a-range-of-0d831443 ,
+    nat:contentdescriptor-use-sentence-structure-grammar-and-punctuation-by-a9cef99c ,
+    nat:contentdescriptor-use-the-following-terminology-in-discussing-writing-letter-de9ce9e2 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-language-and-grammar-in-use-d3b6a998 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-english ;
+  rdfs:label "English Year 1 - Language and grammar in use"@en .
+
+nat:contentgroup-ks1-english-year-1-learning-to-speak-listen-and-communicate-a67f22ba
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-1 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-engage-in-and-sustain-talk-including-f7a9fdfe ,
+    nat:contentdescriptor-explore-ideas-and-develop-understanding-through-talk-59f0c263 ,
+    nat:contentdescriptor-present-and-perform-for-different-audiences-and-purposes-72092b4a ;
+  natcurric:includesStrandOrSubStrand nat:substrand-learning-to-speak-listen-and-communicate-a67f22ba ;
+  natcurric:isContentGroupOf nat:scheme-ks1-english ;
+  rdfs:label "English Year 1 - Learning to speak, listen and communicate"@en .
+
+nat:contentgroup-ks1-english-year-1-literature-including-fiction-and-non-fiction-f6581e0d
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-1 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-develop-pleasure-motivation-and-positive-attitudes-towards-a080af59 ,
+    nat:contentdescriptor-develop-their-appreciation-of-literature-and-non-fiction-by-371f15e4 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-literature-including-fiction-and-non-fiction-f6581e0d ;
+  natcurric:isContentGroupOf nat:scheme-ks1-english ;
+  rdfs:label "English Year 1 - Literature, including fiction and non-fiction"@en .
+
+nat:contentgroup-ks1-english-year-1-transcription-21344673
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-1 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-add-prefixes-and-suffixes-by-c598825c ,
+    nat:contentdescriptor-increase-the-legibility-consistency-and-quality-of-their-0e47a416 ,
+    nat:contentdescriptor-learn-additional-ways-to-spell-particular-sounds-including-d2faca91 ,
+    nat:contentdescriptor-name-the-letters-of-the-alphabet-by-88b09db6 ,
+    nat:contentdescriptor-spell-by-aee87a94 ,
+    nat:contentdescriptor-write-simple-sentences-dictated-by-the-teacher-that-include-e24c3d4d ;
+  natcurric:includesStrandOrSubStrand nat:substrand-transcription-21344673 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-english ;
+  rdfs:label "English Year 1 - Transcription"@en .
+
+nat:contentgroup-ks1-english-year-1-word-reading-6721d972
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-1 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-learn-and-apply-phonic-knowledge-and-skills-as-the-route-to-fc325738 ,
+    nat:contentdescriptor-read-accurately-by-blending-sounds-in-unfamiliar-words-63d2c116 ,
+    nat:contentdescriptor-read-common-exception-words-noting-unusual-correspondences-cc541f5d ,
+    nat:contentdescriptor-read-words-containing-taught-gpcs-and-s-es-ing-ed-er-and-54996e16 ,
+    nat:contentdescriptor-read-words-with-contractions-and-understand-that-the-5fad49f0 ,
+    nat:contentdescriptor-respond-speedily-with-the-correct-sound-to-graphemes-1dc71e11 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-word-reading-6721d972 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-english ;
+  rdfs:label "English Year 1 - Word reading"@en .
+
+nat:contentgroup-ks1-english-year-2-composition-237d545e
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-2 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-check-their-redraft-is-accurate-and-coherent-edit-by-98ef5da6 ,
+    nat:contentdescriptor-create-short-written-narratives-poems-and-information-texts-cacf793d ,
+    nat:contentdescriptor-plan-what-they-are-going-to-write-by-59618e0c ,
+    nat:contentdescriptor-present-all-or-part-of-their-writing-to-others-1d081d0d ,
+    nat:contentdescriptor-review-and-revise-their-draft-by-9466af6f ,
+    nat:contentdescriptor-turn-their-plan-into-writing-draft-by-68879945 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-composition-237d545e ;
+  natcurric:isContentGroupOf nat:scheme-ks1-english ;
+  rdfs:label "English Year 2 - Composition"@en .
+
+nat:contentgroup-ks1-english-year-2-comprehension-32fd76b5
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-2 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-check-that-the-text-makes-sense-to-them-as-they-read-and-1ca009dd ,
+    nat:contentdescriptor-understand-the-texts-they-read-and-those-read-to-them-by-c3e0aa3f ;
+  natcurric:includesStrandOrSubStrand nat:substrand-comprehension-32fd76b5 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-english ;
+  rdfs:label "English Year 2 - Comprehension"@en .
+
+nat:contentgroup-ks1-english-year-2-fluency-7290dd0d
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-2 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-build-their-reading-fluency-by-04b157f5 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-fluency-7290dd0d ;
+  natcurric:isContentGroupOf nat:scheme-ks1-english ;
+  rdfs:label "English Year 2 - Fluency"@en .
+
+nat:contentgroup-ks1-english-year-2-knowledge-about-speaking-listening-and-communicating-e43a3399
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-2 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-explore-and-analyse-how-language-and-communication-vary-91142d23 ,
+    nat:contentdescriptor-understand-and-compare-different-modes-of-communicating-7631c658 ,
+    nat:contentdescriptor-variation-in-spoken-language-noticing-that-people-speak-in-ce9af0ce ;
+  natcurric:includesStrandOrSubStrand nat:substrand-knowledge-about-speaking-listening-and-communicating-e43a3399 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-english ;
+  rdfs:label "English Year 2 - Knowledge about speaking, listening and communicating"@en .
+
+nat:contentgroup-ks1-english-year-2-language-and-grammar-in-use-d3b6a998
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-2 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-express-themselves-clearly-and-effectively-using-a-range-of-80fa4248 ,
+    nat:contentdescriptor-use-sentence-structure-grammar-and-punctuation-by-5373d10b ,
+    nat:contentdescriptor-use-the-following-terminology-in-discussing-writing-5cc076cf ;
+  natcurric:includesStrandOrSubStrand nat:substrand-language-and-grammar-in-use-d3b6a998 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-english ;
+  rdfs:label "English Year 2 - Language and grammar in use"@en .
+
+nat:contentgroup-ks1-english-year-2-learning-to-speak-listen-and-communicate-a67f22ba
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-2 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-engage-in-and-sustain-talk-including-34764579 ,
+    nat:contentdescriptor-explore-ideas-and-develop-understanding-through-talk-54083f9a ,
+    nat:contentdescriptor-present-and-perform-for-different-audiences-and-purposes-d78aaf33 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-learning-to-speak-listen-and-communicate-a67f22ba ;
+  natcurric:isContentGroupOf nat:scheme-ks1-english ;
+  rdfs:label "English Year 2 - Learning to speak, listen and communicate"@en .
+
+nat:contentgroup-ks1-english-year-2-literature-including-fiction-and-non-fiction-f6581e0d
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-2 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-develop-pleasure-motivation-and-positive-attitudes-towards-ab4f2d7d ,
+    nat:contentdescriptor-develop-their-appreciation-of-literature-and-non-fiction-by-fa0cf752 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-literature-including-fiction-and-non-fiction-f6581e0d ;
+  natcurric:isContentGroupOf nat:scheme-ks1-english ;
+  rdfs:label "English Year 2 - Literature, including fiction and non-fiction"@en .
+
+nat:contentgroup-ks1-english-year-2-transcription-21344673
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-2 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-increase-the-legibility-consistency-and-quality-of-their-65c644b5 ,
+    nat:contentdescriptor-learn-additional-ways-to-spell-particular-sounds-including-0d483bc4 ,
+    nat:contentdescriptor-spell-by-6d4a76f8 ,
+    nat:contentdescriptor-use-suffixes-by-9df16152 ,
+    nat:contentdescriptor-write-from-memory-simple-sentences-dictated-by-the-teacher-78310e3e ;
+  natcurric:includesStrandOrSubStrand nat:substrand-transcription-21344673 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-english ;
+  rdfs:label "English Year 2 - Transcription"@en .
+
+nat:contentgroup-ks1-english-year-2-word-reading-6721d972
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-2 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-learn-and-apply-phonic-knowledge-and-skills-as-the-route-to-66b25cf9 ,
+    nat:contentdescriptor-read-accurately-words-of-two-or-more-syllables-that-contain-da507fd8 ,
+    nat:contentdescriptor-read-common-exception-words-noting-unusual-correspondences-1fde8616 ,
+    nat:contentdescriptor-read-words-containing-common-prefixes-and-suffixes-ab74d826 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-word-reading-6721d972 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-english ;
+  rdfs:label "English Year 2 - Word reading"@en .
+
+nat:contentgroup-ks2-english-year-3-4-composition-237d545e
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-3 ,
+    nat:year-4 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-check-their-redraft-is-accurate-and-coherent-edit-by-4e86def3 ,
+    nat:contentdescriptor-create-clearly-structured-narratives-poems-information-and-20d7f902 ,
+    nat:contentdescriptor-plan-what-they-are-going-to-write-by-9b952634 ,
+    nat:contentdescriptor-publish-or-share-what-they-have-written-by-686080a2 ,
+    nat:contentdescriptor-review-and-revise-their-draft-by-26ba0c44 ,
+    nat:contentdescriptor-turn-their-plan-into-writing-draft-by-2e2597d7 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-composition-237d545e ;
+  natcurric:isContentGroupOf nat:scheme-ks2-english ;
+  rdfs:label "English Years 3 and 4 - Composition"@en .
+
+nat:contentgroup-ks2-english-year-3-4-comprehension-32fd76b5
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-3 ,
+    nat:year-4 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-check-that-the-text-makes-sense-to-them-as-they-read-and-fc101273 ,
+    nat:contentdescriptor-understand-the-texts-they-read-and-those-read-to-them-by-2ec3720c ;
+  natcurric:includesStrandOrSubStrand nat:substrand-comprehension-32fd76b5 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-english ;
+  rdfs:label "English Years 3 and 4 - Comprehension"@en .
+
+nat:contentgroup-ks2-english-year-3-4-fluency-7290dd0d
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-3 ,
+    nat:year-4 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-build-their-reading-fluency-by-a6ab40f6 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-fluency-7290dd0d ;
+  natcurric:isContentGroupOf nat:scheme-ks2-english ;
+  rdfs:label "English Years 3 and 4 - Fluency"@en .
+
+nat:contentgroup-ks2-english-year-3-4-knowledge-about-speaking-listening-and-communicating-e43a3399
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-3 ,
+    nat:year-4 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-explore-and-analyse-speech-contexts-events-and-genres-to-5c4112d8 ,
+    nat:contentdescriptor-understand-and-compare-different-modes-of-communicating-a8d243fb ,
+    nat:contentdescriptor-variation-in-spoken-language-including-d043e9c7 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-knowledge-about-speaking-listening-and-communicating-e43a3399 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-english ;
+  rdfs:label "English Years 3 and 4 - Knowledge about speaking, listening and communicating"@en .
+
+nat:contentgroup-ks2-english-year-3-4-language-and-grammar-in-use-d3b6a998
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-3 ,
+    nat:year-4 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-express-themselves-clearly-and-effectively-using-a-range-of-e3f3dd6e ,
+    nat:contentdescriptor-use-sentence-structure-grammar-and-punctuation-by-5876ff8f ,
+    nat:contentdescriptor-use-the-following-terminology-in-discussing-writing-e5951ba2 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-language-and-grammar-in-use-d3b6a998 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-english ;
+  rdfs:label "English Years 3 and 4 - Language and grammar in use"@en .
+
+nat:contentgroup-ks2-english-year-3-4-learning-to-speak-listen-and-communicate-a67f22ba
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-3 ,
+    nat:year-4 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-engage-in-and-sustain-talk-including-5a0a9096 ,
+    nat:contentdescriptor-explore-ideas-and-develop-understanding-through-talk-0fc1017e ,
+    nat:contentdescriptor-present-and-perform-for-different-audiences-and-purposes-65d4ae8b ;
+  natcurric:includesStrandOrSubStrand nat:substrand-learning-to-speak-listen-and-communicate-a67f22ba ;
+  natcurric:isContentGroupOf nat:scheme-ks2-english ;
+  rdfs:label "English Years 3 and 4 - Learning to speak, listen and communicate"@en .
+
+nat:contentgroup-ks2-english-year-3-4-literature-including-fiction-and-non-fiction-f6581e0d
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-3 ,
+    nat:year-4 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-develop-pleasure-motivation-and-positive-attitudes-towards-8b9fe246 ,
+    nat:contentdescriptor-develop-their-appreciation-of-literature-and-non-fiction-by-a15774a7 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-literature-including-fiction-and-non-fiction-f6581e0d ;
+  natcurric:isContentGroupOf nat:scheme-ks2-english ;
+  rdfs:label "English Years 3 and 4 - Literature, including fiction and non-fiction"@en .
+
+nat:contentgroup-ks2-english-year-3-4-transcription-21344673
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-3 ,
+    nat:year-4 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-increase-the-legibility-consistency-quality-and-speed-of-0b9876c0 ,
+    nat:contentdescriptor-learn-additional-ways-to-spell-particular-sounds-including-0a1cb848 ,
+    nat:contentdescriptor-spell-by-31ea148a ,
+    nat:contentdescriptor-use-prefixes-and-suffixes-by-ce95c7a9 ,
+    nat:contentdescriptor-write-from-memory-simple-sentences-dictated-by-the-teacher-19c7f26b ;
+  natcurric:includesStrandOrSubStrand nat:substrand-transcription-21344673 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-english ;
+  rdfs:label "English Years 3 and 4 - Transcription"@en .
+
+nat:contentgroup-ks2-english-year-3-4-word-reading-6721d972
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-3 ,
+    nat:year-4 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-apply-their-growing-knowledge-of-root-words-prefixes-and-a929074f ,
+    nat:contentdescriptor-apply-their-phonic-knowledge-to-read-the-vast-majority-of-390cef47 ,
+    nat:contentdescriptor-read-exception-words-noting-the-unusual-correspondences-6ec5f4c3 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-word-reading-6721d972 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-english ;
+  rdfs:label "English Years 3 and 4 - Word reading"@en .
+
+nat:contentgroup-ks2-english-year-5-6-composition-237d545e
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-5 ,
+    nat:year-6 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-check-their-redraft-is-accurate-and-coherent-edit-by-af387351 ,
+    nat:contentdescriptor-create-engaging-and-clearly-structured-narratives-poems-and-432672e7 ,
+    nat:contentdescriptor-plan-what-they-are-going-to-write-by-5e3b8700 ,
+    nat:contentdescriptor-publish-or-share-what-they-have-written-by-682b7116 ,
+    nat:contentdescriptor-review-and-revise-their-draft-by-76dbce88 ,
+    nat:contentdescriptor-turn-their-plan-into-writing-draft-by-3fcc5fce ;
+  natcurric:includesStrandOrSubStrand nat:substrand-composition-237d545e ;
+  natcurric:isContentGroupOf nat:scheme-ks2-english ;
+  rdfs:label "English Years 5 and 6 - Composition"@en .
+
+nat:contentgroup-ks2-english-year-5-6-comprehension-32fd76b5
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-5 ,
+    nat:year-6 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-check-that-the-text-makes-sense-to-them-as-they-read-f0dbf395 ,
+    nat:contentdescriptor-understand-the-texts-they-read-and-those-read-to-them-by-00c6a933 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-comprehension-32fd76b5 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-english ;
+  rdfs:label "English Years 5 and 6 - Comprehension"@en .
+
+nat:contentgroup-ks2-english-year-5-6-fluency-7290dd0d
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-5 ,
+    nat:year-6 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-build-their-reading-fluency-by-bcd1899a ;
+  natcurric:includesStrandOrSubStrand nat:substrand-fluency-7290dd0d ;
+  natcurric:isContentGroupOf nat:scheme-ks2-english ;
+  rdfs:label "English Years 5 and 6 - Fluency"@en .
+
+nat:contentgroup-ks2-english-year-5-6-knowledge-about-speaking-listening-and-communicating-e43a3399
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-5 ,
+    nat:year-6 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-explore-and-analyse-speech-contexts-events-and-genres-289ca349 ,
+    nat:contentdescriptor-understand-and-compare-different-modes-of-communicating-a6fb395e ,
+    nat:contentdescriptor-variation-in-spoken-language-including-f3d34c69 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-knowledge-about-speaking-listening-and-communicating-e43a3399 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-english ;
+  rdfs:label "English Years 5 and 6 - Knowledge about speaking, listening and communicating"@en .
+
+nat:contentgroup-ks2-english-year-5-6-language-and-grammar-in-use-d3b6a998
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-5 ,
+    nat:year-6 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-express-themselves-clearly-and-effectively-using-a-range-of-cf0b5ff0 ,
+    nat:contentdescriptor-use-sentence-structure-grammar-and-punctuation-by-18bf2f52 ,
+    nat:contentdescriptor-use-the-following-terminology-in-discussing-writing-19e43cb9 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-language-and-grammar-in-use-d3b6a998 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-english ;
+  rdfs:label "English Years 5 and 6 - Language and grammar in use"@en .
+
+nat:contentgroup-ks2-english-year-5-6-learning-to-speak-listen-and-communicate-a67f22ba
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-5 ,
+    nat:year-6 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-engage-in-and-sustain-talk-including-7f4b43b4 ,
+    nat:contentdescriptor-explore-ideas-and-develop-understanding-through-talk-e3fa885e ,
+    nat:contentdescriptor-present-and-perform-for-different-audiences-and-purposes-9879e2e0 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-learning-to-speak-listen-and-communicate-a67f22ba ;
+  natcurric:isContentGroupOf nat:scheme-ks2-english ;
+  rdfs:label "English Years 5 and 6 - Learning to speak, listen and communicate"@en .
+
+nat:contentgroup-ks2-english-year-5-6-literature-including-fiction-and-non-fiction-f6581e0d
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-5 ,
+    nat:year-6 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-develop-pleasure-motivation-and-positive-attitudes-towards-f7926b6b ,
+    nat:contentdescriptor-develop-their-appreciation-of-literature-and-non-fiction-by-58f0fe28 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-literature-including-fiction-and-non-fiction-f6581e0d ;
+  natcurric:isContentGroupOf nat:scheme-ks2-english ;
+  rdfs:label "English Years 5 and 6 - Literature, including fiction and non-fiction"@en .
+
+nat:contentgroup-ks2-english-year-5-6-transcription-21344673
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-5 ,
+    nat:year-6 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-increase-the-legibility-consistency-quality-and-speed-of-ab5e8e25 ,
+    nat:contentdescriptor-learn-additional-ways-to-spell-particular-sounds-including-083b426c ,
+    nat:contentdescriptor-learn-further-rules-for-adding-prefixes-and-suffixes-80102932 ,
+    nat:contentdescriptor-spell-by-b71fd2d8 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-transcription-21344673 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-english ;
+  rdfs:label "English Years 5 and 6 - Transcription"@en .
+
+nat:contentgroup-ks2-english-year-5-6-word-reading-6721d972
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-5 ,
+    nat:year-6 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-apply-their-phonic-knowledge-and-skills-and-growing-ee48af74 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-word-reading-6721d972 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-english ;
+  rdfs:label "English Years 5 and 6 - Word reading"@en .
+
+nat:contentgroup-ks3-english-composition-237d545e
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-make-choices-that-enhance-the-impact-of-their-writing-for-0dece5f0 ,
+    nat:contentdescriptor-plan-what-they-are-going-to-write-with-awareness-that-it-is-0876cf6c ,
+    nat:contentdescriptor-publish-or-share-what-they-have-written-by-92dc2404 ,
+    nat:contentdescriptor-review-revise-and-edit-their-draft-by-3a0bb55f ,
+    nat:contentdescriptor-turn-their-ideas-and-plans-into-writing-draft-by-making-9e7b7e97 ,
+    nat:contentdescriptor-write-accurately-fluently-effectively-and-at-length-73591630 ,
+    nat:contentdescriptor-write-well-structured-and-precisely-written-formal-62a6337a ;
+  natcurric:includesStrandOrSubStrand nat:substrand-composition-237d545e ;
+  natcurric:isContentGroupOf nat:scheme-ks3-english ;
+  rdfs:label "English Key Stage 3 - Composition"@en .
+
+nat:contentgroup-ks3-english-comprehension-32fd76b5
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-understand-increasingly-challenging-texts-by-c36eb039 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-comprehension-32fd76b5 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-english ;
+  rdfs:label "English Key Stage 3 - Comprehension"@en .
+
+nat:contentgroup-ks3-english-fluency-7290dd0d
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-re-read-texts-improving-their-accuracy-automaticity-and-7b94369f ,
+    nat:contentdescriptor-read-aloud-and-in-their-head-with-appropriate-use-of-stress-fc2ed643 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-fluency-7290dd0d ;
+  natcurric:isContentGroupOf nat:scheme-ks3-english ;
+  rdfs:label "English Key Stage 3 - Fluency"@en .
+
+nat:contentgroup-ks3-english-knowledge-about-speaking-listening-and-communicating-e43a3399
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-develop-an-understanding-and-appreciation-of-how-language-a3e4b556 ,
+    nat:contentdescriptor-explore-and-analyse-speech-contexts-events-and-genres-3afa2ca3 ,
+    nat:contentdescriptor-understand-and-compare-different-modes-of-communicating-578d43d9 ,
+    nat:contentdescriptor-variation-in-spoken-language-including-6b6e86f2 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-knowledge-about-speaking-listening-and-communicating-e43a3399 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-english ;
+  rdfs:label "English Key Stage 3 - Knowledge about speaking, listening and communicating"@en .
+
+nat:contentgroup-ks3-english-language-and-grammar-in-use-d3b6a998
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-use-sentence-structure-grammar-and-punctuation-by-7ffef2d1 ,
+    nat:contentdescriptor-use-vocabulary-consciously-and-effectively-including-by-b535bd8d ;
+  natcurric:includesStrandOrSubStrand nat:substrand-language-and-grammar-in-use-d3b6a998 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-english ;
+  rdfs:label "English Key Stage 3 - Language and grammar in use"@en .
+
+nat:contentgroup-ks3-english-learning-to-speak-listen-and-communicate-a67f22ba
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-engage-in-and-sustain-talk-including-27855bd9 ,
+    nat:contentdescriptor-explore-ideas-and-develop-understanding-through-talk-0a43eb04 ,
+    nat:contentdescriptor-present-for-different-audiences-and-purposes-including-bf173fa0 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-learning-to-speak-listen-and-communicate-a67f22ba ;
+  natcurric:isContentGroupOf nat:scheme-ks3-english ;
+  rdfs:label "English Key Stage 3 - Learning to speak, listen and communicate"@en .
+
+nat:contentgroup-ks3-english-literature-including-fiction-and-non-fiction-f6581e0d
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-browse-select-and-discover-texts-602f71ab ,
+    nat:contentdescriptor-develop-an-understanding-of-literature-by-28322847 ,
+    nat:contentdescriptor-develop-pleasure-motivation-and-positive-attitudes-towards-44d00eb7 ,
+    nat:contentdescriptor-read-critically-and-develop-an-appreciation-of-literature-a3f7ada2 ,
+    nat:contentdescriptor-recommend-books-that-they-have-read-to-their-peers-giving-4e5ad51a ;
+  natcurric:includesStrandOrSubStrand nat:substrand-literature-including-fiction-and-non-fiction-f6581e0d ;
+  natcurric:isContentGroupOf nat:scheme-ks3-english ;
+  rdfs:label "English Key Stage 3 - Literature, including fiction and non-fiction"@en .
+
+nat:contentgroup-ks3-english-transcription-21344673
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-apply-phonological-orthographic-morphological-and-35bba79a ,
+    nat:contentdescriptor-improve-the-legibility-consistency-quality-and-speed-of-adee294d ;
+  natcurric:includesStrandOrSubStrand nat:substrand-transcription-21344673 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-english ;
+  rdfs:label "English Key Stage 3 - Transcription"@en .
+
+nat:contentgroup-ks3-english-word-reading-6721d972
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-apply-their-phonic-knowledge-and-skills-and-growing-33c228b6 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-word-reading-6721d972 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-english ;
+  rdfs:label "English Key Stage 3 - Word reading"@en .
+
+nat:contentgroup-ks4-english-composition-237d545e
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-review-revise-edit-and-publish-their-writing-by-a29e9fb4 ,
+    nat:contentdescriptor-turn-their-ideas-and-plans-into-writing-with-awareness-that-5cda72dd ,
+    nat:contentdescriptor-write-accurately-fluently-effectively-and-at-length-01f1239d ;
+  natcurric:includesStrandOrSubStrand nat:substrand-composition-237d545e ;
+  natcurric:isContentGroupOf nat:scheme-ks4-english ;
+  rdfs:label "English Key Stage 4 - Composition"@en .
+
+nat:contentgroup-ks4-english-comprehension-32fd76b5
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-understand-increasingly-challenging-texts-by-65b0ed45 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-comprehension-32fd76b5 ;
+  natcurric:isContentGroupOf nat:scheme-ks4-english ;
+  rdfs:label "English Key Stage 4 - Comprehension"@en .
+
+nat:contentgroup-ks4-english-fluency-7290dd0d
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-re-read-texts-improving-their-accuracy-automaticity-and-cedf2e7c ;
+  natcurric:includesStrandOrSubStrand nat:substrand-fluency-7290dd0d ;
+  natcurric:isContentGroupOf nat:scheme-ks4-english ;
+  rdfs:label "English Key Stage 4 - Fluency"@en .
+
+nat:contentgroup-ks4-english-knowledge-about-speaking-listening-and-communicating-e43a3399
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-critically-analyse-how-spoken-language-genres-use-language-3668bf4b ,
+    nat:contentdescriptor-explore-and-analyse-speech-contexts-events-and-genres-80a075d2 ,
+    nat:contentdescriptor-understand-and-compare-different-modes-of-communicating-ea7392ee ,
+    nat:contentdescriptor-variation-in-spoken-language-including-2874c7fb ;
+  natcurric:includesStrandOrSubStrand nat:substrand-knowledge-about-speaking-listening-and-communicating-e43a3399 ;
+  natcurric:isContentGroupOf nat:scheme-ks4-english ;
+  rdfs:label "English Key Stage 4 - Knowledge about speaking, listening and communicating"@en .
+
+nat:contentgroup-ks4-english-language-and-grammar-in-use-d3b6a998
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-use-sentence-structure-grammar-punctuation-and-vocabulary-by-d1a977c4 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-language-and-grammar-in-use-d3b6a998 ;
+  natcurric:isContentGroupOf nat:scheme-ks4-english ;
+  rdfs:label "English Key Stage 4 - Language and grammar in use"@en .
+
+nat:contentgroup-ks4-english-learning-to-speak-listen-and-communicate-a67f22ba
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-engage-in-and-sustain-talk-including-bee0645d ,
+    nat:contentdescriptor-explore-ideas-and-develop-understanding-through-talk-81c7f7f1 ,
+    nat:contentdescriptor-present-for-different-audiences-and-purposes-including-b9583ed1 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-learning-to-speak-listen-and-communicate-a67f22ba ;
+  natcurric:isContentGroupOf nat:scheme-ks4-english ;
+  rdfs:label "English Key Stage 4 - Learning to speak, listen and communicate"@en .
+
+nat:contentgroup-ks4-english-literature-including-fiction-and-non-fiction-f6581e0d
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-develop-an-understanding-of-literature-by-573a419d ,
+    nat:contentdescriptor-develop-pleasure-motivation-and-positive-attitudes-towards-5c3ea152 ,
+    nat:contentdescriptor-read-critically-and-develop-an-appreciation-of-literature-d18856f0 ,
+    nat:contentdescriptor-recommend-books-that-they-have-read-to-their-peers-giving-0d66b528 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-literature-including-fiction-and-non-fiction-f6581e0d ;
+  natcurric:isContentGroupOf nat:scheme-ks4-english ;
+  rdfs:label "English Key Stage 4 - Literature, including fiction and non-fiction"@en .
+
+nat:contentgroup-ks4-english-transcription-21344673
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-apply-phonological-orthographic-morphological-and-0c67c357 ,
+    nat:contentdescriptor-improve-the-legibility-consistency-quality-and-speed-of-a978e3de ;
+  natcurric:includesStrandOrSubStrand nat:substrand-transcription-21344673 ;
+  natcurric:isContentGroupOf nat:scheme-ks4-english ;
+  rdfs:label "English Key Stage 4 - Transcription"@en .
+
+nat:contentgroup-ks4-english-word-reading-6721d972
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-apply-their-phonic-knowledge-and-skills-and-growing-d3c68ed4 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-word-reading-6721d972 ;
+  natcurric:isContentGroupOf nat:scheme-ks4-english ;
+  rdfs:label "English Key Stage 4 - Word reading"@en .
+
+nat:scheme-ks1-english
+  a natcurric:Scheme ;
+  dcterms:description "Pupils build on what they have learnt in the early years foundation stage. Any gaps identified through the assessment of the early learning goals must be filled. Pupils are able to express their ideas confidently and listen to others respectfully, in English and in other subjects, and begin to recognise the different ways in which we communicate. Pupils develop a love of reading through hearing and talking about a wide range of stories, poems and other books that interest and delight them, including some in which they recognise themselves and their peers. Some pupils can already read independently and begin to explore the world of books this opens up. Pupils learn the common grapheme–phoneme correspondences and the skills of blending and segmenting so they can read most words on sight automatically. Their reading aloud becomes increasingly fluent, allowing more of their attention to focus on understanding what they are reading. Their handwriting becomes sufficiently fluent and automatic that they can write a sequence of sentences without giving undue attention to handwriting, and they can apply their phonic knowledge and skill to spelling. They are motivated to compose and share short narratives, poems and information texts."@en ;
+  natcurric:coversKeyStage nat:key-stage-1 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-english ;
+  rdfs:label "KS1 English"@en .
+
+nat:scheme-ks2-english
+  a natcurric:Scheme ;
+  dcterms:description "Pupils consolidate their knowledge and skills from key stage 1, and any gaps are filled. They communicate confidently, listen respectfully and extend their learning through productive discussion. They organise and express their ideas effectively, and understand how different contexts and audiences shape the need for speakers to adapt their language. Their reading is sufficiently fluent for them to access texts across the curriculum. They experience a wide range of literature, giving them windows into other worlds and mirrors in which to see themselves and others, and they share their responses through discussion and writing. They choose to read for pleasure and for information. They are motivated to write and share their written work, set goals for their writing with readers in mind, create meaning and effects through varying their sentence structures, and organise their texts into well-sequenced paragraphs. They can apply some of the techniques they identify in authors’ work to their own writing, using a range of language features and vocabulary. They can redraft their writing to improve it and make it achieve its purpose. Their handwriting and spelling are secure. Pupils leave key stage 2 with foundations in literacy and oracy that equip them to read, write, speak, listen and communicate across the key stage 3 curriculum."@en ;
+  natcurric:coversKeyStage nat:key-stage-2 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-english ;
+  rdfs:label "KS2 English"@en .
+
+nat:scheme-ks3-english
+  a natcurric:Scheme ;
+  dcterms:description "Pupils apply their knowledge of literacy and oracy in English and across the curriculum to acquire new knowledge. They learn to read, write and communicate in ways that are appropriate to each subject using subject-specific vocabulary. In English, pupils read an ambitious, rich and wide range of texts, including those from our collective literary heritage and wider world literature. Novels, poetry, drama, non-fiction and media texts help them to make sense of the world and their place in it. Pupils grow in confidence to express their ideas clearly through discussion, drawing from a repertoire of vocabulary, language features and structures to help organise their thinking and convey meaning. They listen attentively, respond thoughtfully and develop understanding of and appreciation for others’ perspectives. They understand how judicious use of language informs, persuades and influences others. They write confidently, crafting accurate, coherent and ambitious texts for a range of audiences and purposes. They understand English as a subject of imagination and possibility. It equips them not only to succeed academically but also to read widely, express themselves powerfully and contribute meaningfully to communities and the lives of those around them. All subjects in key stage 3 rely on the foundations established in literacy and oracy in key stages 1 and 2. Where there are gaps in learning from primary, teaching should support pupils to address them."@en ;
+  natcurric:coversKeyStage nat:key-stage-3 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-english ;
+  rdfs:label "KS3 English"@en .
+
+nat:scheme-ks4-english
+  a natcurric:Scheme ;
+  dcterms:description "Pupils apply their knowledge of literacy and oracy across subjects with increasing sophistication, both to learn and to show their understanding. Any remaining knowledge gaps must be tackled urgently if pupils are to succeed by the end of this key stage. In English, pupils deepen their command of language, literature and communication. They read critically, write precisely and creatively, and communicate confidently. Pupils read challenging and powerful texts and, through studying a wide range of these, they meet ideas and perspectives that extend their understanding of themselves and the world. They learn to appreciate literature as an art form, as a reflection of society, and as the means through which writers explore the human experience across time, place and culture. Through studying fiction, non-fiction, media and spoken language, they learn how language can inform, persuade, influence, manipulate and mislead. They become increasingly alert to bias, unsupported claims and the misuse of evidence. They craft extended responses with clarity, cohesion and intention, whether writing analytically about literature, arguing a point of view, composing non-fiction or creating imaginative and creative narratives. Their writing is purposeful, controlled and ambitious, and they draw consciously on their knowledge and understanding of language to shape meaning. They recognise English as a subject of intellectual challenge, creativity and real-world power."@en ;
+  natcurric:coversKeyStage nat:key-stage-4 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-english ;
+  rdfs:label "KS4 English"@en .
+
+nat:subject-english
+  a natcurric:Subject ;
+  natcurric:coversStrand nat:strand-english-oracy-speaking-listening-and-communicating ,
+    nat:strand-english-reading ,
+    nat:strand-english-writing ;
+  natcurric:hasAim nat:aim-english-387fa3ba ,
+    nat:aim-english-3a2ddcb5 ,
+    nat:aim-english-46aface7 ,
+    nat:aim-english-94fbc255 ,
+    nat:aim-english-99539f4d ,
+    nat:aim-english-9e59bc2f ,
+    nat:aim-english-ee769a9c ,
+    nat:aim-english-fe217065 ;
+  natcurric:hasGlossary nat:glossary-english ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSubjectPracticeGroup nat:subjectpracticegroup-english ;
+  natcurric:isSubjectOf nat:subjectgroup-english ;
+  natcurric:subjectRationale "English, the study of language and literature, gives pupils the power to think, make meaning, connect with others and belong, by developing the skills of collaborating, creating and evaluating. It is grounded in reading, writing, speaking, listening and communicating. English supports pupils’ personal growth, connects them with their collective cultural heritage and develops their critical thinking: the subject gives them the knowledge and skills to express themselves clearly, understand the role language plays and engage with the world, so opening doors to opportunities in work, supporting social relationships, encouraging creativity and broadening horizons. Pupils learn to communicate and respond to others across a range of contexts, shaping and clarifying their ideas purposefully and developing their authorial voice. Through engaging with our rich, collective literary heritage, they grow culturally, emotionally, intellectually and socially. English also develops pupils’ understanding that language evolves over time, has a variety of forms for different contexts, and supports them to use language creatively in speech and writing. They explore how language, form and structure create meaning, why particular choices are made, and how they can interpret writers’ intentions and techniques. In doing this, they develop their own informed views while also responding to those of others."@en ;
+  rdfs:label "English"@en .
+
+nat:subjectgroup-english
+  a natcurric:SubjectGroup ;
+  natcurric:coversDiscipline nat:discipline-english ;
+  natcurric:isSubjectGroupOf nat:national-curriculum ;
+  rdfs:label "English"@en .
+
+nat:subjectpractice-english-english
+  a natcurric:SubjectPractice ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSubjectPracticeStatement nat:subjectpracticestatement-e4b22582 ;
+  natcurric:subjectPracticePosition "3"^^xsd:positiveInteger ;
+  rdfs:label "English"@en .
+
+nat:subjectpractice-english-foundational-literacy
+  a natcurric:SubjectPractice ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSubjectPracticeStatement nat:subjectpracticestatement-5a1bd715 ;
+  natcurric:subjectPracticePosition "1"^^xsd:positiveInteger ;
+  rdfs:label "Foundational literacy"@en .
+
+nat:subjectpractice-english-foundational-oracy
+  a natcurric:SubjectPractice ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSubjectPracticeStatement nat:subjectpracticestatement-5e774690 ;
+  natcurric:subjectPracticePosition "2"^^xsd:positiveInteger ;
+  rdfs:label "Foundational oracy"@en .
+
+nat:subjectpracticegroup-english
+  a natcurric:SubjectPracticeGroup ;
+  dcterms:description "Foundational literacy and oracy enable pupils to access learning, while English as a subject develops their knowledge and understanding of language, literature and communication. As pupils become more confident speakers and fluent readers and writers, they learn how language and literature create meaning, reflect different contexts and allow people to communicate with precision, creativity and influence.\nLiteracy and oracy are integral to learning across all subjects. These foundations are taught in the early stages of education, and teaching will need to address gaps in learning in later stages."@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSubjectPractice nat:subjectpractice-english-english ,
+    nat:subjectpractice-english-foundational-literacy ,
+    nat:subjectpractice-english-foundational-oracy ;
+  rdfs:label "Literacy, oracy and English"@en .
+
+nat:subjectpracticestatement-5a1bd715
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "A foundational literacy education focuses on learning essential reading and writing skills, and is primarily concerned with pupils becoming accurate, fluent and increasingly independent readers and writers. It includes phonics, handwriting, spelling, basic grammar and sentence construction. Progress is often demonstrated through greater accuracy, automaticity and fluency when engaging with increasingly complex texts. Literacy enables pupils to read and write for purpose, information and pleasure."@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "1"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 1"@en .
+
+nat:subjectpracticestatement-5e774690
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "A foundational oracy education focuses on learning how to effectively engage in talk with others, use talk to explore ideas and develop understanding, and talk for different audiences and purposes, understanding that spoken language and communication change with time, according to context and across communities. It includes sharing experiences and exchanging ideas, building relationships and collaborating with others, solving problems, reasoning, questioning and reflecting. Progress is often demonstrated by pupils negotiating with others and advocating for themselves, as well as deepening and consolidating their learning through speaking, listening and communicating."@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "1"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 1"@en .
+
+nat:subjectpracticestatement-e4b22582
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "In key stage 3, English becomes increasingly distinct as a subject in its own right, building on the foundations of oracy and literacy from primary. English focuses on studying, interpreting and creating spoken and written texts, and is primarily concerned with pupils becoming knowledgeable and thoughtful readers, writers, speakers and listeners who can critically engage with language and literature, and develop informed personal responses. It includes reading literature, language analysis, composition and critical discussion. Progress is often seen through increasingly sophisticated interpretation, analysis, evaluation and deliberate language choices."@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "1"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 1"@en .

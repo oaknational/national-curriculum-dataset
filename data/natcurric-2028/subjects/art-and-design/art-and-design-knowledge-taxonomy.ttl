@@ -1,0 +1,1462 @@
+@prefix natcurric: <https://nationalcurriculum.uk/def/natcurric/> .
+@prefix nat: <https://nationalcurriculum.uk/id/2028/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+# ===============================================================================
+# Draft national curriculum in England (2028) - Art and design knowledge taxonomy
+# ===============================================================================
+
+<https://nationalcurriculum.uk/id/2028/art-and-design-knowledge-taxonomy>
+  a owl:Ontology ;
+  dc:title "Draft national curriculum in England (2028) - Art and design knowledge taxonomy"@en ;
+  dcterms:created "2026-11-30"^^xsd:date ;
+  dcterms:creator <https://www.gov.uk/government/organisations/department-for-education> ;
+  dcterms:description "Art and design knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isPartOf <https://nationalcurriculum.uk/id/dataset/2028/art-and-design-knowledge-taxonomy> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:license <http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> ;
+  dcterms:modified "2026-11-30T14:07:37Z"^^xsd:dateTime ;
+  dcterms:rights "Crown copyright"@en ;
+  owl:imports <https://nationalcurriculum.uk/def/natcurric> ;
+  owl:versionIRI <https://nationalcurriculum.uk/id/2028/art-and-design-knowledge-taxonomy/0.1.0> ;
+  owl:versionInfo "0.1.0" ;
+  rdfs:comment "Art and design knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  rdfs:label "Draft national curriculum in England (2028) - Art and design knowledge taxonomy"@en .
+
+nat:contentdescriptor-analyse-respond-to-and-critique-the-work-practices-and-4554345a
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-b12f7c49 ,
+    nat:guidance-c6dff891 ;
+  skos:broader nat:substrand-appreciation-and-analysis-abf00daf ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-applying-formal-and-narrative-analysis-aac5debd ,
+    nat:subcontentdescriptor-considering-the-influence-of-historical-cultural-4e25c6a9 ,
+    nat:subcontentdescriptor-identifying-the-effects-of-tools-techniques-materials-and-a73867ee ,
+    nat:subcontentdescriptor-making-links-between-works-and-connections-to-their-own-47fe30c6 ;
+  skos:prefLabel "analyse, respond to and critique the work, practices and influences of a broad range of artists, craftspeople and designers from the past and present, reflecting global and local histories of art, craft and design, by:"@en .
+
+nat:contentdescriptor-consider-purpose-audience-and-context-and-how-these-impact-b1d59741
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-ce82f0eb ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-appreciation-and-analysis-abf00daf ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "consider purpose, audience, and context, and how these impact creative choices"@en .
+
+nat:contentdescriptor-develop-an-understanding-of-a-range-of-techniques-and-90d8cbd1
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-7c2ff394 ;
+  skos:broader nat:substrand-making-creative-work-717866a6 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-considering-how-they-communicate-visual-or-sensory-1fdf6925 ,
+    nat:subcontentdescriptor-considering-their-potential-to-meet-expressive-and-creative-7d981c8a ;
+  skos:prefLabel "develop an understanding of a range of techniques and processes including, but not limited to, those used in drawing, painting and sculpture by:"@en .
+
+nat:contentdescriptor-discuss-where-and-why-works-of-art-craft-and-design-are-made-98456fb0
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-b0355f74 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-appreciation-and-analysis-abf00daf ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "discuss where and why works of art, craft and design are made"@en .
+
+nat:contentdescriptor-engage-with-and-analyse-the-work-and-practices-of-a-broad-262e80fd
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-7b7c5ff0 ,
+    nat:guidance-d2ceaba2 ;
+  skos:broader nat:substrand-appreciation-and-analysis-abf00daf ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-investigating-how-meaning-ideas-and-intentions-are-e80330cb ,
+    nat:subcontentdescriptor-practically-exploring-the-tools-techniques-materials-and-287a4c1e ;
+  skos:prefLabel "engage with, and analyse, the work and practices of a broad range of artists, craftspeople and designers from the past and present, reflecting global and local histories of art, craft and design; making connections to their own experiences by:"@en .
+
+nat:contentdescriptor-engage-with-the-work-of-a-broad-range-of-artists-38a85381
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-cd3b8d52 ;
+  skos:broader nat:substrand-appreciation-and-analysis-abf00daf ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-discussing-what-they-can-see-and-sense-dccd4fb0 ,
+    nat:subcontentdescriptor-practically-exploring-how-the-work-might-have-been-made-fc11a946 ;
+  skos:prefLabel "engage with the work of a broad range of artists, craftspeople and designers from the past and present, reflecting global and local histories of art, craft and design; and make connections to their own experiences:"@en .
+
+nat:contentdescriptor-explore-a-range-of-techniques-and-processes-including-but-1b4d1160
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-7c72ebc7 ;
+  skos:broader nat:substrand-making-creative-work-717866a6 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-drawing-and-mark-making-e1501d53 ,
+    nat:subcontentdescriptor-manipulating-shaping-constructing-and-joining-materials-e8d1c168 ,
+    nat:subcontentdescriptor-using-a-range-of-tools-5f2961d0 ,
+    nat:subcontentdescriptor-using-colour-and-colour-mixing-c0220fc7 ;
+  skos:prefLabel "explore a range of techniques and processes including, but not limited to, those used in drawing, painting and sculpture by:"@en .
+
+nat:contentdescriptor-explore-and-handle-a-range-of-2d-and-3d-materials-2d756bbc
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-d5f15d54 ,
+    nat:example-f077004d ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-making-creative-work-717866a6 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "explore and handle a range of 2D and 3D materials, responding to how these behave"@en .
+
+nat:contentdescriptor-express-themselves-with-increasing-independence-and-control-d086aad1
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-making-creative-work-717866a6 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-choosing-materials-and-tools-carefully-and-applying-eb288c40 ,
+    nat:subcontentdescriptor-considering-the-visual-and-other-sensory-language-they-are-99dc215a ,
+    nat:subcontentdescriptor-selecting-from-and-developing-original-and-imaginative-ideas-8c1bc53f ;
+  skos:prefLabel "express themselves with increasing independence and control in creative work, including by:"@en .
+
+nat:contentdescriptor-make-their-own-creative-work-and-share-their-ideas-c454fb86
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-making-creative-work-717866a6 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-explaining-and-adapting-their-creative-choices-35999e09 ,
+    nat:subcontentdescriptor-selecting-and-applying-materials-tools-techniques-and-efd0d8fd ,
+    nat:subcontentdescriptor-sharing-their-work-with-others-e36917fe ;
+  skos:prefLabel "make their own creative work and share their ideas, experiences and imagination by:"@en .
+
+nat:contentdescriptor-manipulate-and-transform-materials-creatively-and-with-e0956106
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-making-creative-work-717866a6 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-manipulating-2d-materials-35a3dfae ,
+    nat:subcontentdescriptor-transforming-3d-materials-physically-and-structurally-22653e0c ;
+  skos:prefLabel "manipulate and transform materials creatively and with intention, by:"@en .
+
+nat:contentdescriptor-produce-their-own-creative-work-realising-ideas-with-ff3d677f
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-making-creative-work-717866a6 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-demonstrating-control-and-proficiency-1d0ce5be ,
+    nat:subcontentdescriptor-making-creative-choices-to-deliver-visual-sensory-narrative-36b07cc6 ,
+    nat:subcontentdescriptor-using-materials-techniques-and-processes-with-purpose-81e84a24 ;
+  skos:prefLabel "produce their own creative work, realising ideas with curiosity, imagination and originality by:"@en .
+
+nat:contentdescriptor-recognise-features-typical-of-a-range-of-traditional-modern-8a57c4f0
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-82171357 ,
+    nat:example-ac15d834 ,
+    nat:example-ccce53ad ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-appreciation-and-analysis-abf00daf ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "recognise features typical of a range of traditional, modern and contemporary movements, disciplines and approaches, and how these develop and differ"@en .
+
+nat:contentdescriptor-record-ideas-and-experiences-by-e83236d5
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-developing-ideas-a78973ce ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-gathering-and-collating-images-and-objects-that-interest-or-f9ca269f ,
+    nat:subcontentdescriptor-noticing-detail-describing-features-and-working-from-life-11829b2d ,
+    nat:subcontentdescriptor-using-drawing-for-different-purposes-06dd53f1 ,
+    nat:subcontentdescriptor-using-sketchbooks-18c3ae40 ;
+  skos:prefLabel "record ideas and experiences by:"@en .
+
+nat:contentdescriptor-record-observations-and-review-test-and-refine-ideas-by-0bf9f0f6
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-developing-ideas-a78973ce ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-observing-and-recording-visual-and-other-sensory-dd3b76aa ,
+    nat:subcontentdescriptor-selecting-and-collating-images-and-objects-to-study-further-b97c3e8a ,
+    nat:subcontentdescriptor-using-drawing-and-other-techniques-to-invent-and-investigate-8c214ce3 ,
+    nat:subcontentdescriptor-using-sketchbooks-to-collate-and-record-ideas-f9834082 ;
+  skos:prefLabel "record observations, and review, test and refine ideas by:"@en .
+
+nat:contentdescriptor-reflect-and-adapt-throughout-the-making-process-identifying-051936b3
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-making-creative-work-717866a6 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "reflect and adapt throughout the making process, identifying successes and what they might do next, and selecting work to share with others"@en .
+
+nat:contentdescriptor-reflect-on-their-making-and-recognise-how-their-practice-is-0cfdd2e3
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-making-creative-work-717866a6 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-considering-how-their-making-process-relates-to-the-c5877e64 ,
+    nat:subcontentdescriptor-curating-and-presenting-their-work-and-responding-to-23eb6f9e ,
+    nat:subcontentdescriptor-describing-how-creative-decisions-influenced-their-outcomes-47b4d61c ,
+    nat:subcontentdescriptor-identifying-what-was-learned-during-the-making-process-76d30dfc ;
+  skos:prefLabel "reflect on their making and recognise how their practice is developing by:"@en .
+
+nat:contentdescriptor-seek-out-and-record-subjects-or-ideas-that-inspire-further-f478a19e
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-developing-ideas-a78973ce ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-analysing-and-interpreting-what-they-observe-and-experience-0f01405c ,
+    nat:subcontentdescriptor-using-drawing-and-other-techniques-to-visualise-and-deepen-92db6e92 ;
+  skos:prefLabel "seek out and record subjects or ideas that inspire further observation and creative exploration by:"@en .
+
+nat:contentdescriptor-understand-and-experiment-with-a-range-of-2d-and-3d-845c5945
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-ab62d6a4 ;
+  skos:broader nat:substrand-making-creative-work-717866a6 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-applying-both-common-and-unconventional-processes-2f4223be ,
+    nat:subcontentdescriptor-combining-materials-and-techniques-a82c3a26 ,
+    nat:subcontentdescriptor-developing-awareness-of-sustainable-and-ethical-working-f34b0710 ;
+  skos:prefLabel "understand and experiment with a range of 2D and 3D materials, techniques and processes including, but not limited to, those used in drawing, painting, sculpture and digital media by:"@en .
+
+nat:contentdescriptor-use-a-range-of-approaches-to-review-and-extend-their-e1153f33
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-developing-ideas-a78973ce ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-developing-ideas-and-observations-in-diverse-creative-ways-a41dd161 ,
+    nat:subcontentdescriptor-purposefully-selecting-observations-and-ideas-to-develop-14524e3e ;
+  skos:prefLabel "use a range of approaches to review and extend their observations and ideas, in sketchbooks or other media, by:"@en .
+
+nat:discipline-art-and-design
+  a natcurric:Discipline ,
+    skos:Concept ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:strand-art-and-design-appreciation-and-analysis ,
+    nat:strand-art-and-design-creative-practice ;
+  skos:prefLabel "Art and design"@en ;
+  skos:topConceptOf nat:knowledge-taxonomy .
+
+nat:example-0a89b429
+  a natcurric:Example ;
+  dcterms:description "Consideration of context and connections between subjects or ideas."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-0e07ca37
+  a natcurric:Example ;
+  dcterms:description "Ensuring accurate attribution of a work."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-14d6e002
+  a natcurric:Example ;
+  dcterms:description "Interpretation of meaning or function."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-15d3e65c
+  a natcurric:Example ;
+  dcterms:description "Relief printing onto painted media."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-17a94e49
+  a natcurric:Example ;
+  dcterms:description "How high-contrast inks might create drama."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-1972f4b2
+  a natcurric:Example ;
+  dcterms:description "Using pastels to draw expressive portraits."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-1bbcc8ac
+  a natcurric:Example ;
+  dcterms:description "Experimenting with found and made tools, such as painting with leaves or printing with corks."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-1cf768af
+  a natcurric:Example ;
+  dcterms:description "Analysis of visual and other sensory information, such as formalist qualities, including line, shape, texture, form, space, colour."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-23d27f44
+  a natcurric:Example ;
+  dcterms:description "How a delicate wire sculpture might represent an organic form."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-28a70b1e
+  a natcurric:Example ;
+  dcterms:description "Using a sponge to texture clay or scumbling with a brush."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-2c9dba5b
+  a natcurric:Example ;
+  dcterms:description "Exploring how different tools, touch and gestures create line, shape and pattern meaningfully."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-2e7786a6
+  a natcurric:Example ;
+  dcterms:description "How a dynamic gesture might express human movement."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-30b6266d
+  a natcurric:Example ;
+  dcterms:description "How a costume design can suggest the personality of a character."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-38f3dab6
+  a natcurric:Example ;
+  dcterms:description "How building something large can get our attention."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-3be427d7
+  a natcurric:Example ;
+  dcterms:description "Issues of representation and accreditation in public art collections"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-3c578f82
+  a natcurric:Example ;
+  dcterms:description "Using a bold typeface to paint an eye-catching slogan."@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-413fa118
+  a natcurric:Example ;
+  dcterms:description "How painting a flat background can focus the eye on the foreground."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-46893d7f
+  a natcurric:Example ;
+  dcterms:description "Subtractive processes, such as carving into clay or soap."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-47b91943
+  a natcurric:Example ;
+  dcterms:description "Reportage photography to document a time and place."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-48c04d99
+  a natcurric:Example ;
+  dcterms:description "Considering audience and context when exhibiting works."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-61f44644
+  a natcurric:Example ;
+  dcterms:description "Mixing and applying pigment with confident brushwork."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-6697b3c3
+  a natcurric:Example ;
+  dcterms:description "Sensitively modelling ceramic media."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-678132e0
+  a natcurric:Example ;
+  dcterms:description "Cutting cardboard tabs to join pieces together."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-6a943e3b
+  a natcurric:Example ;
+  dcterms:description "Choosing charcoal to create confident marks or a digital tool to transform an image."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-6bbf4822
+  a natcurric:Example ;
+  dcterms:description "Moderating the graphic quality of a charcoal line."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-6f6d45ca
+  a natcurric:Example ;
+  dcterms:description "Drawing with digital software."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-705b245d
+  a natcurric:Example ;
+  dcterms:description "Exploring cameraless photography."@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-785b4c41
+  a natcurric:Example ;
+  dcterms:description "The impact of digital technologies on the future of art and design production"@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-7a01c024
+  a natcurric:Example ;
+  dcterms:description "Using soft textiles to suggest safety."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-7a026035
+  a natcurric:Example ;
+  dcterms:description "Contour drawing to map an unfamiliar object."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-7b3882ef
+  a natcurric:Example ;
+  dcterms:description "Delicately layering watercolour paint."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-7e49ac70
+  a natcurric:Example ;
+  dcterms:description "Using colour palette to project an emotion."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-7eb962ab
+  a natcurric:Example ;
+  dcterms:description "To communicate with others."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-7f867c57
+  a natcurric:Example ;
+  dcterms:description "Using an app to adjust the exposure of a digital photograph."@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-82171357
+  a natcurric:Example ;
+  dcterms:description "A modern movement might prioritise originality or experimentation."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-88bbe230
+  a natcurric:Example ;
+  dcterms:description "Capturing the dynamic movement of a dance routine through blurred aesthetics."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-8ad358d9
+  a natcurric:Example ;
+  dcterms:description "Identifying how stories, ideas and emotions are expressed."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-90161505
+  a natcurric:Example ;
+  dcterms:description "To draw from their imagination."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-91c0409b
+  a natcurric:Example ;
+  dcterms:description "Producing a triptych to communicate successive narrative scenes."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-95e74a55
+  a natcurric:Example ;
+  dcterms:description "Using digital apps to collage photographic images."@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-986ffb6f
+  a natcurric:Example ;
+  dcterms:description "Selecting a drawing material to create dramatic chiaroscuro."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-9c6c674c
+  a natcurric:Example ;
+  dcterms:description "Through handling objects and tools."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-9fdb5845
+  a natcurric:Example ;
+  dcterms:description "Pinching, pressing and rolling when sculpting with clay."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-a7e2cdb1
+  a natcurric:Example ;
+  dcterms:description "Using a digital tool to crop an image."@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-a97254f7
+  a natcurric:Example ;
+  dcterms:description "Cutting, ripping and sticking paper."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-a977c8f1
+  a natcurric:Example ;
+  dcterms:description "Choosing a paintbrush to create texture marks."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-aa546c2c
+  a natcurric:Example ;
+  dcterms:description "Considering the source, use and sustainability of materials selected."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-ac15d834
+  a natcurric:Example ;
+  dcterms:description "A contemporary approach might involve collaboration or deconstruction."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-ac673a41
+  a natcurric:Example ;
+  dcterms:description "Through experimenting with relevant materials and processes."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-aec6ca5f
+  a natcurric:Example ;
+  dcterms:description "Using found objects to build architectural models."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-b0355f74
+  a natcurric:Example ;
+  dcterms:description "To tell stories, or to communicate ideas, emotions or meanings."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-b314345a
+  a natcurric:Example ;
+  dcterms:description "The influence of significant events on artworks produced at the time."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-b3b6aff0
+  a natcurric:Example ;
+  dcterms:description "Weaving, knitting or felting textile fabrics."@en ;
+  natcurric:examplePosition "5"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 5"@en .
+
+nat:example-b63d3ed0
+  a natcurric:Example ;
+  dcterms:description "Using traditional tools such as scraping with a stylus to make wax sgraffito."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-bbc83155
+  a natcurric:Example ;
+  dcterms:description "Layering transparent coloured papers in collage."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-bd5de93e
+  a natcurric:Example ;
+  dcterms:description "To invent something."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-c0519ec2
+  a natcurric:Example ;
+  dcterms:description "Identifying how symbolic meaning can be attached to physical features such as colour, pattern, texture, shape or scale."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-c7131a34
+  a natcurric:Example ;
+  dcterms:description "Textural rubbings to record tactile surface pattern."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-cb0f54fb
+  a natcurric:Example ;
+  dcterms:description "Using soft and hard brushes with different dilutions of paint."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-cbe1abf5
+  a natcurric:Example ;
+  dcterms:description "Additive processes such as building clay to form pinch pots."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-ccce53ad
+  a natcurric:Example ;
+  dcterms:description "Features typical of a traditional discipline might include convention or imitation."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-cddd4892
+  a natcurric:Example ;
+  dcterms:description "Folding, cutting and basic joining of surfaces and elements when sculpting with paper."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-ce82f0eb
+  a natcurric:Example ;
+  dcterms:description "Considering the ways in which people and cultures are represented in art, craft and design."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-d03552e4
+  a natcurric:Example ;
+  dcterms:description "Priming, underpainting, and layering to suggest depth with acrylic paint."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-d5f15d54
+  a natcurric:Example ;
+  dcterms:description "Exploring how paint moves, how paper tears or how clay responds to touch."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-d7068dae
+  a natcurric:Example ;
+  dcterms:description "Using repetition to reinforce a message."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-d7bcf5c6
+  a natcurric:Example ;
+  dcterms:description "The qualities of colour, pattern, texture, line, shape, form and space."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-d9dd2634
+  a natcurric:Example ;
+  dcterms:description "Mixing primary colours when painting."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-dafe96c9
+  a natcurric:Example ;
+  dcterms:description "Curling and folding paper to create texture."@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-e31a7f22
+  a natcurric:Example ;
+  dcterms:description "Reduction printing with accurate registration."@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-e329da23
+  a natcurric:Example ;
+  dcterms:description "Blending chalks when drawing."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-e526a0bb
+  a natcurric:Example ;
+  dcterms:description "Selecting found objects to press into clay."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-e838406c
+  a natcurric:Example ;
+  dcterms:description "Presenting a subject as confrontational through composition of limbs, gaze and posture."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-ec6e0a49
+  a natcurric:Example ;
+  dcterms:description "The influence of the natural world on makers and their works."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-f077004d
+  a natcurric:Example ;
+  dcterms:description "This can include traditional materials like water-based paints, pencils or inks, and more unconventional materials like plant dyes, food packaging or mud."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-f526b5f4
+  a natcurric:Example ;
+  dcterms:description "Using effective bending and forming techniques to shape wire sculpture."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-fd689b06
+  a natcurric:Example ;
+  dcterms:description "Drawing on location; with continuous line; with innovative media; for extended periods or in short expressive bursts."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-ffc4d7dc
+  a natcurric:Example ;
+  dcterms:description "Modelling foil into the shape of an animal."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:guidance-732db73c
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Formal analysis involves attributing symbolic meaning to physical features, for example the scale of an artwork, the composition of a design, or the surface pattern of a woven textile. Narrative analysis involves interpreting the stories or metaphors an artwork suggests."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-7b7c5ff0
+  a natcurric:SupportingGuidance ;
+  dcterms:description "A broad range of artists, craftspeople and designers includes those who collectively reflect different demographic, socio-economic or cultural backgrounds; and different types of practice."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-7c2ff394
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Tools, materials and methods of recording may be adapted to enable pupils to investigate and demonstrate the intended artistic knowledge and skill."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-7c72ebc7
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Tools, materials and methods of recording may be adapted to enable pupils to investigate and demonstrate the intended artistic knowledge and skill."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-aab9539c
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Sketchbooks can be in book form or another simple form that allows pupils to collate their recordings and ideas."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-ab62d6a4
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Tools, materials and methods of recording may be adapted to enable pupils to investigate and demonstrate the intended artistic knowledge and skill."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-b12f7c49
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Whilst pupils encounter a range of examples of others’ work across the key stage, a focused, purposeful selection of work promotes more insightful pupil engagement."@en ;
+  natcurric:guidancePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 2"@en .
+
+nat:guidance-c6dff891
+  a natcurric:SupportingGuidance ;
+  dcterms:description "A broad range of artists, craftspeople and designers includes those who collectively reflect different demographic, socio-economic or cultural backgrounds; and different kinds of traditional, modern or contemporary practice."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-cd3b8d52
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Whilst pupils encounter a range of examples of others’ work across the key stage, a focused, purposeful selection of different work promotes more insightful pupil engagement."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-d2ceaba2
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Whilst pupils encounter a range of examples of others’ work across the key stage, a focused, purposeful selection of work promotes more insightful pupil engagement."@en ;
+  natcurric:guidancePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 2"@en .
+
+nat:knowledge-taxonomy
+  a natcurric:KnowledgeTaxonomy ,
+    skos:ConceptScheme ;
+  dcterms:description "The concept scheme of the knowledge taxonomy of the national curriculum in England. Each discipline is a top concept, above its strands, sub-strands, content descriptors and sub-content descriptors."@en ;
+  skos:hasTopConcept nat:discipline-art-and-design ;
+  skos:prefLabel "Knowledge taxonomy of the national curriculum in England"@en .
+
+nat:strand-art-and-design-appreciation-and-analysis
+  a natcurric:Strand ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:discipline-art-and-design ;
+  skos:definition "Pupils develop critical engagement with a broad range of art, craft and design. Through practical and other experiences, pupils learn about intention, purpose and meaning and how these are communicated, and consider the cultural, historical and personal contexts in which work is made."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:substrand-appreciation-and-analysis-abf00daf ;
+  skos:prefLabel "Appreciation and analysis"@en .
+
+nat:strand-art-and-design-creative-practice
+  a natcurric:Strand ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:discipline-art-and-design ;
+  skos:definition "Pupils observe with care and curiosity, gather and record inspiration, and develop ideas in sketchbooks. Their understanding and control of materials, techniques and processes are developed through experimentation and purposeful practice. Pupils learn to reflect on their work, adapt their approach and persevere. Together, this progression of practical knowledge and skill empowers pupils’ creative practice, enabling them to make increasingly independent choices to bring their ideas to life."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:substrand-developing-ideas-a78973ce ,
+    nat:substrand-making-creative-work-717866a6 ;
+  skos:prefLabel "Creative practice"@en .
+
+nat:subcontentdescriptor-analysing-and-interpreting-what-they-observe-and-experience-0f01405c
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-0a89b429 ,
+    nat:example-14d6e002 ,
+    nat:example-1cf768af ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-seek-out-and-record-subjects-or-ideas-that-inspire-further-f478a19e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "analysing and interpreting what they observe and experience"@en .
+
+nat:subcontentdescriptor-applying-both-common-and-unconventional-processes-2f4223be
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-understand-and-experiment-with-a-range-of-2d-and-3d-845c5945 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "applying both common and unconventional processes"@en .
+
+nat:subcontentdescriptor-applying-formal-and-narrative-analysis-aac5debd
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-732db73c ;
+  skos:broader nat:contentdescriptor-analyse-respond-to-and-critique-the-work-practices-and-4554345a ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "applying formal and narrative analysis"@en .
+
+nat:subcontentdescriptor-choosing-materials-and-tools-carefully-and-applying-eb288c40
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-6a943e3b ,
+    nat:example-7b3882ef ,
+    nat:example-e526a0bb ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-express-themselves-with-increasing-independence-and-control-d086aad1 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "choosing materials and tools carefully, and applying technique and process purposefully to realise creative intentions"@en .
+
+nat:subcontentdescriptor-combining-materials-and-techniques-a82c3a26
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-15d3e65c ,
+    nat:example-6f6d45ca ,
+    nat:example-705b245d ,
+    nat:example-aec6ca5f ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-understand-and-experiment-with-a-range-of-2d-and-3d-845c5945 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "combining materials and techniques"@en .
+
+nat:subcontentdescriptor-considering-how-their-making-process-relates-to-the-c5877e64
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-reflect-on-their-making-and-recognise-how-their-practice-is-0cfdd2e3 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "considering how their making process relates to the practices of other artists, craftspeople and designers working in the creative industries"@en .
+
+nat:subcontentdescriptor-considering-how-they-communicate-visual-or-sensory-1fdf6925
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-30b6266d ,
+    nat:example-38f3dab6 ,
+    nat:example-413fa118 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-develop-an-understanding-of-a-range-of-techniques-and-90d8cbd1 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "considering how they communicate visual or sensory information"@en .
+
+nat:subcontentdescriptor-considering-the-influence-of-historical-cultural-4e25c6a9
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-3be427d7 ,
+    nat:example-785b4c41 ,
+    nat:example-b314345a ,
+    nat:example-ec6e0a49 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-analyse-respond-to-and-critique-the-work-practices-and-4554345a ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "considering the influence of historical, cultural, technological, environmental and personal contexts"@en .
+
+nat:subcontentdescriptor-considering-the-visual-and-other-sensory-language-they-are-99dc215a
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-3c578f82 ,
+    nat:example-7a01c024 ,
+    nat:example-7e49ac70 ,
+    nat:example-d7068dae ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-express-themselves-with-increasing-independence-and-control-d086aad1 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "considering the visual and other sensory language they are using"@en .
+
+nat:subcontentdescriptor-considering-their-potential-to-meet-expressive-and-creative-7d981c8a
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-17a94e49 ,
+    nat:example-23d27f44 ,
+    nat:example-2e7786a6 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-develop-an-understanding-of-a-range-of-techniques-and-90d8cbd1 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "considering their potential to meet expressive and creative intent"@en .
+
+nat:subcontentdescriptor-curating-and-presenting-their-work-and-responding-to-23eb6f9e
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-48c04d99 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-reflect-on-their-making-and-recognise-how-their-practice-is-0cfdd2e3 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "curating and presenting their work, and responding to feedback"@en .
+
+nat:subcontentdescriptor-demonstrating-control-and-proficiency-1d0ce5be
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-61f44644 ,
+    nat:example-6697b3c3 ,
+    nat:example-6bbf4822 ,
+    nat:example-e31a7f22 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-produce-their-own-creative-work-realising-ideas-with-ff3d677f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "demonstrating control and proficiency"@en .
+
+nat:subcontentdescriptor-describing-how-creative-decisions-influenced-their-outcomes-47b4d61c
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-reflect-on-their-making-and-recognise-how-their-practice-is-0cfdd2e3 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "describing how creative decisions influenced their outcomes"@en .
+
+nat:subcontentdescriptor-developing-awareness-of-sustainable-and-ethical-working-f34b0710
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-0e07ca37 ,
+    nat:example-aa546c2c ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-understand-and-experiment-with-a-range-of-2d-and-3d-845c5945 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "developing awareness of sustainable and ethical working practices"@en .
+
+nat:subcontentdescriptor-developing-ideas-and-observations-in-diverse-creative-ways-a41dd161
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-a-range-of-approaches-to-review-and-extend-their-e1153f33 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "developing ideas and observations in diverse creative ways"@en .
+
+nat:subcontentdescriptor-discussing-what-they-can-see-and-sense-dccd4fb0
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-engage-with-the-work-of-a-broad-range-of-artists-38a85381 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "discussing what they can see and sense"@en .
+
+nat:subcontentdescriptor-drawing-and-mark-making-e1501d53
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-2c9dba5b ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-explore-a-range-of-techniques-and-processes-including-but-1b4d1160 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "drawing and mark-making"@en .
+
+nat:subcontentdescriptor-explaining-and-adapting-their-creative-choices-35999e09
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-make-their-own-creative-work-and-share-their-ideas-c454fb86 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "explaining and adapting their creative choices"@en .
+
+nat:subcontentdescriptor-gathering-and-collating-images-and-objects-that-interest-or-f9ca269f
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-record-ideas-and-experiences-by-e83236d5 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "gathering and collating images and objects that interest or inspire them"@en .
+
+nat:subcontentdescriptor-identifying-the-effects-of-tools-techniques-materials-and-a73867ee
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-analyse-respond-to-and-critique-the-work-practices-and-4554345a ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "identifying the effects of tools, techniques, materials and processes used"@en .
+
+nat:subcontentdescriptor-identifying-what-was-learned-during-the-making-process-76d30dfc
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-reflect-on-their-making-and-recognise-how-their-practice-is-0cfdd2e3 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "identifying what was learned during the making process"@en .
+
+nat:subcontentdescriptor-investigating-how-meaning-ideas-and-intentions-are-e80330cb
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-8ad358d9 ,
+    nat:example-c0519ec2 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-engage-with-and-analyse-the-work-and-practices-of-a-broad-262e80fd ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "investigating how meaning, ideas and intentions are communicated"@en .
+
+nat:subcontentdescriptor-making-creative-choices-to-deliver-visual-sensory-narrative-36b07cc6
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-88bbe230 ,
+    nat:example-91c0409b ,
+    nat:example-e838406c ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-produce-their-own-creative-work-realising-ideas-with-ff3d677f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "making creative choices to deliver visual, sensory, narrative and emotive effects"@en .
+
+nat:subcontentdescriptor-making-links-between-works-and-connections-to-their-own-47fe30c6
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-analyse-respond-to-and-critique-the-work-practices-and-4554345a ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "making links between works, and connections to their own"@en .
+
+nat:subcontentdescriptor-manipulating-2d-materials-35a3dfae
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-1972f4b2 ,
+    nat:example-7f867c57 ,
+    nat:example-a97254f7 ,
+    nat:example-cb0f54fb ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-manipulate-and-transform-materials-creatively-and-with-e0956106 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "manipulating 2D materials"@en .
+
+nat:subcontentdescriptor-manipulating-shaping-constructing-and-joining-materials-e8d1c168
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-9fdb5845 ,
+    nat:example-cddd4892 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-explore-a-range-of-techniques-and-processes-including-but-1b4d1160 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "manipulating, shaping, constructing and joining materials"@en .
+
+nat:subcontentdescriptor-noticing-detail-describing-features-and-working-from-life-11829b2d
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-record-ideas-and-experiences-by-e83236d5 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "noticing detail, describing features and working from life and other sources"@en .
+
+nat:subcontentdescriptor-observing-and-recording-visual-and-other-sensory-dd3b76aa
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-d7bcf5c6 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-record-observations-and-review-test-and-refine-ideas-by-0bf9f0f6 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "observing and recording visual and other sensory information from life and other sources"@en .
+
+nat:subcontentdescriptor-practically-exploring-how-the-work-might-have-been-made-fc11a946
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-9c6c674c ,
+    nat:example-ac673a41 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-engage-with-the-work-of-a-broad-range-of-artists-38a85381 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "practically exploring how the work might have been made"@en .
+
+nat:subcontentdescriptor-practically-exploring-the-tools-techniques-materials-and-287a4c1e
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-engage-with-and-analyse-the-work-and-practices-of-a-broad-262e80fd ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "practically exploring the tools, techniques, materials and processes used"@en .
+
+nat:subcontentdescriptor-purposefully-selecting-observations-and-ideas-to-develop-14524e3e
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-a-range-of-approaches-to-review-and-extend-their-e1153f33 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "purposefully selecting observations and ideas to develop further"@en .
+
+nat:subcontentdescriptor-selecting-and-applying-materials-tools-techniques-and-efd0d8fd
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-678132e0 ,
+    nat:example-a7e2cdb1 ,
+    nat:example-a977c8f1 ,
+    nat:example-e329da23 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-make-their-own-creative-work-and-share-their-ideas-c454fb86 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "selecting and applying materials, tools, techniques and processes"@en .
+
+nat:subcontentdescriptor-selecting-and-collating-images-and-objects-to-study-further-b97c3e8a
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-record-observations-and-review-test-and-refine-ideas-by-0bf9f0f6 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "selecting and collating images and objects to study further"@en .
+
+nat:subcontentdescriptor-selecting-from-and-developing-original-and-imaginative-ideas-8c1bc53f
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-express-themselves-with-increasing-independence-and-control-d086aad1 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "selecting from and developing original and imaginative ideas"@en .
+
+nat:subcontentdescriptor-sharing-their-work-with-others-e36917fe
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-make-their-own-creative-work-and-share-their-ideas-c454fb86 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "sharing their work with others"@en .
+
+nat:subcontentdescriptor-transforming-3d-materials-physically-and-structurally-22653e0c
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-46893d7f ,
+    nat:example-b3b6aff0 ,
+    nat:example-cbe1abf5 ,
+    nat:example-dafe96c9 ,
+    nat:example-ffc4d7dc ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-manipulate-and-transform-materials-creatively-and-with-e0956106 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "transforming 3D materials physically and structurally"@en .
+
+nat:subcontentdescriptor-using-a-range-of-tools-5f2961d0
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-1bbcc8ac ,
+    nat:example-28a70b1e ,
+    nat:example-b63d3ed0 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-explore-a-range-of-techniques-and-processes-including-but-1b4d1160 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "using a range of tools"@en .
+
+nat:subcontentdescriptor-using-colour-and-colour-mixing-c0220fc7
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-bbc83155 ,
+    nat:example-d9dd2634 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-explore-a-range-of-techniques-and-processes-including-but-1b4d1160 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "using colour and colour-mixing"@en .
+
+nat:subcontentdescriptor-using-drawing-and-other-techniques-to-invent-and-investigate-8c214ce3
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-47b91943 ,
+    nat:example-7a026035 ,
+    nat:example-c7131a34 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-record-observations-and-review-test-and-refine-ideas-by-0bf9f0f6 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "using drawing and other techniques to invent and investigate"@en .
+
+nat:subcontentdescriptor-using-drawing-and-other-techniques-to-visualise-and-deepen-92db6e92
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-fd689b06 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-seek-out-and-record-subjects-or-ideas-that-inspire-further-f478a19e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "using drawing and other techniques to visualise and deepen understanding of subjects and ideas"@en .
+
+nat:subcontentdescriptor-using-drawing-for-different-purposes-06dd53f1
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-7eb962ab ,
+    nat:example-90161505 ,
+    nat:example-bd5de93e ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-record-ideas-and-experiences-by-e83236d5 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "using drawing for different purposes"@en .
+
+nat:subcontentdescriptor-using-materials-techniques-and-processes-with-purpose-81e84a24
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-95e74a55 ,
+    nat:example-986ffb6f ,
+    nat:example-d03552e4 ,
+    nat:example-f526b5f4 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-produce-their-own-creative-work-realising-ideas-with-ff3d677f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "using materials, techniques and processes with purpose"@en .
+
+nat:subcontentdescriptor-using-sketchbooks-18c3ae40
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-aab9539c ;
+  skos:broader nat:contentdescriptor-record-ideas-and-experiences-by-e83236d5 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "using sketchbooks"@en .
+
+nat:subcontentdescriptor-using-sketchbooks-to-collate-and-record-ideas-f9834082
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-record-observations-and-review-test-and-refine-ideas-by-0bf9f0f6 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "using sketchbooks to collate and record ideas"@en .
+
+nat:substrand-appreciation-and-analysis-abf00daf
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-art-and-design-appreciation-and-analysis ;
+  skos:definition "Pupils develop critical engagement with a breadth of art, craft and design. Through practical and other experiences, pupils learn about intention, purpose and meaning and how these are communicated, and consider the cultural, historical and personal contexts in which work is made."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-analyse-respond-to-and-critique-the-work-practices-and-4554345a ,
+    nat:contentdescriptor-consider-purpose-audience-and-context-and-how-these-impact-b1d59741 ,
+    nat:contentdescriptor-discuss-where-and-why-works-of-art-craft-and-design-are-made-98456fb0 ,
+    nat:contentdescriptor-engage-with-and-analyse-the-work-and-practices-of-a-broad-262e80fd ,
+    nat:contentdescriptor-engage-with-the-work-of-a-broad-range-of-artists-38a85381 ,
+    nat:contentdescriptor-recognise-features-typical-of-a-range-of-traditional-modern-8a57c4f0 ;
+  skos:prefLabel "Appreciation and analysis"@en .
+
+nat:substrand-developing-ideas-a78973ce
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-art-and-design-creative-practice ;
+  skos:definition "Pupils learn to process and respond creatively to what they observe and experience. They gather, record and test ideas, including by using drawing, developing their observation and communication. Pupils collect and select images and other media that inspire them to inform their own creative work, and use sketchbooks and other methods to develop their ideas."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-record-ideas-and-experiences-by-e83236d5 ,
+    nat:contentdescriptor-record-observations-and-review-test-and-refine-ideas-by-0bf9f0f6 ,
+    nat:contentdescriptor-seek-out-and-record-subjects-or-ideas-that-inspire-further-f478a19e ,
+    nat:contentdescriptor-use-a-range-of-approaches-to-review-and-extend-their-e1153f33 ;
+  skos:prefLabel "Developing ideas"@en .
+
+nat:substrand-making-creative-work-717866a6
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-art-and-design-creative-practice ;
+  skos:definition "Pupils explore and experiment with the properties and potential of materials, techniques and processes, developing technical and expressive confidence and control. They select and apply materials, techniques and processes purposefully to realise their creative intent through making. They reflect on their choices, adapting their work and sharing it with others."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-develop-an-understanding-of-a-range-of-techniques-and-90d8cbd1 ,
+    nat:contentdescriptor-explore-a-range-of-techniques-and-processes-including-but-1b4d1160 ,
+    nat:contentdescriptor-explore-and-handle-a-range-of-2d-and-3d-materials-2d756bbc ,
+    nat:contentdescriptor-express-themselves-with-increasing-independence-and-control-d086aad1 ,
+    nat:contentdescriptor-make-their-own-creative-work-and-share-their-ideas-c454fb86 ,
+    nat:contentdescriptor-manipulate-and-transform-materials-creatively-and-with-e0956106 ,
+    nat:contentdescriptor-produce-their-own-creative-work-realising-ideas-with-ff3d677f ,
+    nat:contentdescriptor-reflect-and-adapt-throughout-the-making-process-identifying-051936b3 ,
+    nat:contentdescriptor-reflect-on-their-making-and-recognise-how-their-practice-is-0cfdd2e3 ,
+    nat:contentdescriptor-understand-and-experiment-with-a-range-of-2d-and-3d-845c5945 ;
+  skos:prefLabel "Making creative work"@en .

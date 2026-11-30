@@ -1,0 +1,247 @@
+@prefix natcurric: <https://nationalcurriculum.uk/def/natcurric/> .
+@prefix nat: <https://nationalcurriculum.uk/id/2028/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+# =========================================================================
+# Draft national curriculum in England (2028) - History programme structure
+# =========================================================================
+
+<https://nationalcurriculum.uk/id/2028/history-programme-structure>
+  a owl:Ontology ;
+  dc:title "Draft national curriculum in England (2028) - History programme structure"@en ;
+  dcterms:created "2026-11-30"^^xsd:date ;
+  dcterms:creator <https://www.gov.uk/government/organisations/department-for-education> ;
+  dcterms:description "History programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isPartOf <https://nationalcurriculum.uk/id/dataset/2028/history-programme-structure> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:license <http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> ;
+  dcterms:modified "2026-11-30T14:07:37Z"^^xsd:dateTime ;
+  dcterms:rights "Crown copyright"@en ;
+  owl:imports <https://nationalcurriculum.uk/def/natcurric> ,
+    nat:curriculum ,
+    nat:history-knowledge-taxonomy ,
+    nat:temporal-structure ;
+  owl:versionIRI <https://nationalcurriculum.uk/id/2028/history-programme-structure/0.1.0> ;
+  owl:versionInfo "0.1.0" ;
+  rdfs:comment "History programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  rdfs:label "Draft national curriculum in England (2028) - History programme structure"@en .
+
+nat:aim-history-0415b0f1
+  a natcurric:Aim ;
+  natcurric:aimPosition "5"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "understand historical enquiry and its products: how to frame historically valid questions; how to think critically about the creation and curation of sources; how to establish evidence for claims using sources; how to read historical scholarship; why contrasting arguments and interpretations of the past have been constructed; and why people attribute historical significance differently"@en .
+
+nat:aim-history-0595faa8
+  a natcurric:Aim ;
+  natcurric:aimPosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "gain a historically grounded understanding of abstract terms, such as ‘civilisation’, ‘democracy’, ‘empire’, ‘guild’, ‘migration’, ‘parliament’, ‘peasantry’ and ‘ritual’ such that varied and extended texts, including historical scholarship, can be read with fluency and enjoyment"@en .
+
+nat:aim-history-44206c3b
+  a natcurric:Aim ;
+  natcurric:aimPosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "know and understand aspects of the history of the wider world, including: the nature of ancient civilisations; the expansion and dissolution of empires; characteristic features of world societies; and how humans and the environment have interacted"@en .
+
+nat:aim-history-aa6c36dd
+  a natcurric:Aim ;
+  natcurric:aimPosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "construct oral and written narratives and arguments in response to historical enquiry questions by using the historical concepts of cause, consequence, continuity and change, similarity and difference to make connections, draw contrasts and analyse trends, thereby strengthening critical historical reasoning along with speaking, listening and writing skills"@en .
+
+nat:aim-history-d7e6cc7c
+  a natcurric:Aim ;
+  natcurric:aimPosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "know and understand the history of these islands from the earliest times to the present day, including how diverse people’s lives have shaped Britain, and how Britain and the wider world have interacted and shaped each other"@en .
+
+nat:aim-history-ddfbf21c
+  a natcurric:Aim ;
+  natcurric:aimPosition "6"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "gain historical perspective by developing thorough chronological knowledge and by making connections across differing contexts, including local, regional, national and international history; cultural, economic, environmental, military, political, religious and social history; and short- and long-term timescales"@en .
+
+nat:contentgroup-ks1-history-key-stage-1-substantive-knowledge-70d127c5
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-a-selection-of-events-or-changes-in-periods-beyond-living-ef126b2e ,
+    nat:contentdescriptor-aspects-of-change-within-living-memory-890953f5 ,
+    nat:contentdescriptor-aspects-of-local-history-through-stories-of-local-40cd168f ,
+    nat:contentdescriptor-individuals-from-contrasting-past-periods-and-settings-f675c78f ;
+  natcurric:includesStrandOrSubStrand nat:substrand-key-stage-1-substantive-knowledge-70d127c5 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-history ;
+  rdfs:label "History Key Stage 1 - Key stage 1 substantive knowledge"@en .
+
+nat:contentgroup-ks1-history-strand-history-disciplinary-knowledge-in-history
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-ask-and-answer-questions-about-the-past-and-about-sources-12f5bad9 ,
+    nat:contentdescriptor-different-types-of-sources-including-artefacts-and-d4d5d270 ,
+    nat:contentdescriptor-select-and-organise-information-to-produce-accounts-of-the-76879f62 ,
+    nat:contentdescriptor-use-language-for-talking-about-the-passing-of-time-time-6d846803 ;
+  natcurric:includesStrandOrSubStrand nat:strand-history-disciplinary-knowledge-in-history ;
+  natcurric:isContentGroupOf nat:scheme-ks1-history ;
+  rdfs:label "History Key Stage 1 - Disciplinary knowledge in history"@en .
+
+nat:contentgroup-ks2-history-an-historical-topic-or-theme-in-british-history-spanning-2a8b27ee
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-an-historical-topic-or-theme-in-british-history-spanning-ad43524f ;
+  natcurric:includesStrandOrSubStrand nat:substrand-an-historical-topic-or-theme-in-british-history-spanning-2a8b27ee ;
+  natcurric:isContentGroupOf nat:scheme-ks2-history ;
+  rdfs:label "History Key Stage 2 - An historical topic or theme in British history spanning pre- and post-11th century"@en .
+
+nat:contentgroup-ks2-history-britains-invaders-and-settlers-from-the-iron-age-to-the-a5f78ec4
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-britains-invaders-and-settlers-from-the-iron-age-to-the-1041ae64 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-britains-invaders-and-settlers-from-the-iron-age-to-the-a5f78ec4 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-history ;
+  rdfs:label "History Key Stage 2 - Britain’s invaders and settlers from the Iron Age to the 11th century"@en .
+
+nat:contentgroup-ks2-history-iron-age-empires-of-the-mediterranean-north-africa-and-the-14255512
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-iron-age-empires-of-the-mediterranean-north-africa-and-the-bab82d7f ;
+  natcurric:includesStrandOrSubStrand nat:substrand-iron-age-empires-of-the-mediterranean-north-africa-and-the-14255512 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-history ;
+  rdfs:label "History Key Stage 2 - Iron Age empires of the Mediterranean, North Africa and the Middle East"@en .
+
+nat:contentgroup-ks2-history-strand-history-disciplinary-knowledge-in-history
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-organise-their-substantive-knowledge-to-answer-a-particular-bceb855b ,
+    nat:contentdescriptor-sources-and-their-uses-including-95776456 ,
+    nat:contentdescriptor-the-work-of-historians-and-archaeologists-including-8bc45f8d ,
+    nat:contentdescriptor-use-time-conventions-including-d30a1631 ;
+  natcurric:includesStrandOrSubStrand nat:strand-history-disciplinary-knowledge-in-history ;
+  natcurric:isContentGroupOf nat:scheme-ks2-history ;
+  rdfs:label "History Key Stage 2 - Disciplinary knowledge in history"@en .
+
+nat:contentgroup-ks2-history-the-dawn-of-civilisation-the-emergence-of-the-first-cities-20e5fef5
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-the-dawn-of-civilisation-the-emergence-of-the-first-cities-3c99ab03 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-the-dawn-of-civilisation-the-emergence-of-the-first-cities-20e5fef5 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-history ;
+  rdfs:label "History Key Stage 2 - The dawn of civilisation: the emergence of the first cities"@en .
+
+nat:contentgroup-ks2-history-the-first-humans-and-early-migrations-during-the-stone-and-8f86394c
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-the-first-humans-and-early-migrations-during-the-stone-and-1ddeb630 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-the-first-humans-and-early-migrations-during-the-stone-and-8f86394c ;
+  natcurric:isContentGroupOf nat:scheme-ks2-history ;
+  rdfs:label "History Key Stage 2 - The first humans and early migrations during the Stone and Bronze Ages in Britain"@en .
+
+nat:contentgroup-ks3-history-a-society-and-political-system-outside-the-continent-of-84276819
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-a-society-and-political-system-outside-the-continent-of-f66a5372 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-a-society-and-political-system-outside-the-continent-of-84276819 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-history ;
+  rdfs:label "History Key Stage 3 - A society and political system outside the continent of Europe, after c. 1600"@en .
+
+nat:contentgroup-ks3-history-an-historical-topic-or-theme-in-british-history-spanning-2e749628
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-an-historical-topic-or-theme-in-british-history-spanning-e99a63e1 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-an-historical-topic-or-theme-in-british-history-spanning-2e749628 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-history ;
+  rdfs:label "History Key Stage 3 - An historical topic or theme in British history, spanning pre- and post-11th century"@en .
+
+nat:contentgroup-ks3-history-britain-and-the-world-contested-power-and-colonial-f47d54f6
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-britain-and-the-world-contested-power-and-colonial-7848c830 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-britain-and-the-world-contested-power-and-colonial-f47d54f6 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-history ;
+  rdfs:label "History Key Stage 3 - Britain and the world: contested power and colonial expansion c. 1600 to c. 1820"@en .
+
+nat:contentgroup-ks3-history-britain-and-the-world-politics-ideas-industry-and-empire-c-ee98b6d6
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-britain-and-the-world-politics-ideas-industry-and-empire-c-e6a4ac91 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-britain-and-the-world-politics-ideas-industry-and-empire-c-ee98b6d6 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-history ;
+  rdfs:label "History Key Stage 3 - Britain and the world: politics, ideas, industry and empire c. 1820 to c. 1918"@en .
+
+nat:contentgroup-ks3-history-britain-europe-and-the-world-c-1918-to-the-present-36cca814
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-britain-europe-and-the-world-c-1918-to-the-present-pupils-680a842c ;
+  natcurric:includesStrandOrSubStrand nat:substrand-britain-europe-and-the-world-c-1918-to-the-present-36cca814 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-history ;
+  rdfs:label "History Key Stage 3 - Britain, Europe and the world c. 1918 to the present"@en .
+
+nat:contentgroup-ks3-history-britain-in-its-wider-world-contested-realms-connected-a97bd824
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-britain-in-its-wider-world-contested-realms-connected-03fbbb9a ;
+  natcurric:includesStrandOrSubStrand nat:substrand-britain-in-its-wider-world-contested-realms-connected-a97bd824 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-history ;
+  rdfs:label "History Key Stage 3 - Britain in its wider world: contested realms, connected peoples c. 1000 to c. 1250"@en .
+
+nat:contentgroup-ks3-history-britain-in-its-wider-world-ideas-people-and-goods-on-the-cf763c7f
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-britain-in-its-wider-world-ideas-people-and-goods-on-the-09d510d2 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-britain-in-its-wider-world-ideas-people-and-goods-on-the-cf763c7f ;
+  natcurric:isContentGroupOf nat:scheme-ks3-history ;
+  rdfs:label "History Key Stage 3 - Britain in its wider world: ideas, people and goods on the move c. 1250 to c. 1600"@en .
+
+nat:contentgroup-ks3-history-diverse-worlds-power-warfare-knowledge-and-culture-c-1100-def277e2
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-diverse-worlds-power-warfare-knowledge-and-culture-c-1100-946dc36d ;
+  natcurric:includesStrandOrSubStrand nat:substrand-diverse-worlds-power-warfare-knowledge-and-culture-c-1100-def277e2 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-history ;
+  rdfs:label "History Key Stage 3 - Diverse worlds: power, warfare, knowledge and culture c. 1100 to c. 1600"@en .
+
+nat:contentgroup-ks3-history-strand-history-disciplinary-knowledge-in-history
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-analyse-the-construction-of-interpretations-by-asking-and-8024ec59 ,
+    nat:contentdescriptor-different-ways-in-which-humans-in-society-interpret-and-47e4e015 ,
+    nat:contentdescriptor-select-and-arrange-content-when-constructing-their-own-64f6a195 ,
+    nat:contentdescriptor-some-contrasting-scholarly-interpretations-of-the-same-6283c048 ,
+    nat:contentdescriptor-sources-and-their-uses-including-b57e596f ;
+  natcurric:includesStrandOrSubStrand nat:strand-history-disciplinary-knowledge-in-history ;
+  natcurric:isContentGroupOf nat:scheme-ks3-history ;
+  rdfs:label "History Key Stage 3 - Disciplinary knowledge in history"@en .
+
+nat:scheme-ks1-history
+  a natcurric:Scheme ;
+  dcterms:description "Across key stage 1, pupils steadily expand their sense of time through widening circles of stories and sources. This begins with reflection on changes in their own lives and familiar contexts, then gradually expands to people and places before they were born and into periods beyond living memory, fostering awareness of different kinds of ‘a long time ago’. Through stories of grandparents and neighbours, streets and houses, parks and fields, pupils start to make sense of their world today. \n\nAs pupils’ temporal frames of reference expand, they learn a vocabulary of relative chronology such as ‘earlier’, ‘later’ and ‘long before we were born’. Meanwhile, expanding the geographical scope of stories broadens pupils’ sense of a vast and varied past. Through stories about Scotland, Wales and Ireland as well as England, the different parts of the British Isles begin to sound familiar. \n\nAs well as illustrating contrasting periods and societies, stories are chosen to illuminate varied spheres of human action, such as childcare, farming, inventing, ruling and exploring. Stories and pictures which are representative of the breadth of human experience ensure that pupils come to see history as the study of all peoples everywhere.\n\nFoundations for disciplinary understanding are laid. Pupils make comparisons between settings and discuss how and why things happened. As they explore stories of the past, pupils encounter a variety of sources. Whether old photographs, domestic objects or local buildings, sources are used to feed curiosity, to encourage questions and to reveal how things change or stay the same over time."@en ;
+  natcurric:coversKeyStage nat:key-stage-1 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-history ;
+  rdfs:label "KS1 History"@en .
+
+nat:scheme-ks2-history
+  a natcurric:Scheme ;
+  dcterms:description "In key stage 2, pupils stay long enough with specific periods to enjoy seeing connections across time and space. Their knowledge of Stone Age ways of life and early migrations gives context for the emergence of farming and the first cities. They relate Britain’s stories to the wider worlds from which invaders and settlers came. Their study of the Greeks unlocks aspects of the Roman Empire and prepares pupils to understand Muslim Arab quests for knowledge. Pupils learn how new Iron Age religions – Christianity and Islam – disrupted old orders and changed customs, beliefs and government. By studying contrasting contemporary societies, pupils understand historians’ fascination with how civilisations were connected. \n\nPupils start to understand events and details within larger trajectories, such as the formation of England, the blending of customs by successive waves of settlers in Britain and Ireland, or the decline of empires. Smaller stories, told at human scale, give meaning to these bigger developments and to new abstract terms, such as ‘republic’, ‘chronicle’, ‘domestic’, ‘law’ or ‘persecution’. Pupils see these terms shifting meaning across settings, such as contrasting empires or types of slavery.\n\nPupils’ historical imaginations are fired by immersion in material culture: homes and kitchens, carts and camels, tablets and scrolls, temples and shrines. Studying the local historic environment enriches pupils’ practice of historical enquiry and their knowledge of British history. Learning how historians and archaeologists puzzle over sources to establish evidence for their enquiries brings disciplinary questions to life and teaches pupils to support their claims with care."@en ;
+  natcurric:coversKeyStage nat:key-stage-2 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-history ;
+  rdfs:label "KS2 History"@en .
+
+nat:scheme-ks3-history
+  a natcurric:Scheme ;
+  dcterms:description "The coherent knowledge base of key stage 2 prepares pupils to access the complexity of subsequent periods. Knowledge of how England’s nationhood, institutions and traditions were shaped by invasion, settlement and migration prepares pupils to learn about continuity and change in 11th century Britain and beyond. Knowledge of pre-11th century religious and economic transformations prepares pupils to make sense of subsequent encounters in trade, ideas, politics and warfare. \n\nAcross key stage 3, pupils make sense of diversity and connection, conflict and unity, union and devolution within the British Isles. They learn how the United Kingdom was formed, about the changing relationship of governments and peoples across the centuries and about the flows of goods, people and ideas that connected Britain with wider worlds. These wider worlds open up through study of indigenous societies. By studying history through contrasting lenses, such as economic, political, religious and technological, and contrasting scales, such as local, regional and national, pupils appreciate that different types of historical enquiry yield different types of insight. \n\nTeachers shape content through connected narratives and rigorous enquiry questions which give disciplinary direction to clusters of lessons. Pupils become practised at structuring extended answers to an enquiry question framed by a disciplinary concept. Drawing on historians’ practices, pupils learn how to use artefacts, oral history, indigenous tradition, landscape, documents, film and media. They learn how historians use source material to revise existing claims and make their accounts more representative. By studying interpretations of the past, pupils learn that disciplinary scholarship is only one way to make sense of the past and that people attribute historical significance in ever-changing ways."@en ;
+  natcurric:coversKeyStage nat:key-stage-3 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-history ;
+  rdfs:label "KS3 History"@en .
+
+nat:subject-history
+  a natcurric:Subject ;
+  natcurric:coversStrand nat:strand-history-disciplinary-knowledge-in-history ,
+    nat:strand-history-substantive-knowledge-in-history ;
+  natcurric:hasAim nat:aim-history-0415b0f1 ,
+    nat:aim-history-0595faa8 ,
+    nat:aim-history-44206c3b ,
+    nat:aim-history-aa6c36dd ,
+    nat:aim-history-d7e6cc7c ,
+    nat:aim-history-ddfbf21c ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSubjectOf nat:subjectgroup-history ;
+  natcurric:subjectRationale "A high-quality history education fires the imagination and inspires pupils’ curiosity to know more about the past. It gives pupils a robust knowledge and understanding of the history of Britain, of their own locality, and of the wider world, consequently enriching understanding of their own and others’ identities. Learning how Britain has been connected with the wider world, while also studying histories of peoples and civilisations in their own right, helps pupils to understand Britain’s past and how that relates to the present day. Through blends of depth and overview knowledge, including immersion in narratives, pupils gain the sense of period that helps them to access the complexity of the past. By studying a variety of sources and learning how to read historical scholarship, pupils deepen their disciplinary knowledge and come to enjoy the challenge of recognising, constructing and evaluating different types of argument and interpretation. These different aspects of substantive and disciplinary knowledge come together to enable pupils to think critically, ask perceptive questions and develop historical perspective. In all these ways, pupils gain the necessary context to examine the challenges of their time."@en ;
+  rdfs:label "History"@en .
+
+nat:subjectgroup-history
+  a natcurric:SubjectGroup ;
+  natcurric:coversDiscipline nat:discipline-history ;
+  natcurric:isSubjectGroupOf nat:national-curriculum ;
+  rdfs:label "History"@en .

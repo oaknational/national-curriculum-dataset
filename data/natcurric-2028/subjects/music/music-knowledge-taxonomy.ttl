@@ -1,0 +1,1892 @@
+@prefix natcurric: <https://nationalcurriculum.uk/def/natcurric/> .
+@prefix nat: <https://nationalcurriculum.uk/id/2028/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+# ======================================================================
+# Draft national curriculum in England (2028) - Music knowledge taxonomy
+# ======================================================================
+
+<https://nationalcurriculum.uk/id/2028/music-knowledge-taxonomy>
+  a owl:Ontology ;
+  dc:title "Draft national curriculum in England (2028) - Music knowledge taxonomy"@en ;
+  dcterms:created "2026-11-30"^^xsd:date ;
+  dcterms:creator <https://www.gov.uk/government/organisations/department-for-education> ;
+  dcterms:description "Music knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isPartOf <https://nationalcurriculum.uk/id/dataset/2028/music-knowledge-taxonomy> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:license <http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> ;
+  dcterms:modified "2026-11-30T14:07:37Z"^^xsd:dateTime ;
+  dcterms:rights "Crown copyright"@en ;
+  owl:imports <https://nationalcurriculum.uk/def/natcurric> ;
+  owl:versionIRI <https://nationalcurriculum.uk/id/2028/music-knowledge-taxonomy/0.1.0> ;
+  owl:versionInfo "0.1.0" ;
+  rdfs:comment "Music knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  rdfs:label "Draft national curriculum in England (2028) - Music knowledge taxonomy"@en .
+
+nat:contentdescriptor-amend-and-develop-musical-ideas-c7ba1456
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-improvising-composing-and-arranging-49be4f79 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-both-in-the-moment-and-over-time-f82fd49b ,
+    nat:subcontentdescriptor-using-digital-technologies-to-record-layer-edit-loop-and-c2adde42 ;
+  skos:prefLabel "amend and develop musical ideas:"@en .
+
+nat:contentdescriptor-apply-their-understanding-of-musical-elements-when-881fde42
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-listening-and-discovering-0b00634e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-dynamics-548f32a2 ,
+    nat:subcontentdescriptor-metre-tempo-and-rhythm-30714668 ,
+    nat:subcontentdescriptor-pitch-and-melody-1af54a29 ,
+    nat:subcontentdescriptor-structure-and-structural-devices-2ea69583 ,
+    nat:subcontentdescriptor-texture-f65757bb ,
+    nat:subcontentdescriptor-timbre-3d045008 ,
+    nat:subcontentdescriptor-tonality-and-harmony-including-major-minor-and-primary-and-f9e3bca2 ;
+  skos:prefLabel "apply their understanding of musical elements when performing, improvising, composing and arranging, and use musical vocabulary appropriate to the musical style, genre or tradition to describe:"@en .
+
+nat:contentdescriptor-arrange-pre-existing-and-original-material-f7c62fd9
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-improvising-composing-and-arranging-49be4f79 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-texturally-considering-the-density-and-layering-of-melodic-0226349e ,
+    nat:subcontentdescriptor-using-simple-forms-and-structures-cc1ff8ad ;
+  skos:prefLabel "arrange pre-existing and original material:"@en .
+
+nat:contentdescriptor-broaden-and-deepen-their-understanding-of-forms-of-notation-8935131f
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-notation-systems-f9dad26f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-analytical-listening-and-discussion-64b6dca9 ,
+    nat:subcontentdescriptor-improvising-composing-and-arranging-7328a993 ,
+    nat:subcontentdescriptor-practising-rehearsing-and-performing-41551ae3 ;
+  skos:prefLabel "broaden and deepen their understanding of forms of notation, through using staff notation, chord symbols, and other genre-appropriate notation systems to inform:"@en .
+
+nat:contentdescriptor-compare-and-contrast-examples-of-music-from-different-0807e2d6
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-b9e97210 ;
+  skos:broader nat:substrand-listening-and-discovering-0b00634e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "compare and contrast examples of music from different styles, genres and traditions, and develop an understanding of their musical characteristics"@en .
+
+nat:contentdescriptor-compose-fae4cedc
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-improvising-composing-and-arranging-49be4f79 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-harmonically-using-primary-and-secondary-chords-8e8e4eb3 ,
+    nat:subcontentdescriptor-melodically-by-continuing-and-developing-given-starting-90a00407 ,
+    nat:subcontentdescriptor-rhythmically-using-untuned-percussion-and-in-combination-b70a0f5f ,
+    nat:subcontentdescriptor-stylistically-in-keeping-with-a-given-style-or-genre-d9f47bf2 ,
+    nat:subcontentdescriptor-texturally-by-combining-melody-harmony-and-bass-lines-and-136ff128 ;
+  skos:prefLabel "compose:"@en .
+
+nat:contentdescriptor-connect-sound-with-symbol-by-using-visual-forms-of-pitch-7302a0aa
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-notation-systems-f9dad26f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "connect sound with symbol by using visual forms of pitch and rhythm, including single stave scores, when listening, singing and playing"@en .
+
+nat:contentdescriptor-copy-simple-rhythms-accurately-in-time-with-a-steady-pulse-d4496015
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-0b0fae3a ;
+  skos:broader nat:substrand-controlling-sound-5a3bde49 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "copy simple rhythms accurately, in time with a steady pulse"@en .
+
+nat:contentdescriptor-create-complete-compositions-using-both-acoustic-and-1185516e
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-improvising-composing-and-arranging-49be4f79 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "create complete compositions, using both acoustic and digital sound sources, that are shaped by a range of styles, genres and traditions"@en .
+
+nat:contentdescriptor-create-short-episodes-of-music-inspired-by-visual-images-03fe11c7
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-ec265d46 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-improvising-composing-and-arranging-49be4f79 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "create short episodes of music inspired by visual images, events or stories, through exploring, selecting and organising vocal and instrumental sounds"@en .
+
+nat:contentdescriptor-deepen-their-familiarity-with-an-increasing-range-of-13e221d0
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-listening-and-discovering-0b00634e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "deepen their familiarity with an increasing range of acoustic (orchestral and non-orchestral), electric and digital instruments, discover how timbre can be changed using specific instrumental techniques, and understand how and why instruments can be grouped into families"@en .
+
+nat:contentdescriptor-develop-a-deepening-understanding-of-the-purpose-and-fca6ac5a
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-purpose-place-and-people-0d758da1 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "develop a deepening understanding of the purpose and cultural context of the music that they experience through listening, performing and composing"@en .
+
+nat:contentdescriptor-develop-their-awareness-of-the-impact-of-musicians-490fae79
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-purpose-place-and-people-0d758da1 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "develop their awareness of the impact of musicians, individually and collectively, in the present day and in history, on community, society and the world"@en .
+
+nat:contentdescriptor-develop-their-singing-voice-by-09908b12
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-controlling-sound-5a3bde49 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-singing-short-pentatonic-songs-focusing-on-pitching-their-6d956559 ,
+    nat:subcontentdescriptor-singing-simple-songs-and-rounds-from-memory-exploring-the-ef2f827b ;
+  skos:prefLabel "develop their singing voice by:"@en .
+
+nat:contentdescriptor-develop-their-singing-voice-by-b0f28d8e
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-controlling-sound-5a3bde49 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-accessing-high-and-low-registers-72fad6b1 ,
+    nat:subcontentdescriptor-pitch-matching-411c02e9 ,
+    nat:subcontentdescriptor-singing-a-range-of-songs-in-unison-simple-harmony-and-three-5bae7abc ,
+    nat:subcontentdescriptor-warming-up-the-voice-f9c308f1 ;
+  skos:prefLabel "develop their singing voice by:"@en .
+
+nat:contentdescriptor-develop-their-singing-voice-by-e0644d14
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-controlling-sound-5a3bde49 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-learning-how-to-hold-their-own-line-when-singing-part-songs-9bcd5f5a ,
+    nat:subcontentdescriptor-pitching-their-voice-accurately-over-the-range-of-an-octave-84594918 ,
+    nat:subcontentdescriptor-singing-a-range-of-unison-songs-rounds-two-part-and-partner-2e4dc889 ,
+    nat:subcontentdescriptor-sustaining-a-melodic-line-breathing-at-the-end-of-phrases-44aaeb97 ;
+  skos:prefLabel "develop their singing voice by:"@en .
+
+nat:contentdescriptor-explore-how-musicians-past-and-present-have-made-an-impact-bd75ad69
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-bef82900 ;
+  skos:broader nat:substrand-purpose-place-and-people-0d758da1 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "explore how musicians, past and present, have made an impact on our world through their artistic contribution"@en .
+
+nat:contentdescriptor-explore-the-cultural-context-of-the-music-that-they-42816f8a
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-purpose-place-and-people-0d758da1 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "explore the cultural context of the music that they encounter, and recognise how it can be influenced by its social, historical and economic setting"@en .
+
+nat:contentdescriptor-explore-their-speaking-chanting-and-singing-voices-and-6cf75201
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-controlling-sound-5a3bde49 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "explore their speaking, chanting and singing voices, and become aware of which voice they are using"@en .
+
+nat:contentdescriptor-follow-musical-direction-when-working-in-an-ensemble-fa64d363
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-practising-rehearsing-and-performing-de67f14f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "follow musical direction when working in an ensemble"@en .
+
+nat:contentdescriptor-identify-and-describe-the-distinctive-musical-88754eeb
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-839057d5 ;
+  skos:broader nat:substrand-listening-and-discovering-0b00634e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "identify and describe the distinctive musical characteristics of a range of styles, genres and traditions"@en .
+
+nat:contentdescriptor-improvise-and-compose-melodies-that-feature-repetition-2aad8a56
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-improvising-composing-and-arranging-49be4f79 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "improvise and compose melodies that feature repetition, contrast and a sense of balance, developing understanding of phrasing and structure"@en .
+
+nat:contentdescriptor-improvise-and-memorise-short-pitch-patterns-using-89b94c2c
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-improvising-composing-and-arranging-49be4f79 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "improvise and memorise short pitch patterns using combinations of notes from the pentatonic scale, and join the patterns together to create longer melodic phrases"@en .
+
+nat:contentdescriptor-improvise-and-memorise-short-rhythmic-patterns-and-join-the-555c96f2
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-improvising-composing-and-arranging-49be4f79 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "improvise and memorise short rhythmic patterns, and join the patterns together to make longer rhythmic phrases"@en .
+
+nat:contentdescriptor-improvise-ee27fbc9
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-improvising-composing-and-arranging-49be4f79 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-melodic-lines-over-a-given-harmonic-framework-27e3d2e7 ,
+    nat:subcontentdescriptor-melodic-responses-as-part-of-conversational-exchanges-96ae854b ,
+    nat:subcontentdescriptor-rhythmic-patterns-in-time-with-an-accompaniment-43b763a1 ;
+  skos:prefLabel "improvise:"@en .
+
+nat:contentdescriptor-improvise-rhythmic-and-melodic-phrases-in-response-to-a-4d98a574
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-improvising-composing-and-arranging-49be4f79 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "improvise rhythmic and melodic phrases in response to a musical stimulus or visual image"@en .
+
+nat:contentdescriptor-improvise-short-repeating-rhythmic-patterns-ostinati-to-use-527f8f9e
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-improvising-composing-and-arranging-49be4f79 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "improvise short, repeating rhythmic patterns (ostinati) to use with familiar songs, developing understanding of tempo, rhythm and texture"@en .
+
+nat:contentdescriptor-listen-attentively-and-respond-with-increasing-awareness-d2a268ae
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-listening-and-discovering-0b00634e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "listen attentively and respond with increasing awareness and sensitivity to familiar and unfamiliar music, and be able to identify musical features and characteristics"@en .
+
+nat:contentdescriptor-listen-attentively-to-short-extracts-of-music-recognise-how-0cac835b
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-listening-and-discovering-0b00634e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-dynamics-loud-quiet-9e57f139 ,
+    nat:subcontentdescriptor-pitch-high-low-25030c87 ,
+    nat:subcontentdescriptor-rhythm-long-short-6061e478 ,
+    nat:subcontentdescriptor-tempo-fast-slow-95579ece ;
+  skos:prefLabel "listen attentively to short extracts of music, recognise how musical elements are used, and respond with musical vocabulary to the sounds that they hear, focusing on:"@en .
+
+nat:contentdescriptor-listen-attentively-using-musical-vocabulary-when-recalling-2da25c98
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-listening-and-discovering-0b00634e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-dynamics-timbre-and-texture-531903c3 ,
+    nat:subcontentdescriptor-pitch-and-melody-8f28ff18 ,
+    nat:subcontentdescriptor-pulse-metre-tempo-and-rhythm-f5c223e2 ,
+    nat:subcontentdescriptor-simple-structures-67b741e3 ;
+  skos:prefLabel "listen attentively, using musical vocabulary when recalling detail, and recognise how musical elements are used in different styles, genres and traditions, through focusing on:"@en .
+
+nat:contentdescriptor-maintain-a-steady-pulse-when-singing-familiar-songs-and-9ad639cf
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-5bb225cf ;
+  skos:broader nat:substrand-controlling-sound-5a3bde49 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "maintain a steady pulse when singing familiar songs and when listening to music"@en .
+
+nat:contentdescriptor-maintain-good-posture-when-singing-and-playing-c2c03861
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-practising-rehearsing-and-performing-de67f14f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "maintain good posture when singing and playing"@en .
+
+nat:contentdescriptor-make-improvements-to-the-way-they-sing-and-play-music-a2a206df
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-practising-rehearsing-and-performing-de67f14f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "make improvements to the way they sing and play music, through practising their own part and rehearsing with others"@en .
+
+nat:contentdescriptor-perform-in-a-range-of-settings-and-develop-their-f344432f
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-practising-rehearsing-and-performing-de67f14f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-how-to-manage-performance-nerves-and-excitement-8475813c ,
+    nat:subcontentdescriptor-how-to-present-well-prepared-performances-to-audiences-9aa1146e ,
+    nat:subcontentdescriptor-the-connection-between-rehearsal-and-performance-758349cb ;
+  skos:prefLabel "perform in a range of settings and develop their understanding of:"@en .
+
+nat:contentdescriptor-play-and-sing-in-ensembles-developing-their-awareness-of-8f3a8807
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-practising-rehearsing-and-performing-de67f14f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-how-to-listen-and-perform-musically-2be81785 ,
+    nat:subcontentdescriptor-how-to-work-collaboratively-in-pairs-and-as-part-of-an-7c5c1264 ;
+  skos:prefLabel "play and sing in ensembles, developing their awareness of:"@en .
+
+nat:contentdescriptor-practise-effectively-as-individuals-using-an-increasing-10fddb34
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-practising-rehearsing-and-performing-de67f14f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "practise effectively as individuals, using an increasing range of practice techniques and strategies to improve musical quality"@en .
+
+nat:contentdescriptor-prepare-short-songs-for-performance-refine-and-improve-c3620ded
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-practising-rehearsing-and-performing-de67f14f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "prepare short songs for performance, refine and improve their work, and convey the meaning of the music to an audience"@en .
+
+nat:contentdescriptor-prepare-songs-and-instrumental-music-for-performance-2c24ee56
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-practising-rehearsing-and-performing-de67f14f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "prepare songs and instrumental music for performance, maintain good posture and focus, and develop presentation skills that lead to effective communication with an audience"@en .
+
+nat:contentdescriptor-read-and-understand-how-staff-notation-represents-sound-by-5c9b539b
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-notation-systems-f9dad26f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-commonly-used-symbols-associated-with-musical-elements-e707ee3c ,
+    nat:subcontentdescriptor-note-and-rest-values-including-semibreves-minims-crotchets-404f56cd ,
+    nat:subcontentdescriptor-pitches-in-the-treble-clef-including-flats-and-sharps-950c75c9 ,
+    nat:subcontentdescriptor-simple-and-compound-time-signatures-012372fa ;
+  skos:prefLabel "read and understand how staff notation represents sound by recognising:"@en .
+
+nat:contentdescriptor-recognise-and-describe-rhythmic-and-melodic-devices-and-9b666f7d
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-5795669f ,
+    nat:example-9cb11339 ,
+    nat:example-b5dd7545 ,
+    nat:example-f9914090 ,
+    nat:example-fd819f8b ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-listening-and-discovering-0b00634e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "recognise and describe rhythmic and melodic devices, and understand how they are used in specific pieces of music"@en .
+
+nat:contentdescriptor-recognise-and-describe-the-role-of-music-in-a-variety-of-6ce5eec5
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-279159f2 ,
+    nat:example-2ecd93b5 ,
+    nat:example-de54d756 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-purpose-place-and-people-0d758da1 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "recognise and describe the role of music in a variety of contexts"@en .
+
+nat:contentdescriptor-recognise-by-sound-and-by-sight-a-range-of-musical-249e9a13
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-listening-and-discovering-0b00634e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "recognise, by sound and by sight, a range of musical instruments played in the classroom and by others in the school and the local community"@en .
+
+nat:contentdescriptor-recognise-how-musical-elements-can-be-combined-and-changed-682942bb
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-17e7c793 ,
+    nat:example-4a96930d ,
+    nat:example-4ba2fb5d ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-listening-and-discovering-0b00634e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "recognise how musical elements can be combined and changed in specific ways to convey feelings and create different moods"@en .
+
+nat:contentdescriptor-recognise-metre-by-ear-and-understand-that-it-can-be-60496ea6
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-3962d380 ;
+  skos:broader nat:substrand-notation-systems-f9dad26f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "recognise metre by ear, and understand that it can be represented using time-signatures"@en .
+
+nat:contentdescriptor-recognise-that-music-can-be-created-and-performed-both-45e0b1f6
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-purpose-place-and-people-0d758da1 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "recognise that music can be created and performed both acoustically and digitally, and explore examples of musicians using these means within their local community and the wider musical world"@en .
+
+nat:contentdescriptor-recognise-that-music-has-different-purposes-and-can-be-39459844
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-c669263d ;
+  skos:broader nat:substrand-purpose-place-and-people-0d758da1 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "recognise that music has different purposes and can be connected with specific activities, occasions and celebrations"@en .
+
+nat:contentdescriptor-recognise-the-connection-between-sound-and-symbol-by-d490c979
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-notation-systems-f9dad26f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-interpreting-notated-rhythm-patterns-that-include-crotchets-9e7c939b ,
+    nat:subcontentdescriptor-responding-with-sound-to-simple-graphic-scores-and-drawing-a7e069b3 ,
+    nat:subcontentdescriptor-singing-and-playing-notated-pitch-patterns-that-include-e6d0ccf6 ;
+  skos:prefLabel "recognise the connection between sound and symbol by:"@en .
+
+nat:contentdescriptor-recognise-the-timbres-and-playing-techniques-of-common-727955ce
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-listening-and-discovering-0b00634e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "recognise the timbres and playing techniques of common acoustic (orchestral and non-orchestral), electric and digital instruments, as well as voice types, specific to a variety of styles, genres and traditions, both individually and as part of an ensemble"@en .
+
+nat:contentdescriptor-respond-in-a-variety-of-ways-to-the-moods-emotions-and-1e950a0c
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-b28bde65 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-listening-and-discovering-0b00634e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "respond in a variety of ways to the moods, emotions and imagery evoked by specific pieces of music"@en .
+
+nat:contentdescriptor-respond-to-contrasting-styles-of-music-using-expressive-64134bb6
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-3ab8c4d1 ,
+    nat:example-7d98251b ,
+    nat:example-b349b521 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-listening-and-discovering-0b00634e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "respond to contrasting styles of music using expressive movement to capture and convey the character of the music"@en .
+
+nat:contentdescriptor-respond-to-simple-aural-and-visual-musical-directions-c88581d8
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-2cdd7401 ,
+    nat:example-5d691114 ,
+    nat:example-6ee7133f ,
+    nat:example-8d50ac0b ,
+    nat:example-c0363b5c ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-practising-rehearsing-and-performing-de67f14f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "respond to simple aural and visual musical directions"@en .
+
+nat:contentdescriptor-sing-and-play-melodies-using-treble-clef-staff-notation-64f61813
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-f20759f2 ;
+  skos:broader nat:substrand-notation-systems-f9dad26f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "sing and play melodies using treble clef staff notation, recognising note and rest values for minims, crotchets, quavers and semiquavers"@en .
+
+nat:contentdescriptor-take-both-lead-and-supporting-roles-in-small-and-large-ce4f449b
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-practising-rehearsing-and-performing-de67f14f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "take both lead and supporting roles in small and large ensembles"@en .
+
+nat:contentdescriptor-understand-how-music-can-be-improved-through-practising-and-e7e7a358
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-practising-rehearsing-and-performing-de67f14f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "understand how music can be improved through practising and rehearsing"@en .
+
+nat:contentdescriptor-understand-that-music-is-communicated-in-a-variety-of-ways-20a88785
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-notation-systems-f9dad26f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "understand that music is communicated in a variety of ways, including by ear, and that a range of notation systems have developed over time across different styles, genres and traditions to help musicians store and share musical ideas"@en .
+
+nat:contentdescriptor-use-appropriate-techniques-for-playing-classroom-percussion-8ae4b1a3
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-1daf65b0 ,
+    nat:example-cd3c1a4c ,
+    nat:example-e8e910bb ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-controlling-sound-5a3bde49 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "use appropriate techniques for playing classroom percussion instruments"@en .
+
+nat:contentdescriptor-use-digital-technologies-for-generating-and-playing-back-b06606ae
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-improvising-composing-and-arranging-49be4f79 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "use digital technologies for generating and playing back musical ideas, modifying and refining those ideas in response to what they hear"@en .
+
+nat:contentdescriptor-use-digital-technologies-for-recording-and-playing-back-98ea283d
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-improvising-composing-and-arranging-49be4f79 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "use digital technologies for recording and playing back their musical ideas, commenting on the musical effect of what they have created"@en .
+
+nat:contentdescriptor-use-digital-technologies-including-sequencing-and-notation-add64201
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-controlling-sound-5a3bde49 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-recording-in-a-digital-audio-workstation-6ce4df72 ,
+    nat:subcontentdescriptor-using-editing-tools-to-amend-pitch-and-rhythm-and-to-7ebc895e ;
+  skos:prefLabel "use digital technologies, including sequencing and notation software, for creating and amending music by:"@en .
+
+nat:contentdescriptor-use-digital-technologies-to-record-amend-store-and-fdc74eaf
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-48526b84 ;
+  skos:broader nat:substrand-notation-systems-f9dad26f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-in-sound-through-audio-and-midi-input-a1d34e56 ,
+    nat:subcontentdescriptor-visually-through-midi-editing-and-parameter-controls-78b09107 ;
+  skos:prefLabel "use digital technologies to record, amend, store and communicate their musical ideas and intentions:"@en .
+
+nat:contentdescriptor-use-digital-technologies-to-record-and-amend-musical-ideas-20534e3c
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-5e23325b ;
+  skos:broader nat:substrand-notation-systems-f9dad26f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "use digital technologies to record and amend musical ideas"@en .
+
+nat:contentdescriptor-use-instrument-appropriate-techniques-for-playing-tuned-and-68be7a54
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-f0a22ea1 ;
+  skos:broader nat:substrand-controlling-sound-5a3bde49 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-controlling-pulse-rhythm-and-pitch-simultaneously-when-0d3f87db ,
+    nat:subcontentdescriptor-controlling-the-expressive-elements-of-dynamics-tempo-and-d142dd80 ,
+    nat:subcontentdescriptor-playing-by-ear-and-from-appropriate-notations-24bd1e5a ,
+    nat:subcontentdescriptor-playing-individually-and-as-part-of-an-ensemble-keeping-in-418cb2e6 ;
+  skos:prefLabel "use instrument-appropriate techniques for playing tuned and untuned instruments, and develop musical accuracy and fluency by:"@en .
+
+nat:contentdescriptor-use-live-instrumentation-and-digital-technologies-to-01a7cb35
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-5695ae7d ,
+    nat:example-759e2f8e ,
+    nat:example-7eb0e2b5 ,
+    nat:example-bb4a499d ,
+    nat:example-de4e54f3 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-controlling-sound-5a3bde49 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-learning-essential-hand-shapes-and-playing-techniques-for-c5b21590 ,
+    nat:subcontentdescriptor-understanding-how-an-instruments-design-and-layout-relates-22b112e2 ;
+  skos:prefLabel "use live instrumentation and digital technologies to rehearse, perform, improvise, compose and arrange, including:"@en .
+
+nat:contentdescriptor-use-repetition-and-contrast-effectively-when-improvising-b2f1a708
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-improvising-composing-and-arranging-49be4f79 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "use repetition and contrast effectively when improvising and combining patterns"@en .
+
+nat:contentdescriptor-work-collaboratively-with-others-in-sound-improvising-fa22d970
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-f5dcbaad ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-ea61b6bb ;
+  skos:broader nat:substrand-improvising-composing-and-arranging-49be4f79 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "work collaboratively with others in sound, improvising, composing, arranging and refining short multi-layered pieces in response to a musical, visual or written stimulus"@en .
+
+nat:discipline-music
+  a natcurric:Discipline ,
+    skos:Concept ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:strand-music-communicating-and-sharing ,
+    nat:strand-music-creating-and-shaping ,
+    nat:strand-music-listening-and-discovering ;
+  skos:prefLabel "Music"@en ;
+  skos:topConceptOf nat:knowledge-taxonomy .
+
+nat:example-17e7c793
+  a natcurric:Example ;
+  dcterms:description "Slow tempo combined with low pitch, evoking fear."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-1daf65b0
+  a natcurric:Example ;
+  dcterms:description "Striking bars in the middle and allowing beaters to bounce."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-279159f2
+  a natcurric:Example ;
+  dcterms:description "Social gatherings and celebrations."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-2cdd7401
+  a natcurric:Example ;
+  dcterms:description "Singing ‘off you go’ on the starting note and in the correct tempo."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-2ecd93b5
+  a natcurric:Example ;
+  dcterms:description "Formal occasions and ceremonies."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-3ab8c4d1
+  a natcurric:Example ;
+  dcterms:description "Marching music – keeping the pulse with hands and feet."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-4a96930d
+  a natcurric:Example ;
+  dcterms:description "Fast tempo combined with high pitch, evoking excitement."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-4ba2fb5d
+  a natcurric:Example ;
+  dcterms:description "Slow tempo combined with limited changes in pitch, creating stillness and calm."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-5695ae7d
+  a natcurric:Example ;
+  dcterms:description "Guitars."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-5795669f
+  a natcurric:Example ;
+  dcterms:description "Syncopation."@en ;
+  natcurric:examplePosition "5"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 5"@en .
+
+nat:example-5d691114
+  a natcurric:Example ;
+  dcterms:description "Clear cues to end a performance so that everyone finishes together."@en ;
+  natcurric:examplePosition "5"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 5"@en .
+
+nat:example-6ee7133f
+  a natcurric:Example ;
+  dcterms:description "Starting signals such as a count-in (1, 2 or 1, 2, 3)."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-731f3e26
+  a natcurric:Example ;
+  dcterms:description "Ternary form (ABA)."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-7559979a
+  a natcurric:Example ;
+  dcterms:description "Call and response."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-759e2f8e
+  a natcurric:Example ;
+  dcterms:description "Inclusive and adaptive instruments."@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-7d98251b
+  a natcurric:Example ;
+  dcterms:description "Lullabies – flowing movements that match the changes in pitch."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-7eb0e2b5
+  a natcurric:Example ;
+  dcterms:description "Keyboards."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-8d50ac0b
+  a natcurric:Example ;
+  dcterms:description "Breathing together before the start of a song."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-941d739e
+  a natcurric:Example ;
+  dcterms:description "In the context of tonal music, this can include scale degrees, the importance of the tonic and dominant, and how to recognise intervals such as thirds, fifths and octaves by ear."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-9cb11339
+  a natcurric:Example ;
+  dcterms:description "Drone."@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-b28bde65
+  a natcurric:Example ;
+  dcterms:description "Through the use of: descriptive speech or writing; creating images; expressive movement."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-b349b521
+  a natcurric:Example ;
+  dcterms:description "Traditional folk dances – responding to tempo and rhythm with appropriate movement."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-b5dd7545
+  a natcurric:Example ;
+  dcterms:description "Phrasing."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-bb4a499d
+  a natcurric:Example ;
+  dcterms:description "Other instruments that pupils are learning to play beyond the classroom."@en ;
+  natcurric:examplePosition "5"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 5"@en .
+
+nat:example-beb0ae49
+  a natcurric:Example ;
+  dcterms:description "Verse/chorus, strophic form, AABA, 16 and 32 bar song structures, 12 bar blues and other head arrangements, variations, rondo, as well as structures explored during key stage 2. Commonly used structural devices include: imitation, sequence, and repeating ideas such as vamp, loop, and ground bass."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-c0363b5c
+  a natcurric:Example ;
+  dcterms:description "Visual cues to alter an aspect of a performance such as tempo or dynamics."@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-cd3c1a4c
+  a natcurric:Example ;
+  dcterms:description "Using the correct beaters for each instrument."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-de4e54f3
+  a natcurric:Example ;
+  dcterms:description "Percussion."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-de54d756
+  a natcurric:Example ;
+  dcterms:description "Film and media."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-e8e910bb
+  a natcurric:Example ;
+  dcterms:description "Holding claves and woodblocks loosely, allowing them to resonate."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-ec265d46
+  a natcurric:Example ;
+  dcterms:description "An image of animals in the wild could inspire sounds that capture how different animals move, the wide-open spaces in which they exist, and the cries or calls made by different species."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-f14a1ca9
+  a natcurric:Example ;
+  dcterms:description "Verse and chorus."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-f5dcbaad
+  a natcurric:Example ;
+  dcterms:description "A written stimulus could be: a short story, script, poetry or lyrics."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-f9914090
+  a natcurric:Example ;
+  dcterms:description "Repetition and contrast."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-fd819f8b
+  a natcurric:Example ;
+  dcterms:description "Ostinato."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:guidance-0b0fae3a
+  a natcurric:SupportingGuidance ;
+  dcterms:description "This can be explored using body percussion and with untuned percussion instruments."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-0c03a506
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Stick notation, used to represent note values and rhythmic patterns, can support the later introduction of staff notation. Stick notation uses a vertical line for a crotchet and two vertical lines, joined by a beam, for two quavers. The crotchet rest can be indicated by a Z shape. Separating the rhythm and pitch aspects of staff notation is an effective way to build understanding, before bringing rhythm and pitch notation together in key stage 2."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-3962d380
+  a natcurric:SupportingGuidance ;
+  dcterms:description "The connection and difference between beat and metre can be explored using simple time-signatures, for example: 2, 3 or 4 beats in a bar."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-48526b84
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Any form of DAW that enables MIDI and/or audio recording, timeline, piano roll or notation edit screens, would be suitable for this work. All of this could be achieved using laptops, tablets or a suite of computers with keyboard inputs."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-5bb225cf
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Marking the pulse can be demonstrated through physical gesture and movement, body percussion and untuned percussion instruments."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-5e23325b
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Free-to-access software is readily available, providing entry-level digital audio workstations (DAWs) for laptops and tablets."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-610cbf75
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Graphic scores use images, shapes and pictures to represent sound and are an effective way to establish a connection between sound and symbol. They allow for a range of responses without conveying specific rhythm or pitch."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-7659f449
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Dot notation, used to represent pitch without duration, can support the later introduction of staff notation. Dots can be used without the stave to represent high-pitched, mid-range and low-pitched sounds and then transferred to the stave to represent specific pitches/notes from the pentatonic scale (C-D-E-G-A)."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-839057d5
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Focusing on two or three contrasting musical styles, genres or traditions during each year of key stage 3 allows time to explore their musical traits, similarities and differences, supported by stylistic improvising, composing, arranging and performing, and understanding their cultural context."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-9b1118e5
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Aural and visual strategies such as pitch-matching, Solfa syllables (do, re, mi, fa, so, la, ti, do) hand signals and patterning, can be used to help pupils develop control and understanding of pitch. The first note of the scale (do) can be moved to suit pupils’ vocal range, although starting on middle C works well if using chime bars/xylophones/keyboards for pitch-matching."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-b9e97210
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Useful characteristics to focus on when comparing and contrasting pieces of music can include: instruments and voices and how they are used; characteristics of rhythm, pitch and melody; rhythmic and melodic devices; how layers can be heard in the texture; other stylistic features. Focusing on two or three contrasting pieces of music in each year of the key stage allows time to become familiar with their musical features."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-bef82900
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Focusing on two or three musicians in each year of key stage 2 allows for a range of purposeful encounters across the key stage."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-c669263d
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Playing singing games develops social interactions and connection with others; participating in collective music-making can help to celebrate special occasions, bringing people together and communicating shared emotions; and music can be integral to a range of cultural celebrations in school."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-e58b196c
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Songs that focus on the falling so-mi / G-E interval can be an effective way to develop accurate pitch, gradually introducing songs that use the full range of notes in the pentatonic scale (do-re-mi-so-la / C-D-E-G-A) as pupils develop control and understanding of pitch. This can be enhanced by aural and visual strategies such as pitch-matching, Solfa syllables, hand signals and patterning."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-ea61b6bb
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Multi-layered music is when different musical ideas or tracks are played at the same time, producing a rich and distinctive texture. For example, one instrument might sound a steady pulse, while another plays a short repeating rhythm (ostinato), and a third creates a melody line. Together, these three parts form a three-layered texture."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-f0a22ea1
+  a natcurric:SupportingGuidance ;
+  dcterms:description "When playing musical instruments in the classroom, including adaptive instruments for pupils with special educational needs and disabilities, pupils can focus on developing their rhythmic, melodic and expressive skills. Giving pupils access to instrumental expertise and traditions from the local area can be a rich source of musical learning."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-f20759f2
+  a natcurric:SupportingGuidance ;
+  dcterms:description "The separate approaches to rhythm and pitch notation introduced in key stage 1 are brought together in staff notation, enabling pupils to sing and play melodies from a single stave by the end of key stage 2."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:knowledge-taxonomy
+  a natcurric:KnowledgeTaxonomy ,
+    skos:ConceptScheme ;
+  dcterms:description "The concept scheme of the knowledge taxonomy of the national curriculum in England. Each discipline is a top concept, above its strands, sub-strands, content descriptors and sub-content descriptors."@en ;
+  skos:hasTopConcept nat:discipline-music ;
+  skos:prefLabel "Knowledge taxonomy of the national curriculum in England"@en .
+
+nat:strand-music-communicating-and-sharing
+  a natcurric:Strand ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:discipline-music ;
+  skos:definition "Pupils explore the various ways in which music can be conveyed and shared with others. They learn how to use different forms of notation and digital technologies as efficient ways of recording, storing and representing musical ideas both aurally and visually. They develop skills in making and sharing music with others, connecting the communication of sound with the rich variety and significance of music found in different communities and cultures."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:substrand-notation-systems-f9dad26f ,
+    nat:substrand-practising-rehearsing-and-performing-de67f14f ,
+    nat:substrand-purpose-place-and-people-0d758da1 ;
+  skos:prefLabel "Communicating and sharing"@en .
+
+nat:strand-music-creating-and-shaping
+  a natcurric:Strand ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:discipline-music ;
+  skos:definition "Pupils develop their music making through learning techniques for singing, playing instruments, improvising, composing and arranging, both acoustically and making effective use of digital technologies. They learn how to create, develop and refine musical ideas with increasing confidence, fluency and control, enabling them to engage with and respond to a range of settings in which music is made."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:substrand-controlling-sound-5a3bde49 ,
+    nat:substrand-improvising-composing-and-arranging-49be4f79 ;
+  skos:prefLabel "Creating and shaping"@en .
+
+nat:strand-music-listening-and-discovering
+  a natcurric:Strand ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:discipline-music ;
+  skos:definition "Pupils develop their musical thinking through learning how to engage critically with music, deepening their understanding of how music is constructed from musical elements and how these combine to create distinctive sounds. They explore the musical characteristics of a range of styles, genres and traditions, and develop their use of musical vocabulary to describe, explain and discuss what they hear and make in sound."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:substrand-listening-and-discovering-0b00634e ;
+  skos:prefLabel "Listening and discovering"@en .
+
+nat:subcontentdescriptor-accessing-high-and-low-registers-72fad6b1
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-develop-their-singing-voice-by-b0f28d8e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "accessing high and low registers"@en .
+
+nat:subcontentdescriptor-analytical-listening-and-discussion-64b6dca9
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-broaden-and-deepen-their-understanding-of-forms-of-notation-8935131f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "analytical listening and discussion"@en .
+
+nat:subcontentdescriptor-both-in-the-moment-and-over-time-f82fd49b
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-amend-and-develop-musical-ideas-c7ba1456 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "both in the moment and over time"@en .
+
+nat:subcontentdescriptor-commonly-used-symbols-associated-with-musical-elements-e707ee3c
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-read-and-understand-how-staff-notation-represents-sound-by-5c9b539b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "commonly used symbols associated with musical elements (dynamics, tempo, articulation)"@en .
+
+nat:subcontentdescriptor-controlling-pulse-rhythm-and-pitch-simultaneously-when-0d3f87db
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-instrument-appropriate-techniques-for-playing-tuned-and-68be7a54 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "controlling pulse, rhythm and pitch simultaneously when playing melodies"@en .
+
+nat:subcontentdescriptor-controlling-the-expressive-elements-of-dynamics-tempo-and-d142dd80
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-instrument-appropriate-techniques-for-playing-tuned-and-68be7a54 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "controlling the expressive elements of dynamics, tempo and timbre"@en .
+
+nat:subcontentdescriptor-dynamics-548f32a2
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-apply-their-understanding-of-musical-elements-when-881fde42 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "dynamics"@en .
+
+nat:subcontentdescriptor-dynamics-loud-quiet-9e57f139
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-listen-attentively-to-short-extracts-of-music-recognise-how-0cac835b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "dynamics (loud/quiet)"@en .
+
+nat:subcontentdescriptor-dynamics-timbre-and-texture-531903c3
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-listen-attentively-using-musical-vocabulary-when-recalling-2da25c98 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "dynamics, timbre and texture"@en .
+
+nat:subcontentdescriptor-harmonically-using-primary-and-secondary-chords-8e8e4eb3
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-compose-fae4cedc ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "harmonically, using primary and secondary chords"@en .
+
+nat:subcontentdescriptor-how-to-listen-and-perform-musically-2be81785
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-play-and-sing-in-ensembles-developing-their-awareness-of-8f3a8807 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how to listen and perform musically"@en .
+
+nat:subcontentdescriptor-how-to-manage-performance-nerves-and-excitement-8475813c
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-perform-in-a-range-of-settings-and-develop-their-f344432f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how to manage performance nerves and excitement"@en .
+
+nat:subcontentdescriptor-how-to-present-well-prepared-performances-to-audiences-9aa1146e
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-perform-in-a-range-of-settings-and-develop-their-f344432f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how to present well-prepared performances to audiences"@en .
+
+nat:subcontentdescriptor-how-to-work-collaboratively-in-pairs-and-as-part-of-an-7c5c1264
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-play-and-sing-in-ensembles-developing-their-awareness-of-8f3a8807 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how to work collaboratively in pairs and as part of an ensemble, contributing with purpose, responding sensitively to each other, using appropriate musical vocabulary, listening and adapting as appropriate"@en .
+
+nat:subcontentdescriptor-improvising-composing-and-arranging-7328a993
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-broaden-and-deepen-their-understanding-of-forms-of-notation-8935131f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "improvising, composing and arranging"@en .
+
+nat:subcontentdescriptor-in-sound-through-audio-and-midi-input-a1d34e56
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-digital-technologies-to-record-amend-store-and-fdc74eaf ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "in sound, through audio and MIDI input"@en .
+
+nat:subcontentdescriptor-interpreting-notated-rhythm-patterns-that-include-crotchets-9e7c939b
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-0c03a506 ;
+  skos:broader nat:contentdescriptor-recognise-the-connection-between-sound-and-symbol-by-d490c979 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "interpreting notated rhythm patterns that include crotchets, quavers and crotchet rests, and converting these into sound"@en .
+
+nat:subcontentdescriptor-learning-essential-hand-shapes-and-playing-techniques-for-c5b21590
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-live-instrumentation-and-digital-technologies-to-01a7cb35 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "learning essential hand shapes and playing techniques, for the purpose of realising musical ideas in sound"@en .
+
+nat:subcontentdescriptor-learning-how-to-hold-their-own-line-when-singing-part-songs-9bcd5f5a
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-develop-their-singing-voice-by-e0644d14 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "learning how to hold their own line when singing part songs"@en .
+
+nat:subcontentdescriptor-melodic-lines-over-a-given-harmonic-framework-27e3d2e7
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-improvise-ee27fbc9 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "melodic lines over a given harmonic framework"@en .
+
+nat:subcontentdescriptor-melodic-responses-as-part-of-conversational-exchanges-96ae854b
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-improvise-ee27fbc9 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "melodic responses as part of conversational exchanges"@en .
+
+nat:subcontentdescriptor-melodically-by-continuing-and-developing-given-starting-90a00407
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-compose-fae4cedc ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "melodically, by continuing and developing given starting points, over given harmonic frameworks"@en .
+
+nat:subcontentdescriptor-metre-tempo-and-rhythm-30714668
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-apply-their-understanding-of-musical-elements-when-881fde42 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "metre, tempo and rhythm"@en .
+
+nat:subcontentdescriptor-note-and-rest-values-including-semibreves-minims-crotchets-404f56cd
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-read-and-understand-how-staff-notation-represents-sound-by-5c9b539b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "note and rest values, including semibreves, minims, crotchets, quavers and semiquavers"@en .
+
+nat:subcontentdescriptor-pitch-and-melody-1af54a29
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-941d739e ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-apply-their-understanding-of-musical-elements-when-881fde42 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "pitch and melody"@en .
+
+nat:subcontentdescriptor-pitch-and-melody-8f28ff18
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-listen-attentively-using-musical-vocabulary-when-recalling-2da25c98 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "pitch and melody"@en .
+
+nat:subcontentdescriptor-pitch-high-low-25030c87
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-listen-attentively-to-short-extracts-of-music-recognise-how-0cac835b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "pitch (high/low)"@en .
+
+nat:subcontentdescriptor-pitch-matching-411c02e9
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-develop-their-singing-voice-by-b0f28d8e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "pitch-matching"@en .
+
+nat:subcontentdescriptor-pitches-in-the-treble-clef-including-flats-and-sharps-950c75c9
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-read-and-understand-how-staff-notation-represents-sound-by-5c9b539b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "pitches in the treble clef, including flats and sharps"@en .
+
+nat:subcontentdescriptor-pitching-their-voice-accurately-over-the-range-of-an-octave-84594918
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-9b1118e5 ;
+  skos:broader nat:contentdescriptor-develop-their-singing-voice-by-e0644d14 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "pitching their voice accurately over the range of an octave"@en .
+
+nat:subcontentdescriptor-playing-by-ear-and-from-appropriate-notations-24bd1e5a
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-instrument-appropriate-techniques-for-playing-tuned-and-68be7a54 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "playing by ear and from appropriate notations"@en .
+
+nat:subcontentdescriptor-playing-individually-and-as-part-of-an-ensemble-keeping-in-418cb2e6
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-instrument-appropriate-techniques-for-playing-tuned-and-68be7a54 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "playing individually and as part of an ensemble, keeping in time with others"@en .
+
+nat:subcontentdescriptor-practising-rehearsing-and-performing-41551ae3
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-broaden-and-deepen-their-understanding-of-forms-of-notation-8935131f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "practising, rehearsing and performing"@en .
+
+nat:subcontentdescriptor-pulse-metre-tempo-and-rhythm-f5c223e2
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-listen-attentively-using-musical-vocabulary-when-recalling-2da25c98 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "pulse, metre, tempo and rhythm"@en .
+
+nat:subcontentdescriptor-recording-in-a-digital-audio-workstation-6ce4df72
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-digital-technologies-including-sequencing-and-notation-add64201 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "recording in a digital audio workstation"@en .
+
+nat:subcontentdescriptor-responding-with-sound-to-simple-graphic-scores-and-drawing-a7e069b3
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-610cbf75 ;
+  skos:broader nat:contentdescriptor-recognise-the-connection-between-sound-and-symbol-by-d490c979 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "responding with sound to simple graphic scores, and drawing their own symbols to represent sounds that they hear"@en .
+
+nat:subcontentdescriptor-rhythm-long-short-6061e478
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-listen-attentively-to-short-extracts-of-music-recognise-how-0cac835b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "rhythm (long/short)"@en .
+
+nat:subcontentdescriptor-rhythmic-patterns-in-time-with-an-accompaniment-43b763a1
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-improvise-ee27fbc9 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "rhythmic patterns in time with an accompaniment"@en .
+
+nat:subcontentdescriptor-rhythmically-using-untuned-percussion-and-in-combination-b70a0f5f
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-compose-fae4cedc ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "rhythmically, using untuned percussion and in combination with pitched elements"@en .
+
+nat:subcontentdescriptor-simple-and-compound-time-signatures-012372fa
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-read-and-understand-how-staff-notation-represents-sound-by-5c9b539b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "simple and compound time-signatures"@en .
+
+nat:subcontentdescriptor-simple-structures-67b741e3
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-731f3e26 ,
+    nat:example-7559979a ,
+    nat:example-f14a1ca9 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-listen-attentively-using-musical-vocabulary-when-recalling-2da25c98 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "simple structures"@en .
+
+nat:subcontentdescriptor-singing-a-range-of-songs-in-unison-simple-harmony-and-three-5bae7abc
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-develop-their-singing-voice-by-b0f28d8e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "singing a range of songs in unison, simple harmony and three- and four-part rounds, varying timbre and expression appropriate to the character of the words and lyrics, and the style of the music performed"@en .
+
+nat:subcontentdescriptor-singing-a-range-of-unison-songs-rounds-two-part-and-partner-2e4dc889
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-develop-their-singing-voice-by-e0644d14 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "singing a range of unison songs, rounds, two-part and partner songs, responding to the character of the words and lyrics, and with an awareness of phrasing and sense of ensemble"@en .
+
+nat:subcontentdescriptor-singing-and-playing-notated-pitch-patterns-that-include-e6d0ccf6
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-7659f449 ;
+  skos:broader nat:contentdescriptor-recognise-the-connection-between-sound-and-symbol-by-d490c979 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "singing and playing notated pitch patterns that include combinations of notes from the pentatonic scale"@en .
+
+nat:subcontentdescriptor-singing-short-pentatonic-songs-focusing-on-pitching-their-6d956559
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-e58b196c ;
+  skos:broader nat:contentdescriptor-develop-their-singing-voice-by-09908b12 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "singing short pentatonic songs, focusing on pitching their voice accurately"@en .
+
+nat:subcontentdescriptor-singing-simple-songs-and-rounds-from-memory-exploring-the-ef2f827b
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-develop-their-singing-voice-by-09908b12 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "singing simple songs and rounds from memory, exploring the changing character of the voice to express the meaning of the words and lyrics"@en .
+
+nat:subcontentdescriptor-structure-and-structural-devices-2ea69583
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-beb0ae49 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-apply-their-understanding-of-musical-elements-when-881fde42 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "structure and structural devices"@en .
+
+nat:subcontentdescriptor-stylistically-in-keeping-with-a-given-style-or-genre-d9f47bf2
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-compose-fae4cedc ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "stylistically, in keeping with a given style or genre"@en .
+
+nat:subcontentdescriptor-sustaining-a-melodic-line-breathing-at-the-end-of-phrases-44aaeb97
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-develop-their-singing-voice-by-e0644d14 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "sustaining a melodic line, breathing at the end of phrases, and using clear articulation"@en .
+
+nat:subcontentdescriptor-tempo-fast-slow-95579ece
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-listen-attentively-to-short-extracts-of-music-recognise-how-0cac835b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "tempo (fast/slow)"@en .
+
+nat:subcontentdescriptor-texturally-by-combining-melody-harmony-and-bass-lines-and-136ff128
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-compose-fae4cedc ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "texturally, by combining melody, harmony and bass lines, and through the layering of melodic ideas"@en .
+
+nat:subcontentdescriptor-texturally-considering-the-density-and-layering-of-melodic-0226349e
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-arrange-pre-existing-and-original-material-f7c62fd9 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "texturally, considering the density and layering of melodic, harmonic and rhythmic parts"@en .
+
+nat:subcontentdescriptor-texture-f65757bb
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-apply-their-understanding-of-musical-elements-when-881fde42 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "texture"@en .
+
+nat:subcontentdescriptor-the-connection-between-rehearsal-and-performance-758349cb
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-perform-in-a-range-of-settings-and-develop-their-f344432f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the connection between rehearsal and performance"@en .
+
+nat:subcontentdescriptor-timbre-3d045008
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-apply-their-understanding-of-musical-elements-when-881fde42 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "timbre"@en .
+
+nat:subcontentdescriptor-tonality-and-harmony-including-major-minor-and-primary-and-f9e3bca2
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-apply-their-understanding-of-musical-elements-when-881fde42 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "tonality and harmony, including major/minor and primary and secondary chords"@en .
+
+nat:subcontentdescriptor-understanding-how-an-instruments-design-and-layout-relates-22b112e2
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-live-instrumentation-and-digital-technologies-to-01a7cb35 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "understanding how an instrument’s design and layout relates to pitch and notation"@en .
+
+nat:subcontentdescriptor-using-digital-technologies-to-record-layer-edit-loop-and-c2adde42
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-amend-and-develop-musical-ideas-c7ba1456 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "using digital technologies to record, layer, edit, loop and structure arrangements, compositions and hybrids of the two"@en .
+
+nat:subcontentdescriptor-using-editing-tools-to-amend-pitch-and-rhythm-and-to-7ebc895e
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-digital-technologies-including-sequencing-and-notation-add64201 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "using editing tools to amend pitch and rhythm and to balance tracks"@en .
+
+nat:subcontentdescriptor-using-simple-forms-and-structures-cc1ff8ad
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-arrange-pre-existing-and-original-material-f7c62fd9 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "using simple forms and structures"@en .
+
+nat:subcontentdescriptor-visually-through-midi-editing-and-parameter-controls-78b09107
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-digital-technologies-to-record-amend-store-and-fdc74eaf ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "visually, through MIDI editing and parameter controls"@en .
+
+nat:subcontentdescriptor-warming-up-the-voice-f9c308f1
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-develop-their-singing-voice-by-b0f28d8e ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "warming up the voice"@en .
+
+nat:substrand-controlling-sound-5a3bde49
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-music-creating-and-shaping ;
+  skos:definition "Pupils focus on developing the necessary technical control of their voice, musical instruments and digital technologies, in order to be able to make music accurately, fluently, and with expression and imagination."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-copy-simple-rhythms-accurately-in-time-with-a-steady-pulse-d4496015 ,
+    nat:contentdescriptor-develop-their-singing-voice-by-09908b12 ,
+    nat:contentdescriptor-develop-their-singing-voice-by-b0f28d8e ,
+    nat:contentdescriptor-develop-their-singing-voice-by-e0644d14 ,
+    nat:contentdescriptor-explore-their-speaking-chanting-and-singing-voices-and-6cf75201 ,
+    nat:contentdescriptor-maintain-a-steady-pulse-when-singing-familiar-songs-and-9ad639cf ,
+    nat:contentdescriptor-use-appropriate-techniques-for-playing-classroom-percussion-8ae4b1a3 ,
+    nat:contentdescriptor-use-digital-technologies-including-sequencing-and-notation-add64201 ,
+    nat:contentdescriptor-use-instrument-appropriate-techniques-for-playing-tuned-and-68be7a54 ,
+    nat:contentdescriptor-use-live-instrumentation-and-digital-technologies-to-01a7cb35 ;
+  skos:prefLabel "Controlling sound"@en .
+
+nat:substrand-improvising-composing-and-arranging-49be4f79
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-music-creating-and-shaping ;
+  skos:definition "Pupils explore a range of techniques that enable them to create and develop new music, and remodel and adapt existing music, both acoustically and through a range of technologies."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-amend-and-develop-musical-ideas-c7ba1456 ,
+    nat:contentdescriptor-arrange-pre-existing-and-original-material-f7c62fd9 ,
+    nat:contentdescriptor-compose-fae4cedc ,
+    nat:contentdescriptor-create-complete-compositions-using-both-acoustic-and-1185516e ,
+    nat:contentdescriptor-create-short-episodes-of-music-inspired-by-visual-images-03fe11c7 ,
+    nat:contentdescriptor-improvise-and-compose-melodies-that-feature-repetition-2aad8a56 ,
+    nat:contentdescriptor-improvise-and-memorise-short-pitch-patterns-using-89b94c2c ,
+    nat:contentdescriptor-improvise-and-memorise-short-rhythmic-patterns-and-join-the-555c96f2 ,
+    nat:contentdescriptor-improvise-ee27fbc9 ,
+    nat:contentdescriptor-improvise-rhythmic-and-melodic-phrases-in-response-to-a-4d98a574 ,
+    nat:contentdescriptor-improvise-short-repeating-rhythmic-patterns-ostinati-to-use-527f8f9e ,
+    nat:contentdescriptor-use-digital-technologies-for-generating-and-playing-back-b06606ae ,
+    nat:contentdescriptor-use-digital-technologies-for-recording-and-playing-back-98ea283d ,
+    nat:contentdescriptor-use-repetition-and-contrast-effectively-when-improvising-b2f1a708 ,
+    nat:contentdescriptor-work-collaboratively-with-others-in-sound-improvising-fa22d970 ;
+  skos:prefLabel "Improvising, composing and arranging"@en .
+
+nat:substrand-listening-and-discovering-0b00634e
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-music-listening-and-discovering ;
+  skos:definition "Pupils develop their musical thinking through learning how to engage critically with music, deepening their understanding of how music is constructed from musical elements and how these combine to create distinctive sounds. They explore the musical characteristics of a range of styles, genres and traditions, and develop their use of musical vocabulary to describe, explain and discuss what they hear and make in sound."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-apply-their-understanding-of-musical-elements-when-881fde42 ,
+    nat:contentdescriptor-compare-and-contrast-examples-of-music-from-different-0807e2d6 ,
+    nat:contentdescriptor-deepen-their-familiarity-with-an-increasing-range-of-13e221d0 ,
+    nat:contentdescriptor-identify-and-describe-the-distinctive-musical-88754eeb ,
+    nat:contentdescriptor-listen-attentively-and-respond-with-increasing-awareness-d2a268ae ,
+    nat:contentdescriptor-listen-attentively-to-short-extracts-of-music-recognise-how-0cac835b ,
+    nat:contentdescriptor-listen-attentively-using-musical-vocabulary-when-recalling-2da25c98 ,
+    nat:contentdescriptor-recognise-and-describe-rhythmic-and-melodic-devices-and-9b666f7d ,
+    nat:contentdescriptor-recognise-by-sound-and-by-sight-a-range-of-musical-249e9a13 ,
+    nat:contentdescriptor-recognise-how-musical-elements-can-be-combined-and-changed-682942bb ,
+    nat:contentdescriptor-recognise-the-timbres-and-playing-techniques-of-common-727955ce ,
+    nat:contentdescriptor-respond-in-a-variety-of-ways-to-the-moods-emotions-and-1e950a0c ,
+    nat:contentdescriptor-respond-to-contrasting-styles-of-music-using-expressive-64134bb6 ;
+  skos:prefLabel "Listening and discovering"@en .
+
+nat:substrand-notation-systems-f9dad26f
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-music-communicating-and-sharing ;
+  skos:definition "Pupils explore ways of recording, amending, storing and conveying musical ideas. They develop their understanding of the connection between sound and symbol across a range of musical contexts, using genre-appropriate notation systems, dedicated music software, and MIDI editing, arranging and production tools."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-broaden-and-deepen-their-understanding-of-forms-of-notation-8935131f ,
+    nat:contentdescriptor-connect-sound-with-symbol-by-using-visual-forms-of-pitch-7302a0aa ,
+    nat:contentdescriptor-read-and-understand-how-staff-notation-represents-sound-by-5c9b539b ,
+    nat:contentdescriptor-recognise-metre-by-ear-and-understand-that-it-can-be-60496ea6 ,
+    nat:contentdescriptor-recognise-the-connection-between-sound-and-symbol-by-d490c979 ,
+    nat:contentdescriptor-sing-and-play-melodies-using-treble-clef-staff-notation-64f61813 ,
+    nat:contentdescriptor-understand-that-music-is-communicated-in-a-variety-of-ways-20a88785 ,
+    nat:contentdescriptor-use-digital-technologies-to-record-amend-store-and-fdc74eaf ,
+    nat:contentdescriptor-use-digital-technologies-to-record-and-amend-musical-ideas-20534e3c ;
+  skos:prefLabel "Notation systems"@en .
+
+nat:substrand-practising-rehearsing-and-performing-de67f14f
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-music-communicating-and-sharing ;
+  skos:definition "Pupils learn techniques, develop skills, and gain experience in practising individually, rehearsing effectively, communicating verbally, visually and through sound, alongside deepening their understanding of how to share music with audiences as performers."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-follow-musical-direction-when-working-in-an-ensemble-fa64d363 ,
+    nat:contentdescriptor-maintain-good-posture-when-singing-and-playing-c2c03861 ,
+    nat:contentdescriptor-make-improvements-to-the-way-they-sing-and-play-music-a2a206df ,
+    nat:contentdescriptor-perform-in-a-range-of-settings-and-develop-their-f344432f ,
+    nat:contentdescriptor-play-and-sing-in-ensembles-developing-their-awareness-of-8f3a8807 ,
+    nat:contentdescriptor-practise-effectively-as-individuals-using-an-increasing-10fddb34 ,
+    nat:contentdescriptor-prepare-short-songs-for-performance-refine-and-improve-c3620ded ,
+    nat:contentdescriptor-prepare-songs-and-instrumental-music-for-performance-2c24ee56 ,
+    nat:contentdescriptor-respond-to-simple-aural-and-visual-musical-directions-c88581d8 ,
+    nat:contentdescriptor-take-both-lead-and-supporting-roles-in-small-and-large-ce4f449b ,
+    nat:contentdescriptor-understand-how-music-can-be-improved-through-practising-and-e7e7a358 ;
+  skos:prefLabel "Practising, rehearsing and performing"@en .
+
+nat:substrand-purpose-place-and-people-0d758da1
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-music-communicating-and-sharing ;
+  skos:definition "Pupils develop their understanding of the varied contexts in which music has been and continues to be created across a broad range of genres and traditions, past and present. They explore the context of its creation, the value placed upon it, the roles that musicians play, and the way in which music connects, reflects and influences society."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-develop-a-deepening-understanding-of-the-purpose-and-fca6ac5a ,
+    nat:contentdescriptor-develop-their-awareness-of-the-impact-of-musicians-490fae79 ,
+    nat:contentdescriptor-explore-how-musicians-past-and-present-have-made-an-impact-bd75ad69 ,
+    nat:contentdescriptor-explore-the-cultural-context-of-the-music-that-they-42816f8a ,
+    nat:contentdescriptor-recognise-and-describe-the-role-of-music-in-a-variety-of-6ce5eec5 ,
+    nat:contentdescriptor-recognise-that-music-can-be-created-and-performed-both-45e0b1f6 ,
+    nat:contentdescriptor-recognise-that-music-has-different-purposes-and-can-be-39459844 ;
+  skos:prefLabel "Purpose, place and people"@en .

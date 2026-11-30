@@ -1,0 +1,29 @@
+name: Install lychee
+description: >-
+  Installs lychee, the link checker, on a Linux x64 runner. lychee comes from its GitHub release,
+  which can be changed after it is published, so the file is checked against the SHA-256
+  committed here, not one fetched beside it. The download is tried up to six times, as GitHub
+  sometimes fails a request for a moment. Nothing is cached.
+
+runs:
+  using: composite
+  steps:
+    - name: Download and verify lychee
+      shell: bash
+      # The step adds a fixed folder under the runner's temporary directory to PATH; no input
+      # reaches it.
+      env:
+        LYCHEE_VERSION: "0.24.2"
+        # lychee's SHA-256 of lychee-x86_64-unknown-linux-gnu.tar.gz; change it with the version
+        LYCHEE_SHA256: "1f4e0ef7f6554a6ed33dd7ac144fb2e1bbed98598e7af973042fc5cd43951c9a"
+      run: |  # zizmor: ignore[github-env]
+        set -euo pipefail
+        cd "$RUNNER_TEMP"
+        archive="lychee-x86_64-unknown-linux-gnu.tar.gz"
+        curl -fsSL --proto '=https' --retry 5 --retry-all-errors --retry-delay 5 -o "$archive" \
+          "https://github.com/lycheeverse/lychee/releases/download/lychee-v${LYCHEE_VERSION}/${archive}"
+        echo "${LYCHEE_SHA256}  ${archive}" | sha256sum -c -
+        tar xzf "$archive"
+        rm "$archive"
+        "$RUNNER_TEMP/lychee-x86_64-unknown-linux-gnu/lychee" --version
+        echo "$RUNNER_TEMP/lychee-x86_64-unknown-linux-gnu" >> "$GITHUB_PATH"

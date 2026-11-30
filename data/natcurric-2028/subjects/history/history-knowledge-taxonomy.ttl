@@ -1,0 +1,2282 @@
+@prefix natcurric: <https://nationalcurriculum.uk/def/natcurric/> .
+@prefix nat: <https://nationalcurriculum.uk/id/2028/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+# ========================================================================
+# Draft national curriculum in England (2028) - History knowledge taxonomy
+# ========================================================================
+
+<https://nationalcurriculum.uk/id/2028/history-knowledge-taxonomy>
+  a owl:Ontology ;
+  dc:title "Draft national curriculum in England (2028) - History knowledge taxonomy"@en ;
+  dcterms:created "2026-11-30"^^xsd:date ;
+  dcterms:creator <https://www.gov.uk/government/organisations/department-for-education> ;
+  dcterms:description "History knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isPartOf <https://nationalcurriculum.uk/id/dataset/2028/history-knowledge-taxonomy> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:license <http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> ;
+  dcterms:modified "2026-11-30T14:07:37Z"^^xsd:dateTime ;
+  dcterms:rights "Crown copyright"@en ;
+  owl:imports <https://nationalcurriculum.uk/def/natcurric> ;
+  owl:versionIRI <https://nationalcurriculum.uk/id/2028/history-knowledge-taxonomy/0.1.0> ;
+  owl:versionInfo "0.1.0" ;
+  rdfs:comment "History knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  rdfs:label "Draft national curriculum in England (2028) - History knowledge taxonomy"@en .
+
+nat:contentdescriptor-a-selection-of-events-or-changes-in-periods-beyond-living-ef126b2e
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-cd313076 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-key-stage-1-substantive-knowledge-70d127c5 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "a selection of events or changes in periods beyond living memory that have had national or global impact"@en .
+
+nat:contentdescriptor-a-society-and-political-system-outside-the-continent-of-f66a5372
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-7331038f ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-a-society-and-political-system-outside-the-continent-of-84276819 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "a society and political system outside the continent of Europe, after c. 1600. This should result in a coherent understanding of a society outside of Europe, including its culture and political system, during any period of change after c. 1600."@en .
+
+nat:contentdescriptor-an-historical-topic-or-theme-in-british-history-spanning-ad43524f
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-0c7fda49 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-an-historical-topic-or-theme-in-british-history-spanning-2a8b27ee ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "an historical topic or theme in British history spanning pre- and post-11th century. Pupils should consolidate and extend their knowledge into the period after the 11th century by studying a topic or theme in British history, including local history where appropriate."@en .
+
+nat:contentdescriptor-an-historical-topic-or-theme-in-british-history-spanning-e99a63e1
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-a141c044 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-an-historical-topic-or-theme-in-british-history-spanning-2e749628 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "an historical topic or theme in British history, spanning pre- and post-11th century. Pupils should consolidate and extend their pre-11th century knowledge (gained in primary school) by studying a topic or theme in British history, including local history where appropriate."@en .
+
+nat:contentdescriptor-analyse-the-construction-of-interpretations-by-asking-and-8024ec59
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-history-disciplinary-knowledge-in-history ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-how-and-why-people-attribute-historical-significance-to-bcf426c0 ,
+    nat:subcontentdescriptor-how-and-why-stories-are-absent-and-voices-are-silent-in-56cfc039 ,
+    nat:subcontentdescriptor-the-interpretations-audience-and-purpose-9f3aecf5 ,
+    nat:subcontentdescriptor-the-methods-and-sources-used-by-the-interpreter-0ae1cd2c ,
+    nat:subcontentdescriptor-the-social-or-ideological-context-of-the-interpretation-5ebdd9c0 ;
+  skos:prefLabel "analyse the construction of interpretations, by asking and answering questions about"@en .
+
+nat:contentdescriptor-ask-and-answer-questions-about-the-past-and-about-sources-12f5bad9
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-history-disciplinary-knowledge-in-history ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "ask and answer questions about the past and about sources"@en .
+
+nat:contentdescriptor-aspects-of-change-within-living-memory-890953f5
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-52d3df19 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-key-stage-1-substantive-knowledge-70d127c5 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "aspects of change within living memory"@en .
+
+nat:contentdescriptor-aspects-of-local-history-through-stories-of-local-40cd168f
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-03d946b5 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-key-stage-1-substantive-knowledge-70d127c5 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "aspects of local history through stories of local individuals or groups who shaped their community; the impact of national events on local life; change in ways of living and working"@en .
+
+nat:contentdescriptor-britain-and-the-world-contested-power-and-colonial-7848c830
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasContentSelectionGuidance nat:contentselectionguidance-history-substantive-knowledge-in-history ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-britain-and-the-world-contested-power-and-colonial-f47d54f6 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-britains-trading-and-early-colonial-activity-across-the-45a6bf25 ,
+    nat:subcontentdescriptor-changes-in-family-and-the-household-including-changes-in-c710233e ,
+    nat:subcontentdescriptor-developments-in-philosophy-science-and-engineering-the-55b369ac ,
+    nat:subcontentdescriptor-interactions-between-people-and-the-environment-af544deb ,
+    nat:subcontentdescriptor-origins-and-impact-of-the-wars-of-the-three-kingdoms-across-bd395d0f ,
+    nat:subcontentdescriptor-radical-ideas-popular-politics-and-social-protest-c8ac74e9 ,
+    nat:subcontentdescriptor-the-consequences-of-new-technology-and-knowledge-applied-in-15f1d237 ,
+    nat:subcontentdescriptor-the-diversity-of-society-across-england-wales-scotland-and-48b3673a ,
+    nat:subcontentdescriptor-the-origins-and-world-significance-of-18th-century-2a657841 ,
+    nat:subcontentdescriptor-varieties-of-culture-in-britain-32a7a4ef ;
+  skos:prefLabel "Britain and the world: contested power and colonial expansion c. 1600 to c. 1820. This should result in a coherent understanding of the political, social, environmental and economic changes that transformed Britain and its relationship with the world. This should include the transatlantic slave trade. Teachers should incorporate local history where appropriate."@en .
+
+nat:contentdescriptor-britain-and-the-world-politics-ideas-industry-and-empire-c-e6a4ac91
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasContentSelectionGuidance nat:contentselectionguidance-history-substantive-knowledge-in-history ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-britain-and-the-world-politics-ideas-industry-and-empire-c-ee98b6d6 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-britains-changing-empire-expansion-impact-and-responses-5019feb2 ,
+    nat:subcontentdescriptor-establishment-and-growth-of-migrant-communities-their-5d76e9cc ,
+    nat:subcontentdescriptor-influential-thinkers-engineers-and-scientists-and-their-5bcf3608 ,
+    nat:subcontentdescriptor-nationalist-movements-in-19th-century-europe-01eb4f44 ,
+    nat:subcontentdescriptor-parliament-political-parties-and-the-drama-of-party-politics-7aaf7d6f ,
+    nat:subcontentdescriptor-popular-politics-protest-and-organisation-153e7f01 ,
+    nat:subcontentdescriptor-social-and-political-reform-db3fc5fc ,
+    nat:subcontentdescriptor-the-first-world-war-its-origins-patterns-of-warfare-global-37aa2589 ,
+    nat:subcontentdescriptor-varieties-of-culture-in-britain-cbf9f69e ;
+  skos:prefLabel "Britain and the world: politics, ideas, industry and empire c. 1820 to c. 1918. This should result in a coherent understanding of Britain’s changing society, economy and culture, and how these shaped and were shaped by politics and empire. This should include the First World War. Teachers should incorporate local history where appropriate."@en .
+
+nat:contentdescriptor-britain-europe-and-the-world-c-1918-to-the-present-pupils-680a842c
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasContentSelectionGuidance nat:contentselectionguidance-history-substantive-knowledge-in-history ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-britain-europe-and-the-world-c-1918-to-the-present-36cca814 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-britains-post-war-urban-transformations-and-industrial-e919a247 ,
+    nat:subcontentdescriptor-colonial-independence-movements-and-the-collapse-of-988cb9f3 ,
+    nat:subcontentdescriptor-interwar-failures-of-democracy-and-the-emergence-of-18a1964d ,
+    nat:subcontentdescriptor-political-developments-across-the-united-kingdom-85f87ec1 ,
+    nat:subcontentdescriptor-post-war-economic-social-and-cultural-change-from-the-1950s-79ceadce ,
+    nat:subcontentdescriptor-the-emergence-acceleration-and-impact-of-new-science-and-1fd1af76 ,
+    nat:subcontentdescriptor-the-emergence-of-new-post-war-world-orders-21d6942b ,
+    nat:subcontentdescriptor-the-experiences-of-migrants-and-ethnic-minorities-in-post-2ee48fad ,
+    nat:subcontentdescriptor-the-second-world-war-its-origins-patterns-of-warfare-global-6ffcbe34 ,
+    nat:subcontentdescriptor-war-warfare-and-genocide-in-the-late-20th-century-and-its-ab73cb06 ;
+  skos:prefLabel "Britain, Europe and the world c. 1918 to the present. Pupils should come to understand the major political, social and economic changes in Britain and the key transformations that have shaped the modern world, including the Holocaust and the Second World War. Teachers should incorporate local history where appropriate."@en .
+
+nat:contentdescriptor-britain-in-its-wider-world-contested-realms-connected-03fbbb9a
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasContentSelectionGuidance nat:contentselectionguidance-history-substantive-knowledge-in-history ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-britain-in-its-wider-world-contested-realms-connected-a97bd824 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-daily-life-social-hierarchies-economies-and-trade-in-fa0b651c ,
+    nat:subcontentdescriptor-englands-economic-and-political-links-with-the-british-abe7927f ,
+    nat:subcontentdescriptor-interactions-between-christian-muslim-and-jewish-worlds-72953042 ,
+    nat:subcontentdescriptor-struggles-for-power-between-kings-lords-and-the-church-and-19ef6c06 ,
+    nat:subcontentdescriptor-the-norman-conquest-of-england-and-resistance-to-it-fb1697ff ,
+    nat:subcontentdescriptor-the-reach-and-diversity-of-christendom-eb06d900 ;
+  skos:prefLabel "Britain in its wider world: contested realms, connected peoples c. 1000 to c. 1250. This should result in a coherent understanding of Britain’s history, including struggles for power, changes in church and society and connections with the wider world. Teachers should incorporate local history where appropriate."@en .
+
+nat:contentdescriptor-britain-in-its-wider-world-ideas-people-and-goods-on-the-09d510d2
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasContentSelectionGuidance nat:contentselectionguidance-history-substantive-knowledge-in-history ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-britain-in-its-wider-world-ideas-people-and-goods-on-the-cf763c7f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-christian-innovators-and-challengers-before-the-reformation-edccf90e ,
+    nat:subcontentdescriptor-elizabethan-england-and-its-connections-with-wider-worlds-5b6b5e81 ,
+    nat:subcontentdescriptor-food-farming-and-the-countryside-including-environmental-b1de89bf ,
+    nat:subcontentdescriptor-migration-within-britain-and-between-britain-and-the-world-74faab3a ,
+    nat:subcontentdescriptor-political-stability-and-instability-in-the-15th-and-16th-23cc6776 ,
+    nat:subcontentdescriptor-renaissance-centres-of-art-music-and-learning-349bf366 ,
+    nat:subcontentdescriptor-the-impact-of-changing-science-and-technology-f1825812 ,
+    nat:subcontentdescriptor-the-origins-spread-and-diversity-of-protestantism-across-6fe60e51 ,
+    nat:subcontentdescriptor-the-spread-of-english-power-and-resistance-to-it-in-wales-ffe73e22 ,
+    nat:subcontentdescriptor-town-life-and-urban-interactions-with-wider-worlds-b2582aa3 ;
+  skos:prefLabel "Britain in its wider world: ideas, people and goods on the move c. 1250 to c. 1600. This should result in a coherent understanding of Britain’s history, including struggles for power, changes in church and society and connections with the wider world. Teachers should incorporate local history where appropriate."@en .
+
+nat:contentdescriptor-britains-invaders-and-settlers-from-the-iron-age-to-the-1041ae64
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasContentSelectionGuidance nat:contentselectionguidance-history-substantive-knowledge-in-history ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-britains-invaders-and-settlers-from-the-iron-age-to-the-a5f78ec4 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-britain-during-the-iron-age-b5b47076 ,
+    nat:subcontentdescriptor-connections-with-the-wider-world-including-the-coming-of-efeba9f3 ,
+    nat:subcontentdescriptor-invasion-and-settlement-by-germanic-tribes-and-the-c5689fde ,
+    nat:subcontentdescriptor-roman-britain-invasion-and-conquest-and-the-impact-on-18d4f6f1 ,
+    nat:subcontentdescriptor-saxon-resistance-to-vikings-alfred-the-great-aethelflaed-38fab165 ,
+    nat:subcontentdescriptor-viking-raids-invasion-trade-and-settlement-including-norse-a6ad8933 ;
+  skos:prefLabel "Britain’s invaders and settlers from the Iron Age to the 11th century. This should result in a coherent understanding of the different peoples that invaded and settled Britain from the Iron Age to the 11th century, and how they were shaped by cultural interaction and conflict, culminating in the formation of England. Teachers should incorporate local history where appropriate."@en .
+
+nat:contentdescriptor-different-types-of-sources-including-artefacts-and-d4d5d270
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-c3375000 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-history-disciplinary-knowledge-in-history ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "different types of sources, including artefacts and buildings, and what they illuminate in the periods studied"@en .
+
+nat:contentdescriptor-different-ways-in-which-humans-in-society-interpret-and-47e4e015
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-6132e44d ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-history-disciplinary-knowledge-in-history ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "different ways in which humans in society interpret and represent the past, including: historical scholarship; popular interpretations; forms of collective memory"@en .
+
+nat:contentdescriptor-diverse-worlds-power-warfare-knowledge-and-culture-c-1100-946dc36d
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-f28c98f7 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-diverse-worlds-power-warfare-knowledge-and-culture-c-1100-def277e2 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "diverse worlds: power, warfare, knowledge and culture c. 1100 to c. 1600. Pupils should gain a coherent understanding of two changing empires or indigenous societies beyond Europe, including their economies, interactions with the environment, knowledge and belief systems, political structures, warfare and material culture."@en .
+
+nat:contentdescriptor-individuals-from-contrasting-past-periods-and-settings-f675c78f
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-key-stage-1-substantive-knowledge-70d127c5 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-reformers-and-campaigners-7db7eaf8 ,
+    nat:subcontentdescriptor-religious-leaders-c9058020 ,
+    nat:subcontentdescriptor-rulers-d4397c35 ,
+    nat:subcontentdescriptor-scientists-and-inventors-0d7bc515 ,
+    nat:subcontentdescriptor-travellers-and-explorers-4c3a0c8c ;
+  skos:prefLabel "individuals from contrasting past periods and settings, whose lives reveal different areas of human action, such as:"@en .
+
+nat:contentdescriptor-iron-age-empires-of-the-mediterranean-north-africa-and-the-bab82d7f
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasContentSelectionGuidance nat:contentselectionguidance-history-substantive-knowledge-in-history ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-iron-age-empires-of-the-mediterranean-north-africa-and-the-14255512 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-cultural-and-military-encounters-between-ancient-greece-and-ce9fb354 ,
+    nat:subcontentdescriptor-early-islamic-civilisations-cfe01e21 ,
+    nat:subcontentdescriptor-how-people-lived-worked-and-worshipped-in-the-roman-world-ae39a46a ,
+    nat:subcontentdescriptor-society-culture-art-and-government-in-the-greek-city-states-4ca1de2d ,
+    nat:subcontentdescriptor-the-collapse-of-the-western-roman-empire-constantinople-and-34ec8635 ,
+    nat:subcontentdescriptor-the-expansion-and-government-of-ancient-rome-2df18bc3 ;
+  skos:prefLabel "Iron Age empires of the Mediterranean, North Africa and the Middle East. Through studies of ancient Greece and Rome, and the rise of Christianity and Islam, pupils should come to understand how the region was transformed."@en .
+
+nat:contentdescriptor-organise-their-substantive-knowledge-to-answer-a-particular-bceb855b
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-history-disciplinary-knowledge-in-history ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-cause-consequence-change-and-continuity-similarity-and-52b6a8c6 ,
+    nat:subcontentdescriptor-evidential-issues-6b4a9c5e ;
+  skos:prefLabel "organise their substantive knowledge to answer a particular enquiry question, including questions framed around"@en .
+
+nat:contentdescriptor-select-and-arrange-content-when-constructing-their-own-64f6a195
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-history-disciplinary-knowledge-in-history ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-cause-consequence-change-and-continuity-similarity-and-9a0c5256 ,
+    nat:subcontentdescriptor-evidential-issues-interpretations-and-representations-of-f0dc826f ;
+  skos:prefLabel "select and arrange content when constructing their own arguments in response to enquiry questions, including those about"@en .
+
+nat:contentdescriptor-select-and-organise-information-to-produce-accounts-of-the-76879f62
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-history-disciplinary-knowledge-in-history ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "select and organise information to produce accounts of the past"@en .
+
+nat:contentdescriptor-some-contrasting-scholarly-interpretations-of-the-same-6283c048
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-03b7d631 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-history-disciplinary-knowledge-in-history ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "some contrasting scholarly interpretations of the same period or topic, including differences arising from: newly discovered sources; previously overlooked sources; a fresh interpretation of known sources; different perspectives on the past; efforts to enlarge the scope of who and what is deemed historically significant"@en .
+
+nat:contentdescriptor-sources-and-their-uses-including-95776456
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-history-disciplinary-knowledge-in-history ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-different-types-of-source-from-the-periods-studied-2e0e67ed ,
+    nat:subcontentdescriptor-how-to-ask-and-answer-their-own-questions-using-sources-b57f5cdc ,
+    nat:subcontentdescriptor-the-correct-use-of-the-words-source-and-evidence-b20c158e ;
+  skos:prefLabel "sources and their uses, including"@en .
+
+nat:contentdescriptor-sources-and-their-uses-including-b57e596f
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-history-disciplinary-knowledge-in-history ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-different-types-of-sources-from-periods-studied-in-this-key-86ea32e9 ,
+    nat:subcontentdescriptor-how-to-interrogate-sources-to-establish-evidence-for-a-claim-1f4ad21c ,
+    nat:subcontentdescriptor-the-differing-conditions-under-which-source-collections-are-9513c77e ;
+  skos:prefLabel "sources and their uses, including"@en .
+
+nat:contentdescriptor-the-dawn-of-civilisation-the-emergence-of-the-first-cities-3c99ab03
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasContentSelectionGuidance nat:contentselectionguidance-history-substantive-knowledge-in-history ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-the-dawn-of-civilisation-the-emergence-of-the-first-cities-20e5fef5 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-culture-art-ritual-and-symbolism-including-ancient-writing-4260469c ,
+    nat:subcontentdescriptor-how-people-lived-and-worked-a7a87584 ,
+    nat:subcontentdescriptor-travel-trade-and-warfare-4520a213 ,
+    nat:subcontentdescriptor-where-why-and-how-the-first-large-settlements-grew-became-70dfa683 ;
+  skos:prefLabel "the dawn of civilisation: the emergence of the first cities. Through a study of two civilisations, such as Egypt, Mesopotamia, the Indus Valley civilisation, the Shang or Norte Chico, pupils should come to understand the emergence and key features of the earliest cities – their economies, belief systems, political structures and material culture."@en .
+
+nat:contentdescriptor-the-first-humans-and-early-migrations-during-the-stone-and-1ddeb630
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasContentSelectionGuidance nat:contentselectionguidance-history-substantive-knowledge-in-history ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-the-first-humans-and-early-migrations-during-the-stone-and-8f86394c ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-how-archaeologists-have-found-out-about-neolithic-ways-of-7ae91dbf ,
+    nat:subcontentdescriptor-how-bronze-age-migrations-and-technologies-transformed-2352ff6e ,
+    nat:subcontentdescriptor-stories-about-archaeological-discoveries-of-the-first-46175569 ;
+  skos:prefLabel "the first humans and early migrations during the Stone and Bronze Ages in Britain. This should result in a coherent understanding of the origins, development and movements of early humans, their material culture and their relationship with the environment, incorporating local examples where appropriate."@en .
+
+nat:contentdescriptor-the-work-of-historians-and-archaeologists-including-8bc45f8d
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-history-disciplinary-knowledge-in-history ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-how-historians-and-archaeologists-ask-questions-of-sources-63fddf34 ,
+    nat:subcontentdescriptor-investigations-and-discoveries-which-historians-and-f1c71fd4 ,
+    nat:subcontentdescriptor-that-claims-about-the-past-should-be-questioned-and-tested-21d946c8 ,
+    nat:subcontentdescriptor-that-historians-and-archaeologists-build-arguments-and-e93a2743 ,
+    nat:subcontentdescriptor-that-historical-claims-are-expressed-with-different-degrees-b4a5d5b6 ;
+  skos:prefLabel "the work of historians and archaeologists, including"@en .
+
+nat:contentdescriptor-use-language-for-talking-about-the-passing-of-time-time-6d846803
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-history-disciplinary-knowledge-in-history ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-examples-of-names-given-to-periods-of-time-being-studied-5051caa4 ,
+    nat:subcontentdescriptor-long-ago-past-present-before-after-later-earlier-during-2bf9a63e ,
+    nat:subcontentdescriptor-months-and-years-b8bf1002 ;
+  skos:prefLabel "use language for talking about the passing of time, time sequencing and comparison of time periods, including"@en .
+
+nat:contentdescriptor-use-time-conventions-including-d30a1631
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-history-disciplinary-knowledge-in-history ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-bc-and-ad-bce-and-ce-3e17ed9d ,
+    nat:subcontentdescriptor-decade-century-millennium-5261e48c ;
+  skos:prefLabel "use time conventions, including"@en .
+
+nat:contentselectionguidance-history-substantive-knowledge-in-history
+  a natcurric:ContentSelectionGuidance ;
+  dcterms:description "The non-statutory guidance illustrates the type of content which could be used to meet the statutory requirements. No minimum amount of content is prescribed. In determining what and how much content to teach, teachers should ensure that they select sufficient content to secure a coherent understanding of the period and themes specified in each of the statutory content descriptors. This is best achieved by teaching some content in depth, using this to illuminate or prepare for broader stories and overview."@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "Content selection guidance - Substantive knowledge in history"@en .
+
+nat:discipline-history
+  a natcurric:Discipline ,
+    skos:Concept ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:strand-history-disciplinary-knowledge-in-history ,
+    nat:strand-history-substantive-knowledge-in-history ;
+  skos:prefLabel "History"@en ;
+  skos:topConceptOf nat:knowledge-taxonomy .
+
+nat:example-03b7d631
+  a natcurric:Example ;
+  dcterms:description "Lisa Brooks’ use of female indigenous sources to reinterpret Metacom’s War in Massachusetts; Henry J. Miller’s use of big data to reveal the role of petitioning in 19th century Britain; Stephen Baxter’s arguments about the purpose of the Domesday Book; Sujit Sivasundaram’s re-interpretation of the age of revolutions through the Indian and Pacific oceans; Fiona Maddocks’ account of Hildegard of Bingen’s spiritual and artistic worlds; Olwen Hufton versus Judith Bennett on the extent of women’s agency in early modern Britain."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-03d946b5
+  a natcurric:Example ;
+  dcterms:description "Street parties at the end of the Second World War; the life of a nineteenth-century rural child; family stories from London about migration from Turkey or Bangladesh; stories about local railways or industries; the building of Manchester town hall; the Chinese, Irish, Jewish or Welsh communities in Liverpool; changes to the local environment, such as the draining of the Fens."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-05573192
+  a natcurric:Example ;
+  dcterms:description "Finds of furniture, jewellery, dice and pottery at Skara Brae; the discovery of a large Neolithic flint mine in Grimes Graves; Silbury Hill; Stonehenge; the discovery of the world’s oldest known field system at Céide Fields."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-05feac9c
+  a natcurric:Example ;
+  dcterms:description "Rome’s foundation myths; Greek influences on Roman politics; Roman army and Roman roads; life in provinces such as Gaul; the senate and oratory; SPQR; the Romans in North Africa – Scipio, Hannibal and wars with Carthage; Julius Caesar; stories of emperors, such as Augustus or Claudius; stories of powerful women: Livia Drusilla or Cornelia Africana."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-077af5f2
+  a natcurric:Example ;
+  dcterms:description "How archaeologists’ asked questions about the women’s quarters in the houses at Olynthus and were able to reach conclusions about domestic textile production; how David Olusoga used varied sources to show the presence of Black Romans in Britain."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-0bc08274
+  a natcurric:Example ;
+  dcterms:description "Contrasting urban centres of Christianity\n \nFor example: Durham; Winchester; Armagh; Chartres; Rome; Constantinople; Antioch."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-0c7fda49
+  a natcurric:Example ;
+  dcterms:description "Woods and woodlands; ships and seafarers; children’s lives; transport and trade; games and sport; art and architecture; changing social norms and values; wars and warfare; enslaved peoples; cities and urban culture."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-0e1df7f0
+  a natcurric:Example ;
+  dcterms:description "The story of Basil Brown and Sutton Hoo; the 2013 discovery of a burial of a noblewoman in Canterbury, revealing Byzantine silverware, Baltic amber and Sri Lankan garnets; archaeologists’ finds at Torksey revealing patterns of trade, work and leisure."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-0f4c84ec
+  a natcurric:Example ;
+  dcterms:description "Global superpower struggles \n\nFor example: the Berlin Wall; the Cold War; Cuban Missile Crisis; Vietnam.\n\nEfforts to create rules-based world orders and institutions\n\nFor example: United Nations; NATO; International Criminal Court; the European Economic Community."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-0f9f7e39
+  a natcurric:Example ;
+  dcterms:description "Reformations in Germany, Switzerland and Scotland; the Henrician Reformation; the dissolution of the monasteries; popular responses to religious change, such as devotional lives in a Suffolk or Devon village; urban resistance in Darlington in 1569."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-10e44ba2
+  a natcurric:Example ;
+  dcterms:description "Christian thinkers, mystics and writers\n\nFor example: St Francis of Assisi; Hildegard of Bingen; Héloïse; Gerald of Wales; St Anselm of Canterbury; Bernard of Clairvaux."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-1264a79a
+  a natcurric:Example ;
+  dcterms:description "Britain’s emergence as a modern political democracy and debates about citizenship and the role of the state\n\nFor example: the 1928 Equal Franchise Act; emergence of new parties; Clement Atlee’s government; the 1979 Winter of Discontent; Margaret Thatcher’s government; the British Nationality Acts of 1948 and 1981.\n\nIreland and Northern Ireland: partition, conflict and peace\n\nFor example: the partition of Ireland; the Irish Civil War; the origins and legacies of the Northern Ireland Troubles; the Good Friday Agreement.\n\nPolitical nationalism in Scotland and Wales\n\nFor example: the flooding of Tryweryn; Winnie Ewing and the 1967 Hamilton by-election; Eileen Beasley and the campaign for Welsh language rights; the 1979 and 1997 devolution referendums."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-17b8991d
+  a natcurric:Example ;
+  dcterms:description "The Swing Riots; Robert Owen; Chartism; the anti-Poor Law Movement; trade unions; founding of the co-operative movement in Rochdale; the matchgirls’ strike; Annie Kenney and the London branch of the WSPU; Edith Mansell-Moullin and the Cymric Suffrage Union; Selina Cooper, first woman to represent the Independent Labour Party (ILP); popular imperialism; the Tonypandy riots."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-22f5f86b
+  a natcurric:Example ;
+  dcterms:description "How did ancient Greek art change? (change and continuity)"@en ;
+  natcurric:examplePosition "6"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 6"@en .
+
+nat:example-2351c016
+  a natcurric:Example ;
+  dcterms:description "How much can we say for certain about Stonehenge? (evidential)"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-249eb579
+  a natcurric:Example ;
+  dcterms:description "For museums; exhibitions; in archives; in funded projects."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-24df4e8b
+  a natcurric:Example ;
+  dcterms:description "Everyday culture of ordinary people \n\nFor example: availability of cheap print; mechanics institutes; seaside resorts and countryside excursions; ‘rational recreation’ such as parks, galleries, zoos, football; church-going; socialising beyond the home in dance halls, penny gaffs, public houses; music hall, minstrelsy and jingoism.\n\nHigh art, literature, architecture and its international influences \n\nFor example: artistic movements such as Romanticism; Gothic influences on the Brontë sisters and the Pre-Raphaelite Brotherhood; the Great Exhibition of 1851; William Morris and the Arts and Crafts movement; revivalist architecture; the Bloomsbury group.\n\nChanges in women’s roles, the family and the household\n\nFor example: challenges to the Angel of the House ideal; new opportunities in factories, shops and domestic service; changing attitudes towards childhood; the safety bicycle; the adoption of rational dress and the ‘New Woman’."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-2628a463
+  a natcurric:Example ;
+  dcterms:description "Boudicca; Ezana of Aksum; Flann Sinna; Aethelflaed Lady of the Mercians; Robert Bruce; Henry VIII; Elizabeth I; Nzinga of Angola; Nur Jahan."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-295a32fa
+  a natcurric:Example ;
+  dcterms:description "The Little Ice Age: shops, pubs and games on the frozen River Thames; the North Atlantic fish revolution; Scotland’s 30-hour sandstorm of 1694; the draining of the Fens; soil erosion in East Anglia caused by sheep over-grazing; changing management of wood and woodlands."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-2cfd3fc4
+  a natcurric:Example ;
+  dcterms:description "The rhythm of seasons and its impact on life and work; the uses of wood and woodlands by different social groups; rural customs; role of the parish and village life; the impact of the Black Death on wages and challenges to lordship."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-2de3b845
+  a natcurric:Example ;
+  dcterms:description "Shops, street life, entertainment, law and trade in Pompeii, and its Greek influences; Roman kitchens, food and dining; worship of Roman gods; Christians in the Roman Empire and their persecution; the emperor Constantine and the official adoption of Christianity."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-30d384d1
+  a natcurric:Example ;
+  dcterms:description "Why did Baghdad become a centre of learning? (cause)"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-3351b39b
+  a natcurric:Example ;
+  dcterms:description "Merchants; local economies; local government; law and lawyers; education and training; changing fashion and everyday life in towns; luxury goods and the Silk Roads; the spread of disease across continents; Elizabethan Poor Laws."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-379c3f7c
+  a natcurric:Example ;
+  dcterms:description "The Norse gods and belief systems; storytelling in the mead hall; longboats, early raids and the invasion of Britain through its rivers; the attack on Repton and the flight of Mercia’s King Burgred; Viking runes; the fusion of Norse and British beliefs in the hogbacks of Glasgow and Cumbria; Norse connections with wider worlds through exploration and the Silk Roads."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-37d82746
+  a natcurric:Example ;
+  dcterms:description "The arrival of different groups \n\nFor example: Caribbean workers on the Empire Windrush; people from India and Pakistan following Partition; Ugandan Asians; people from Eastern Europe.\n\nDiversity of experiences and responses, including culture and community building \n\nFor example: efforts at integration by the Windrush generation; the Colour Bar in public transport; St Ann’s riot in Nottingham in 1958; Bedford Council’s ban on Italian settlement; Bristol Bus Boycott; the Toxteth race riots; the Imperial Typewriters Strike in Leicester; the Indian Workers Association; Claudia Jones, the West Indian Gazette and Notting Hill Carnival; emergence of the National Front; the Macpherson Report; ska and reggae, sport, new cuisines; Rock against Racism."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-39747d89
+  a natcurric:Example ;
+  dcterms:description "Trade with the Franks and the Norse-Irish towns of Dublin and Waterford; Eleanor of Aquitaine; the Angevin Empire; the Anglo-Norman invasion of Ireland."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-39cdbfac
+  a natcurric:Example ;
+  dcterms:description "Domesday survey and Domesday Book; Norman castles; Gloucester Cathedral; the Kingdom of Gwynedd; Hereward the Wake; the ‘Harrying of the North’."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-423c8e45
+  a natcurric:Example ;
+  dcterms:description "Tribal kingdoms, such as the Iceni and the Brigantes; hill forts and warfare; the Celtic language; farming; metal extraction and metallurgy; art and culture including sacred landscapes; the Celts in Ireland."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-4280347c
+  a natcurric:Example ;
+  dcterms:description "The Earl of Shaftesbury; Harriet Tubman; Kitty Wilkinson; Florence Nightingale; Helen Keller; Sam King."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-4a4df8be
+  a natcurric:Example ;
+  dcterms:description "Impact of changing technologies on working and domestic life\n\nFor example: domestic electrical appliances; telephone, radio and television; computer technologies, the Internet and artificial intelligence (AI); the rise of social media.\n\nExpansion of nuclear capabilities and efforts at control\n\nFor example: 1968 Treaty of Non-Proliferation of Nuclear Weapons; Campaign for Nuclear Disarmament (CND); Greenham Common protests.\n\nGrowing knowledge of climate change and environmental concern \n\nFor example: World Wildlife Fund; environmental disasters such as Aberfan, Torrey Canyon, Chernobyl; emergence of recycling; Wangari Maathai and the Green Belt movement; Rachel Carson; COP26 and the Glasgow Climate Pact; David Attenborough."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-4b6acf66
+  a natcurric:Example ;
+  dcterms:description "Puritans; radical groups in the interregnum: Levellers, Winstanley and the Diggers; John Wilkes and “The North Briton No 45”; Thomas Paine and “Common Sense” and “The Rights of Man”; Edmund Burke’s “Reflections on the Revolution in France”; The Gordon Riots; the Luddites; the Peterloo Massacre."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-4c7ada8a
+  a natcurric:Example ;
+  dcterms:description "Goths, Visigoths and Germanic tribes; the causes of Rome’s decline; Constantinople – Asian and European influences on its art and architecture; Byzantine Christianity; Justinian’s law code; Justinian and Theodora in the mosaics in Ravenna."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-5079df08
+  a natcurric:Example ;
+  dcterms:description "Castles and administrative control; Robert Bruce; Owain Glyndŵr; life in the Anglo-Scottish borders; the Hundred Years’ War."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-52cf2121
+  a natcurric:Example ;
+  dcterms:description "How do we know about people’s use of wood and woodlands in Iron Age Britain? (evidential)"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-52d3df19
+  a natcurric:Example ;
+  dcterms:description "Everyday life; transport; technology; visible changes to a town, street or village; national events such as a royal coronation or jubilee; community events."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-531767c8
+  a natcurric:Example ;
+  dcterms:description "Arab ways of life before Islam; the city of Makkah; Muslim contacts with the Christian empire of Aksum; the Arab conquests – horsemanship and warfare; Baghdad’s quests for knowledge of mathematics, astronomy and medicine; contact with India and China; the building of the mosque of Cordoba; cultural encounters between Jews, Christians and Muslims in early Muslim Spain."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-53e03016
+  a natcurric:Example ;
+  dcterms:description "How did farming begin? (cause)"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-5ec469eb
+  a natcurric:Example ;
+  dcterms:description "Why do historians and archaeologists still puzzle about the Indus Valley? (evidential)"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-603c3c2d
+  a natcurric:Example ;
+  dcterms:description "The transformation of Singapore; abolition of slavery in the British Empire, including campaigns leading to the 1833 Abolition of Slavery Act; Sydney’s gold rush boom; India’s Great Revolt; the building of the Bhor Ghat railway; the Morant Bay Rebellion; the development of Freetown in Sierra Leone; the 1884 Berlin Conference and the Scramble for Africa; Hōne Heke Ngāpua’s advocacy for Māori autonomy; the 1897 Diamond Jubilee; Yaa Asantewaa and the Asante War; oil exploitation in the Middle East."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-6132e44d
+  a natcurric:Example ;
+  dcterms:description "Historians’ books, articles and conferences.\n\nOral tradition.\n\nFolklore.\n\nEntertainment media.\n\nCommemoration.\n\nHeritage and museums\n\nFor example: a historical novel; a historical theme park; a museum exhibition; a painting depicting an earlier period; a period film; a commemoration society; a commemorative event; a political speech invoking the past."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-63cc2fb3
+  a natcurric:Example ;
+  dcterms:description "Cleisthenes and the emergence of Athenian democracy; Pericles and the Parthenon; different experiences of women in Sparta and Athens; the Acropolis; deities, myths and religious practices such as the games; storytelling through theatre, literature and oral culture; how Greek painted pottery reveals cooking, athletics, symposia, weddings, childcare and social hierarchy; the Antikythera shipwreck."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-64314dab
+  a natcurric:Example ;
+  dcterms:description "Alfred’s unexpected rise to kingship; Alfred’s flight to the Athelney marshes; the defeat of Guthrun in 878 and the Danelaw; the fortification of Wessex with burhs; Aethelflaed’s childhood and education; her collaboration with Edward in defence of Mercia and Wessex; Athelstan’s meeting in Penrith in 927; Welsh resistance to Viking and Mercian incursions."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-65bcd21c
+  a natcurric:Example ;
+  dcterms:description "Whigs and Tories; repeal of the Corn Laws; William Gladstone and Benjamin Disraeli; Herbert Henry Asquith and David Lloyd George; the emergence of the Labour Party."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-69040ea2
+  a natcurric:Example ;
+  dcterms:description "Caesar’s invasion; Claudius’s conquest; Caractacus’s revolt; the amphitheatre and barracks at Caerleon; Aquae Sulis and the Roman baths; fusions of Celtic and Roman religion, such as Sulis Minerva; the palace at Fishbourne; the Vindolanda writing tablets; Emperor Septimius Severus; the Ivory Bangle Lady in York; Uley farm shrines; Watling Street; the forts of the Saxon shore"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-6aecbb82
+  a natcurric:Example ;
+  dcterms:description "How did Vikings conquer so much of Britain by 910? (cause)"@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-6d798210
+  a natcurric:Example ;
+  dcterms:description "Waldensians; Beguines; Lollards; Hussites; Brethren of the Common Life."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-6f4f3c45
+  a natcurric:Example ;
+  dcterms:description "Zheng He; Marco Polo; Ibn Battuta; Ferdinand Magellan; Ernest Shackleton; Amelia Earhart."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-7331038f
+  a natcurric:Example ;
+  dcterms:description "Mao Tse Tung and China; Tsarist Russia; South Africa and the struggle against apartheid; Black American freedom struggles from Reconstruction to the 20th century civil rights campaigns; the Plains Nations of the Lakota and Navajo of the American West in the 19th century; Meiji Japan; Argentina, Eva Perón and the descamisados."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-73dd72d7
+  a natcurric:Example ;
+  dcterms:description "Puritan anxieties about women; women preachers – Ann Hutchinson, Mary Fisher; the witch crazes; changes in women’s work outside the home, such as the textile industries; medicalisation of childbirth; increasing regulation of marriage; debates about women’s education."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-741dc581
+  a natcurric:Example ;
+  dcterms:description "Explorers and settlers, forts and factories, early colonial life and relationships with indigenous peoples\n\nFor example: Pilgrim Fathers; Jamestown; John Rolfe and tobacco; John Winthrop and the Massachusetts Bay Company; Shah Alam II; the Jagat Seth and the East India Company; Hudson Bay Company; Cook’s voyages.\n\nEuropean rivalry\n\nFor example: Anglo-Dutch wars; the Seven Years' War.\n\nBritain’s transatlantic slave trade: its effects, relationship with industry and empire, and eventual abolition\n\nFor example: the Yoruba and Igbo peoples of West Africa; the Middle Passage; growth of Liverpool and Bristol; the White Lion; the Zong; Olaudah Equiano; Phyllis Wheatley; William Wilberforce and Thomas Clarkson.\n\nSlave systems in the Caribbean and North American colonies\n\nFor example: tobacco plantations of Virginia; Janet Schaw’s travel journal; the Barbados slave code; race and racialisation.\n\nForms of resistance\n\nFor example: sources and artefacts revealing resistance by enslaved peoples in Jamaica; Tacky’s revolt; Siraj-ud-Daulah’s attack on Calcutta; First Nations peoples’ responses in North America; role of the saunskwa in Metacom’s War; resistance of the obas of Benin to European encroachment."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-7471b57a
+  a natcurric:Example ;
+  dcterms:description "Extension of the franchise \n\nFor example: the 1832 Reform Act; 1918 Representation of the People Act.\n\nReform of working and living conditions\n\nFor example: the Ten Hours Act; Earl of Shaftesbury and the climbing boys; Edwin Chadwick and public health reform; Seebohm Rowntree’s survey of poverty; Joseph Chamberlain’s municipal socialism in Birmingham; the Boer War and ‘National Efficiency’; Agnes Jones’s work to reform pauper asylums and workhouses; Octavia Hill and the open spaces movement; the National Insurance Act.\n\nPolice and prisons\n\nFor example: the Howard League; Elizabeth Fry and the Jails Act 1823; Robert Peel; the Metropolitan Police Force.\n\nMass elementary schooling\n\nFor example: dame schools; ragged schools; Hannah More’s Sunday schools; 1870 Elementary Education Act; board schools.\n\nExtension of women’s rights and opportunities\n\nFor example: Josephine Butler and the repeal of the Contagious Diseases Acts; Married Women’s Property Act; Elizabeth Garrett Anderson; the Fawcett sisters."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-747626b4
+  a natcurric:Example ;
+  dcterms:description "Egyptian pyramids and beliefs about death; ziggurats, temples and stelae in Mesopotamia; Indus carnelian beads; oracle bones and ritual bronze vessels of the Shang; scribal schools in Mesopotamia; the Rosetta Stone; the knotted khipu in the Andes; jade artefacts in Lady Fu Hao’s tomb."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-747776c8
+  a natcurric:Example ;
+  dcterms:description "Charles Darwin; Isambard Kingdom Brunel; Marie Curie; Frederick Douglass; W.E.B. Du Bois; James Horton; Sigmund Freud; Ada Lovelace; Harriet Martineau; Karl Marx; Dmitri Mendeleev; Dadabhai Naoroji; Louis Pasteur; Sojourner Truth."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-7688ab85
+  a natcurric:Example ;
+  dcterms:description "Everyday culture of ordinary people\n\nFor example: local and regional customs; devotional practices; popular pastimes, folklore, music, dance and song; print culture; coffee houses; theatre; material culture and its relationship with colonial trade.\n\nHigh art, literature and architecture and its international influences\n\nFor example: Inigo Jones; Christopher Wren; Palladian architecture; Restoration comedy; Baroque, Dutch realism and French Rococo influences on British art and architecture; the satire of Hogarth; Romanticism in art and literature; Jane Austen and the emergence of the novel.\n\nNew Christian movements\n\nFor example: evangelicalism; John Wesley and Methodism; the Great Awakening."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-7bf7757e
+  a natcurric:Example ;
+  dcterms:description "What was the impact of Christianity on the peoples of the Roman Empire? (consequence)"@en ;
+  natcurric:examplePosition "10"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 10"@en .
+
+nat:example-7f17fbfd
+  a natcurric:Example ;
+  dcterms:description "The silt-rich Euphrates plateau yielding abundant barley; marine resources and cotton in Norte Chico; the vast workforce that built the Stone Cone Temple in Uruk; Egypt’s changing kingdoms; the laws of Ur-Nammu; the Ebla tablets; ideas of kingship in the Epic of Gilgamesh."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-80e2ca75
+  a natcurric:Example ;
+  dcterms:description "The impact of consumer culture on food and diet, shopping habits, and changing leisure pursuits\n\nFor example: supermarkets; advertising; the availability of credit; growing car ownership; emergence of the ‘teenager’ and teenage subcultures.\n\nSchooling, health and welfare \n\nFor example: the Butler Act and mass secondary schooling; Aneurin Bevan, the welfare state and the NHS; Jack Ashley; Margaret Blackwood and the social model of disability.\n\nChanging roles of men and women, and changing attitudes to sex and gender\n\nFor example: the entry of more women into the labour market; ideas about sexual liberation in the 1960s; contraception; abortion; changing attitudes to marriage, divorce and homosexuality; campaigns for sex and gender rights; Section 28 and its repeal."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-83b182ec
+  a natcurric:Example ;
+  dcterms:description "Differing interpretations of what the Ivory Bangle Lady reveals about migration and mobility in Roman Britain; how DNA analysis was used to reinterpret Beaker society; changing archaeological interpretations of Jorvik."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-869ccaf1
+  a natcurric:Example ;
+  dcterms:description "Stories of the Greco-Persian wars, such as Marathon or the sea battle of Salamis; Philip of Macedon and Alexander the Great; Greek trade with the African continent; quests for knowledge: Great Library of Alexandria, papyrus scrolls, Euclid’s geometry, Galen and medicine, Ptolemy, Hypatia and astronomy; the influence of Egyptian religion and art."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-889921e8
+  a natcurric:Example ;
+  dcterms:description "Victorian Britain; the Roman world."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-89322572
+  a natcurric:Example ;
+  dcterms:description "Calvinism; conflict with Spain; Francis Drake, trade and early colonisation; interactions with Muslim worlds: the Ottomans, Morocco; the trade of the Silk Roads; plantations in Ireland."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-8986952e
+  a natcurric:Example ;
+  dcterms:description "The spread of knowledge about mathematics and medicine; the translation schools of Toledo; the Crusades; Adelard of Bath and the 12th-century Renaissance; Christians, Jews and Muslims in Norman Sicily; Muslim influence on the art, poetry and music of Aquitaine; Christians, Jews and Muslims in Cordoba – Maimonides and Averroes; Aaron of Lincoln; the persecution of Jews in York in 1190; William of Norwich and the blood libel."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-9006e9f8
+  a natcurric:Example ;
+  dcterms:description "The printing press\nFor example, Caxton’s printing press; the Gutenberg Bible; Plantin of Antwerp.\nCathedral building\nFor example, vaulting; the windows of Reims and Chartres; the Ely Octagon.\nNavigation and exploration\nFor example, ship design; the astrolabe.\nAstronomy\nFor example, Copernicus; Kepler."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-93a59d75
+  a natcurric:Example ;
+  dcterms:description "Spinning and weaving; Bronze Age metallurgy; how and why people were enslaved; irrigation systems; building methods such as the woven bags of stones in Norte Chico and mass-produced bricks of the Indus Valley."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-9518cca6
+  a natcurric:Example ;
+  dcterms:description "Christianity in daily life, economy, culture and learning\n \nFor example: devotional lives; priests and parishes; pilgrimage and pilgrim sites; cult of the saints; monasteries and nunneries; cathedral schools; almshouses and hospitals."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-9548fa15
+  a natcurric:Example ;
+  dcterms:description "How similar were the experiences of women in 10th century Britain? (similarity and difference)"@en ;
+  natcurric:examplePosition "8"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 8"@en .
+
+nat:example-9600727d
+  a natcurric:Example ;
+  dcterms:description "Afghan conflicts; Cambodian genocide; Rwandan genocide; Bosnian Genocide."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-982c2c1c
+  a natcurric:Example ;
+  dcterms:description "Unification nationalism in Italy and Germany; cultural nationalism and the quest for Irish Home Rule."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-9ebacd8b
+  a natcurric:Example ;
+  dcterms:description "Merthyr Tydfil’s transformation to the premier iron-making centre in Wales; women from different social strata in Scotland, such as Flora MacDonald, Elizabeth Hamilton and Jean Adam; the Williamite wars in Ireland; Acts of Union in 1707 and 1801."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-a141c044
+  a natcurric:Example ;
+  dcterms:description "Human interaction with the environment; crime and punishment; families, children, education and schools; popular pastimes; art, architecture, language or literature; changing social norms and values; global trade; energy and technology through time."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-a644a5c6
+  a natcurric:Example ;
+  dcterms:description "Collapse of coalmining in the Northeast and South Wales; shipbuilding in Northern Ireland and Scotland; the textile industry in the Northwest; the growth of high-rise flats; Le Corbusier and modernism."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-a8ccfb39
+  a natcurric:Example ;
+  dcterms:description "Mechanisation of farming and transformations of rural land use; new uses of power and the factory system; canals; turnpike roads; urban growth, new urban cultures and new social relations; degradation of the environment and urban living conditions; demographic change."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-ab29a5c1
+  a natcurric:Example ;
+  dcterms:description "establishment of Jewish communities following pogroms in Russia; Black community in Tiger Bay; Chinatown in Liverpool; Irish diaspora after the Great Famine; Glasgow’s Irish communities; lascars in port cities; the Aliens Act of 1905; Wakefield’s systematic colonisation scheme in New Zealand"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-ac37f53d
+  a natcurric:Example ;
+  dcterms:description "Imperial rivalry; militarism and nationalism; trench warfare; U-boats in the Atlantic; mobilisation of Britain’s colonies and the contributions of their soldiers and labourers, such as the Indian Corps and the South African Native Labour Corps; artists such as C.R.W. Nevison, Otto Dix, Paul Nash; the trench poems of Siegfried Sassoon and Wilfred Owen; Jessie Pope’s and Rupert Brooke’s patriotic poetry; commemoration and war memorials."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-ad81fdcd
+  a natcurric:Example ;
+  dcterms:description "Why did Henry VIII break with Rome? (cause)\nWhy did the Nazis gain so much support? (cause)\nWhat was the impact of the enclosure movement? (consequence)\nWhat were the consequences of the atomic bomb? (consequence)\nHow much changed with the Normans? (change and continuity)\nWhat changed and what stayed the same in village X during the agricultural revolution? (change and continuity)\nWho were the Puritans? (similarity and difference)\nHow did experiences of migrants differ in post-war Britain? (similarity and difference)"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-ad9b63e5
+  a natcurric:Example ;
+  dcterms:description "The wartime leadership of Winston Churchill; the Home Front; the Blitz; evacuation; the Women’s Land Army; regiments from the four Home Nations of the United Kingdom; involvement of imperial and Commonwealth nations; Oppenheimer and the development of the first atomic bomb; Hiroshima and Nagasaki."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-af7869be
+  a natcurric:Example ;
+  dcterms:description "Jomo Kenyatta and the Kenyan African National Union; Indian nationalism; the Partition of India and its consequences for Hindu, Muslim and Sikh peoples; the Bandung Conference of 1955."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-b34acfdf
+  a natcurric:Example ;
+  dcterms:description "The American Revolution, the French Revolution, the Haitian Revolution."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-b7903803
+  a natcurric:Example ;
+  dcterms:description "Expulsion of Jews from England; growth of towns such as Norwich and Bristol; the arrival of Flemish weavers in 14th century Lancashire; the arrival of Romani gypsies in Scotland in 1505; Huguenot refugees from France; Jewish refugees from Portugal; Catholic exiles to France and Spain; sailors, traders and explorers moving between Britain, Africa and the Americas; Africans in Tudor port cities."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-c25bc8f2
+  a natcurric:Example ;
+  dcterms:description "Reed boats, wooden ships and quffa rafts on the River Tigris; the first wheeled vehicles – carts, wagons and chariots – in the 4th millennium; clay seals of the Indus Valley; beasts of burden – donkeys, oxen, camels; Indus weights and measures; the city walls of Ur."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-c3375000
+  a natcurric:Example ;
+  dcterms:description "Family or community photographs; letters; toys; diaries; maps; stamps; household artefacts such as irons and mangles; landscape features such as ancient or medieval ditches, walls and dykes, castles, churches and cathedrals."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-c9b25375
+  a natcurric:Example ;
+  dcterms:description "Don Johanson’s surprise discovery of ‘Lucy’ in Ethiopia; Bob Brain solving the puzzle of broken bones in a South African cave; the crossings of Doggerland; discovery of the Happisburgh footprints – oldest human footprints outside Africa."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-cd313076
+  a natcurric:Example ;
+  dcterms:description "Qin Shi Huang and the terracotta army; the defeat of the Spanish Armada; the Great Fire of London; the first passenger railways; the first aeroplane flight; evacuation in the Second World War; the first voyages into space."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-cd5b9dd4
+  a natcurric:Example ;
+  dcterms:description "St Patrick; Hilda of Whitby; Hildegard of Bingen; Guru Nanak; Desmond Tutu."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-cf9e38c7
+  a natcurric:Example ;
+  dcterms:description "How much did ancient Egypt change over 3000 years? (change and continuity)"@en ;
+  natcurric:examplePosition "5"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 5"@en .
+
+nat:example-d1b40182
+  a natcurric:Example ;
+  dcterms:description "The arrival of Celtic peoples; the Must Farm excavations in Cambridgeshire; evidence of domestic textile production such as spindles and spindle whorls; burial mounds; the Amesbury Archer."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-d31b3c24
+  a natcurric:Example ;
+  dcterms:description "Trade in glassware with the Franks; Christian conversion from Ireland via Iona to Lindisfarne; Cuthbert and Aidan; Augustine and Christian conversion from Rome; Britain’s first Christian monarchs – Aethelberht and Bertha; children in monasteries; Bede’s History of the English Church and People; Hilda of Whitby and the Synod of Whitby."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-d52570fc
+  a natcurric:Example ;
+  dcterms:description "Wars of the Roses and their impact on ordinary lives; Henry VII and local government; Henry VIII and Parliament; Tudor rebellions."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-df14d630
+  a natcurric:Example ;
+  dcterms:description "Henry II and Thomas Becket; King John’s disputes with the barons; Magna Carta; Simon de Montfort."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-e1d4819b
+  a natcurric:Example ;
+  dcterms:description "‘It is likely that…’; ‘We cannot be certain about...’; ‘The evidence we have seems to suggest that…’; ‘Historians are unsure whether…’"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-e3d140d1
+  a natcurric:Example ;
+  dcterms:description "Angles, Jutes and Saxons and theories about why they came to Britain; houses, food and farming; children in the family economy; Saxon throwing axes, spears and iron-bossed shields; King Offa and Queen Cynethryth of Mercia; Offa’s Dyke; tuns and burhs; Aethelberht’s law code; contrasting attitudes to women in Wessex and Mercia; the burial at Sutton Hoo."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-ebab69b4
+  a natcurric:Example ;
+  dcterms:description "Isaac Newton; Antoni van Leeuwenhoek; John Locke; David Hume; Adam Smith; the Lunar Society members, such as James Watt, Josiah Wedgwood and Joseph Priestley; Mary Wollstonecraft; Olympe de Gouges; Baron de Montesquieu; Jean-Jacques Rousseau."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-ef3fb8a7
+  a natcurric:Example ;
+  dcterms:description "How did Alexander the Great build such a vast empire? (cause)"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-f28c98f7
+  a natcurric:Example ;
+  dcterms:description "Mansa Musa and medieval Mali; the rise of the Ottoman Empire; the Mongol Empire; the Timurid Empire; the Kingdom of Benin; Akbar the Great and the Mughal Empire; the Inkas and their empire; the Powhatan, Wampanoag or Nipmuc peoples of North America; Heian Japan and the rise of the Samurai."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-f5cac4d1
+  a natcurric:Example ;
+  dcterms:description "Why do historians still argue about the consequences of the Black Death? \nWhy was the Haitian Revolution overlooked for so long? \nHow did Toby Green’s study of oral traditions shape his interpretation of pre-colonial African kingdoms?\nWhy did historians become interested in working class suffrage campaigners? \nWhy was Colston’s statue pulled down? \nWhat can Hogarth’s satirical prints tell us? \nWhy were the Victorians obsessed with the past?\nWhat do World War I memorials commemorate? \nWhy were Mexica voices absent from histories of the Spanish conquests for so long?\nWhat does the life of Eleanor of Aquitaine reveal about medieval worlds?"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-f7a87e91
+  a natcurric:Example ;
+  dcterms:description "How far did the Romans transform Britain? (consequence)"@en ;
+  natcurric:examplePosition "9"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 9"@en .
+
+nat:example-fb0bb963
+  a natcurric:Example ;
+  dcterms:description "How different were Mesopotamia and Egypt? (similarity and difference)"@en ;
+  natcurric:examplePosition "7"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 7"@en .
+
+nat:example-fbff7bfc
+  a natcurric:Example ;
+  dcterms:description "Leonardo da Vinci and Michelangelo in Florence; polychoral music in Venice; Erasmus, humanism and classical scholarship in Cambridge; John Colet and education in London; Lavinia Fontana in Bologna and Rome."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-febfb026
+  a natcurric:Example ;
+  dcterms:description "Nicolaus Copernicus; Leonardo da Vinci; Robert Boyle; Isambard Kingdom Brunel; Marie Curie; Mary Anning; Alan Turing."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:knowledge-taxonomy
+  a natcurric:KnowledgeTaxonomy ,
+    skos:ConceptScheme ;
+  dcterms:description "The concept scheme of the knowledge taxonomy of the national curriculum in England. Each discipline is a top concept, above its strands, sub-strands, content descriptors and sub-content descriptors."@en ;
+  skos:hasTopConcept nat:discipline-history ;
+  skos:prefLabel "Knowledge taxonomy of the national curriculum in England"@en .
+
+nat:strand-history-disciplinary-knowledge-in-history
+  a natcurric:Strand ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:discipline-history ;
+  skos:definition "Through sustained attention to disciplinary knowledge, pupils gradually learn that history is not the same as the past. It is an account of the past. Pupils learn that historians and archaeologists constitute their accounts by questioning sources, establishing evidence and testing claims. Across the three key stages, pupils encounter widening examples of historical practice and gain confidence in shaping and testing their own narratives, descriptions and arguments. By the end of Key Stage 3, pupils recognise contrasting types of historical question and the type of analysis each demands."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-analyse-the-construction-of-interpretations-by-asking-and-8024ec59 ,
+    nat:contentdescriptor-ask-and-answer-questions-about-the-past-and-about-sources-12f5bad9 ,
+    nat:contentdescriptor-different-types-of-sources-including-artefacts-and-d4d5d270 ,
+    nat:contentdescriptor-different-ways-in-which-humans-in-society-interpret-and-47e4e015 ,
+    nat:contentdescriptor-organise-their-substantive-knowledge-to-answer-a-particular-bceb855b ,
+    nat:contentdescriptor-select-and-arrange-content-when-constructing-their-own-64f6a195 ,
+    nat:contentdescriptor-select-and-organise-information-to-produce-accounts-of-the-76879f62 ,
+    nat:contentdescriptor-some-contrasting-scholarly-interpretations-of-the-same-6283c048 ,
+    nat:contentdescriptor-sources-and-their-uses-including-95776456 ,
+    nat:contentdescriptor-sources-and-their-uses-including-b57e596f ,
+    nat:contentdescriptor-the-work-of-historians-and-archaeologists-including-8bc45f8d ,
+    nat:contentdescriptor-use-language-for-talking-about-the-passing-of-time-time-6d846803 ,
+    nat:contentdescriptor-use-time-conventions-including-d30a1631 ;
+  skos:prefLabel "Disciplinary knowledge in history"@en .
+
+nat:strand-history-substantive-knowledge-in-history
+  a natcurric:Strand ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:discipline-history ;
+  skos:definition "Through cumulative building of substantive knowledge across all three key stages, pupils gain widening frames of reference which begin to give shape and meaning to a vast and complex past. Pupils acquire these frames of reference through rich and memorable stories, descriptions and sources. Through histories told on a human scale, pupils steadily make sense of increasingly complex developments, concepts and institutions."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:substrand-a-society-and-political-system-outside-the-continent-of-84276819 ,
+    nat:substrand-an-historical-topic-or-theme-in-british-history-spanning-2a8b27ee ,
+    nat:substrand-an-historical-topic-or-theme-in-british-history-spanning-2e749628 ,
+    nat:substrand-britain-and-the-world-contested-power-and-colonial-f47d54f6 ,
+    nat:substrand-britain-and-the-world-politics-ideas-industry-and-empire-c-ee98b6d6 ,
+    nat:substrand-britain-europe-and-the-world-c-1918-to-the-present-36cca814 ,
+    nat:substrand-britain-in-its-wider-world-contested-realms-connected-a97bd824 ,
+    nat:substrand-britain-in-its-wider-world-ideas-people-and-goods-on-the-cf763c7f ,
+    nat:substrand-britains-invaders-and-settlers-from-the-iron-age-to-the-a5f78ec4 ,
+    nat:substrand-diverse-worlds-power-warfare-knowledge-and-culture-c-1100-def277e2 ,
+    nat:substrand-iron-age-empires-of-the-mediterranean-north-africa-and-the-14255512 ,
+    nat:substrand-key-stage-1-substantive-knowledge-70d127c5 ,
+    nat:substrand-the-dawn-of-civilisation-the-emergence-of-the-first-cities-20e5fef5 ,
+    nat:substrand-the-first-humans-and-early-migrations-during-the-stone-and-8f86394c ;
+  skos:prefLabel "Substantive knowledge in history"@en .
+
+nat:subcontentdescriptor-bc-and-ad-bce-and-ce-3e17ed9d
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-time-conventions-including-d30a1631 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "BC and AD; BCE and CE"@en .
+
+nat:subcontentdescriptor-britain-during-the-iron-age-b5b47076
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-423c8e45 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britains-invaders-and-settlers-from-the-iron-age-to-the-1041ae64 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "Britain during the Iron Age"@en .
+
+nat:subcontentdescriptor-britains-changing-empire-expansion-impact-and-responses-5019feb2
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-603c3c2d ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-and-the-world-politics-ideas-industry-and-empire-c-e6a4ac91 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "Britain’s changing empire: expansion, impact and responses"@en .
+
+nat:subcontentdescriptor-britains-post-war-urban-transformations-and-industrial-e919a247
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-a644a5c6 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-europe-and-the-world-c-1918-to-the-present-pupils-680a842c ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "Britain’s post-war urban transformations and industrial decline and their effects on employment and communities"@en .
+
+nat:subcontentdescriptor-britains-trading-and-early-colonial-activity-across-the-45a6bf25
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-741dc581 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-and-the-world-contested-power-and-colonial-7848c830 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "Britain’s trading and early colonial activity across the world, its human and environmental impact, and the responses of colonised peoples"@en .
+
+nat:subcontentdescriptor-cause-consequence-change-and-continuity-similarity-and-52b6a8c6
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-22f5f86b ,
+    nat:example-30d384d1 ,
+    nat:example-53e03016 ,
+    nat:example-6aecbb82 ,
+    nat:example-7bf7757e ,
+    nat:example-9548fa15 ,
+    nat:example-cf9e38c7 ,
+    nat:example-ef3fb8a7 ,
+    nat:example-f7a87e91 ,
+    nat:example-fb0bb963 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-organise-their-substantive-knowledge-to-answer-a-particular-bceb855b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "cause; consequence; change and continuity; similarity and difference"@en .
+
+nat:subcontentdescriptor-cause-consequence-change-and-continuity-similarity-and-9a0c5256
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-ad81fdcd ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-select-and-arrange-content-when-constructing-their-own-64f6a195 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "cause; consequence; change and continuity; similarity and difference"@en .
+
+nat:subcontentdescriptor-changes-in-family-and-the-household-including-changes-in-c710233e
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-73dd72d7 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-and-the-world-contested-power-and-colonial-7848c830 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "changes in family and the household, including changes in and attitudes towards women’s roles"@en .
+
+nat:subcontentdescriptor-christian-innovators-and-challengers-before-the-reformation-edccf90e
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-6d798210 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-in-its-wider-world-ideas-people-and-goods-on-the-09d510d2 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "Christian innovators and challengers before the Reformation"@en .
+
+nat:subcontentdescriptor-colonial-independence-movements-and-the-collapse-of-988cb9f3
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-af7869be ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-europe-and-the-world-c-1918-to-the-present-pupils-680a842c ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "colonial independence movements and the collapse of European empires, including the British Empire"@en .
+
+nat:subcontentdescriptor-connections-with-the-wider-world-including-the-coming-of-efeba9f3
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-d31b3c24 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britains-invaders-and-settlers-from-the-iron-age-to-the-1041ae64 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "connections with the wider world, including the coming of Christianity"@en .
+
+nat:subcontentdescriptor-cultural-and-military-encounters-between-ancient-greece-and-ce9fb354
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-869ccaf1 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-iron-age-empires-of-the-mediterranean-north-africa-and-the-bab82d7f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "cultural and military encounters between ancient Greece and wider worlds"@en .
+
+nat:subcontentdescriptor-culture-art-ritual-and-symbolism-including-ancient-writing-4260469c
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-747626b4 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-the-dawn-of-civilisation-the-emergence-of-the-first-cities-3c99ab03 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "culture, art, ritual and symbolism, including ancient writing systems"@en .
+
+nat:subcontentdescriptor-daily-life-social-hierarchies-economies-and-trade-in-fa0b651c
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-in-its-wider-world-contested-realms-connected-03fbbb9a ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "daily life, social hierarchies, economies and trade in countryside and town"@en .
+
+nat:subcontentdescriptor-decade-century-millennium-5261e48c
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-time-conventions-including-d30a1631 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "decade, century, millennium"@en .
+
+nat:subcontentdescriptor-developments-in-philosophy-science-and-engineering-the-55b369ac
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-ebab69b4 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-and-the-world-contested-power-and-colonial-7848c830 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "developments in philosophy, science and engineering, the founding of the Royal Society, and the Enlightenment in Europe and Britain"@en .
+
+nat:subcontentdescriptor-different-types-of-source-from-the-periods-studied-2e0e67ed
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-sources-and-their-uses-including-95776456 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "different types of source from the periods studied, including texts, artefacts, images, buildings and the landscape"@en .
+
+nat:subcontentdescriptor-different-types-of-sources-from-periods-studied-in-this-key-86ea32e9
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-sources-and-their-uses-including-b57e596f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "different types of sources from periods studied in this key stage"@en .
+
+nat:subcontentdescriptor-early-islamic-civilisations-cfe01e21
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-531767c8 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-iron-age-empires-of-the-mediterranean-north-africa-and-the-bab82d7f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "early Islamic civilisations"@en .
+
+nat:subcontentdescriptor-elizabethan-england-and-its-connections-with-wider-worlds-5b6b5e81
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-89322572 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-in-its-wider-world-ideas-people-and-goods-on-the-09d510d2 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "Elizabethan England and its connections with wider worlds"@en .
+
+nat:subcontentdescriptor-englands-economic-and-political-links-with-the-british-abe7927f
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-39747d89 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-in-its-wider-world-contested-realms-connected-03fbbb9a ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "England’s economic and political links with the British Isles and Europe"@en .
+
+nat:subcontentdescriptor-establishment-and-growth-of-migrant-communities-their-5d76e9cc
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-ab29a5c1 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-and-the-world-politics-ideas-industry-and-empire-c-e6a4ac91 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "Establishment and growth of migrant communities, their responses to opportunities and challenge."@en .
+
+nat:subcontentdescriptor-evidential-issues-6b4a9c5e
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-2351c016 ,
+    nat:example-52cf2121 ,
+    nat:example-5ec469eb ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-organise-their-substantive-knowledge-to-answer-a-particular-bceb855b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "evidential issues"@en .
+
+nat:subcontentdescriptor-evidential-issues-interpretations-and-representations-of-f0dc826f
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-f5cac4d1 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-select-and-arrange-content-when-constructing-their-own-64f6a195 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "evidential issues; interpretations and representations of the past; and historical significance"@en .
+
+nat:subcontentdescriptor-examples-of-names-given-to-periods-of-time-being-studied-5051caa4
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-889921e8 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-language-for-talking-about-the-passing-of-time-time-6d846803 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "examples of names given to periods of time being studied"@en .
+
+nat:subcontentdescriptor-food-farming-and-the-countryside-including-environmental-b1de89bf
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-2cfd3fc4 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-in-its-wider-world-ideas-people-and-goods-on-the-09d510d2 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "food, farming and the countryside including environmental change and the rural economy"@en .
+
+nat:subcontentdescriptor-how-and-why-people-attribute-historical-significance-to-bcf426c0
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-analyse-the-construction-of-interpretations-by-asking-and-8024ec59 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how and why people attribute historical significance to past events, people and developments, and the uses to which stories of the past are sometimes put"@en .
+
+nat:subcontentdescriptor-how-and-why-stories-are-absent-and-voices-are-silent-in-56cfc039
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-analyse-the-construction-of-interpretations-by-asking-and-8024ec59 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how and why stories are absent and voices are silent in some interpretations"@en .
+
+nat:subcontentdescriptor-how-archaeologists-have-found-out-about-neolithic-ways-of-7ae91dbf
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-05573192 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-the-first-humans-and-early-migrations-during-the-stone-and-1ddeb630 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how archaeologists have found out about Neolithic ways of life in Britain and Ireland"@en .
+
+nat:subcontentdescriptor-how-bronze-age-migrations-and-technologies-transformed-2352ff6e
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-d1b40182 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-the-first-humans-and-early-migrations-during-the-stone-and-1ddeb630 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how Bronze Age migrations and technologies transformed belief systems and ways of life in Britain and Ireland"@en .
+
+nat:subcontentdescriptor-how-historians-and-archaeologists-ask-questions-of-sources-63fddf34
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-077af5f2 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-the-work-of-historians-and-archaeologists-including-8bc45f8d ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how historians and archaeologists ask questions of sources to establish evidence for an enquiry"@en .
+
+nat:subcontentdescriptor-how-people-lived-and-worked-a7a87584
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-93a59d75 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-the-dawn-of-civilisation-the-emergence-of-the-first-cities-3c99ab03 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how people lived and worked"@en .
+
+nat:subcontentdescriptor-how-people-lived-worked-and-worshipped-in-the-roman-world-ae39a46a
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-2de3b845 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-iron-age-empires-of-the-mediterranean-north-africa-and-the-bab82d7f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how people lived, worked and worshipped in the Roman world, including the rise of Christianity"@en .
+
+nat:subcontentdescriptor-how-to-ask-and-answer-their-own-questions-using-sources-b57f5cdc
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-sources-and-their-uses-including-95776456 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how to ask and answer their own questions using sources"@en .
+
+nat:subcontentdescriptor-how-to-interrogate-sources-to-establish-evidence-for-a-claim-1f4ad21c
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-sources-and-their-uses-including-b57e596f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how to interrogate sources to establish evidence for a claim"@en .
+
+nat:subcontentdescriptor-influential-thinkers-engineers-and-scientists-and-their-5bcf3608
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-747776c8 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-and-the-world-politics-ideas-industry-and-empire-c-e6a4ac91 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "influential thinkers, engineers and scientists and their impact"@en .
+
+nat:subcontentdescriptor-interactions-between-christian-muslim-and-jewish-worlds-72953042
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-8986952e ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-in-its-wider-world-contested-realms-connected-03fbbb9a ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "interactions between Christian, Muslim and Jewish worlds"@en .
+
+nat:subcontentdescriptor-interactions-between-people-and-the-environment-af544deb
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-295a32fa ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-and-the-world-contested-power-and-colonial-7848c830 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "interactions between people and the environment"@en .
+
+nat:subcontentdescriptor-interwar-failures-of-democracy-and-the-emergence-of-18a1964d
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-europe-and-the-world-c-1918-to-the-present-pupils-680a842c ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "interwar failures of democracy, and the emergence of totalitarian political systems, including Nazi Germany and Communist Russia"@en .
+
+nat:subcontentdescriptor-invasion-and-settlement-by-germanic-tribes-and-the-c5689fde
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-e3d140d1 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britains-invaders-and-settlers-from-the-iron-age-to-the-1041ae64 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "invasion and settlement by Germanic tribes and the development of Anglo-Saxon kingdoms and culture"@en .
+
+nat:subcontentdescriptor-investigations-and-discoveries-which-historians-and-f1c71fd4
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-0e1df7f0 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-the-work-of-historians-and-archaeologists-including-8bc45f8d ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "investigations and discoveries which historians and archaeologists have made"@en .
+
+nat:subcontentdescriptor-long-ago-past-present-before-after-later-earlier-during-2bf9a63e
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-language-for-talking-about-the-passing-of-time-time-6d846803 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "long ago, past, present, before, after, later, earlier, during"@en .
+
+nat:subcontentdescriptor-migration-within-britain-and-between-britain-and-the-world-74faab3a
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-b7903803 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-in-its-wider-world-ideas-people-and-goods-on-the-09d510d2 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "migration within Britain and between Britain and the world"@en .
+
+nat:subcontentdescriptor-months-and-years-b8bf1002
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-language-for-talking-about-the-passing-of-time-time-6d846803 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "months and years"@en .
+
+nat:subcontentdescriptor-nationalist-movements-in-19th-century-europe-01eb4f44
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-982c2c1c ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-and-the-world-politics-ideas-industry-and-empire-c-e6a4ac91 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "nationalist movements in 19th century Europe"@en .
+
+nat:subcontentdescriptor-origins-and-impact-of-the-wars-of-the-three-kingdoms-across-bd395d0f
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-and-the-world-contested-power-and-colonial-7848c830 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "origins and impact of the Wars of the Three Kingdoms across Britain and Ireland; the Restoration; the ‘Glorious Revolution’ and Hanoverian succession"@en .
+
+nat:subcontentdescriptor-parliament-political-parties-and-the-drama-of-party-politics-7aaf7d6f
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-65bcd21c ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-and-the-world-politics-ideas-industry-and-empire-c-e6a4ac91 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "parliament, political parties and the drama of party politics"@en .
+
+nat:subcontentdescriptor-political-developments-across-the-united-kingdom-85f87ec1
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-1264a79a ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-europe-and-the-world-c-1918-to-the-present-pupils-680a842c ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "political developments across the United Kingdom"@en .
+
+nat:subcontentdescriptor-political-stability-and-instability-in-the-15th-and-16th-23cc6776
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-d52570fc ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-in-its-wider-world-ideas-people-and-goods-on-the-09d510d2 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "political stability and instability in the 15th and 16th centuries"@en .
+
+nat:subcontentdescriptor-popular-politics-protest-and-organisation-153e7f01
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-17b8991d ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-and-the-world-politics-ideas-industry-and-empire-c-e6a4ac91 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "popular politics, protest and organisation"@en .
+
+nat:subcontentdescriptor-post-war-economic-social-and-cultural-change-from-the-1950s-79ceadce
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-80e2ca75 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-europe-and-the-world-c-1918-to-the-present-pupils-680a842c ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "post-war economic, social and cultural change from the 1950s to the present"@en .
+
+nat:subcontentdescriptor-radical-ideas-popular-politics-and-social-protest-c8ac74e9
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-4b6acf66 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-and-the-world-contested-power-and-colonial-7848c830 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "radical ideas, popular politics and social protest"@en .
+
+nat:subcontentdescriptor-reformers-and-campaigners-7db7eaf8
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-4280347c ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-individuals-from-contrasting-past-periods-and-settings-f675c78f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "reformers and campaigners"@en .
+
+nat:subcontentdescriptor-religious-leaders-c9058020
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-cd5b9dd4 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-individuals-from-contrasting-past-periods-and-settings-f675c78f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "religious leaders"@en .
+
+nat:subcontentdescriptor-renaissance-centres-of-art-music-and-learning-349bf366
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-fbff7bfc ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-in-its-wider-world-ideas-people-and-goods-on-the-09d510d2 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "Renaissance centres of art, music and learning"@en .
+
+nat:subcontentdescriptor-roman-britain-invasion-and-conquest-and-the-impact-on-18d4f6f1
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-69040ea2 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britains-invaders-and-settlers-from-the-iron-age-to-the-1041ae64 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "Roman Britain: invasion and conquest and the impact on landscape, technology, culture, belief and language"@en .
+
+nat:subcontentdescriptor-rulers-d4397c35
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-2628a463 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-individuals-from-contrasting-past-periods-and-settings-f675c78f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "rulers"@en .
+
+nat:subcontentdescriptor-saxon-resistance-to-vikings-alfred-the-great-aethelflaed-38fab165
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-64314dab ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britains-invaders-and-settlers-from-the-iron-age-to-the-1041ae64 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "Saxon resistance to Vikings, Alfred the Great, Aethelflaed, Athelstan and the formation of England"@en .
+
+nat:subcontentdescriptor-scientists-and-inventors-0d7bc515
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-febfb026 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-individuals-from-contrasting-past-periods-and-settings-f675c78f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "scientists and inventors"@en .
+
+nat:subcontentdescriptor-social-and-political-reform-db3fc5fc
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-7471b57a ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-and-the-world-politics-ideas-industry-and-empire-c-e6a4ac91 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "social and political reform"@en .
+
+nat:subcontentdescriptor-society-culture-art-and-government-in-the-greek-city-states-4ca1de2d
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-63cc2fb3 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-iron-age-empires-of-the-mediterranean-north-africa-and-the-bab82d7f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "society, culture, art and government in the Greek city states"@en .
+
+nat:subcontentdescriptor-stories-about-archaeological-discoveries-of-the-first-46175569
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-c9b25375 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-the-first-humans-and-early-migrations-during-the-stone-and-1ddeb630 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "stories about archaeological discoveries of the first humans found in Africa and the first migrations, including the arrival of humans in Britain"@en .
+
+nat:subcontentdescriptor-struggles-for-power-between-kings-lords-and-the-church-and-19ef6c06
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-df14d630 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-in-its-wider-world-contested-realms-connected-03fbbb9a ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "struggles for power between kings, lords and the church, and the emergence of England’s parliament"@en .
+
+nat:subcontentdescriptor-that-claims-about-the-past-should-be-questioned-and-tested-21d946c8
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-the-work-of-historians-and-archaeologists-including-8bc45f8d ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "that claims about the past should be questioned and tested by others, using evidence"@en .
+
+nat:subcontentdescriptor-that-historians-and-archaeologists-build-arguments-and-e93a2743
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-83b182ec ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-the-work-of-historians-and-archaeologists-including-8bc45f8d ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "that historians and archaeologists build arguments and interpretations about the past"@en .
+
+nat:subcontentdescriptor-that-historical-claims-are-expressed-with-different-degrees-b4a5d5b6
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-e1d4819b ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-the-work-of-historians-and-archaeologists-including-8bc45f8d ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "that historical claims are expressed with different degrees of certainty"@en .
+
+nat:subcontentdescriptor-the-collapse-of-the-western-roman-empire-constantinople-and-34ec8635
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-4c7ada8a ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-iron-age-empires-of-the-mediterranean-north-africa-and-the-bab82d7f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the collapse of the western Roman Empire, Constantinople and the early Byzantine Empire"@en .
+
+nat:subcontentdescriptor-the-consequences-of-new-technology-and-knowledge-applied-in-15f1d237
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-a8ccfb39 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-and-the-world-contested-power-and-colonial-7848c830 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the consequences of new technology and knowledge applied in agriculture, industry and transport"@en .
+
+nat:subcontentdescriptor-the-correct-use-of-the-words-source-and-evidence-b20c158e
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-sources-and-their-uses-including-95776456 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the correct use of the words ‘source’ and ‘evidence’"@en .
+
+nat:subcontentdescriptor-the-differing-conditions-under-which-source-collections-are-9513c77e
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-249eb579 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-sources-and-their-uses-including-b57e596f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the differing conditions under which source collections are assembled, curated and used"@en .
+
+nat:subcontentdescriptor-the-diversity-of-society-across-england-wales-scotland-and-48b3673a
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-9ebacd8b ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-and-the-world-contested-power-and-colonial-7848c830 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the diversity of society across England, Wales, Scotland and Ireland, and the political stages by which the United Kingdom was formed"@en .
+
+nat:subcontentdescriptor-the-emergence-acceleration-and-impact-of-new-science-and-1fd1af76
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-4a4df8be ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-europe-and-the-world-c-1918-to-the-present-pupils-680a842c ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the emergence, acceleration and impact of new science and technology"@en .
+
+nat:subcontentdescriptor-the-emergence-of-new-post-war-world-orders-21d6942b
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-0f4c84ec ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-europe-and-the-world-c-1918-to-the-present-pupils-680a842c ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the emergence of new post-war world orders"@en .
+
+nat:subcontentdescriptor-the-expansion-and-government-of-ancient-rome-2df18bc3
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-05feac9c ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-iron-age-empires-of-the-mediterranean-north-africa-and-the-bab82d7f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the expansion and government of ancient Rome"@en .
+
+nat:subcontentdescriptor-the-experiences-of-migrants-and-ethnic-minorities-in-post-2ee48fad
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-37d82746 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-europe-and-the-world-c-1918-to-the-present-pupils-680a842c ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the experiences of migrants and ethnic minorities in post-war Britain"@en .
+
+nat:subcontentdescriptor-the-first-world-war-its-origins-patterns-of-warfare-global-37aa2589
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-ac37f53d ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-and-the-world-politics-ideas-industry-and-empire-c-e6a4ac91 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the First World War – its origins, patterns of warfare, global reach, diversity of involvement, representation in the arts"@en .
+
+nat:subcontentdescriptor-the-impact-of-changing-science-and-technology-f1825812
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-9006e9f8 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-in-its-wider-world-ideas-people-and-goods-on-the-09d510d2 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the impact of changing science and technology"@en .
+
+nat:subcontentdescriptor-the-interpretations-audience-and-purpose-9f3aecf5
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-analyse-the-construction-of-interpretations-by-asking-and-8024ec59 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the interpretation’s audience and purpose"@en .
+
+nat:subcontentdescriptor-the-methods-and-sources-used-by-the-interpreter-0ae1cd2c
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-analyse-the-construction-of-interpretations-by-asking-and-8024ec59 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the methods and sources used by the interpreter"@en .
+
+nat:subcontentdescriptor-the-norman-conquest-of-england-and-resistance-to-it-fb1697ff
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-39cdbfac ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-in-its-wider-world-contested-realms-connected-03fbbb9a ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the Norman Conquest of England and resistance to it"@en .
+
+nat:subcontentdescriptor-the-origins-and-world-significance-of-18th-century-2a657841
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-b34acfdf ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-and-the-world-contested-power-and-colonial-7848c830 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the origins and world significance of 18th century revolutions"@en .
+
+nat:subcontentdescriptor-the-origins-spread-and-diversity-of-protestantism-across-6fe60e51
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-0f9f7e39 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-in-its-wider-world-ideas-people-and-goods-on-the-09d510d2 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the origins, spread and diversity of Protestantism across Europe and its impact on Britain"@en .
+
+nat:subcontentdescriptor-the-reach-and-diversity-of-christendom-eb06d900
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-0bc08274 ,
+    nat:example-10e44ba2 ,
+    nat:example-9518cca6 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-in-its-wider-world-contested-realms-connected-03fbbb9a ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the reach and diversity of Christendom"@en .
+
+nat:subcontentdescriptor-the-second-world-war-its-origins-patterns-of-warfare-global-6ffcbe34
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-ad9b63e5 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-europe-and-the-world-c-1918-to-the-present-pupils-680a842c ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the Second World War – its origins, patterns of warfare, global reach, diversity of involvement"@en .
+
+nat:subcontentdescriptor-the-social-or-ideological-context-of-the-interpretation-5ebdd9c0
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-analyse-the-construction-of-interpretations-by-asking-and-8024ec59 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the social or ideological context of the interpretation"@en .
+
+nat:subcontentdescriptor-the-spread-of-english-power-and-resistance-to-it-in-wales-ffe73e22
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-5079df08 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-in-its-wider-world-ideas-people-and-goods-on-the-09d510d2 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the spread of English power and resistance to it in Wales, Scotland, Ireland and France"@en .
+
+nat:subcontentdescriptor-town-life-and-urban-interactions-with-wider-worlds-b2582aa3
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-3351b39b ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-in-its-wider-world-ideas-people-and-goods-on-the-09d510d2 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "town life and urban interactions with wider worlds"@en .
+
+nat:subcontentdescriptor-travel-trade-and-warfare-4520a213
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-c25bc8f2 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-the-dawn-of-civilisation-the-emergence-of-the-first-cities-3c99ab03 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "travel, trade and warfare"@en .
+
+nat:subcontentdescriptor-travellers-and-explorers-4c3a0c8c
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-6f4f3c45 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-individuals-from-contrasting-past-periods-and-settings-f675c78f ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "travellers and explorers"@en .
+
+nat:subcontentdescriptor-varieties-of-culture-in-britain-32a7a4ef
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-7688ab85 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-and-the-world-contested-power-and-colonial-7848c830 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "varieties of culture in Britain"@en .
+
+nat:subcontentdescriptor-varieties-of-culture-in-britain-cbf9f69e
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-24df4e8b ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-and-the-world-politics-ideas-industry-and-empire-c-e6a4ac91 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "varieties of culture in Britain"@en .
+
+nat:subcontentdescriptor-viking-raids-invasion-trade-and-settlement-including-norse-a6ad8933
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-379c3f7c ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britains-invaders-and-settlers-from-the-iron-age-to-the-1041ae64 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "Viking raids, invasion, trade and settlement, including Norse culture"@en .
+
+nat:subcontentdescriptor-war-warfare-and-genocide-in-the-late-20th-century-and-its-ab73cb06
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-9600727d ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-britain-europe-and-the-world-c-1918-to-the-present-pupils-680a842c ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "war, warfare and genocide in the late 20th century and its effects in death, destruction and displacement"@en .
+
+nat:subcontentdescriptor-where-why-and-how-the-first-large-settlements-grew-became-70dfa683
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-7f17fbfd ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:broader nat:contentdescriptor-the-dawn-of-civilisation-the-emergence-of-the-first-cities-3c99ab03 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "where, why and how the first large settlements grew, became organised and were governed"@en .
+
+nat:substrand-a-society-and-political-system-outside-the-continent-of-84276819
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-history-substantive-knowledge-in-history ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-a-society-and-political-system-outside-the-continent-of-f66a5372 ;
+  skos:prefLabel "A society and political system outside the continent of Europe, after c. 1600"@en .
+
+nat:substrand-an-historical-topic-or-theme-in-british-history-spanning-2a8b27ee
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-history-substantive-knowledge-in-history ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-an-historical-topic-or-theme-in-british-history-spanning-ad43524f ;
+  skos:prefLabel "An historical topic or theme in British history spanning pre- and post-11th century"@en .
+
+nat:substrand-an-historical-topic-or-theme-in-british-history-spanning-2e749628
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-history-substantive-knowledge-in-history ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-an-historical-topic-or-theme-in-british-history-spanning-e99a63e1 ;
+  skos:prefLabel "An historical topic or theme in British history, spanning pre- and post-11th century"@en .
+
+nat:substrand-britain-and-the-world-contested-power-and-colonial-f47d54f6
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-history-substantive-knowledge-in-history ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-britain-and-the-world-contested-power-and-colonial-7848c830 ;
+  skos:prefLabel "Britain and the world: contested power and colonial expansion c. 1600 to c. 1820"@en .
+
+nat:substrand-britain-and-the-world-politics-ideas-industry-and-empire-c-ee98b6d6
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-history-substantive-knowledge-in-history ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-britain-and-the-world-politics-ideas-industry-and-empire-c-e6a4ac91 ;
+  skos:prefLabel "Britain and the world: politics, ideas, industry and empire c. 1820 to c. 1918"@en .
+
+nat:substrand-britain-europe-and-the-world-c-1918-to-the-present-36cca814
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-history-substantive-knowledge-in-history ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-britain-europe-and-the-world-c-1918-to-the-present-pupils-680a842c ;
+  skos:prefLabel "Britain, Europe and the world c. 1918 to the present"@en .
+
+nat:substrand-britain-in-its-wider-world-contested-realms-connected-a97bd824
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-history-substantive-knowledge-in-history ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-britain-in-its-wider-world-contested-realms-connected-03fbbb9a ;
+  skos:prefLabel "Britain in its wider world: contested realms, connected peoples c. 1000 to c. 1250"@en .
+
+nat:substrand-britain-in-its-wider-world-ideas-people-and-goods-on-the-cf763c7f
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-history-substantive-knowledge-in-history ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-britain-in-its-wider-world-ideas-people-and-goods-on-the-09d510d2 ;
+  skos:prefLabel "Britain in its wider world: ideas, people and goods on the move c. 1250 to c. 1600"@en .
+
+nat:substrand-britains-invaders-and-settlers-from-the-iron-age-to-the-a5f78ec4
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-history-substantive-knowledge-in-history ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-britains-invaders-and-settlers-from-the-iron-age-to-the-1041ae64 ;
+  skos:prefLabel "Britain’s invaders and settlers from the Iron Age to the 11th century"@en .
+
+nat:substrand-diverse-worlds-power-warfare-knowledge-and-culture-c-1100-def277e2
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-history-substantive-knowledge-in-history ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-diverse-worlds-power-warfare-knowledge-and-culture-c-1100-946dc36d ;
+  skos:prefLabel "Diverse worlds: power, warfare, knowledge and culture c. 1100 to c. 1600"@en .
+
+nat:substrand-iron-age-empires-of-the-mediterranean-north-africa-and-the-14255512
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-history-substantive-knowledge-in-history ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-iron-age-empires-of-the-mediterranean-north-africa-and-the-bab82d7f ;
+  skos:prefLabel "Iron Age empires of the Mediterranean, North Africa and the Middle East"@en .
+
+nat:substrand-key-stage-1-substantive-knowledge-70d127c5
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-history-substantive-knowledge-in-history ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-a-selection-of-events-or-changes-in-periods-beyond-living-ef126b2e ,
+    nat:contentdescriptor-aspects-of-change-within-living-memory-890953f5 ,
+    nat:contentdescriptor-aspects-of-local-history-through-stories-of-local-40cd168f ,
+    nat:contentdescriptor-individuals-from-contrasting-past-periods-and-settings-f675c78f ;
+  skos:prefLabel "Key stage 1 substantive knowledge"@en .
+
+nat:substrand-the-dawn-of-civilisation-the-emergence-of-the-first-cities-20e5fef5
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-history-substantive-knowledge-in-history ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-the-dawn-of-civilisation-the-emergence-of-the-first-cities-3c99ab03 ;
+  skos:prefLabel "The dawn of civilisation: the emergence of the first cities"@en .
+
+nat:substrand-the-first-humans-and-early-migrations-during-the-stone-and-8f86394c
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-history-substantive-knowledge-in-history ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-the-first-humans-and-early-migrations-during-the-stone-and-1ddeb630 ;
+  skos:prefLabel "The first humans and early migrations during the Stone and Bronze Ages in Britain"@en .

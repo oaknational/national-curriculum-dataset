@@ -1,0 +1,2917 @@
+@prefix natcurric: <https://nationalcurriculum.uk/def/natcurric/> .
+@prefix nat: <https://nationalcurriculum.uk/id/2028/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+# ======================================================================
+# Draft national curriculum in England (2028) - English glossary
+# ======================================================================
+
+<https://nationalcurriculum.uk/id/2028/english-glossary>
+  a owl:Ontology ;
+  dc:title "Draft national curriculum in England (2028) - English glossary"@en ;
+  dcterms:created "2026-11-30"^^xsd:date ;
+  dcterms:creator <https://www.gov.uk/government/organisations/department-for-education> ;
+  dcterms:description "English glossary of the draft national curriculum in England (2028). It holds the key terms of the subject's programme of study, with their definitions and, for some terms, examples. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isPartOf <https://nationalcurriculum.uk/id/dataset/2028/english-glossary> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:license <http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> ;
+  dcterms:modified "2026-11-30T14:07:37Z"^^xsd:dateTime ;
+  dcterms:rights "Crown copyright"@en ;
+  owl:imports <https://nationalcurriculum.uk/def/natcurric> ;
+  owl:versionIRI <https://nationalcurriculum.uk/id/2028/english-glossary/0.1.0> ;
+  owl:versionInfo "0.1.0" ;
+  rdfs:comment "English glossary of the draft national curriculum in England (2028). It holds the key terms of the subject's programme of study, with their definitions and, for some terms, examples. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  rdfs:label "Draft national curriculum in England (2028) - English glossary"@en .
+
+nat:example-014a2de6
+  a natcurric:Example ;
+  dcterms:description "Everyone watches when Kyle does back-flips. ['when' introduces a subordinate clause]"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-0166ebbf
+  a natcurric:Example ;
+  dcterms:description "/p/ [flow of air stopped by the lips, then released]"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-0319d93a
+  a natcurric:Example ;
+  dcterms:description "It was raining. [single-clause sentence]"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-03e3ab83
+  a natcurric:Example ;
+  dcterms:description "visit: 'vis'it"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-058600f1
+  a natcurric:Example ;
+  dcterms:description "My friends are coming to play. [describes a plan in progress now]"@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-06d2ce97
+  a natcurric:Example ;
+  dcterms:description "Do the dishes, Naser! [imperative]"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-078d1393
+  a natcurric:Example ;
+  dcterms:description "The dog barked. [one main clause]"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-0ccda191
+  a natcurric:Example ;
+  dcterms:description "I had eaten lunch when you came. [past perfect; I wasn’t hungry when you came]"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-0d71cd93
+  a natcurric:Example ;
+  dcterms:description "Adult foxes can jump. [adult modifies foxes, so adult belongs to the noun phrase]"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-0f8aa1c3
+  a natcurric:Example ;
+  dcterms:description "He is going to leave tomorrow. [present tense is followed by going to plus the infinitive leave]"@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-0f8bf650
+  a natcurric:Example ;
+  dcterms:description "He was 'in bed'."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-110fe10c
+  a natcurric:Example ;
+  dcterms:description "Her smile was sunshine."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-1179d682
+  a natcurric:Example ;
+  dcterms:description "‘It’s raining cats and dogs’ means it is raining heavily."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-12b15e66
+  a natcurric:Example ;
+  dcterms:description "His obituary [the obituary is about him]"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-12b466cd
+  a natcurric:Example ;
+  dcterms:description "We all laughed."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-139e2c5f
+  a natcurric:Example ;
+  dcterms:description "We don’t get to play games very often. [adverb modifying the other adverb, often]"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-141e5100
+  a natcurric:Example ;
+  dcterms:description "The word 'caught' has six letters and three phonemes: /kɔ:t/"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-157e2d37
+  a natcurric:Example ;
+  dcterms:description "dogs [more than one dog]; boxes [more than one box] mice [more than one mouse]."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-16190ffc
+  a natcurric:Example ;
+  dcterms:description "Canning swim is important. [not possible because can must be finite; contrast: Being able to swim is important, where being is not a modal verb]"@en ;
+  natcurric:examplePosition "5"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 5"@en .
+
+nat:example-1684944d
+  a natcurric:Example ;
+  dcterms:description "The word 'cat' has three letters and three phonemes: /kæt/"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-17bcdba1
+  a natcurric:Example ;
+  dcterms:description "That’s the boy who lives near school. [who refers back to boy]"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-1a1604e2
+  a natcurric:Example ;
+  dcterms:description "The prize that I won was a book. [that refers back to prize]"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-1edf7783
+  a natcurric:Example ;
+  dcterms:description "/dɒktə/ [doctor]"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-1fcee490
+  a natcurric:Example ;
+  dcterms:description "I done it cos they wouldn’t do no more work on them houses. [casual non-Standard English]"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-2200a04c
+  a natcurric:Example ;
+  dcterms:description "teach – teacher [turns a verb into a noun]"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-2375ce34
+  a natcurric:Example ;
+  dcterms:description "Joe falls down and dies, centre stage. [stage direction]"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-239b16be
+  a natcurric:Example ;
+  dcterms:description "She worked until she had finished. [subordinate clause as adverbial]"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-23fa9bf0
+  a natcurric:Example ;
+  dcterms:description "'over'take, 'dis'appear"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-28e00ea9
+  a natcurric:Example ;
+  dcterms:description "A visit has been arranged for Year 6, to the Mountain Peaks Field Study Centre, leaving school at 9.30am. This is an overnight visit. The centre has beautiful grounds and a nature trail. During the afternoon, the children will follow the trail."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-29f82fbc
+  a natcurric:Example ;
+  dcterms:description "He will leave tomorrow. [present tense will followed by infinitive leave]"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-2c535f7e
+  a natcurric:Example ;
+  dcterms:description "The grapheme ph in the word dolphin corresponds to the phoneme /f/."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-2e2c1f14
+  a natcurric:Example ;
+  dcterms:description "You are my friend. [statement] \nAre you my friend? [question] \nBe my friend! [command] \nWhat a good friend you are! [exclamation]"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-2ee27842
+  a natcurric:Example ;
+  dcterms:description "the home team [article, specifies the team as known]"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-2f14cbba
+  a natcurric:Example ;
+  dcterms:description "He studies. [present tense – present time]"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-2f899a94
+  a natcurric:Example ;
+  dcterms:description "light – dark"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-318053d8
+  a natcurric:Example ;
+  dcterms:description "Their work was good. [adjective used after the verb be, as its complement]."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-31a7b3c7
+  a natcurric:Example ;
+  dcterms:description "Some speech events are highly structured (e.g. courtroom hearing, job interview, classroom lesson), while others are more flexible (e.g. chat, business meeting, gossip) but all are governed by interactional norms."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-324062a5
+  a natcurric:Example ;
+  dcterms:description "Passive: Our cat got run over by a bus. \nActive: A bus ran over our cat."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-32de8070
+  a natcurric:Example ;
+  dcterms:description "Not finite verbs:\nI have done them. [combined with the finite verb have] \nI will do them. [combined with the finite verb will] \nI want to do them! [combined with the finite verb want]"@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-3690459b
+  a natcurric:Example ;
+  dcterms:description "Fairy has two syllables."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-39ede579
+  a natcurric:Example ;
+  dcterms:description "hot – cold"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-3d2e4795
+  a natcurric:Example ;
+  dcterms:description "Hedge: He'dge'"@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-3d584997
+  a natcurric:Example ;
+  dcterms:description "The word mutton comes from French mouton, meaning ‘sheep’."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-3e7addbf
+  a natcurric:Example ;
+  dcterms:description "Ali went home on his bike to his goldfish and his current library book about pets. [single-clause sentence] \nShe went shopping but took back everything she had bought because she didn’t like any of it. [multi-clause sentence]"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-4149d67a
+  a natcurric:Example ;
+  dcterms:description "They are winning the match. [be used in the progressive] \nHave you finished your picture? [have used to make a question, and the perfect] \nNo, I don’t know him. [do used to make a negative; no other auxiliary is present] \nWill you come with me or not? [modal verb will used to make a question about the other person’s willingness]"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-416974b0
+  a natcurric:Example ;
+  dcterms:description "went is an inflection of go."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-4197290e
+  a natcurric:Example ;
+  dcterms:description "The children' will study the animals."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-424c5b0e
+  a natcurric:Example ;
+  dcterms:description "played [the root word is play]"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-446a1ea3
+  a natcurric:Example ;
+  dcterms:description "He studies tomorrow, or else! [present tense – future time]"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-448ba044
+  a natcurric:Example ;
+  dcterms:description "My big 'brother' did an amazing 'jump' on his 'skateboard'."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-44da3970
+  a natcurric:Example ;
+  dcterms:description "We would like to stay longer, but we must leave."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-4707c27f
+  a natcurric:Example ;
+  dcterms:description "What you said was very nice. [acts as subject of was]"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-4b4b9762
+  a natcurric:Example ;
+  dcterms:description "I regret to inform you that Mr Joseph Smith has passed away. \n[formal letter]"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-4ca1a881
+  a natcurric:Example ;
+  dcterms:description "They talked and drank tea for an hour. [links two clauses as an equal pair]"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-4d87641e
+  a natcurric:Example ;
+  dcterms:description "Concrete nouns: teacher, park, dog, table, music."@en ;
+  natcurric:examplePosition "7"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 7"@en .
+
+nat:example-4e69213e
+  a natcurric:Example ;
+  dcterms:description "Some people suggested 'a pretty display'. [noun phrase acting as object]"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-4eded3d1
+  a natcurric:Example ;
+  dcterms:description "dogs is an inflection of dog."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-504445b6
+  a natcurric:Example ;
+  dcterms:description "The bus arrives at three. [scheduled now]"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-504704c7
+  a natcurric:Example ;
+  dcterms:description "Contrast: home the team, big some boys [both incorrect, because the determiner should come before other modifiers]"@en ;
+  natcurric:examplePosition "6"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 6"@en .
+
+nat:example-520f3db8
+  a natcurric:Example ;
+  dcterms:description "The photo was 'taken' in the rain. [past participle in a passive]"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-53627078
+  a natcurric:Example ;
+  dcterms:description "I wish I 'had' a puppy. [names an imagined situation, not a situation in the past]"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-54421ca1
+  a natcurric:Example ;
+  dcterms:description "unfair [the root word is fair]"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-54727ef2
+  a natcurric:Example ;
+  dcterms:description "Contrast: I’m going, 'since' no-one wants me here! [conjunction: links two clauses]"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-559a0b0b
+  a natcurric:Example ;
+  dcterms:description "Usha went upstairs to play on her computer. [non-finite clause]"@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-5650f4fc
+  a natcurric:Example ;
+  dcterms:description "He may study tomorrow. [present tense + infinitive – future time]"@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-5744783d
+  a natcurric:Example ;
+  dcterms:description "Our 'dog' bit the 'burglar' on his 'behind'!"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-57881295
+  a natcurric:Example ;
+  dcterms:description "Joe was given a bike for Christmas. 'He' liked it very much. [the pronouns refer back to Joe and the bike]"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-595d450a
+  a natcurric:Example ;
+  dcterms:description "better is an inflection of good."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-59f54810
+  a natcurric:Example ;
+  dcterms:description "James bought a bat and ball. ['and' links the words bat and ball as an equal pair]"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-5aacc73c
+  a natcurric:Example ;
+  dcterms:description "He lives in Birmingham. [present tense]"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-5b0404f5
+  a natcurric:Example ;
+  dcterms:description "The digraph sh in shed is pronounced /ʃ/."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-5c0f7302
+  a natcurric:Example ;
+  dcterms:description "The visit will be an overnight visit. \nThis will be an overnight visit."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-5e99550f
+  a natcurric:Example ;
+  dcterms:description "Hannah’s mother went to town in Justin’s car. [marking possessives]"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-60b08841
+  a natcurric:Example ;
+  dcterms:description "helpful = help + ful"@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-61a51075
+  a natcurric:Example ;
+  dcterms:description "Patch: Pa'tch'"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-61a94f84
+  a natcurric:Example ;
+  dcterms:description "Where are you going? [ ] To school! [ellipsis of the expected words I’m going; links the answer back to the question]"@en ;
+  natcurric:examplePosition "5"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 5"@en .
+
+nat:example-62b4e73d
+  a natcurric:Example ;
+  dcterms:description "He may leave tomorrow. [present tense may followed by infinitive leave]"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-636826b9
+  a natcurric:Example ;
+  dcterms:description "A casual conversation (a 'speech event') could take place in multiple other contexts, such as a work meeting, a taxi ride, a supermarket."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-665ef256
+  a natcurric:Example ;
+  dcterms:description "The man who wrote it told me that it was true. [one main clause containing two subordinate clauses.]"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-6851e930
+  a natcurric:Example ;
+  dcterms:description "She waved to her mother. [a noun phrase, with the noun mother as its head]"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-6912e1b5
+  a natcurric:Example ;
+  dcterms:description "She is our teacher. [adds more information about the subject, she]"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-69fce2ec
+  a natcurric:Example ;
+  dcterms:description "I want to walk."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-6b2f5857
+  a natcurric:Example ;
+  dcterms:description "Susan got a bus but Amra walked. [links two clauses as an equal pair]"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-6b84edd4
+  a natcurric:Example ;
+  dcterms:description "The noise a dog makes is called a bark. Trees have bark."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-6c44ccad
+  a natcurric:Example ;
+  dcterms:description "This ride 'may' be too scary for you!"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-6ee3f6ee
+  a natcurric:Example ;
+  dcterms:description "I haven’t seen my dog 'since' this morning."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-6fcb55b5
+  a natcurric:Example ;
+  dcterms:description "Amanda waved to Michael. \nShe waved to him."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-71a80314
+  a natcurric:Example ;
+  dcterms:description "Superlative adverbs: Amra ran the fastest. The second group performed most successfully."@en ;
+  natcurric:examplePosition "6"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 6"@en .
+
+nat:example-71f0d76a
+  a natcurric:Example ;
+  dcterms:description "some big boys [quantifier, unknown]"@en ;
+  natcurric:examplePosition "5"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 5"@en .
+
+nat:example-734d997e
+  a natcurric:Example ;
+  dcterms:description "He watched her as she disappeared. [adverbial; modifies watched]"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-735fe484
+  a natcurric:Example ;
+  dcterms:description "High: H'igh'"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-75567f76
+  a natcurric:Example ;
+  dcterms:description "Antonio 'went' on holiday to Brazil. [names an event in the past; irregular past of go]"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-75fcd609
+  a natcurric:Example ;
+  dcterms:description "He knew my father. [past tense; not an action]"@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-77688f05
+  a natcurric:Example ;
+  dcterms:description "I did it because they were not willing to undertake any more work on those houses. [formal Standard English]"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-77ddfe16
+  a natcurric:Example ;
+  dcterms:description "It was raining but we were indoors. [two finite clauses]"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-7844482b
+  a natcurric:Example ;
+  dcterms:description "I met them 'after the party'."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-7915baf1
+  a natcurric:Example ;
+  dcterms:description "I’m afraid we’re going to have to wait for the next train. 'Meanwhile', we could have a cup of tea. [adverb; refers back to the time of waiting]"@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-79f7fbca
+  a natcurric:Example ;
+  dcterms:description "Whiteboard, superman, blackbird, blow-dry, bookshop, ice cream, English teacher, inkjet, one eyed, bone-dry, baby-sit, daydream, outgrow."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-7c23ed36
+  a natcurric:Example ;
+  dcterms:description "grammar – grammatical – grammarian"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-7ddc91b0
+  a natcurric:Example ;
+  dcterms:description "Learning makes me happy. [adds more information about the object, me]"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-7efff37b
+  a natcurric:Example ;
+  dcterms:description "That match was really exciting! [adverb modifying the adjective exciting]"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-7f674ef4
+  a natcurric:Example ;
+  dcterms:description "Passive: A visit was arranged by the school. \nActive: The school arranged a visit."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-8025d73b
+  a natcurric:Example ;
+  dcterms:description "The classroom was a zoo."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-80620514
+  a natcurric:Example ;
+  dcterms:description "Not nouns: He’s 'behind' you! [this names a place, but is a preposition, not a noun] \nShe can 'jump' so high! [this names an action, but is a verb, not a noun]"@en ;
+  natcurric:examplePosition "9"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 9"@en .
+
+nat:example-81046481
+  a natcurric:Example ;
+  dcterms:description "Tariq’s book [Tariq has the book]"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-8127c585
+  a natcurric:Example ;
+  dcterms:description "I like 'that'. [pronoun acting as object]"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-81ffd3e3
+  a natcurric:Example ;
+  dcterms:description "Tom and Chris 'showed' me their new TV. [names an event in the past]"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-824b98cd
+  a natcurric:Example ;
+  dcterms:description "He has 'taken' the bus to school. [past participle in a perfect]"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-8499a41e
+  a natcurric:Example ;
+  dcterms:description "Even Hana did the dishes yesterday. [past tense]"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-857e86cd
+  a natcurric:Example ;
+  dcterms:description "She has downloaded some songs. [present perfect; now she has some songs]"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-8601de3d
+  a natcurric:Example ;
+  dcterms:description "Michael is singing in the store room. [present progressive]"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-86a8e9c4
+  a natcurric:Example ;
+  dcterms:description "Not passive: \nHe received a warning. [past tense, active received] \nWe had an accident. [past tense, active had]"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-86f05c78
+  a natcurric:Example ;
+  dcterms:description "In the phrase primary school teacher: teacher is modified by primary school (to mean a specific kind of teacher) and school is modified by primary (to mean a specific kind of school)."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-8742af8c
+  a natcurric:Example ;
+  dcterms:description "'That' is uncertain."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-876300e2
+  a natcurric:Example ;
+  dcterms:description "Passive: A visit was arranged by the school."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-87b88e4c
+  a natcurric:Example ;
+  dcterms:description "He 'loves' Juliet."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-87e9d73b
+  a natcurric:Example ;
+  dcterms:description "/bʌtə/ [butter]"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-8a3fc830
+  a natcurric:Example ;
+  dcterms:description "Julia’s dad bought her a football. 'The' football was expensive! [determiner; refers us back to a particular football]"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-8cd7fdde
+  a natcurric:Example ;
+  dcterms:description "/t/ [flow of air stopped by the tongue touching the roof of the mouth, then released]"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-8da778d8
+  a natcurric:Example ;
+  dcterms:description "John went to his friend’s house. He stayed there till tea-time. \nJohn went to his friend’s house, he stayed there till tea-time. [This is a ‘comma splice’, a common error in which a comma is used where either a full stop or a semi-colon is needed to indicate the lack of any grammatical connection between the two clauses.]"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-8f04de47
+  a natcurric:Example ;
+  dcterms:description "I 'can' do this maths work by myself."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-8f8a77ff
+  a natcurric:Example ;
+  dcterms:description "She waved to her mother. [a preposition phrase, with the preposition to as its head]"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-903bee91
+  a natcurric:Example ;
+  dcterms:description "Not verbs: \nThe walk to Halina’s house will take an hour. [noun] \nAll that surfing makes Morwenna so sleepy! [noun]"@en ;
+  natcurric:examplePosition "5"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 5"@en .
+
+nat:example-9058e5ae
+  a natcurric:Example ;
+  dcterms:description "Tom waved goodbye 'to' Christy. She’ll be back 'from' Australia 'in' two weeks."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-92af67f9
+  a natcurric:Example ;
+  dcterms:description "terror – terrorise [turns a noun into a verb]"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-934f0d1a
+  a natcurric:Example ;
+  dcterms:description "talk – speak"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-9363326c
+  a natcurric:Example ;
+  dcterms:description "He is 'walking' to school. [present participle in a progressive]"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-93f93215
+  a natcurric:Example ;
+  dcterms:description "This dialogue illustrates coherence:\n“You weren’t at football practice yesterday.”\n“No, I’d hurt my ankle.”\nWe understand easily that the hurt ankle prevented the second speaker from playing football. But it would not be coherent if they had replied:\n“My cousin is coming to stay at half-term.”"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-949b6bd0
+  a natcurric:Example ;
+  dcterms:description "Almost all healthy adult foxes in this area can jump. [all the other words help to modify foxes, so they all belong to the noun phrase]"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-95f3191d
+  a natcurric:Example ;
+  dcterms:description "I will be quiet."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-98d06ce9
+  a natcurric:Example ;
+  dcterms:description "She 'understands' English grammar."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-98d3cc7d
+  a natcurric:Example ;
+  dcterms:description "Julia’s parents [possessive, known]"@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-9aad2a9d
+  a natcurric:Example ;
+  dcterms:description "common, non-countable nouns: money, some chocolate, less imagination."@en ;
+  natcurric:examplePosition "5"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 5"@en .
+
+nat:example-9ad848d5
+  a natcurric:Example ;
+  dcterms:description "green – greenish [leaves word class unchanged]"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-9cbf86e7
+  a natcurric:Example ;
+  dcterms:description "Big dogs need long walks. [big dogs and long walks are subordinate to need]"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-9dc3de16
+  a natcurric:Example ;
+  dcterms:description "Will 'the children' study the animals?"@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-9f098053
+  a natcurric:Example ;
+  dcterms:description "Superlative adjectives: \nSusan is the tallest person in the class.\nThis is the most interesting book in the series."@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-a03c6c89
+  a natcurric:Example ;
+  dcterms:description "She promised to see him last night. [noun phrase modifying either promised or see, according to the intended meaning]"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-a1db7273
+  a natcurric:Example ;
+  dcterms:description "If he studied tomorrow, he’d see the difference! [past tense – imagined future]"@en ;
+  natcurric:examplePosition "6"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 6"@en .
+
+nat:example-a22276fb
+  a natcurric:Example ;
+  dcterms:description "headteacher or head teacher [can be written with or without a space]"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-a2492f21
+  a natcurric:Example ;
+  dcterms:description "They seem very competent. [adds more information about the subject, they]"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-a3cb7840
+  a natcurric:Example ;
+  dcterms:description "He studied yesterday. [past tense – past time]"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-a3ecf611
+  a natcurric:Example ;
+  dcterms:description "If you are coming to the party, please let us know. [finite subordinate clause inside a finite main clause]"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-a4028777
+  a natcurric:Example ;
+  dcterms:description "about: a'bout'"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-a5f25b4a
+  a natcurric:Example ;
+  dcterms:description "The dog found a bone in an old box."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-a6d806bb
+  a natcurric:Example ;
+  dcterms:description "The teacher wrote a song for the class. [past tense]"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-a7c59e3f
+  a natcurric:Example ;
+  dcterms:description "Fortunately, it didn’t rain. [adverb modifying the whole clause ‘it didn’t rain’ by commenting on it]"@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-a8d74918
+  a natcurric:Example ;
+  dcterms:description "teach – teacher"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-a986e405
+  a natcurric:Example ;
+  dcterms:description "Contrast: \nA display was suggested. [object of active verb becomes the subject of the passive verb]\nYear 2 designed pretty. [incorrect, because adjectives cannot be objects]"@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-aaccdb3e
+  a natcurric:Example ;
+  dcterms:description "hear, here"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-ade36170
+  a natcurric:Example ;
+  dcterms:description "The boys’ arrival [the boys arrive]"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-b03056be
+  a natcurric:Example ;
+  dcterms:description "big dogs [big is subordinate to dogs]"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-b1ff9b63
+  a natcurric:Example ;
+  dcterms:description "Not co-ordination: They ate before they met. [before introduces a subordinate clause]"@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-b2cb55a3
+  a natcurric:Example ;
+  dcterms:description "Not adverbs: \nUsha went up the stairs. [preposition phrase used as adverbial] \n\nShe finished her work this evening. [noun phrase used as adverbial] \n\nShe finished when the teacher got cross. [subordinate clause used as adverbial]"@en ;
+  natcurric:examplePosition "7"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 7"@en .
+
+nat:example-b2e998fb
+  a natcurric:Example ;
+  dcterms:description "She waved to her mother. [a clause, with the verb waved as its head]"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-b3a84453
+  a natcurric:Example ;
+  dcterms:description "The grapheme t in the words ten, bet and ate corresponds to the phoneme /t/."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-b40cc358
+  a natcurric:Example ;
+  dcterms:description "dogs has the morphological makeup: dog + s."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-b4c87870
+  a natcurric:Example ;
+  dcterms:description "that pupil [demonstrative, known]"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-b66217ba
+  a natcurric:Example ;
+  dcterms:description "Kylie is young but she can kick the ball hard. ['but' links two clauses as an equal pair]"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-b8071df4
+  a natcurric:Example ;
+  dcterms:description "I’m going out and I won’t be long. [showing missing letters]"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-b8a58dde
+  a natcurric:Example ;
+  dcterms:description "The word 'catch' has five letters and three phonemes: /kaʧ/"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-b905443c
+  a natcurric:Example ;
+  dcterms:description "'Actions' speak louder than 'words'."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-b94c085a
+  a natcurric:Example ;
+  dcterms:description "a good team [article, specifies the team as unknown]"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-bab0e6ab
+  a natcurric:Example ;
+  dcterms:description "Susan and Amra met in a café. [links the words Susan and Amra as an equal pair]"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-bb139971
+  a natcurric:Example ;
+  dcterms:description "light – heavy"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-bbd47ed2
+  a natcurric:Example ;
+  dcterms:description "Active: The school arranged a visit."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-bbea174e
+  a natcurric:Example ;
+  dcterms:description "The word school was borrowed from a Greek word ó÷ïëÞ (skholé) meaning ‘leisure’."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-bc848bb1
+  a natcurric:Example ;
+  dcterms:description "common, countable nouns: a book, books, two chocolates, one day, fewer ideas."@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-bf0a60c9
+  a natcurric:Example ;
+  dcterms:description "The prize I won was a book. [the pronoun that is omitted]"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-bf1921f5
+  a natcurric:Example ;
+  dcterms:description "unhelpful = un + helpful"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-c00b6e59
+  a natcurric:Example ;
+  dcterms:description "We can watch TV when we’ve finished. [when we’ve finished is subordinate to watch]"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-c07d6f51
+  a natcurric:Example ;
+  dcterms:description "extend – extent – extensive"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-c33e3a11
+  a natcurric:Example ;
+  dcterms:description "unhelpfulness has the morphological make-up: \nunhelpful + ness"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-c4103fa3
+  a natcurric:Example ;
+  dcterms:description "proper, countable noun: Wednesday is my day for swimming. I go swimming on Wednesdays."@en ;
+  natcurric:examplePosition "6"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 6"@en .
+
+nat:example-c42e0580
+  a natcurric:Example ;
+  dcterms:description "Has he left yet? Yes – he went through the door on the left."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-c4bcde2a
+  a natcurric:Example ;
+  dcterms:description "He likes chocolate. [present tense; not an action]"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-c5f4d01a
+  a natcurric:Example ;
+  dcterms:description "Jamal goes to the pool every day. [describes a habit that exists now]"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-ca3d51de
+  a natcurric:Example ;
+  dcterms:description "Not adjectives: \nThe lamp glowed. [verb] \nIt was such a bright red! [noun] \nHe spoke loudly. [adverb] \nIt was a French grammar book. [noun]"@en ;
+  natcurric:examplePosition "5"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 5"@en .
+
+nat:example-cabb26c5
+  a natcurric:Example ;
+  dcterms:description "The pupils did some really good work. [adjective used before a noun, to modify it]."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-cad16679
+  a natcurric:Example ;
+  dcterms:description "Antonio said, “I am ready.”\n“Where are you going?” asked Tom."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-cbf10707
+  a natcurric:Example ;
+  dcterms:description "A lecture, a joke, an argument or an anecdote."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-cd61f2cb
+  a natcurric:Example ;
+  dcterms:description "/əlɒŋ/ [along]"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-cd8c185a
+  a natcurric:Example ;
+  dcterms:description "Pure: P'ure'"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-cde18160
+  a natcurric:Example ;
+  dcterms:description "old – elderly"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-cdec28af
+  a natcurric:Example ;
+  dcterms:description "Comparative adjectives: \nSusan is taller than Amra.\nThis book is more interesting than that one."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-d17d7b40
+  a natcurric:Example ;
+  dcterms:description "Is it going to rain? Yes, it 'might'."@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-d1d5ac71
+  a natcurric:Example ;
+  dcterms:description "Not subordinate: He shouted, “Look out!”"@en ;
+  natcurric:examplePosition "5"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 5"@en .
+
+nat:example-d2fbd2e2
+  a natcurric:Example ;
+  dcterms:description "The grapheme s corresponds to the phoneme /s/ in the word see, but it corresponds to the phoneme /z/ in the word easy."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-d340c7ca
+  a natcurric:Example ;
+  dcterms:description "That’s the street where Ben lives. [relative clause; modifies street]"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-d3cb0f25
+  a natcurric:Example ;
+  dcterms:description "/s/ [flow of air obstructed by the tip of the tongue touching the gum line]"@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-d6514ef1
+  a natcurric:Example ;
+  dcterms:description "She said, “It rained all day.” [one main clause containing another.]"@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-d65732c3
+  a natcurric:Example ;
+  dcterms:description "He plans to study tomorrow. [present tense + infinitive – future time]"@en ;
+  natcurric:examplePosition "5"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 5"@en .
+
+nat:example-d7230e5f
+  a natcurric:Example ;
+  dcterms:description "Simon is the person: Simon broke it. \nHe is the person who broke it."@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-d898277f
+  a natcurric:Example ;
+  dcterms:description "A party is a speech context that provides opportunities for casual conversation (a ‘speech event’) but other activities also take place there (e.g. dancing, games)."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-d90b9d06
+  a natcurric:Example ;
+  dcterms:description "Comparative adverbs: Amra runs faster than Susan.\nThe second group performed more successfully than the first."@en ;
+  natcurric:examplePosition "5"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 5"@en .
+
+nat:example-dba0fe08
+  a natcurric:Example ;
+  dcterms:description "Abstract nouns: Happiness, bravery, friendship, anger, freedom."@en ;
+  natcurric:examplePosition "8"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 8"@en .
+
+nat:example-dc0a9e5e
+  a natcurric:Example ;
+  dcterms:description "Amanda was making a patchwork quilt. [past progressive]"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-dd47ad6e
+  a natcurric:Example ;
+  dcterms:description "The bus leaves in five minutes. [preposition phrase as adverbial: modifies leaves]"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-de76f5ba
+  a natcurric:Example ;
+  dcterms:description "Lizzie does the dishes every day. [present tense]"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-e0156885
+  a natcurric:Example ;
+  dcterms:description "I did it cos they wouldn’t do any more work on those houses. [casual Standard English]"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-e12acbf2
+  a natcurric:Example ;
+  dcterms:description "'Rula’s mother' went out."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-e2e3988c
+  a natcurric:Example ;
+  dcterms:description "Have you heard that Joe has died? [casual speech]"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-e406b039
+  a natcurric:Example ;
+  dcterms:description "He can swim. [describes a state that is true now]"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-e49021c3
+  a natcurric:Example ;
+  dcterms:description "That essay is mine. [I wrote the essay]"@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-e93ac0d8
+  a natcurric:Example ;
+  dcterms:description "some, sum"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-e95c4a29
+  a natcurric:Example ;
+  dcterms:description "The word verb comes from Latin verbum, meaning ‘word’."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-e998baa0
+  a natcurric:Example ;
+  dcterms:description "Usha soon started snoring loudly. [adverbs modifying the verbs started and snoring]"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-e9e96a00
+  a natcurric:Example ;
+  dcterms:description "Tom broke the game, which annoyed Ali. [which refers back to the whole clause]"@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-eb3f2ce1
+  a natcurric:Example ;
+  dcterms:description "‘Piece of cake’ means something is very easy."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-eccae318
+  a natcurric:Example ;
+  dcterms:description "I 'was' hoping you’d help tomorrow. [makes an implied request sound more polite]"@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-ed3d5d64
+  a natcurric:Example ;
+  dcterms:description "Cat has one syllable."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-edf5b783
+  a natcurric:Example ;
+  dcterms:description "You 'should' help your little brother."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-ef634726
+  a natcurric:Example ;
+  dcterms:description "Usha had been practising for an hour when I called. [past perfect progressive]"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-f3c1702b
+  a natcurric:Example ;
+  dcterms:description "It was raining but the sun was shining. [two main clauses]"@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-f412cfae
+  a natcurric:Example ;
+  dcterms:description "John’s mother is over there. \nHis mother is over there."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-f438465f
+  a natcurric:Example ;
+  dcterms:description "We’ll be going shopping 'before' we go to the park. [conjunction; makes a relationship of time clear]"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-f5129c33
+  a natcurric:Example ;
+  dcterms:description "Year 2 designed 'puppets'. [noun acting as object]"@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-f54bfb4b
+  a natcurric:Example ;
+  dcterms:description "football [the root words are foot and ball]"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-f5672c4f
+  a natcurric:Example ;
+  dcterms:description "Contrast three distinct tense forms in Spanish: Estudia [present tense], Estudió [past tense] and Estudiará [future tense]."@en ;
+  natcurric:examplePosition "7"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 7"@en .
+
+nat:example-f5f6571c
+  a natcurric:Example ;
+  dcterms:description "Joe can’t practise kicking because he’s injured. ['because' introduces a subordinate clause]"@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-f76b9fcc
+  a natcurric:Example ;
+  dcterms:description "The digraph ea in each is pronounced /i:/."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-f8273d9c
+  a natcurric:Example ;
+  dcterms:description "/f/ [flow of air obstructed by the bottom lip touching the top teeth]"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-f83942e7
+  a natcurric:Example ;
+  dcterms:description "The split digraph i–e in line is pronounced /aɪ/."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-fb2125a7
+  a natcurric:Example ;
+  dcterms:description "She noticed an hour had passed. [acts as object of noticed]"@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-fcb015fe
+  a natcurric:Example ;
+  dcterms:description "He leaves tomorrow. [present tense leaves]"@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:glossary-english
+  a natcurric:Glossary ,
+    skos:ConceptScheme ;
+  dcterms:description "English glossary: the key terms of the subject's programme of study, with their definitions. The terms form a flat list, so each term is a top concept."@en ;
+  skos:hasTopConcept nat:glossaryterm-english-031b0e55 ,
+    nat:glossaryterm-english-03be0fd6 ,
+    nat:glossaryterm-english-045db6cc ,
+    nat:glossaryterm-english-04bbd8ce ,
+    nat:glossaryterm-english-04cc71fe ,
+    nat:glossaryterm-english-0616cacc ,
+    nat:glossaryterm-english-080dab85 ,
+    nat:glossaryterm-english-087b52eb ,
+    nat:glossaryterm-english-0929747b ,
+    nat:glossaryterm-english-09a61135 ,
+    nat:glossaryterm-english-0d9f96d1 ,
+    nat:glossaryterm-english-0dda49f2 ,
+    nat:glossaryterm-english-1121252e ,
+    nat:glossaryterm-english-147f45af ,
+    nat:glossaryterm-english-1676fb46 ,
+    nat:glossaryterm-english-16d39d8a ,
+    nat:glossaryterm-english-190735f3 ,
+    nat:glossaryterm-english-1918c96d ,
+    nat:glossaryterm-english-1b4e7177 ,
+    nat:glossaryterm-english-1e5128b6 ,
+    nat:glossaryterm-english-1eeee8e3 ,
+    nat:glossaryterm-english-1ffff7e3 ,
+    nat:glossaryterm-english-217d088b ,
+    nat:glossaryterm-english-24f489e0 ,
+    nat:glossaryterm-english-2a80a962 ,
+    nat:glossaryterm-english-2b0321bd ,
+    nat:glossaryterm-english-2c031acb ,
+    nat:glossaryterm-english-2f7dfcfd ,
+    nat:glossaryterm-english-314d20c7 ,
+    nat:glossaryterm-english-33095671 ,
+    nat:glossaryterm-english-3664c6e4 ,
+    nat:glossaryterm-english-36c6f003 ,
+    nat:glossaryterm-english-3c502394 ,
+    nat:glossaryterm-english-446414b5 ,
+    nat:glossaryterm-english-48a86768 ,
+    nat:glossaryterm-english-48f718e5 ,
+    nat:glossaryterm-english-4bea18b0 ,
+    nat:glossaryterm-english-4d0fab14 ,
+    nat:glossaryterm-english-4e251930 ,
+    nat:glossaryterm-english-4fe0347b ,
+    nat:glossaryterm-english-501a7cf5 ,
+    nat:glossaryterm-english-5182c5b6 ,
+    nat:glossaryterm-english-5db7cf85 ,
+    nat:glossaryterm-english-5e25299f ,
+    nat:glossaryterm-english-5f51242e ,
+    nat:glossaryterm-english-6199d70a ,
+    nat:glossaryterm-english-6498bf1f ,
+    nat:glossaryterm-english-667cdb2d ,
+    nat:glossaryterm-english-6867abf8 ,
+    nat:glossaryterm-english-69d3e7a0 ,
+    nat:glossaryterm-english-6ec75952 ,
+    nat:glossaryterm-english-6f2720d8 ,
+    nat:glossaryterm-english-8021f9fb ,
+    nat:glossaryterm-english-8063f944 ,
+    nat:glossaryterm-english-8212476e ,
+    nat:glossaryterm-english-835218e2 ,
+    nat:glossaryterm-english-84b1d234 ,
+    nat:glossaryterm-english-87dfbe73 ,
+    nat:glossaryterm-english-8a37d921 ,
+    nat:glossaryterm-english-8b5159fa ,
+    nat:glossaryterm-english-8b643a86 ,
+    nat:glossaryterm-english-8bc29d36 ,
+    nat:glossaryterm-english-8c02ac40 ,
+    nat:glossaryterm-english-8f78e68f ,
+    nat:glossaryterm-english-8fc9f49e ,
+    nat:glossaryterm-english-94fb1127 ,
+    nat:glossaryterm-english-956dacea ,
+    nat:glossaryterm-english-982ad6ec ,
+    nat:glossaryterm-english-98bb0e84 ,
+    nat:glossaryterm-english-a006fa27 ,
+    nat:glossaryterm-english-a35573fb ,
+    nat:glossaryterm-english-a5b2efe8 ,
+    nat:glossaryterm-english-a7d98aac ,
+    nat:glossaryterm-english-a97ff93c ,
+    nat:glossaryterm-english-ab93085a ,
+    nat:glossaryterm-english-adf4105d ,
+    nat:glossaryterm-english-b0e0e594 ,
+    nat:glossaryterm-english-b1083093 ,
+    nat:glossaryterm-english-b3d2885e ,
+    nat:glossaryterm-english-b6977990 ,
+    nat:glossaryterm-english-b8d9fa34 ,
+    nat:glossaryterm-english-bc97d62e ,
+    nat:glossaryterm-english-bdbb3966 ,
+    nat:glossaryterm-english-be4ff3a7 ,
+    nat:glossaryterm-english-c2da5b55 ,
+    nat:glossaryterm-english-c382f10e ,
+    nat:glossaryterm-english-c5afb696 ,
+    nat:glossaryterm-english-c61a4762 ,
+    nat:glossaryterm-english-cd5f3e3d ,
+    nat:glossaryterm-english-ce6b1033 ,
+    nat:glossaryterm-english-d2a4ce5a ,
+    nat:glossaryterm-english-d555829d ,
+    nat:glossaryterm-english-d8c645fb ,
+    nat:glossaryterm-english-d946226f ,
+    nat:glossaryterm-english-d99dc33b ,
+    nat:glossaryterm-english-d9b9eb14 ,
+    nat:glossaryterm-english-da15385b ,
+    nat:glossaryterm-english-dd60b548 ,
+    nat:glossaryterm-english-e188cda2 ,
+    nat:glossaryterm-english-e1afed3a ,
+    nat:glossaryterm-english-e43cbb20 ,
+    nat:glossaryterm-english-e59b8952 ,
+    nat:glossaryterm-english-e9ce4dcc ,
+    nat:glossaryterm-english-ead41e9d ,
+    nat:glossaryterm-english-eb147489 ,
+    nat:glossaryterm-english-f0c12566 ,
+    nat:glossaryterm-english-f4e96a77 ,
+    nat:glossaryterm-english-fb5253e0 ;
+  skos:prefLabel "English glossary"@en .
+
+nat:glossaryterm-english-031b0e55
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-3d584997 ,
+    nat:example-bbea174e ,
+    nat:example-e95c4a29 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A word’s etymology is its history: its origins in earlier forms of English or other languages, and how its form and meaning have changed. Many words in English have come from Greek, Latin or French."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Etymology"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-03be0fd6
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-cad16679 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Direct speech gives the exact words that a person says. The spoken words are usually placed inside inverted commas (speech marks)."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Direct speech"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-045db6cc
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A word that names something that does not exist as a material object."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Abstract noun"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-04bbd8ce
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "The ability to communicate in three or more languages with varying levels of proficiency."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Multilingualism"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-04cc71fe
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-a22276fb ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A word is a unit of grammar: it can be selected and moved around relatively independently, but cannot easily be split. In punctuation, words are normally separated by word spaces. \n\nSometimes, a sequence that appears grammatically to be two words is collapsed into a single written word, indicated with a hyphen or apostrophe (e.g. well-built, he’s)."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Word"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-0616cacc
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A word that names a particular person, place or object."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Proper noun"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-080dab85
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A word or sentence that is added to speech or writing to provide extra information. The additional information is not essential to the meaning of the sentence. Parenthesis can be marked by brackets, dashes or commas."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Parenthesis"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-087b52eb
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-0d71cd93 ,
+    nat:example-949b6bd0 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A noun phrase is a phrase with a noun as its head, e.g. some foxes, foxes with bushy tails. \n\nSome grammarians recognise one-word phrases, so that foxes are multiplying would contain the noun foxes acting as the head of the noun phrase foxes."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Noun phrase"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-0929747b
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-12b466cd ,
+    nat:example-44da3970 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A verb which does not need an object in a sentence to complete its meaning is described as intransitive. See ‘transitive verb'."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Intransitive verb"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-09a61135
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-69fce2ec ,
+    nat:example-95f3191d ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A verb’s infinitive is the basic form used as the head-word in a dictionary (e.g. walk, be).\n\nInfinitives are often used: after 'to' and after modal verbs."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Infinitive"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-0d9f96d1
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A language technique that writers and speakers use to persuade, influence or evoke emotion to affect an audience. Rhetorical devices include repetition, a rhetorical question or using specific emotive language."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Rhetorical device"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-0dda49f2
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-1edf7783 ,
+    nat:example-87e9d73b ,
+    nat:example-cd61f2cb ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "The name of a vowel sound that is found only in unstressed positions in English. It is the most common vowel sound in English.\n\nIt is written as /ə/ in the International Phonetic Alphabet. In the English writing system, it can be written in many different ways."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Schwa"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-1121252e
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-60b08841 ,
+    nat:example-b40cc358 ,
+    nat:example-bf1921f5 ,
+    nat:example-c33e3a11 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A word’s morphology is its internal make-up in terms of root words and suffixes or prefixes, as well as other kinds of change such as the change of mouse to mice. \n\nMorphology may be used to produce different inflections of the same word (e.g. boy – boys), or entirely new words (e.g. boy – boyish) belonging to the same word family. \n\nA word that contains two or more root words is a compound (e.g. news+paper, ice+cream)."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Morphology"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-147f45af
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-28e00ea9 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A text has cohesion if it is clear how the meanings of its parts fit together. Cohesive devices can help to do this.\n\nIn the example, there are repeated references to the same thing (shown by the different style pairings), and the logical relations, such as time and cause, between different parts are clear."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Cohesion"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-1676fb46
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-0319d93a ,
+    nat:example-559a0b0b ,
+    nat:example-77ddfe16 ,
+    nat:example-a3ecf611 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A clause is a special type of phrase whose head is a verb. \n\nClauses can sometimes be complete sentences. Clauses may be main or subordinate. \n\nTraditionally, a clause had to have a finite verb, but most modern grammarians also recognise non-finite clauses."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Clause"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-16d39d8a
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-141e5100 ,
+    nat:example-1684944d ,
+    nat:example-b8a58dde ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A phoneme is the smallest unit of sound that signals a distinct, contrasting meaning. For example: /t/ contrasts with /k/ to signal the difference between 'tap' and 'cap' and /t/ contrasts with /l/ to signal the difference between 'bought' and 'ball'. \n\nIt is this contrast in meaning that tells us there are two distinct phonemes at work. \n\nThere are around 44 phonemes in English; the exact number depends on regional accents. A single phoneme may be represented in writing by one, two, three or four letters constituting a single grapheme."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Phoneme"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-190735f3
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-16190ffc ,
+    nat:example-6c44ccad ,
+    nat:example-8f04de47 ,
+    nat:example-d17d7b40 ,
+    nat:example-edf5b783 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Modal verbs are used to change the meaning of other verbs. They can express meanings such as certainty, ability, or obligation. \n\nThe main modal verbs are will, would, can, could, may, might, shall, should, must and ought. \n\nA modal verb only has finite forms and has no suffixes (e.g. I sing – he sings, but not I must – he musts)."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Modal verb"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-1918c96d
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-0166ebbf ,
+    nat:example-8cd7fdde ,
+    nat:example-d3cb0f25 ,
+    nat:example-f8273d9c ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A sound which is produced when the speaker closes off or obstructs the flow of air through the vocal tract, usually using lips, tongue or teeth. \n\nMost of the letters of the alphabet represent consonants. Only the letters a, e, i, o, u and y can represent vowel sounds."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Consonant"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-1b4e7177
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-058600f1 ,
+    nat:example-504445b6 ,
+    nat:example-c5f4d01a ,
+    nat:example-e406b039 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Verbs in the present tense are commonly used to: talk about the present \nand talk about the future. \n\nThey may take a suffix –s (depending on the subject). \n\nSee also tense."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Present tense"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-1e5128b6
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-5aacc73c ,
+    nat:example-75fcd609 ,
+    nat:example-903bee91 ,
+    nat:example-a6d806bb ,
+    nat:example-c4bcde2a ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "The surest way to identify verbs is by the ways they can be used: they can usually have a tense, either present or past (see also future). \n\nVerbs are sometimes called ‘doing words’ because many verbs name an action that someone does; while this can be a way of recognising verbs, it doesn’t distinguish verbs from nouns (which can also name actions). Moreover, many verbs name states or feelings rather than actions. \n\nVerbs can be classified in various ways: for example, as auxiliary, or modal; as transitive or intransitive; and as states or events."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Verb"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-1eeee8e3
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-520f3db8 ,
+    nat:example-824b98cd ,
+    nat:example-9363326c ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Verbs in English have two participles, called ‘present participle’ (e.g. walking, taking) and ‘past participle’ (e.g. walked, taken).\n\nUnfortunately, these terms can be confusing to learners, because they don’t necessarily have anything to do with present or past time and although past participles are used as perfects (e.g. has eaten) they are also used as passives (e.g. was eaten)."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Participle"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-1ffff7e3
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-aaccdb3e ,
+    nat:example-e93ac0d8 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Two different words are homophones if they sound exactly the same when pronounced."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Homophone"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-217d088b
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-448ba044 ,
+    nat:example-4d87641e ,
+    nat:example-5744783d ,
+    nat:example-80620514 ,
+    nat:example-9aad2a9d ,
+    nat:example-b905443c ,
+    nat:example-bc848bb1 ,
+    nat:example-c4103fa3 ,
+    nat:example-dba0fe08 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "The surest way to identify nouns is by the ways they can be used after determiners such as 'the': for example, most nouns will fit into the frame “The __ matters/matter.” \n\nNouns are sometimes called ‘naming words’ because they name people, places and ‘things’; this is often true, but it doesn’t help to distinguish nouns from other word classes. For example, prepositions can name places and verbs can name ‘things’ such as actions. \n\nNouns may be classified as common (e.g. boy, day) or proper (e.g. Ivan, Wednesday). Common nouns can be further divided into countable (e.g. thing, boy) or uncountable (or noncountable) (e.g. stuff, money). These classes can be recognised by the determiners they combine with.\n\nA concrete noun names a person, place, animal or object that can be experienced through the senses—for example, something you can see, hear, touch, smell or taste.\n\nAn abstract noun names an idea, quality, feeling or state that cannot be seen or touched."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Noun"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-24f489e0
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-0f8bf650 ,
+    nat:example-7844482b ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A preposition phrase has a preposition as its head followed by a noun, pronoun or noun phrase."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Preposition phrase"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-2a80a962
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-6851e930 ,
+    nat:example-8f8a77ff ,
+    nat:example-b2e998fb ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A phrase is a group of words that are grammatically connected so that they stay together, and that expand a single word, called the ‘head’. \n\nThe phrase is a noun phrase if its head is a noun, a preposition phrase if its head is a preposition, and so on; but if the head is a verb, the phrase is called a clause. \n\nPhrases can be made up of other phrases."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Phrase"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-2b0321bd
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "See stressed."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Unstressed"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-2c031acb
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-4197290e ,
+    nat:example-8742af8c ,
+    nat:example-9dc3de16 ,
+    nat:example-e12acbf2 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "The subject of a verb is normally the noun, noun phrase or pronoun that names the ‘do-er’ or ‘be-er’. The subject’s normal position is: just before the verb in a statement and just after the auxiliary verb, in a question. \n\nUnlike the verb’s object and complement, the subject can determine the form of the verb (e.g. I am, you are)."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Subject"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-2f7dfcfd
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-54727ef2 ,
+    nat:example-6ee3f6ee ,
+    nat:example-9058e5ae ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A preposition links a following noun, pronoun or noun phrase to some other word in the sentence. \n\nPrepositions often describe locations or directions, but can describe other things, such as relations of time. \n\nWords like before or since can act either as prepositions or as conjunctions."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Preposition"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-314d20c7
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-06d2ce97 ,
+    nat:example-32de8070 ,
+    nat:example-8499a41e ,
+    nat:example-de76f5ba ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Every sentence typically has at least one verb which is either past or present tense. Such verbs are called ‘finite’. The imperative verb in a command is also finite. \n\nVerbs that are not finite, such as participles or infinitives, cannot stand on their own: they are linked to another verb in the sentence."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Finite verb"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-33095671
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-416974b0 ,
+    nat:example-4eded3d1 ,
+    nat:example-595d450a ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "When we add -ed to walk, or change mouse to mice, this change of morphology produces an inflection (‘bending’) of the basic word which has special grammar (e.g. past tense or plural). In contrast, adding -er to walk produces a completely different word, walker, which is part of the same word family. Inflection is sometimes thought of as merely a change of ending, but, in fact, some words change completely when inflected."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Inflection"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-3664c6e4
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A regional variety of language that is characterised by differences in vocabulary, grammar and pronunciation while still being part of the core language."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Dialect"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-36c6f003
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-0f8aa1c3 ,
+    nat:example-29f82fbc ,
+    nat:example-62b4e73d ,
+    nat:example-fcb015fe ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Reference to future time can be marked in a number of different ways in English. All these ways involve the use of a present-tense verb. \n\nSee also tense. \n\nUnlike many other languages (such as French, Spanish or Italian), English has no distinct ‘future tense’ form of the verb comparable with its present and past tenses."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Future"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-3c502394
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-12b15e66 ,
+    nat:example-81046481 ,
+    nat:example-ade36170 ,
+    nat:example-e49021c3 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A possessive can be: a noun followed by an apostrophe, with or without s \nor a possessive pronoun. \n\nThe relation expressed by a possessive goes well beyond ordinary ideas of ‘possession’. A possessive may act as a determiner."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Possessive"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-446414b5
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-934f0d1a ,
+    nat:example-cde18160 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Two words are synonyms if they have the same meaning, or similar meanings. \n\nContrast antonym."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Synonym"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-48a86768
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-014a2de6 ,
+    nat:example-59f54810 ,
+    nat:example-b66217ba ,
+    nat:example-f5f6571c ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A conjunction links two words, phrases or clauses together. \n\nThere are two main types of conjunctions: co-ordinating conjunctions (e.g. \nand) link two words, phrases or clauses together as an equal pair; and subordinating conjunctions (e.g. when) introduce a subordinate clause."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Conjunction"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-48f718e5
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-078d1393 ,
+    nat:example-665ef256 ,
+    nat:example-d6514ef1 ,
+    nat:example-f3c1702b ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A main clause is a clause that can form a sentence on its own (as opposed to a subordinate clause, which cannot form a sentence on its own)."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Main clause"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-4bea18b0
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-79f7fbca ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A compound word contains at least two root words in its morphology. Compounding is very important in English."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Compound, compounding"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-4d0fab14
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-2f899a94 ,
+    nat:example-39ede579 ,
+    nat:example-bb139971 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Two words are antonyms if their meanings are opposites."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Antonym"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-4e251930
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-4149d67a ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "The auxiliary verbs are: 'be', 'have', 'do' and the modal verbs. They can be used to make questions and negative statements. In addition: \n'be' is used in the progressive and passive; have' is used in the perfect; and 'do' is used to form questions and negative statements if no other auxiliary verb is present."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Auxiliary verb"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-4fe0347b
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "The ability to communicate in two languages with varying levels of proficiency."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Bilingualism"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-501a7cf5
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Every word belongs to a word class which summaries the ways in which it can be used in grammar. The major word classes for English are: noun, verb, adjective, adverb, preposition, determiner, pronoun, conjunction. \n\nWord classes are sometimes called ‘parts of speech’."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Word class"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-5182c5b6
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A language feature is a writer’s choice — such as vocabulary, grammar or literary technique — used to shape meaning, create effects or influence the reader.\n\nLanguage features can work in different ways: at word level, such as vocabulary; in grammar, such as through tense or sentence type; and in terms of figurative language, such as metaphor or simile."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Language feature"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-5db7cf85
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-93f93215 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Coherence is about the relationships within a text that allow it to make sense (to be coherent). It is about the overall sense rather than about how the parts of it fit together (which is about cohesion)."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Coherence"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-5e25299f
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A transient text is a short-lived or impermanent form of text. It is often used in digital communication where the information is displayed but not permanently stored.\n\nThese texts are also referred to as ephemeral texts."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Transient text"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-5f51242e
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-324062a5 ,
+    nat:example-7f674ef4 ,
+    nat:example-86a8e9c4 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "The sentence 'It was eaten by our dog' is the passive of 'Our dog ate it'. A passive is recognisable from: the past participle form eaten; the normal object (it) turned into the subject; the normal subject (our dog) turned into an optional preposition phrase with by as its head; and the verb be(was), or some other verb such as get. \n\nContrast active. \n\nA verb is not ‘passive’ just because it has a passive meaning: it must be the passive version of an active verb."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Passive"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-6199d70a
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A way of pronouncing a language that is associated to a specific region, country, community or social group."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Accent"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-6498bf1f
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-5b0404f5 ,
+    nat:example-f76b9fcc ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A type of grapheme where two letters represent one phoneme. \nSometimes, these two letters are not next to one another; this is called a split diagraph"@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Digraph"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-667cdb2d
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-2c535f7e ,
+    nat:example-b3a84453 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A letter, or combination of letters, that corresponds to a single phoneme within a word."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Grapheme"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-6867abf8
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "The ability to read and write."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Literacy"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-69d3e7a0
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-2375ce34 ,
+    nat:example-4b4b9762 ,
+    nat:example-e2e3988c ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Classroom lessons, football commentaries and novels use different registers of the same language, recognised by differences of vocabulary and grammar. \n\nRegisters are ‘varieties’ of a language which are each tied to a range of uses, in contrast with dialects, which are tied to groups of users."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Register"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-6ec75952
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-110fe10c ,
+    nat:example-8025d73b ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A metaphor describes something by saying that it is something else, to create a vivid image or comparison."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Metaphor"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-6f2720d8
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-636826b9 ,
+    nat:example-d898277f ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "The general background within which communication takes place. The speech context provides occasions where spoken language is possible, but this is not the only (or even the focal) activity."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Speech (or communicative) context"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-8021f9fb
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-3690459b ,
+    nat:example-ed3d5d64 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A syllable sounds like a beat in a word. Syllables consist of at least one vowel, and possibly one or more consonants."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Syllable"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-8063f944
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A word that names something that is tangible or can be perceived by the five senses."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Concrete noun"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-8212476e
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-cbf10707 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "When used in relation to speech, ‘genre’ denotes a recognisable ‘type’ of speech. \n\nThe terms speech event and speech genre are sometimes used interchangeably, but their distinctiveness is evident when participants in a speech event draw upon multiple speech genres. For example, in a job interview (a speech event), an interviewer might break away from the convention of asking questions to make a joke, tell an anecdote or quote from a literary text (all different genres)."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Speech genre"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-835218e2
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "See relative clause."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Relative pronoun"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-84b1d234
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Using exaggeration in speech or writing to deliberately overstate a point or to create emphasis."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Hyperbole"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-87dfbe73
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "The repetition of the same sound or sounds at the beginning of words that are close together and used in a phrase or sentence."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Alliteration"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-8a37d921
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-57881295 ,
+    nat:example-61a94f84 ,
+    nat:example-7915baf1 ,
+    nat:example-8a3fc830 ,
+    nat:example-f438465f ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Cohesive devices are words used to show how the different parts of a text fit together. In other words, they create cohesion. \n\nSome examples of cohesive devices are: determiners and pronouns, which can refer back to earlier words; conjunctions and adverbs, which can make relations between words clear; and ellipsis of expected words."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Cohesive device"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-8b5159fa
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A literary device where a word, phrase or sound is used multiple times to create an effect."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Repetition"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-8b643a86
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-1179d682 ,
+    nat:example-eb3f2ce1 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A phrase or expression that has a meaning that is distinct from the individual words included."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Idiom"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-8bc29d36
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-86f05c78 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "One word or phrase modifies another by making its meaning more specific. \nBecause the two words make a phrase, the ‘modifier’ is normally close to the modified word."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Modify, modifier"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-8c02ac40
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-31a7b3c7 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A communicative activity that is organised in a recognisable way with a set of rules or expectations about what can or cannot be said, in what ways, when and by whom."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Speech event"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-8f78e68f
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "See grapheme-phoneme correspondences."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "GPC"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-8fc9f49e
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-2ee27842 ,
+    nat:example-504704c7 ,
+    nat:example-71f0d76a ,
+    nat:example-98d3cc7d ,
+    nat:example-b4c87870 ,
+    nat:example-b94c085a ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A determiner specifies a noun as known or unknown, and it goes before any modifiers (e.g. adjectives or other nouns). Some examples of determiners are: articles (the, a or an); demonstratives (e.g. this, those); possessives (e.g. my, your); quantifiers (e.g. some, every)."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Determiner"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-94fb1127
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-9cbf86e7 ,
+    nat:example-b03056be ,
+    nat:example-c00b6e59 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A subordinate word or phrase tells us more about the meaning of the word it is subordinate to. \n\nSubordination can be thought of as an unequal relationship between a subordinate word and a main word. \n\nFor example, an adjective is subordinate to the noun it modifies and subjects and objects are subordinate to their verbs. \n\nSubordination is much more common than the equal relationship of co-ordination. \n\nSee also subordinate clause."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Subordinate, subordination"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-956dacea
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-4707c27f ,
+    nat:example-734d997e ,
+    nat:example-d1d5ac71 ,
+    nat:example-d340c7ca ,
+    nat:example-fb2125a7 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A clause which is subordinate to some other part of the same sentence is a subordinate clause; for example, in 'The apple that I ate was sour', the clause 'that I ate' is subordinate to apple (which it modifies). \n\nSubordinate clauses contrast with co-ordinate clauses as in 'It was sour but looked very tasty'. (Contrast: main clause) \n\nHowever, clauses that are directly quoted as direct speech are not subordinate clauses."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Subordinate clause"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-982ad6ec
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-5c0f7302 ,
+    nat:example-6fcb55b5 ,
+    nat:example-d7230e5f ,
+    nat:example-f412cfae ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Pronouns are normally used like nouns, except that they are grammatically more specialised and it is harder to modify them. \n\nIn the examples, each sentence is written twice: once with nouns, and once with pronouns."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Pronoun"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-98bb0e84
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Punctuation includes any conventional features of writing other than spelling and general layout: the standard punctuation marks . , ; : ? ! - – ( ) “ ” ‘ ’ , and also word spaces, capital letters, apostrophes, paragraph breaks and bullet points. \n\nOne important role of punctuation is to indicate sentence boundaries."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Punctuation"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-a006fa27
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-6b84edd4 ,
+    nat:example-c42e0580 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Two different words are homonyms if they both look exactly the same when written, and sound exactly the same when pronounced."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Homonym"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-a35573fb
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-424c5b0e ,
+    nat:example-54421ca1 ,
+    nat:example-f54bfb4b ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Morphology breaks words down into root words, which can stand alone, and suffixes or prefixes which can’t. For example, help is the root word for other words in its word family such as helpful and helpless, and also for its inflections such as helping. \n\nCompound words (e.g. helpdesk) contain two or more root words. When looking in a dictionary, we sometimes have to look for the root word (or words) of the word we are interested in."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Root word"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-a5b2efe8
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-0ccda191 ,
+    nat:example-857e86cd ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "The perfect form of a verb generally calls attention to the consequences of a prior event; for example, 'he has gone to lunch' implies that he is still away, in contrast with 'he went to lunch'. ‘Had gone to lunch’ takes a past time point (i.e. when we arrived) as its reference point and is another way of establishing time relations in a text. \n\nThe perfect tense is formed by: turning the verb into its past participle inflection and adding a form of the verb have before it. It can also be combined with the progressive (e.g. he has been going)."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Perfect"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-a7d98aac
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A question asked to create an effect, emphasise a point or persuade an audience, rather than to obtain an answer."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Rhetorical question"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-a97ff93c
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "The practice of changing between languages, dialects, accents or communication styles in spoken language."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Code switching"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-ab93085a
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Using a word or phrase that sounds like the word it is describing."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Onomatopoeia"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-adf4105d
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-6912e1b5 ,
+    nat:example-7ddc91b0 ,
+    nat:example-a2492f21 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A verb’s subject complement adds more information about its subject, and its object complement does the same for its object. Unlike the verb’s object, its complement may be an adjective. The verb be normally has a complement."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Complement"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-b0e0e594
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-318053d8 ,
+    nat:example-9f098053 ,
+    nat:example-ca3d51de ,
+    nat:example-cabb26c5 ,
+    nat:example-cdec28af ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "The surest way to identify adjectives is by the ways they can be used: \nbefore a noun, to make the noun’s meaning more specific (i.e. to modify the noun), or after the verb be, as its complement. \n\nAdjectives cannot be modified by other adjectives. This distinguishes them from nouns, which can be. \n\nAdjectives are sometimes called ‘describing words’ because they pick out single characteristics such as size or colour. This is often true, but it doesn’t help to distinguish adjectives from other word classes, because verbs, nouns and adverbs can do the same thing.\n\nA comparative adjective compares two people, places, things or ideas. It often ends in ‘-er’ or uses ‘more’.\n\nA superlative adjective compares three or more people, places, things or ideas and shows which has the highest or lowest degree of a quality. It often ends in ‘-est’ or uses ‘most’."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Adjective"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-b1083093
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-87b88e4c ,
+    nat:example-98d06ce9 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A transitive verb takes at least one object in a sentence to complete its meaning, in contrast to an intransitive verb, which does not."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Transitive verb"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-b3d2885e
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-f83942e7 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "See digraph."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Split digraph"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-b6977990
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-1fcee490 ,
+    nat:example-77688f05 ,
+    nat:example-e0156885 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Standard English can be recognised by the use of a very small range of forms such as 'those books', 'I did it' and 'I wasn’t doing anything' (rather than their non-Standard equivalents); it is not limited to any particular accent. It is the variety of English which is used, with only minor variation, as a major world language. \n\nSome people use Standard English in all situations, from the most casual to the most formal, so it covers most registers. The aim of the national curriculum is that everyone should be able to use Standard English as needed in writing and in relatively formal speaking."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Standard English"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-b8d9fa34
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-4ca1a881 ,
+    nat:example-6b2f5857 ,
+    nat:example-b1ff9b63 ,
+    nat:example-bab0e6ab ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Words or phrases are co-ordinated if they are linked as an equal pair by a co-ordinating conjunction (i.e. and, but, or). \n\nThe difference between co-ordination and subordination is that, in subordination, the two linked elements are not equal."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Co-ordinate, co-ordination"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-bc97d62e
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-2f14cbba ,
+    nat:example-446a1ea3 ,
+    nat:example-5650f4fc ,
+    nat:example-a1db7273 ,
+    nat:example-a3cb7840 ,
+    nat:example-d65732c3 ,
+    nat:example-f5672c4f ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "In English, tense is the choice between present and past verbs, which is special because it is signalled by inflections and normally indicates differences of time. In contrast, languages like French, Spanish and Italian, have three or more distinct tense forms, including a future tense. (See also: future.) \n\nThe simple tenses (present and past) may be combined in English with the perfect and progressive."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Tense"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-bdbb3966
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-2e2c1f14 ,
+    nat:example-3e7addbf ,
+    nat:example-8da778d8 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A sentence is a group of words which are grammatically connected to each other but not to any words outside the sentence. \n\nThe form of a sentence’s main clause shows whether it is being used as a statement, a question, a command or an exclamation.\n \nA sentence may consist of a single clause or it may contain several clauses held together by subordination or co-ordination. Classifying sentences as ‘simple’, ‘complex’ or ‘compound’ can be confusing, because a ‘simple’ sentence may be complicated, and a ‘complex’ one may be straightforward. \n\nThe terms ‘single-clause sentence’ and ‘multi-clause sentence’ may be more helpful."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Sentence"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-be4ff3a7
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-157e2d37 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A plural noun normally has a suffix – s or –es and means ‘more than one’. \n\nThere are a few nouns with different morphology in the plural (e.g. mice, formulae)."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Plural"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-c2da5b55
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-5e99550f ,
+    nat:example-b8071df4 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Apostrophes have two completely different uses: showing the place of missing letters (e.g. 'I’m' for 'I am'), or marking possessives (e.g. 'Hannah’s' mother)."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Apostrophe"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-c382f10e
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Multimodal texts combine multiple modes, such as written language, images, sound or movement, working together to convey meaning in ways that a single mode alone may not."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Multimodal text"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-c5afb696
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-4e69213e ,
+    nat:example-8127c585 ,
+    nat:example-a986e405 ,
+    nat:example-f5129c33 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "An object is normally a noun, pronoun or noun phrase that comes straight after the verb, and shows what the verb is acting upon. \n\nObjects can be turned into the subject of a passive verb, and cannot be adjectives (contrast with complements)."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Object"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-c61a4762
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-d2fbd2e2 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "The links between letters, or combinations of letters (graphemes) and the speech sounds (phonemes) that they represent.\n\nIn the English writing system, graphemes may correspond to different phonemes in different words."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Grapheme-phoneme correspondences"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-cd5f3e3d
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-8601de3d ,
+    nat:example-dc0a9e5e ,
+    nat:example-ef634726 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "The progressive (also known as the ‘continuous’) form of a verb generally describes events in progress. It is formed by combining the verb’s present participle (e.g. singing) with a form of the verb be (e.g. he was singing). The progressive can also be combined with the perfect (e.g. he has been singing)."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Progressive"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-ce6b1033
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-a5f25b4a ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Articles are a form of determiner. They are a word placed before a noun to show whether the noun is general or specific.\n\nThe articles 'the' (definite) and 'a' or 'an' (indefinite) are the most common."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Article"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-d2a4ce5a
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-3d2e4795 ,
+    nat:example-61a51075 ,
+    nat:example-735fe484 ,
+    nat:example-cd8c185a ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A type of grapheme where three letters represent one phoneme."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Trigraph"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-d555829d
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Articulating ideas, developing understanding and engaging with others through speaking, listening and communication."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Oracy"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-d8c645fb
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "The patterns and rules of a language that determine how words, phrases and sentences are organised to create meaning and shape communication."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Language structures"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-d946226f
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A literary device that gives human qualities to something which is not human."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Personification"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-d99dc33b
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-03e3ab83 ,
+    nat:example-a4028777 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A syllable is stressed if it is pronounced more forcefully than the syllables next to it. The other syllables are unstressed."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Stressed"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-d9b9eb14
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-2200a04c ,
+    nat:example-92af67f9 ,
+    nat:example-9ad848d5 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A suffix is an ‘ending’, used at the end of one word to turn it into another word. Unlike root words, suffixes cannot stand on their own as a complete word. \n\nContrast prefix."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Suffix"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-da15385b
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Adapting language, accents, vocabulary and communication style in response to the context in which a speaker is communicating."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Linguistic accommodation"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-dd60b548
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-23fa9bf0 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A prefix is added at the beginning of a word in order to turn it into another word. \nContrast suffix."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Prefix"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-e188cda2
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A vowel is a speech sound which is produced without any closure or obstruction of the vocal tract.\n\nVowels can form syllables by themselves, or they may combine with consonants. \nIn the English writing system, the letters a, e, i, o, u and y can represent vowels."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Vowel"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-e1afed3a
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-876300e2 ,
+    nat:example-bbd47ed2 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "An active verb has its usual pattern of subject and object (in contrast with the passive)."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Active voice"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-e43cbb20
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "An expression used in speech and writing that compares two different things using the words ‘like’ or ‘as’."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Simile"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-e59b8952
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-239b16be ,
+    nat:example-a03c6c89 ,
+    nat:example-dd47ad6e ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "An adverbial is a word or phrase that is used, like an adverb, to modify a verb or clause. Of course, adverbs can be used as adverbials, but many other types of words and phrases can be used this way, including preposition phrases and subordinate clauses."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Adverbial"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-e9ce4dcc
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-139e2c5f ,
+    nat:example-71a80314 ,
+    nat:example-7efff37b ,
+    nat:example-a7c59e3f ,
+    nat:example-b2cb55a3 ,
+    nat:example-d90b9d06 ,
+    nat:example-e998baa0 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "The surest way to identify adverbs is by the ways they can be used: they can modify a verb, an adjective, another adverb or even a whole clause. \n\nAdverbs are sometimes said to describe manner or time. This is often true, but it doesn’t help to distinguish adverbs from other word classes that can be used as adverbials, such as preposition phrases, noun phrases and subordinate clauses. \n\nA comparative adverb compares how two actions are performed. It often ends in ‘-er’ or uses ‘more’.\n\nA superlative adverb compares how three or more actions are performed and shows which action is performed to the highest or lowest degree. It often ends in ‘-est’ or uses ‘most’."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Adverb"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-ead41e9d
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Received Pronunciation (often abbreviated to RP) is an accent used only by a small minority of English speakers in England. It is not associated with any particular region. Because of its regional neutrality, it is the accent which is generally shown in dictionaries in the UK (but not, of course, in the USA). RP has no special status in the national curriculum."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Received Pronunciation"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-eb147489
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A dramatic technique that creates a combination of sounds to create a mood or atmosphere, build tension or establish a setting. Soundscapes can enhance an audience’s understanding of a scene or story."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Soundscapes"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-f0c12566
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-7c23ed36 ,
+    nat:example-a8d74918 ,
+    nat:example-c07d6f51 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "The words in a word family are normally related to each other by a combination of morphology, grammar and meaning."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Word family"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-f4e96a77
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-17bcdba1 ,
+    nat:example-1a1604e2 ,
+    nat:example-bf0a60c9 ,
+    nat:example-e9e96a00 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "A relative clause is a special type of subordinate clause that modifies a noun. It often does this by using a relative pronoun such as who or that to refer back to that noun, though the relative pronoun that is often omitted. \n\nA relative clause may also be attached to a clause. In that case, the pronoun refers back to the whole clause, rather than referring back to a noun."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Relative clause"@en ;
+  skos:topConceptOf nat:glossary-english .
+
+nat:glossaryterm-english-fb5253e0
+  a natcurric:GlossaryTerm ,
+    skos:Concept ;
+  natcurric:hasExample nat:example-53627078 ,
+    nat:example-75567f76 ,
+    nat:example-81ffd3e3 ,
+    nat:example-eccae318 ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  skos:definition "Verbs in the past tense are commonly used to: talk about the past; talk about imagined situations; and make a request sound more polite. \n\nMost verbs take a suffix –ed to form their past tense, but many commonly used verbs are irregular. \n\nSee also tense."@en ;
+  skos:inScheme nat:glossary-english ;
+  skos:prefLabel "Past tense"@en ;
+  skos:topConceptOf nat:glossary-english .

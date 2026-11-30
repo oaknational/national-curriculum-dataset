@@ -1,0 +1,24 @@
+name: Question about the model
+description: How to use a class or a relationship, or something you need that the model cannot express.
+labels: ["needs triage", "model question"]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Comments on what the curriculum itself says go to the Department for Education's
+        [consultation feedback form](https://www.gov.uk/government/consultations/education-for-all-a-national-curriculum-with-ambition-for-every-child), not here.
+        Everything in an issue is public, so please do not include personal data.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: The classes, properties or identifiers involved, and what you want to do with them.
+    validations:
+      required: true
+  - type: textarea
+    id: use
+    attributes:
+      label: What you are building
+      description: What the data is for, if you can say. It helps us see what the model needs.
+    validations:
+      required: false

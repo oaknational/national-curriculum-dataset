@@ -1,0 +1,13 @@
+# The link check of .github/workflows/link-check.yml. Links inside code blocks and code spans
+# are not checked: they are examples and identifiers.
+no_progress = true
+max_retries = 3
+accept = [200, 206, 429]
+exclude = [
+  # The dataset's identifiers do not resolve during the draft.
+  '^https://nationalcurriculum\.uk/',
+  '^https?://(new\.)?example\.org',
+  '^http://localhost',
+  # The consultation's page on GOV.UK is published when the consultation opens.
+  '^https://www\.gov\.uk/government/consultations/education-for-all-a-national-curriculum-with-ambition-for-every-child$',
+]

@@ -1,0 +1,626 @@
+{
+  "$defs": {
+    "ChangedEntity": {
+      "description": "An entity whose triples changed.",
+      "properties": {
+        "iri": {
+          "description": "The entity's IRI.",
+          "title": "Iri",
+          "type": "string"
+        },
+        "label": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Its label, if it has one.",
+          "title": "Label"
+        },
+        "properties": {
+          "description": "The IRIs of the properties whose values changed, sorted.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Properties",
+          "type": "array"
+        },
+        "types": {
+          "description": "The IRIs of its classes, sorted.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Types",
+          "type": "array"
+        }
+      },
+      "required": [
+        "iri",
+        "label",
+        "types",
+        "properties"
+      ],
+      "title": "ChangedEntity",
+      "type": "object"
+    },
+    "ComponentLog": {
+      "description": "One component of the release: its version and the entities that changed in it.",
+      "properties": {
+        "added": {
+          "description": "Entities the component did not describe before.",
+          "items": {
+            "$ref": "#/$defs/Entity"
+          },
+          "title": "Added",
+          "type": "array"
+        },
+        "changed": {
+          "description": "Entities the component still describes, whose triples changed.",
+          "items": {
+            "$ref": "#/$defs/ChangedEntity"
+          },
+          "title": "Changed",
+          "type": "array"
+        },
+        "issued": {
+          "description": "The date of that release.",
+          "format": "date",
+          "title": "Issued",
+          "type": "string"
+        },
+        "moved_in": {
+          "description": "Entities that another component described in the previous release.",
+          "items": {
+            "$ref": "#/$defs/MovedInEntity"
+          },
+          "title": "Moved In",
+          "type": "array"
+        },
+        "moved_out": {
+          "description": "Entities the component described before, that another component now describes.",
+          "items": {
+            "$ref": "#/$defs/MovedOutEntity"
+          },
+          "title": "Moved Out",
+          "type": "array"
+        },
+        "notes": {
+          "description": "The change in one line, as the catalog gives it.",
+          "title": "Notes",
+          "type": "string"
+        },
+        "reinstated": {
+          "description": "Entities withdrawn before and current again, with the same IRI.",
+          "items": {
+            "$ref": "#/$defs/StatusChangedEntity"
+          },
+          "title": "Reinstated",
+          "type": "array"
+        },
+        "removed": {
+          "description": "Entities the component no longer describes, that no other component took.",
+          "items": {
+            "$ref": "#/$defs/Entity"
+          },
+          "title": "Removed",
+          "type": "array"
+        },
+        "status": {
+          "$ref": "#/$defs/ComponentStatus",
+          "description": "Whether the component is new in this release, changed or unchanged."
+        },
+        "version": {
+          "description": "The component's version: the release that last changed it.",
+          "title": "Version",
+          "type": "string"
+        },
+        "withdrawn": {
+          "description": "Entities now marked owl:deprecated, kept in the component's withdrawn file.",
+          "items": {
+            "$ref": "#/$defs/StatusChangedEntity"
+          },
+          "title": "Withdrawn",
+          "type": "array"
+        }
+      },
+      "required": [
+        "version",
+        "issued",
+        "status",
+        "notes",
+        "added",
+        "changed",
+        "withdrawn",
+        "reinstated",
+        "removed",
+        "moved_in",
+        "moved_out"
+      ],
+      "title": "ComponentLog",
+      "type": "object"
+    },
+    "ComponentStatus": {
+      "description": "Whether a component or file is new in this release, changed or unchanged.",
+      "enum": [
+        "new",
+        "changed",
+        "unchanged"
+      ],
+      "type": "string"
+    },
+    "Entity": {
+      "description": "An entity in a list of changes.",
+      "properties": {
+        "iri": {
+          "description": "The entity's IRI.",
+          "title": "Iri",
+          "type": "string"
+        },
+        "label": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Its label, if it has one.",
+          "title": "Label"
+        },
+        "types": {
+          "description": "The IRIs of its classes, sorted.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Types",
+          "type": "array"
+        }
+      },
+      "required": [
+        "iri",
+        "label",
+        "types"
+      ],
+      "title": "Entity",
+      "type": "object"
+    },
+    "EntityCount": {
+      "description": "The number of entities of one kind in one data file.",
+      "properties": {
+        "file": {
+          "description": "The data file, relative to the dataset's folder.",
+          "title": "File",
+          "type": "string"
+        },
+        "kind": {
+          "description": "The label of an ontology class.",
+          "title": "Kind",
+          "type": "string"
+        },
+        "number": {
+          "description": "The number of entities of that kind in that file.",
+          "title": "Number",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "file",
+        "kind",
+        "number"
+      ],
+      "title": "EntityCount",
+      "type": "object"
+    },
+    "MovedInEntity": {
+      "description": "An entity that another component described in the previous release.",
+      "properties": {
+        "from_component": {
+          "description": "The component that described it in the previous release.",
+          "title": "From Component",
+          "type": "string"
+        },
+        "iri": {
+          "description": "The entity's IRI.",
+          "title": "Iri",
+          "type": "string"
+        },
+        "label": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Its label, if it has one.",
+          "title": "Label"
+        },
+        "properties": {
+          "description": "The IRIs of the properties whose values changed, sorted.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Properties",
+          "type": "array"
+        },
+        "types": {
+          "description": "The IRIs of its classes, sorted.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Types",
+          "type": "array"
+        }
+      },
+      "required": [
+        "iri",
+        "label",
+        "types",
+        "properties",
+        "from_component"
+      ],
+      "title": "MovedInEntity",
+      "type": "object"
+    },
+    "MovedOutEntity": {
+      "description": "An entity that another component now describes instead.",
+      "properties": {
+        "iri": {
+          "description": "The entity's IRI.",
+          "title": "Iri",
+          "type": "string"
+        },
+        "label": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Its label, if it has one.",
+          "title": "Label"
+        },
+        "to_component": {
+          "description": "The component that now describes it.",
+          "title": "To Component",
+          "type": "string"
+        },
+        "types": {
+          "description": "The IRIs of its classes, sorted.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Types",
+          "type": "array"
+        }
+      },
+      "required": [
+        "iri",
+        "label",
+        "types",
+        "to_component"
+      ],
+      "title": "MovedOutEntity",
+      "type": "object"
+    },
+    "ReleaseRef": {
+      "description": "An earlier release, by its version and date.",
+      "properties": {
+        "issued": {
+          "description": "The release's date.",
+          "format": "date",
+          "title": "Issued",
+          "type": "string"
+        },
+        "version": {
+          "description": "The release's version.",
+          "title": "Version",
+          "type": "string"
+        }
+      },
+      "required": [
+        "version",
+        "issued"
+      ],
+      "title": "ReleaseRef",
+      "type": "object"
+    },
+    "SchemaFileLog": {
+      "description": "The ontology or the SHACL shapes in this release.",
+      "properties": {
+        "status": {
+          "$ref": "#/$defs/ComponentStatus",
+          "description": "Whether the file is new in this release, changed or unchanged."
+        },
+        "terms": {
+          "description": "Every term that changed; empty for a new file.",
+          "items": {
+            "$ref": "#/$defs/TermLog"
+          },
+          "title": "Terms",
+          "type": "array"
+        }
+      },
+      "required": [
+        "status",
+        "terms"
+      ],
+      "title": "SchemaFileLog",
+      "type": "object"
+    },
+    "StatusChangedEntity": {
+      "description": "An entity withdrawn or reinstated in this release.",
+      "properties": {
+        "from_component": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "The component that described it in the previous release, if another one.",
+          "title": "From Component"
+        },
+        "iri": {
+          "description": "The entity's IRI.",
+          "title": "Iri",
+          "type": "string"
+        },
+        "label": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Its label, if it has one.",
+          "title": "Label"
+        },
+        "types": {
+          "description": "The IRIs of its classes, sorted.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Types",
+          "type": "array"
+        }
+      },
+      "required": [
+        "iri",
+        "label",
+        "types",
+        "from_component"
+      ],
+      "title": "StatusChangedEntity",
+      "type": "object"
+    },
+    "TermLog": {
+      "description": "A class, property, concept, shape or SPARQL constraint that changed.",
+      "properties": {
+        "change": {
+          "description": "How the term changed: added, removed, withdrawn, reinstated or changed.",
+          "enum": [
+            "added",
+            "removed",
+            "withdrawn",
+            "reinstated",
+            "changed"
+          ],
+          "title": "Change",
+          "type": "string"
+        },
+        "differences": {
+          "description": "For a changed term, what changed.",
+          "items": {
+            "$ref": "#/$defs/ValueChangeLog"
+          },
+          "title": "Differences",
+          "type": "array"
+        },
+        "iri": {
+          "description": "The term's IRI.",
+          "title": "Iri",
+          "type": "string"
+        },
+        "kind": {
+          "description": "What it is, such as \"class\" or \"property shape\".",
+          "title": "Kind",
+          "type": "string"
+        },
+        "name": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Its label or name, if it has one.",
+          "title": "Name"
+        }
+      },
+      "required": [
+        "iri",
+        "name",
+        "kind",
+        "change",
+        "differences"
+      ],
+      "title": "TermLog",
+      "type": "object"
+    },
+    "ValidationLog": {
+      "description": "What SHACL validation found in the release's current data files.",
+      "properties": {
+        "conforms": {
+          "description": "Whether the data has no SHACL violation at all.",
+          "title": "Conforms",
+          "type": "boolean"
+        },
+        "violations": {
+          "description": "The number of violations the maintainers accepted.",
+          "title": "Violations",
+          "type": "integer"
+        },
+        "warnings": {
+          "description": "The number of warnings, which do not fail validation.",
+          "title": "Warnings",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "conforms",
+        "violations",
+        "warnings"
+      ],
+      "title": "ValidationLog",
+      "type": "object"
+    },
+    "ValueChangeLog": {
+      "description": "The values of one property of an ontology term or a shape, before and after.",
+      "properties": {
+        "after": {
+          "description": "The values after, in Turtle, sorted.",
+          "items": {
+            "type": "string"
+          },
+          "title": "After",
+          "type": "array"
+        },
+        "before": {
+          "description": "The values before, in Turtle, sorted.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Before",
+          "type": "array"
+        },
+        "property": {
+          "description": "The property's IRI.",
+          "title": "Property",
+          "type": "string"
+        }
+      },
+      "required": [
+        "property",
+        "before",
+        "after"
+      ],
+      "title": "ValueChangeLog",
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "description": "The change log of one release of the national curriculum in England (2028) dataset: every entity added, changed, withdrawn, reinstated, removed or moved, component by component, and every term that changed in the ontology and the SHACL shapes. A later format version may add fields; a field is removed or its meaning changed only in a new major format version.",
+  "properties": {
+    "breaking": {
+      "description": "The changes that may break what users rely on, in words; empty if none.",
+      "items": {
+        "type": "string"
+      },
+      "title": "Breaking",
+      "type": "array"
+    },
+    "components": {
+      "additionalProperties": {
+        "$ref": "#/$defs/ComponentLog"
+      },
+      "description": "Every component of the release, by name. For the first release, the lists of entities are empty.",
+      "title": "Components",
+      "type": "object"
+    },
+    "constraints": {
+      "$ref": "#/$defs/SchemaFileLog",
+      "description": "The SHACL shapes."
+    },
+    "counts": {
+      "description": "The number of entities of each kind in each data file.",
+      "items": {
+        "$ref": "#/$defs/EntityCount"
+      },
+      "title": "Counts",
+      "type": "array"
+    },
+    "format_version": {
+      "const": "1.0",
+      "description": "The version of this structure.",
+      "title": "Format Version",
+      "type": "string"
+    },
+    "issued": {
+      "description": "The release's date.",
+      "format": "date",
+      "title": "Issued",
+      "type": "string"
+    },
+    "note": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "A note from the maintainers, in Markdown, if any.",
+      "title": "Note"
+    },
+    "ontology": {
+      "$ref": "#/$defs/SchemaFileLog",
+      "description": "The ontology."
+    },
+    "previous": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/ReleaseRef"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "The release before; null for the first."
+    },
+    "title": {
+      "description": "The dataset's title.",
+      "title": "Title",
+      "type": "string"
+    },
+    "validation": {
+      "$ref": "#/$defs/ValidationLog",
+      "description": "Whether the release's data conforms to its SHACL shapes, and what was found."
+    },
+    "version": {
+      "description": "The release's version.",
+      "title": "Version",
+      "type": "string"
+    }
+  },
+  "required": [
+    "format_version",
+    "title",
+    "version",
+    "issued",
+    "previous",
+    "note",
+    "breaking",
+    "validation",
+    "components",
+    "ontology",
+    "constraints",
+    "counts"
+  ],
+  "title": "ChangeLog",
+  "type": "object"
+}

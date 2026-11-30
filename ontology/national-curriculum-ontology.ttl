@@ -1,0 +1,790 @@
+@prefix natcurric: <https://nationalcurriculum.uk/def/natcurric/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix bibo: <http://purl.org/ontology/bibo/> .
+
+# ======================================================================
+# National curriculum ontology
+# ======================================================================
+
+# ----------------------------------------------------------------------
+# Ontology Declaration
+# ----------------------------------------------------------------------
+
+<https://nationalcurriculum.uk/def/natcurric>
+  a owl:Ontology ;
+  bibo:status "Draft" ;
+  dc:title "National curriculum ontology"@en ;
+  dcterms:abstract "This ontology defines the structure and content of the national curriculum. It provides a machine-readable semantic representation that describes the curriculum's programme structure and knowledge taxonomy."@en ;
+  dcterms:created "2026-11-30"^^xsd:date ;
+  dcterms:creator <https://www.gov.uk/government/organisations/department-for-education> ;
+  dcterms:description "Classes and properties that describe the national curriculum: the curriculum as a whole, subjects and their programme structures (aims, schemes, content groups), the knowledge taxonomy of each discipline (strands, sub-strands, content descriptors and sub-content descriptors), the glossaries of key terms of some subjects, and the phases, key stages and year groups that programmes cover. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:license <http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> ;
+  dcterms:modified "2026-11-25T00:00:00Z"^^xsd:dateTime ;
+  dcterms:rights "Crown copyright"@en ;
+  owl:imports <http://www.w3.org/2004/02/skos/core> ;
+  owl:versionIRI <https://nationalcurriculum.uk/def/natcurric/0.1.0> ;
+  owl:versionInfo "0.1.0" ;
+  rdfs:comment "Classes and properties that describe the national curriculum: the curriculum as a whole, subjects and their programme structures (aims, schemes, content groups), the knowledge taxonomy of each discipline (strands, sub-strands, content descriptors and sub-content descriptors), the glossaries of key terms of some subjects, and the phases, key stages and year groups that programmes cover. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  rdfs:label "National curriculum ontology"@en ;
+  vann:preferredNamespacePrefix "natcurric" ;
+  vann:preferredNamespaceUri "https://nationalcurriculum.uk/def/natcurric/" .
+
+# ----------------------------------------------------------------------
+# Classes: Programme Structure
+# (Curriculum, Phase, KeyStage, YearGroup, SubjectGroup, Subject, Aim,
+# Scheme, ContentGroup)
+# ----------------------------------------------------------------------
+
+natcurric:Curriculum
+  rdf:type owl:Class ;
+  rdfs:label "Curriculum"@en ;
+  rdfs:comment "A statutory curriculum as a whole. It is the top of the programme structure, and contains the subject groups."@en ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:Phase
+  rdf:type owl:Class ;
+  rdfs:label "Phase"@en ;
+  rdfs:comment "A broad stage of education, such as primary or secondary, containing one or more year groups."@en ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:KeyStage
+  rdf:type owl:Class ;
+  rdfs:label "Key Stage"@en ;
+  rdfs:comment "A stage of a statutory curriculum that groups consecutive year groups and has its own curriculum requirements."@en ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:YearGroup
+  rdf:type owl:Class ;
+  rdfs:label "Year Group"@en ;
+  rdfs:comment "A cohort of pupils in the same school year assigned by age. A year group belongs to a phase and may belong to a key stage."@en ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:SubjectGroup
+  rdf:type owl:Class ;
+  rdfs:label "Subject Group"@en ;
+  rdfs:comment "Subject group (e.g. science, history, physical education)."@en ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:Subject
+  rdf:type owl:Class ;
+  rdfs:label "Subject"@en ;
+  rdfs:comment "Subject (e.g. biology, history, physical education)."@en ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:Aim
+  rdf:type owl:Class ;
+  rdfs:label "Aim"@en ;
+  rdfs:comment "An educational aim for a subject as stated in the national curriculum."@en ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:Scheme
+  rdf:type owl:Class ;
+  rdfs:label "Scheme"@en ;
+  rdfs:comment "A scheme defines one or more content groups for a subject and a key stage."@en ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:ContentGroup
+  rdf:type owl:Class ;
+  rdfs:label "Content group"@en ;
+  rdfs:comment "A content group defines curriculum content relating to a single strand or sub-strand, the one that holds its content descriptors, for one or more schemes of a single subject. It has more than one scheme only where its content is taught once across consecutive key stages. Its scope is that of its schemes, narrowed to its year groups where it has any. Where several subjects teach a strand or sub-strand, each subject has its own content groups."@en ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+# ----------------------------------------------------------------------
+# Classes: Knowledge Taxonomy
+# (KnowledgeTaxonomy, Discipline, Strand, SubStrand,
+# ContentDescriptor, SubContentDescriptor, WordList, WordListItem,
+# SupportingGuidance, Example, ContentSelectionGuidance, PupilTier,
+# StatutoryStatus)
+# ----------------------------------------------------------------------
+
+natcurric:KnowledgeTaxonomy
+  rdf:type owl:Class ;
+  rdfs:subClassOf skos:ConceptScheme ;
+  rdfs:label "Knowledge Taxonomy"@en ;
+  rdfs:comment "A SKOS concept scheme representing the curriculum knowledge taxonomy."@en ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:Discipline
+  rdf:type owl:Class ;
+  rdfs:subClassOf skos:Concept ;
+  rdfs:label "Discipline"@en ;
+  rdfs:comment "A domain of knowledge (e.g. mathematics, english, history)."@en ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:Strand
+  rdf:type owl:Class ;
+  rdfs:subClassOf skos:Concept ;
+  rdfs:label "Strand"@en ;
+  rdfs:comment "An area of knowledge within a discipline (e.g. number, algebra). A strand holds either sub-strands or content descriptors, as the programme of study sets it out."@en ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:SubStrand
+  rdf:type owl:Class ;
+  rdfs:subClassOf skos:Concept ;
+  rdfs:label "Sub-Strand"@en ;
+  rdfs:comment "A sub-division of a strand (e.g. place value, addition and subtraction). It holds content descriptors."@en ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:ContentDescriptor
+  rdf:type owl:Class ;
+  rdfs:subClassOf skos:Concept ;
+  rdfs:label "Content Descriptor"@en ;
+  rdfs:comment "A statement of knowledge (a concept, fact or skill) within a strand or sub-strand."@en ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:SubContentDescriptor
+  rdf:type owl:Class ;
+  rdfs:subClassOf skos:Concept ;
+  rdfs:label "Sub-Content Descriptor"@en ;
+  rdfs:comment "Additional content that elaborates a content descriptor. Present only where it adds content."@en ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:WordList
+  rdf:type owl:Class ;
+  rdfs:subClassOf natcurric:ContentDescriptor ;
+  rdfs:label "Word List"@en ;
+  rdfs:comment "A content descriptor that is a list of vocabulary to be taught in French, Spanish or German, not a teaching statement: its label is a heading, such as \"Question words\". Its sub-content descriptors are its entries."@en ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:WordListItem
+  rdf:type owl:Class ;
+  rdfs:subClassOf natcurric:SubContentDescriptor ;
+  rdfs:label "Word List Item"@en ;
+  rdfs:comment "One entry of a word list: a word or phrase. Its preferred labels give it in English and in each language it is taught in, such as \"of course\"@en, \"bien sûr\"@fr, \"por supuesto\"@es and \"natürlich\"@de."@en ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:Phoneme
+  rdf:type owl:Class ;
+  rdfs:subClassOf natcurric:ContentDescriptor ;
+  rdfs:label "Phoneme"@en ;
+  rdfs:comment "A content descriptor that is a speech sound to be taught in French, Spanish or German, such as /b/. Its graphemes give its spellings in each language that has it, and its examples give example words in that language; a language tag pairs the two, such as \"b, v\"@es with \"bueno, abuelo\"@es."@en ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:SupportingGuidance
+  rdf:type owl:Class ;
+  rdfs:label "Supporting Guidance"@en ;
+  rdfs:comment "One entry in an ordered list of supporting guidance for a content descriptor or sub-content descriptor: a note on what to teach and how. Its text is its dcterms:description; its label names its list and position, such as \"Guidance - 1\"."@en ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:Example
+  rdf:type owl:Class ;
+  rdfs:label "Example"@en ;
+  rdfs:comment "One entry in an ordered list of examples for a content descriptor, sub-content descriptor or glossary term: sample words, a question, a worked example or illustrative content. Its text is its dcterms:description; its label names its list and position, such as \"Example - 1\"."@en ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:ContentSelectionGuidance
+  rdf:type owl:Class ;
+  rdfs:label "Content Selection Guidance"@en ;
+  rdfs:comment "Guidance on how teachers select from the non-statutory sub-content descriptors of a content descriptor: which to study in depth and which to treat lightly. One text serves every content descriptor that links to it. Its text is its dcterms:description."@en ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:PupilTier
+  rdf:type owl:Class ;
+  rdfs:subClassOf skos:Concept ;
+  rdfs:label "Pupil Tier"@en ;
+  rdfs:comment "A category of content by which pupils it is for. Its instances, declared in this ontology, are the only values."@en ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:StatutoryStatus
+  rdf:type owl:Class ;
+  rdfs:subClassOf skos:Concept ;
+  rdfs:label "Statutory Status"@en ;
+  rdfs:comment "A category of curriculum content by whether the programme of study requires it to be taught: statutory or non-statutory, as shown in the draft curriculum or in the final one. Its instances, declared in this ontology, are the only values."@en ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+# ----------------------------------------------------------------------
+# Classes: Glossaries
+# (Glossary, GlossaryTerm)
+# ----------------------------------------------------------------------
+
+natcurric:Glossary
+  rdf:type owl:Class ;
+  rdfs:subClassOf skos:ConceptScheme ;
+  rdfs:label "Glossary"@en ;
+  rdfs:comment "A SKOS concept scheme holding the glossary of key terms of one subject's programme of study. Its terms form a flat list, so every term is a top concept."@en ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:GlossaryTerm
+  rdf:type owl:Class ;
+  rdfs:subClassOf skos:Concept ;
+  rdfs:label "Glossary Term"@en ;
+  rdfs:comment "One term of a subject's glossary. Its name is its skos:prefLabel and its meaning its skos:definition."@en ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+# ----------------------------------------------------------------------
+# Classes: Subject Practices
+# (SubjectPracticeGroup, SubjectPractice, SubjectPracticeStatement)
+# ----------------------------------------------------------------------
+
+natcurric:SubjectPracticeGroup
+  rdf:type owl:Class ;
+  rdfs:label "Subject Practice Group"@en ;
+  rdfs:comment "A subject's group of practices that apply across all of its content, such as the mathematical practices. Its title is its rdfs:label, its introduction its dcterms:description and any notes its skos:note."@en ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:SubjectPractice
+  rdf:type owl:Class ;
+  rdfs:label "Subject Practice"@en ;
+  rdfs:comment "One practice in an ordered list of a subject's practices, such as \"Mathematical thinking\". Its name is its rdfs:label."@en ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:SubjectPracticeStatement
+  rdf:type owl:Class ;
+  rdfs:label "Subject Practice Statement"@en ;
+  rdfs:comment "One statement in an ordered list of statements of a subject practice. Its text is its dcterms:description; its label names its position, such as \"Statement - 1\"."@en ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+# ----------------------------------------------------------------------
+# Pupil Tiers
+# (ContentForAllPupils, AdditionalContentForHigherAttainingPupils)
+# ----------------------------------------------------------------------
+
+natcurric:ContentForAllPupils
+  rdf:type natcurric:PupilTier , skos:Concept ;
+  skos:prefLabel "Content for all pupils"@en ;
+  skos:definition "Content the programme of study does not restrict to a group of pupils."@en ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:AdditionalContentForHigherAttainingPupils
+  rdf:type natcurric:PupilTier , skos:Concept ;
+  skos:prefLabel "Additional content for higher-attaining pupils"@en ;
+  skos:definition "Content the programme of study indicates as additional content for higher-attaining pupils."@en ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+# ----------------------------------------------------------------------
+# Statutory Statuses
+# (StatutoryContent, NonStatutoryContent, DraftStatutoryContent,
+# DraftNonStatutoryContent)
+# ----------------------------------------------------------------------
+
+natcurric:StatutoryContent
+  rdf:type natcurric:StatutoryStatus , skos:Concept ;
+  skos:prefLabel "Statutory content"@en ;
+  skos:definition "Statutory curriculum content is what schools are legally required to teach."@en ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:NonStatutoryContent
+  rdf:type natcurric:StatutoryStatus , skos:Concept ;
+  skos:prefLabel "Non-statutory content"@en ;
+  skos:definition "Non-statutory curriculum content is guidance that schools can choose whether to use."@en ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:DraftStatutoryContent
+  rdf:type natcurric:StatutoryStatus , skos:Concept ;
+  skos:prefLabel "Draft statutory content"@en ;
+  skos:definition "Content that is shown as statutory in the draft curriculum: schools would be legally required to teach it if it is statutory when the curriculum comes into force. The status may change before the final curriculum is published."@en ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:DraftNonStatutoryContent
+  rdf:type natcurric:StatutoryStatus , skos:Concept ;
+  skos:prefLabel "Draft non-statutory content"@en ;
+  skos:definition "Content that is shown as non-statutory in the draft curriculum: guidance that schools could choose whether to use if it is non-statutory when the curriculum comes into force. The status may change before the final curriculum is published."@en ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+# ----------------------------------------------------------------------
+# Object Properties
+# (hasKeyStage, isKeyStageOf, hasYearGroup, isYearGroupOf,
+# coversKeyStage, isKeyStageCoveredBy, coversYearGroup,
+# isYearGroupCoveredBy, includesStrandOrSubStrand,
+# isStrandOrSubStrandIncludedBy, coversDiscipline,
+# isDisciplineCoveredBy, coversStrand, isStrandCoveredBy,
+# includesContentDescriptor, isContentDescriptorIncludedBy,
+# hasSubjectGroup, isSubjectGroupOf, hasSubject, isSubjectOf, hasScheme,
+# isSchemeOf, hasContentGroup, isContentGroupOf,
+# hasAim, isAimOf,
+# hasGlossary, isGlossaryOf, hasSubjectPracticeGroup,
+# isSubjectPracticeGroupOf, hasSubjectPractice, isSubjectPracticeOf,
+# hasSubjectPracticeStatement, isSubjectPracticeStatementOf,
+# hasSupportingGuidance,
+# isSupportingGuidanceOf, hasExample, isExampleOf,
+# hasContentSelectionGuidance, isContentSelectionGuidanceOf,
+# hasPupilTier, hasStatutoryStatus)
+# ----------------------------------------------------------------------
+
+natcurric:hasKeyStage
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "has key stage"@en ;
+  rdfs:comment "Relates a phase to each key stage within it."@en ;
+  rdfs:domain natcurric:Phase ;
+  rdfs:range natcurric:KeyStage ;
+  owl:inverseOf natcurric:isKeyStageOf ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:isKeyStageOf
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "is key stage of"@en ;
+  rdfs:comment "Relates a key stage to the phase it is part of."@en ;
+  rdfs:domain natcurric:KeyStage ;
+  rdfs:range natcurric:Phase ;
+  owl:inverseOf natcurric:hasKeyStage ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:hasYearGroup
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "has year group"@en ;
+  rdfs:comment "Relates a key stage to each year group within it."@en ;
+  rdfs:domain natcurric:KeyStage ;
+  rdfs:range natcurric:YearGroup ;
+  owl:inverseOf natcurric:isYearGroupOf ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:isYearGroupOf
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "is year group of"@en ;
+  rdfs:comment "Relates a year group to the key stage it is part of."@en ;
+  rdfs:domain natcurric:YearGroup ;
+  rdfs:range natcurric:KeyStage ;
+  owl:inverseOf natcurric:hasYearGroup ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:coversKeyStage
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "covers key stage"@en ;
+  rdfs:comment "Relates a scheme to the key stage it is taught in."@en ;
+  rdfs:domain natcurric:Scheme ;
+  rdfs:range natcurric:KeyStage ;
+  owl:inverseOf natcurric:isKeyStageCoveredBy ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:isKeyStageCoveredBy
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "is key stage covered by"@en ;
+  rdfs:comment "Relates a key stage to a scheme taught in it."@en ;
+  rdfs:domain natcurric:KeyStage ;
+  rdfs:range natcurric:Scheme ;
+  owl:inverseOf natcurric:coversKeyStage ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:coversYearGroup
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "covers year group"@en ;
+  rdfs:comment "Relates a content group to a year group, within its scheme's key stage, in which its content is taught."@en ;
+  rdfs:domain natcurric:ContentGroup ;
+  rdfs:range natcurric:YearGroup ;
+  owl:inverseOf natcurric:isYearGroupCoveredBy ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:isYearGroupCoveredBy
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "is year group covered by"@en ;
+  rdfs:comment "Relates a year group to a content group whose content is taught in it."@en ;
+  rdfs:domain natcurric:YearGroup ;
+  rdfs:range natcurric:ContentGroup ;
+  owl:inverseOf natcurric:coversYearGroup ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:includesStrandOrSubStrand
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "includes strand or sub-strand"@en ;
+  rdfs:comment "Relates a content group to the strand or sub-strand whose content descriptors it includes."@en ;
+  rdfs:domain natcurric:ContentGroup ;
+  rdfs:range [ owl:unionOf (natcurric:Strand natcurric:SubStrand) ] ;
+  owl:inverseOf natcurric:isStrandOrSubStrandIncludedBy ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:isStrandOrSubStrandIncludedBy
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "is strand or sub-strand included by"@en ;
+  rdfs:comment "Relates a strand or sub-strand to a content group that includes some of its content descriptors."@en ;
+  rdfs:domain [ owl:unionOf (natcurric:Strand natcurric:SubStrand) ] ;
+  rdfs:range natcurric:ContentGroup ;
+  owl:inverseOf natcurric:includesStrandOrSubStrand ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:coversDiscipline
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "covers discipline"@en ;
+  rdfs:comment "Relates a subject group to the discipline whose knowledge it covers."@en ;
+  rdfs:domain natcurric:SubjectGroup ;
+  rdfs:range natcurric:Discipline ;
+  owl:inverseOf natcurric:isDisciplineCoveredBy ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:isDisciplineCoveredBy
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "is discipline covered by"@en ;
+  rdfs:comment "Relates a discipline to the subject group that covers its knowledge."@en ;
+  rdfs:domain natcurric:Discipline ;
+  rdfs:range natcurric:SubjectGroup ;
+  owl:inverseOf natcurric:coversDiscipline ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:coversStrand
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "covers strand"@en ;
+  rdfs:comment "Relates a subject to a strand of knowledge it covers content from."@en ;
+  rdfs:domain natcurric:Subject ;
+  rdfs:range natcurric:Strand ;
+  owl:inverseOf natcurric:isStrandCoveredBy ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:isStrandCoveredBy
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "is strand covered by"@en ;
+  rdfs:comment "Relates a strand of knowledge to a subject that covers content from it."@en ;
+  rdfs:domain natcurric:Strand ;
+  rdfs:range natcurric:Subject ;
+  owl:inverseOf natcurric:coversStrand ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:includesContentDescriptor
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "includes content descriptor"@en ;
+  rdfs:comment "Relates a content group to each content descriptor it includes."@en ;
+  rdfs:domain natcurric:ContentGroup ;
+  rdfs:range natcurric:ContentDescriptor ;
+  owl:inverseOf natcurric:isContentDescriptorIncludedBy ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:isContentDescriptorIncludedBy
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "is content descriptor included by"@en ;
+  rdfs:comment "Relates a content descriptor to a content group that includes it."@en ;
+  rdfs:domain natcurric:ContentDescriptor ;
+  rdfs:range natcurric:ContentGroup ;
+  owl:inverseOf natcurric:includesContentDescriptor ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:hasSubjectGroup
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "has subject group"@en ;
+  rdfs:comment "Relates a curriculum to each of its subject groups."@en ;
+  rdfs:domain natcurric:Curriculum ;
+  rdfs:range natcurric:SubjectGroup ;
+  owl:inverseOf natcurric:isSubjectGroupOf ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:isSubjectGroupOf
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "is subject group of"@en ;
+  rdfs:comment "Relates a subject group to the curriculum it is part of."@en ;
+  rdfs:domain natcurric:SubjectGroup ;
+  rdfs:range natcurric:Curriculum ;
+  owl:inverseOf natcurric:hasSubjectGroup ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:hasSubject
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "has subject"@en ;
+  rdfs:comment "Relates a subject group to each of its subjects."@en ;
+  rdfs:domain natcurric:SubjectGroup ;
+  rdfs:range natcurric:Subject ;
+  owl:inverseOf natcurric:isSubjectOf ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:isSubjectOf
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "is subject of"@en ;
+  rdfs:comment "Relates a subject to the subject group it is part of."@en ;
+  rdfs:domain natcurric:Subject ;
+  rdfs:range natcurric:SubjectGroup ;
+  owl:inverseOf natcurric:hasSubject ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:hasScheme
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "has scheme"@en ;
+  rdfs:comment "Relates a subject to each of its schemes, one per key stage."@en ;
+  rdfs:domain natcurric:Subject ;
+  rdfs:range natcurric:Scheme ;
+  owl:inverseOf natcurric:isSchemeOf ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:isSchemeOf
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "is scheme of"@en ;
+  rdfs:comment "Relates a scheme to the subject it is part of."@en ;
+  rdfs:domain natcurric:Scheme ;
+  rdfs:range natcurric:Subject ;
+  owl:inverseOf natcurric:hasScheme ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:hasContentGroup
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "has content group"@en ;
+  rdfs:comment "Relates a scheme to each of its content groups."@en ;
+  rdfs:domain natcurric:Scheme ;
+  rdfs:range natcurric:ContentGroup ;
+  owl:inverseOf natcurric:isContentGroupOf ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:isContentGroupOf
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "is content group of"@en ;
+  rdfs:comment "Relates a content group to the scheme it is part of."@en ;
+  rdfs:domain natcurric:ContentGroup ;
+  rdfs:range natcurric:Scheme ;
+  owl:inverseOf natcurric:hasContentGroup ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:hasAim
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "has aim"@en ;
+  rdfs:comment "Relates a subject to one of its educational aims as stated in the national curriculum."@en ;
+  rdfs:domain natcurric:Subject ;
+  rdfs:range natcurric:Aim ;
+  owl:inverseOf natcurric:isAimOf ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:isAimOf
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "is aim of"@en ;
+  rdfs:comment "Relates an aim to the subject it belongs to."@en ;
+  rdfs:domain natcurric:Aim ;
+  rdfs:range natcurric:Subject ;
+  owl:inverseOf natcurric:hasAim ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:hasGlossary
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "has glossary"@en ;
+  rdfs:comment "Relates a subject to the glossary of key terms of its programme of study."@en ;
+  rdfs:domain natcurric:Subject ;
+  rdfs:range natcurric:Glossary ;
+  owl:inverseOf natcurric:isGlossaryOf ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:isGlossaryOf
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "is glossary of"@en ;
+  rdfs:comment "Relates a glossary to the subject it belongs to."@en ;
+  rdfs:domain natcurric:Glossary ;
+  rdfs:range natcurric:Subject ;
+  owl:inverseOf natcurric:hasGlossary ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:hasSubjectPracticeGroup
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "has subject practice group"@en ;
+  rdfs:comment "Relates a subject to its group of practices that apply across all of its content."@en ;
+  rdfs:domain natcurric:Subject ;
+  rdfs:range natcurric:SubjectPracticeGroup ;
+  owl:inverseOf natcurric:isSubjectPracticeGroupOf ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:isSubjectPracticeGroupOf
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "is subject practice group of"@en ;
+  rdfs:comment "Relates a group of subject practices to the subject it belongs to."@en ;
+  rdfs:domain natcurric:SubjectPracticeGroup ;
+  rdfs:range natcurric:Subject ;
+  owl:inverseOf natcurric:hasSubjectPracticeGroup ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:hasSubjectPractice
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "has subject practice"@en ;
+  rdfs:comment "Relates a group of subject practices to each of its practices."@en ;
+  rdfs:domain natcurric:SubjectPracticeGroup ;
+  rdfs:range natcurric:SubjectPractice ;
+  owl:inverseOf natcurric:isSubjectPracticeOf ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:isSubjectPracticeOf
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "is subject practice of"@en ;
+  rdfs:comment "Relates a subject practice to the group it belongs to."@en ;
+  rdfs:domain natcurric:SubjectPractice ;
+  rdfs:range natcurric:SubjectPracticeGroup ;
+  owl:inverseOf natcurric:hasSubjectPractice ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:hasSubjectPracticeStatement
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "has subject practice statement"@en ;
+  rdfs:comment "Relates a subject practice to each of its statements."@en ;
+  rdfs:domain natcurric:SubjectPractice ;
+  rdfs:range natcurric:SubjectPracticeStatement ;
+  owl:inverseOf natcurric:isSubjectPracticeStatementOf ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:isSubjectPracticeStatementOf
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "is subject practice statement of"@en ;
+  rdfs:comment "Relates a statement to the subject practice it belongs to."@en ;
+  rdfs:domain natcurric:SubjectPracticeStatement ;
+  rdfs:range natcurric:SubjectPractice ;
+  owl:inverseOf natcurric:hasSubjectPracticeStatement ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:hasSupportingGuidance
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "has supporting guidance"@en ;
+  rdfs:comment "Relates a content descriptor or sub-content descriptor to one entry of its supporting guidance."@en ;
+  rdfs:domain [ owl:unionOf (natcurric:ContentDescriptor natcurric:SubContentDescriptor) ] ;
+  rdfs:range natcurric:SupportingGuidance ;
+  owl:inverseOf natcurric:isSupportingGuidanceOf ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:isSupportingGuidanceOf
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "is supporting guidance of"@en ;
+  rdfs:comment "Relates a supporting guidance entry to the content descriptor or sub-content descriptor it belongs to."@en ;
+  rdfs:domain natcurric:SupportingGuidance ;
+  rdfs:range [ owl:unionOf (natcurric:ContentDescriptor natcurric:SubContentDescriptor) ] ;
+  owl:inverseOf natcurric:hasSupportingGuidance ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:hasExample
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "has example"@en ;
+  rdfs:comment "Relates a content descriptor, sub-content descriptor or glossary term to one entry of its examples."@en ;
+  rdfs:domain [ owl:unionOf (natcurric:ContentDescriptor natcurric:SubContentDescriptor natcurric:GlossaryTerm) ] ;
+  rdfs:range natcurric:Example ;
+  owl:inverseOf natcurric:isExampleOf ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:isExampleOf
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "is example of"@en ;
+  rdfs:comment "Relates an example to the content descriptor, sub-content descriptor or glossary term it belongs to."@en ;
+  rdfs:domain natcurric:Example ;
+  rdfs:range [ owl:unionOf (natcurric:ContentDescriptor natcurric:SubContentDescriptor natcurric:GlossaryTerm) ] ;
+  owl:inverseOf natcurric:hasExample ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:hasContentSelectionGuidance
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "has content selection guidance"@en ;
+  rdfs:comment "Relates a content descriptor to the guidance on how teachers select from its non-statutory sub-content descriptors."@en ;
+  rdfs:domain natcurric:ContentDescriptor ;
+  rdfs:range natcurric:ContentSelectionGuidance ;
+  owl:inverseOf natcurric:isContentSelectionGuidanceOf ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:isContentSelectionGuidanceOf
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "is content selection guidance of"@en ;
+  rdfs:comment "Relates guidance on selecting content to a content descriptor whose non-statutory sub-content descriptors it covers."@en ;
+  rdfs:domain natcurric:ContentSelectionGuidance ;
+  rdfs:range natcurric:ContentDescriptor ;
+  owl:inverseOf natcurric:hasContentSelectionGuidance ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:hasPupilTier
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "has pupil tier"@en ;
+  rdfs:comment "Relates a content descriptor or sub-content descriptor to the pupils it is for. It classifies the descriptor by a fixed value, so it has no inverse; a query can follow it backwards with ^natcurric:hasPupilTier."@en ;
+  rdfs:domain [ owl:unionOf (natcurric:ContentDescriptor natcurric:SubContentDescriptor) ] ;
+  rdfs:range natcurric:PupilTier ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:hasStatutoryStatus
+  rdf:type owl:ObjectProperty ;
+  rdfs:label "has statutory status"@en ;
+  rdfs:comment "Relates curriculum content to whether the programme of study requires it to be taught. Every kind of curriculum content states its status, which covers everything the resource holds; a resource that only organises the content states none. While the curriculum is a draft, the status is a draft one. It classifies by a fixed value, so it has no inverse; a query can follow it backwards with ^natcurric:hasStatutoryStatus."@en ;
+  rdfs:domain [ owl:unionOf (natcurric:Subject natcurric:Aim natcurric:Scheme natcurric:SubjectPracticeGroup natcurric:SubjectPractice natcurric:SubjectPracticeStatement natcurric:Strand natcurric:SubStrand natcurric:ContentDescriptor natcurric:SubContentDescriptor natcurric:ContentSelectionGuidance natcurric:SupportingGuidance natcurric:Example natcurric:GlossaryTerm) ] ;
+  rdfs:range natcurric:StatutoryStatus ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+# ----------------------------------------------------------------------
+# Datatype Properties
+# (lowerAgeBoundary, upperAgeBoundary, subjectRationale,
+# technologicalToolsAndDataSets, aimPosition,
+# guidancePosition, examplePosition, subjectPracticePosition,
+# subjectPracticeStatementPosition, descriptorStem, descriptorConnector)
+# ----------------------------------------------------------------------
+
+natcurric:lowerAgeBoundary
+  rdf:type owl:DatatypeProperty ;
+  rdfs:label "lower age boundary"@en ;
+  rdfs:comment "The age on 31 August, before a phase, key stage or year group begins, of the pupils who enter it. For year 1 it is 5."@en ;
+  rdfs:domain [ owl:unionOf (natcurric:Phase natcurric:KeyStage natcurric:YearGroup) ] ;
+  rdfs:range xsd:nonNegativeInteger ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:upperAgeBoundary
+  rdf:type owl:DatatypeProperty ;
+  rdfs:label "upper age boundary"@en ;
+  rdfs:comment "The age on 31 August, at the end of a phase, key stage or year group, of the pupils who complete it. For year 1 it is 6."@en ;
+  rdfs:domain [ owl:unionOf (natcurric:Phase natcurric:KeyStage natcurric:YearGroup) ] ;
+  rdfs:range xsd:positiveInteger ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:subjectRationale
+  rdf:type owl:DatatypeProperty ;
+  rdfs:label "subject rationale"@en ;
+  rdfs:comment "The rationale for a subject: why it is taught."@en ;
+  rdfs:domain natcurric:Subject ;
+  rdfs:range rdf:langString ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:technologicalToolsAndDataSets
+  rdf:type owl:DatatypeProperty ;
+  rdfs:label "technological tools and data sets"@en ;
+  rdfs:comment "Guidance on the use of technological tools and data sets in a subject, such as calculators and digital tools."@en ;
+  rdfs:domain natcurric:Subject ;
+  rdfs:range rdf:langString ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:aimPosition
+  rdf:type owl:DatatypeProperty ;
+  rdfs:label "aim position"@en ;
+  rdfs:comment "The position of an aim in its subject's list of aims, counting from 1."@en ;
+  rdfs:domain natcurric:Aim ;
+  rdfs:range xsd:positiveInteger ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:guidancePosition
+  rdf:type owl:DatatypeProperty ;
+  rdfs:label "guidance position"@en ;
+  rdfs:comment "The position of a supporting guidance entry in its descriptor's list of supporting guidance, counting from 1."@en ;
+  rdfs:domain natcurric:SupportingGuidance ;
+  rdfs:range xsd:positiveInteger ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:examplePosition
+  rdf:type owl:DatatypeProperty ;
+  rdfs:label "example position"@en ;
+  rdfs:comment "The position of an example in its descriptor's or glossary term's list of examples, counting from 1."@en ;
+  rdfs:domain natcurric:Example ;
+  rdfs:range xsd:positiveInteger ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:subjectPracticePosition
+  rdf:type owl:DatatypeProperty ;
+  rdfs:label "subject practice position"@en ;
+  rdfs:comment "The position of a subject practice in its group, counting from 1."@en ;
+  rdfs:domain natcurric:SubjectPractice ;
+  rdfs:range xsd:positiveInteger ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:subjectPracticeStatementPosition
+  rdf:type owl:DatatypeProperty ;
+  rdfs:label "subject practice statement position"@en ;
+  rdfs:comment "The position of a statement in its subject practice, counting from 1."@en ;
+  rdfs:domain natcurric:SubjectPracticeStatement ;
+  rdfs:range xsd:positiveInteger ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:descriptorStem
+  rdf:type owl:DatatypeProperty ;
+  rdfs:label "descriptor stem"@en ;
+  rdfs:comment "The words that begin each statement of the content descriptors of a strand or sub-strand, such as \"Pupils should be taught\". A statement reads as the stem, the descriptor's connector, if it has one, and the descriptor's label."@en ;
+  rdfs:domain [ owl:unionOf (natcurric:Strand natcurric:SubStrand) ] ;
+  rdfs:range rdf:langString ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:descriptorConnector
+  rdf:type owl:DatatypeProperty ;
+  rdfs:label "descriptor connector"@en ;
+  rdfs:comment "The word or words that join the descriptor stem to a content descriptor or sub-content descriptor: \"to\", \"how to\" or \"about\". It is statutory wording: it says whether pupils are taught to do something or about it. A descriptor without one continues its parent's sentence, or follows a stem that takes no connector."@en ;
+  rdfs:domain [ owl:unionOf (natcurric:ContentDescriptor natcurric:SubContentDescriptor) ] ;
+  rdfs:range rdf:langString ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .
+
+natcurric:graphemes
+  rdf:type owl:DatatypeProperty ;
+  rdfs:label "graphemes"@en ;
+  rdfs:comment "The letter or letters that spell a phoneme in one language, tagged with that language, such as \"b, v\"@es: one value per language that has the phoneme."@en ;
+  rdfs:domain natcurric:Phoneme ;
+  rdfs:range rdf:langString ;
+  rdfs:isDefinedBy <https://nationalcurriculum.uk/def/natcurric> .

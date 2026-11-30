@@ -1,0 +1,1148 @@
+@prefix natcurric: <https://nationalcurriculum.uk/def/natcurric/> .
+@prefix nat: <https://nationalcurriculum.uk/id/2028/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+# =============================================================================
+# Draft national curriculum in England (2028) - Mathematics programme structure
+# =============================================================================
+
+<https://nationalcurriculum.uk/id/2028/mathematics-programme-structure>
+  a owl:Ontology ;
+  dc:title "Draft national curriculum in England (2028) - Mathematics programme structure"@en ;
+  dcterms:created "2026-11-30"^^xsd:date ;
+  dcterms:creator <https://www.gov.uk/government/organisations/department-for-education> ;
+  dcterms:description "Mathematics programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isPartOf <https://nationalcurriculum.uk/id/dataset/2028/mathematics-programme-structure> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:license <http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> ;
+  dcterms:modified "2026-11-30T14:07:37Z"^^xsd:dateTime ;
+  dcterms:rights "Crown copyright"@en ;
+  owl:imports <https://nationalcurriculum.uk/def/natcurric> ,
+    nat:curriculum ,
+    nat:mathematics-knowledge-taxonomy ,
+    nat:temporal-structure ;
+  owl:versionIRI <https://nationalcurriculum.uk/id/2028/mathematics-programme-structure/0.1.0> ;
+  owl:versionInfo "0.1.0" ;
+  rdfs:comment "Mathematics programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  rdfs:label "Draft national curriculum in England (2028) - Mathematics programme structure"@en .
+
+nat:aim-mathematics-4f5cd3f8
+  a natcurric:Aim ;
+  natcurric:aimPosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "appreciate the beauty, power and importance of mathematics in understanding the world; develop confidence and pleasure, and build perseverance and creativity through using mathematics to solve problems"@en .
+
+nat:aim-mathematics-6cda2866
+  a natcurric:Aim ;
+  natcurric:aimPosition "6"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "pose and solve problems by identifying and selecting relevant mathematics, choosing and adapting approaches, working systematically, and evaluating solutions; including through abstract problems and problems in a variety of contexts"@en .
+
+nat:aim-mathematics-8ce6ccc0
+  a natcurric:Aim ;
+  natcurric:aimPosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "use and develop speaking, listening and writing, including appropriate vocabulary, to explain methods, justify answers and engage in mathematical discussion"@en .
+
+nat:aim-mathematics-b4cf6216
+  a natcurric:Aim ;
+  natcurric:aimPosition "7"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "connect new knowledge to existing knowledge, and recognise relationships and structures across mathematical ideas and representations"@en .
+
+nat:aim-mathematics-bf071f4b
+  a natcurric:Aim ;
+  natcurric:aimPosition "5"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "develop metacognitive skills by reflecting on mathematical thinking and by monitoring and adapting use of mathematical practices"@en .
+
+nat:aim-mathematics-cb12f9d4
+  a natcurric:Aim ;
+  natcurric:aimPosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "reason mathematically by identifying patterns, structures and relationships; making conjectures and generalisations; and constructing arguments, justifications and proofs that establish why mathematical statements are true beyond specific examples, using mathematical language and representations"@en .
+
+nat:aim-mathematics-f0a1ff00
+  a natcurric:Aim ;
+  natcurric:aimPosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "become fluent in the fundamentals of mathematics, developing conceptual understanding and the ability to recall, represent, connect and apply knowledge accurately, effectively and flexibly"@en .
+
+nat:contentgroup-ks1-mathematics-year-1-calculation-93e14880
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-1 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-add-and-subtract-within-20-including-zero-using-spatial-e00efbb3 ,
+    nat:contentdescriptor-interpret-situations-involving-combining-and-partitioning-9244111e ,
+    nat:contentdescriptor-recognise-coins-and-notes-and-know-the-value-of-each-cdff5c8c ,
+    nat:contentdescriptor-use-concrete-objects-and-spatial-representations-to-add-and-a834fc56 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-calculation-93e14880 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-mathematics ;
+  rdfs:label "Mathematics Year 1 - Calculation"@en .
+
+nat:contentgroup-ks1-mathematics-year-1-mensuration-and-calculation-5b1340ab
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-1 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-compare-and-describe-measurements-of-length-height-mass-8a0d5d60 ,
+    nat:contentdescriptor-develop-the-comparative-language-of-length-mass-weight-b441f8c5 ,
+    nat:contentdescriptor-measure-lengths-and-heights-mass-weight-capacity-and-volume-5bf197dd ;
+  natcurric:includesStrandOrSubStrand nat:substrand-mensuration-and-calculation-5b1340ab ;
+  natcurric:isContentGroupOf nat:scheme-ks1-mathematics ;
+  rdfs:label "Mathematics Year 1 - Mensuration and calculation"@en .
+
+nat:contentgroup-ks1-mathematics-year-1-number-and-place-value-18d0852c
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-1 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-compose-and-decompose-numbers-within-20-including-f31c74e3 ,
+    nat:contentdescriptor-count-forwards-and-backwards-in-1s-from-any-starting-number-3cc92521 ,
+    nat:contentdescriptor-count-forwards-in-steps-of-2-5-and-10-from-0-recognising-8ccde16b ,
+    nat:contentdescriptor-explain-how-an-answer-was-found-using-examples-spatial-187533c8 ,
+    nat:contentdescriptor-identify-and-use-objects-pictures-and-diagrams-including-e7e3cdae ,
+    nat:contentdescriptor-notice-and-describe-patterns-and-relationships-in-number-3bc6a716 ,
+    nat:contentdescriptor-read-and-write-numbers-to-100-in-numerals-c57ead50 ,
+    nat:contentdescriptor-transition-from-discrete-number-tracks-to-continuous-number-298a3a96 ,
+    nat:contentdescriptor-use-the-language-of-equal-to-more-than-greater-than-less-dd0b99ad ;
+  natcurric:includesStrandOrSubStrand nat:substrand-number-and-place-value-18d0852c ;
+  natcurric:isContentGroupOf nat:scheme-ks1-mathematics ;
+  rdfs:label "Mathematics Year 1 - Number and place value"@en .
+
+nat:contentgroup-ks1-mathematics-year-1-properties-and-construction-0cd073c9
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-1 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-compose-and-decompose-2d-and-3d-shapes-using-practical-1f69f360 ,
+    nat:contentdescriptor-identify-2d-shapes-on-the-surface-of-3d-shapes-37a4ee5f ,
+    nat:contentdescriptor-notice-and-describe-properties-of-shapes-and-patterns-in-5ad5d32a ,
+    nat:contentdescriptor-recognise-name-and-represent-common-2d-and-3d-shapes-in-8e4fba73 ,
+    nat:contentdescriptor-use-positional-language-such-as-under-on-top-of-behind-next-df968431 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-properties-and-construction-0cd073c9 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-mathematics ;
+  rdfs:label "Mathematics Year 1 - Properties and construction"@en .
+
+nat:contentgroup-ks1-mathematics-year-1-statistics-c0e26555
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-1 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-collect-sort-and-organise-data-to-solve-problems-b2fd34aa ,
+    nat:contentdescriptor-sort-objects-and-shapes-and-answer-questions-about-sorted-41de4817 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-statistics-c0e26555 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-mathematics ;
+  rdfs:label "Mathematics Year 1 - Statistics"@en .
+
+nat:contentgroup-ks1-mathematics-year-1-time-19eb95fd
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-1 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-pace-off-time-and-compare-and-sequence-common-intervals-of-5fa83545 ,
+    nat:contentdescriptor-recognise-and-use-the-names-of-the-days-of-the-week-months-fe14c638 ,
+    nat:contentdescriptor-sequence-events-in-chronological-order-using-the-correct-508b8d65 ,
+    nat:contentdescriptor-use-vocabulary-to-describe-and-compare-times-in-different-d774971b ;
+  natcurric:includesStrandOrSubStrand nat:substrand-time-19eb95fd ;
+  natcurric:isContentGroupOf nat:scheme-ks1-mathematics ;
+  rdfs:label "Mathematics Year 1 - Time"@en .
+
+nat:contentgroup-ks1-mathematics-year-2-calculation-93e14880
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-2 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-add-and-subtract-across-10-including-adding-three-one-digit-e31036ab ,
+    nat:contentdescriptor-add-and-subtract-within-100-by-using-place-value-to-unitise-8f021ec3 ,
+    nat:contentdescriptor-double-and-halve-numbers-up-to-20-and-recognise-the-e93095c1 ,
+    nat:contentdescriptor-interpret-one-step-and-two-step-situations-involving-4cdf8434 ,
+    nat:contentdescriptor-interpret-one-step-situations-involving-multiplication-and-04a26bf5 ,
+    nat:contentdescriptor-recall-and-use-all-addition-and-subtraction-facts-within-10-fec956a4 ,
+    nat:contentdescriptor-recognise-and-use-the-symbols-for-pounds-ps-and-pence-p-and-85c03654 ,
+    nat:contentdescriptor-recognise-division-contexts-as-finding-the-number-of-equal-005e2109 ,
+    nat:contentdescriptor-recognise-multiplication-contexts-as-repeated-addition-of-9e86830d ,
+    nat:contentdescriptor-recognise-that-two-consecutive-odd-or-consecutive-even-bc9befec ,
+    nat:contentdescriptor-represent-and-interpret-equal-units-and-equal-distribution-9c5a6f5c ,
+    nat:contentdescriptor-use-commutativity-for-addition-and-inverse-relationships-620689f0 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-calculation-93e14880 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-mathematics ;
+  rdfs:label "Mathematics Year 2 - Calculation"@en .
+
+nat:contentgroup-ks1-mathematics-year-2-mensuration-and-calculation-5b1340ab
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-2 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-choose-appropriate-standard-units-to-estimate-and-measure-ac8e9912 ,
+    nat:contentdescriptor-compare-and-order-lengths-mass-volume-capacity-and-9bb209da ,
+    nat:contentdescriptor-use-standard-abbreviations-in-their-recording-aa2abb0c ;
+  natcurric:includesStrandOrSubStrand nat:substrand-mensuration-and-calculation-5b1340ab ;
+  natcurric:isContentGroupOf nat:scheme-ks1-mathematics ;
+  rdfs:label "Mathematics Year 2 - Mensuration and calculation"@en .
+
+nat:contentgroup-ks1-mathematics-year-2-number-and-place-value-18d0852c
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-2 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-compose-and-decompose-two-digit-numbers-into-tens-and-ones-0bcf030d ,
+    nat:contentdescriptor-count-forwards-in-multiples-of-5-and-in-equal-steps-of-2-809db08f ,
+    nat:contentdescriptor-identify-order-and-estimate-numbers-from-0-up-to-100-using-b4caf517 ,
+    nat:contentdescriptor-know-that-the-value-of-a-digit-depends-on-its-position-in-a-045a2bff ,
+    nat:contentdescriptor-use-mathematical-knowledge-from-earlier-years-to-identify-08c89698 ,
+    nat:contentdescriptor-use-the-symbols-and-to-represent-comparisons-between-3cee3454 ,
+    nat:contentdescriptor-work-systematically-by-trying-numbers-within-100-in-an-66659554 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-number-and-place-value-18d0852c ;
+  natcurric:isContentGroupOf nat:scheme-ks1-mathematics ;
+  rdfs:label "Mathematics Year 2 - Number and place value"@en .
+
+nat:contentgroup-ks1-mathematics-year-2-properties-and-construction-0cd073c9
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-2 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-combine-and-arrange-common-2d-shapes-including-triangles-1a9a97bb ,
+    nat:contentdescriptor-compare-properties-and-sort-common-2d-and-3d-shapes-and-7305166d ,
+    nat:contentdescriptor-compose-and-decompose-combinations-of-common-3d-shapes-c6b1adab ,
+    nat:contentdescriptor-identify-and-describe-the-properties-of-2d-shapes-including-61a30e61 ,
+    nat:contentdescriptor-identify-and-describe-the-properties-of-3d-shapes-including-a715aa15 ,
+    nat:contentdescriptor-recognise-2d-and-3d-shapes-in-different-orientations-3de5ded1 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-properties-and-construction-0cd073c9 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-mathematics ;
+  rdfs:label "Mathematics Year 2 - Properties and construction"@en .
+
+nat:contentgroup-ks1-mathematics-year-2-statistics-c0e26555
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-2 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-collect-sort-and-organise-data-to-address-questions-about-6e200c7a ,
+    nat:contentdescriptor-collect-sort-count-and-record-categorical-data-f2ed69a8 ,
+    nat:contentdescriptor-represent-and-interpret-data-using-pictograms-tally-charts-0f7c0d0c ,
+    nat:contentdescriptor-sort-and-classify-categorical-data-including-numbers-and-8769b909 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-statistics-c0e26555 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-mathematics ;
+  rdfs:label "Mathematics Year 2 - Statistics"@en .
+
+nat:contentgroup-ks1-mathematics-year-2-time-19eb95fd
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-2 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-know-and-use-oclock-and-know-the-time-for-noon-and-midnight-a9b98fef ,
+    nat:contentdescriptor-know-the-names-and-order-of-the-seasons-months-and-days-of-9bda7251 ,
+    nat:contentdescriptor-know-the-number-of-minutes-in-an-hour-and-hours-in-a-day-963c5a18 ,
+    nat:contentdescriptor-tell-and-record-the-time-in-hours-on-analogue-and-digital-c3d2dfa6 ,
+    nat:contentdescriptor-use-timing-devices-to-measure-periods-of-time-estimate-time-0533f40b ;
+  natcurric:includesStrandOrSubStrand nat:substrand-time-19eb95fd ;
+  natcurric:isContentGroupOf nat:scheme-ks1-mathematics ;
+  rdfs:label "Mathematics Year 2 - Time"@en .
+
+nat:contentgroup-ks2-mathematics-year-3-calculation-93e14880
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-3 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-add-and-subtract-mentally-by-applying-known-facts-including-1e6ff6a4 ,
+    nat:contentdescriptor-add-and-subtract-up-to-three-digit-numbers-using-formal-ede3ad8f ,
+    nat:contentdescriptor-calculate-change-by-counting-on-and-bridging-to-the-next-099413bb ,
+    nat:contentdescriptor-derive-recall-and-use-multiplication-facts-for-3-and-4dfa52c1 ,
+    nat:contentdescriptor-derive-recall-and-use-multiplication-facts-for-4-and-8-and-8a275acb ,
+    nat:contentdescriptor-estimate-and-check-results-using-inverse-operations-known-e5450be6 ,
+    nat:contentdescriptor-find-frac-1-2-frac-1-4-frac-1-5-and-frac-1-10-of-a-quantity-edb2af51 ,
+    nat:contentdescriptor-interpret-one-and-two-step-additive-situations-represent-85118fb7 ,
+    nat:contentdescriptor-recall-and-use-all-addition-and-subtraction-facts-within-20-38aa3955 ,
+    nat:contentdescriptor-recall-and-use-multiplication-facts-for-2-5-and-10-and-65efd51b ,
+    nat:contentdescriptor-recognise-and-represent-multiplication-as-groups-of-equal-745cd7ec ,
+    nat:contentdescriptor-recognise-and-use-commutativity-to-reorganise-37aef4a4 ,
+    nat:contentdescriptor-represent-division-as-finding-how-many-groups-of-equal-unit-ad057931 ,
+    nat:contentdescriptor-use-addition-and-subtraction-with-amounts-written-in-pounds-bd57dbd7 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-calculation-93e14880 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-mathematics ;
+  rdfs:label "Mathematics Year 3 - Calculation"@en .
+
+nat:contentgroup-ks2-mathematics-year-3-mensuration-and-calculation-5b1340ab
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-3 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-estimate-the-area-of-irregular-shapes-and-rectilinear-b207ac19 ,
+    nat:contentdescriptor-measure-compare-add-and-subtract-lengths-mass-and-volume-4a38a016 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-mensuration-and-calculation-5b1340ab ;
+  natcurric:isContentGroupOf nat:scheme-ks2-mathematics ;
+  rdfs:label "Mathematics Year 3 - Mensuration and calculation"@en .
+
+nat:contentgroup-ks2-mathematics-year-3-number-and-place-value-18d0852c
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-3 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-compare-and-order-unit-fractions-and-fractions-with-the-f78679ef ,
+    nat:contentdescriptor-count-forwards-and-backwards-in-multiples-of-20-25-50-and-6e283f4d ,
+    nat:contentdescriptor-explain-and-justify-generalisations-about-the-structure-of-2bba0af1 ,
+    nat:contentdescriptor-find-10-or-100-more-or-less-than-any-given-number-1e2053fa ,
+    nat:contentdescriptor-identify-and-describe-patterns-and-relationships-in-numbers-f07c7c62 ,
+    nat:contentdescriptor-recognise-unit-and-non-unit-fractions-as-numbers-with-a-fe4a409c ,
+    nat:contentdescriptor-recognise-unit-fractions-as-equal-parts-of-a-whole-and-non-86917250 ,
+    nat:contentdescriptor-use-multiplicative-structure-to-divide-100-and-1000-into-2-72764921 ,
+    nat:contentdescriptor-use-standard-and-non-standard-partitioning-of-three-digit-4734fac3 ,
+    nat:contentdescriptor-use-the-place-value-of-each-digit-in-a-three-digit-number-2f57382c ;
+  natcurric:includesStrandOrSubStrand nat:substrand-number-and-place-value-18d0852c ;
+  natcurric:isContentGroupOf nat:scheme-ks2-mathematics ;
+  rdfs:label "Mathematics Year 3 - Number and place value"@en .
+
+nat:contentgroup-ks2-mathematics-year-3-properties-and-construction-0cd073c9
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-3 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-draw-and-describe-2d-shapes-and-make-and-describe-3d-shapes-b7011d74 ,
+    nat:contentdescriptor-identify-right-angles-88fcb2ba ,
+    nat:contentdescriptor-identify-whether-angles-are-greater-than-or-less-than-a-e7e67583 ,
+    nat:contentdescriptor-recognise-angles-both-as-a-property-of-shapes-and-as-a-a958e2a0 ,
+    nat:contentdescriptor-use-mathematical-vocabulary-to-describe-position-direction-5b3abc97 ,
+    nat:contentdescriptor-work-systematically-to-explore-possible-shapes-or-b0f6ee37 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-properties-and-construction-0cd073c9 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-mathematics ;
+  rdfs:label "Mathematics Year 3 - Properties and construction"@en .
+
+nat:contentgroup-ks2-mathematics-year-3-statistics-c0e26555
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-3 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-collect-data-including-measurements-to-answer-questions-37683792 ,
+    nat:contentdescriptor-represent-and-interpret-data-using-tally-charts-lists-3adbb4f0 ,
+    nat:contentdescriptor-sort-and-classify-objects-numbers-and-shapes-using-carroll-a51ffc1c ,
+    nat:contentdescriptor-summarise-and-compare-categorical-data-combining-categories-b257e893 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-statistics-c0e26555 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-mathematics ;
+  rdfs:label "Mathematics Year 3 - Statistics"@en .
+
+nat:contentgroup-ks2-mathematics-year-3-time-19eb95fd
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-3 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-read-and-show-the-time-on-analogue-and-digital-clocks-to-3dfab670 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-time-19eb95fd ;
+  natcurric:isContentGroupOf nat:scheme-ks2-mathematics ;
+  rdfs:label "Mathematics Year 3 - Time"@en .
+
+nat:contentgroup-ks2-mathematics-year-4-calculation-93e14880
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-4 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-add-and-subtract-decimals-in-tenths-and-hundredths-3cdd9526 ,
+    nat:contentdescriptor-add-and-subtract-fractions-with-the-same-denominator-03940f73 ,
+    nat:contentdescriptor-add-and-subtract-up-to-four-digit-numbers-using-formal-9b08ea81 ,
+    nat:contentdescriptor-add-subtract-multiply-and-divide-mentally-by-applying-known-371bf950 ,
+    nat:contentdescriptor-derive-recall-and-use-multiplication-facts-for-6-7-9-11-and-d949eefa ,
+    nat:contentdescriptor-estimate-and-check-results-using-inverse-operations-known-94851b3e ,
+    nat:contentdescriptor-estimate-compare-and-calculate-with-money-in-decimal-aff45860 ,
+    nat:contentdescriptor-find-unit-fractions-of-quantities-and-explain-how-the-f90ed83e ,
+    nat:contentdescriptor-identify-and-use-additive-and-multiplicative-structures-to-e2a9357c ,
+    nat:contentdescriptor-recall-and-use-multiplication-facts-up-to-12-x-12-and-aab9aef0 ,
+    nat:contentdescriptor-use-factor-pairs-and-commutativity-to-reorganise-f91333ae ;
+  natcurric:includesStrandOrSubStrand nat:substrand-calculation-93e14880 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-mathematics ;
+  rdfs:label "Mathematics Year 4 - Calculation"@en .
+
+nat:contentgroup-ks2-mathematics-year-4-mensuration-and-calculation-5b1340ab
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-4 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-estimate-calculate-and-compare-different-measures-in-a-03f32803 ,
+    nat:contentdescriptor-know-the-conversions-between-common-units-of-measure-14cd05fc ,
+    nat:contentdescriptor-measure-and-calculate-the-perimeter-of-2d-shapes-including-b17bee64 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-mensuration-and-calculation-5b1340ab ;
+  natcurric:isContentGroupOf nat:scheme-ks2-mathematics ;
+  rdfs:label "Mathematics Year 4 - Mensuration and calculation"@en .
+
+nat:contentgroup-ks2-mathematics-year-4-number-and-place-value-18d0852c
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-4 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-count-forwards-and-backwards-in-multiples-of-1000-find-1000-2f3d7feb ,
+    nat:contentdescriptor-generate-number-sequences-by-counting-forwards-or-backwards-40655987 ,
+    nat:contentdescriptor-identify-represent-and-estimate-numbers-using-different-6fefb401 ,
+    nat:contentdescriptor-recognise-and-represent-equivalent-fractions-using-diagrams-d6bcc4cc ,
+    nat:contentdescriptor-recognise-and-use-place-value-systems-structured-in-binary-0dae193f ,
+    nat:contentdescriptor-represent-and-compare-fractions-including-tenths-and-c06d454a ,
+    nat:contentdescriptor-represent-tenths-and-hundredths-as-fractions-and-as-decimals-c2d847ad ,
+    nat:contentdescriptor-use-mathematical-knowledge-from-earlier-years-to-identify-9274fae9 ,
+    nat:contentdescriptor-use-multiplicative-structure-to-divide-100-and-1000-into-2-800f1589 ,
+    nat:contentdescriptor-use-standard-and-non-standard-partitioning-of-four-digit-c5683464 ,
+    nat:contentdescriptor-use-the-place-value-of-each-digit-in-a-four-digit-number-09c06c14 ,
+    nat:contentdescriptor-use-the-place-value-of-tenths-and-hundredths-to-represent-b03bea7c ,
+    nat:contentdescriptor-work-systematically-to-explore-possible-values-use-3242e130 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-number-and-place-value-18d0852c ;
+  natcurric:isContentGroupOf nat:scheme-ks2-mathematics ;
+  rdfs:label "Mathematics Year 4 - Number and place value"@en .
+
+nat:contentgroup-ks2-mathematics-year-4-probability-f3a9f839
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-4 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-classify-future-outcomes-as-possible-impossible-or-certain-7b881a51 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-probability-f3a9f839 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-mathematics ;
+  rdfs:label "Mathematics Year 4 - Probability"@en .
+
+nat:contentgroup-ks2-mathematics-year-4-properties-and-construction-0cd073c9
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-4 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-compare-and-classify-geometric-shapes-including-a8cd7839 ,
+    nat:contentdescriptor-describe-movements-between-positions-as-translations-of-a-396edf8c ,
+    nat:contentdescriptor-describe-positions-on-a-2d-grid-as-coordinates-in-the-first-6b3e86ba ,
+    nat:contentdescriptor-identify-and-describe-properties-of-2d-shapes-and-their-6a77cb26 ,
+    nat:contentdescriptor-identify-horizontal-and-vertical-lines-and-perpendicular-3b87f977 ,
+    nat:contentdescriptor-identify-lines-of-symmetry-in-2d-shapes-presented-in-57a5c06c ,
+    nat:contentdescriptor-plot-specified-points-and-draw-sides-to-complete-a-given-83d26577 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-properties-and-construction-0cd073c9 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-mathematics ;
+  rdfs:label "Mathematics Year 4 - Properties and construction"@en .
+
+nat:contentgroup-ks2-mathematics-year-4-statistics-c0e26555
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-4 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-collect-and-record-discrete-and-continuous-data-using-tally-23fc2730 ,
+    nat:contentdescriptor-represent-and-interpret-discrete-and-continuous-data-using-b27f8728 ,
+    nat:contentdescriptor-summarise-and-compare-two-data-sets-to-generate-and-answer-b01962b6 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-statistics-c0e26555 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-mathematics ;
+  rdfs:label "Mathematics Year 4 - Statistics"@en .
+
+nat:contentgroup-ks2-mathematics-year-4-time-19eb95fd
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-4 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-estimate-and-read-the-time-to-the-nearest-five-minutes-and-8774e55d ,
+    nat:contentdescriptor-know-the-number-of-seconds-in-a-minute-and-the-number-of-3fe3a7a4 ,
+    nat:contentdescriptor-read-write-and-convert-time-between-analogue-and-digital-12-b53668d7 ,
+    nat:contentdescriptor-record-and-compare-times-in-seconds-minutes-and-hours-3536a6ea ;
+  natcurric:includesStrandOrSubStrand nat:substrand-time-19eb95fd ;
+  natcurric:isContentGroupOf nat:scheme-ks2-mathematics ;
+  rdfs:label "Mathematics Year 4 - Time"@en .
+
+nat:contentgroup-ks2-mathematics-year-5-calculation-93e14880
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-5 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-add-and-subtract-decimals-including-combinations-of-whole-1af45fdb ,
+    nat:contentdescriptor-add-and-subtract-fractions-with-the-same-denominator-and-0836302c ,
+    nat:contentdescriptor-add-and-subtract-whole-numbers-with-more-than-four-digits-2908f1a2 ,
+    nat:contentdescriptor-add-subtract-multiply-and-divide-mentally-using-place-value-39698d42 ,
+    nat:contentdescriptor-divide-multi-digit-whole-numbers-by-a-one-digit-whole-72a2b9a0 ,
+    nat:contentdescriptor-estimate-results-before-calculating-use-rounding-and-known-fbece8f6 ,
+    nat:contentdescriptor-express-numbers-as-products-of-two-or-three-factors-and-use-662e0a74 ,
+    nat:contentdescriptor-find-non-unit-fractions-of-quantities-where-the-denominator-ba103fe9 ,
+    nat:contentdescriptor-identify-and-use-additive-and-multiplicative-structures-to-38662f15 ,
+    nat:contentdescriptor-identify-multiples-and-factors-of-positive-integers-6ee2e269 ,
+    nat:contentdescriptor-interpret-and-represent-multiplication-as-scaling-using-7e01248e ,
+    nat:contentdescriptor-multiply-and-divide-whole-numbers-and-decimals-by-10-100-fc1aae73 ,
+    nat:contentdescriptor-multiply-multi-digit-integers-by-a-one-or-two-digit-whole-bb37e119 ,
+    nat:contentdescriptor-recognise-and-use-square-and-cube-numbers-and-the-notation-21339f6a ,
+    nat:contentdescriptor-solve-calculations-involving-more-than-one-operation-1c2e6cc1 ,
+    nat:contentdescriptor-use-complements-to-1-and-place-value-relationships-to-c171c2a7 ,
+    nat:contentdescriptor-use-the-four-operations-with-decimal-notation-to-calculate-ed40ebcd ;
+  natcurric:includesStrandOrSubStrand nat:substrand-calculation-93e14880 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-mathematics ;
+  rdfs:label "Mathematics Year 5 - Calculation"@en .
+
+nat:contentgroup-ks2-mathematics-year-5-mensuration-and-calculation-5b1340ab
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-5 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-calculate-and-compare-the-area-of-rectangles-including-7a652ce6 ,
+    nat:contentdescriptor-convert-between-different-units-of-metric-measure-km-m-cm-b3ca7783 ,
+    nat:contentdescriptor-measure-and-calculate-the-perimeter-of-composite-16936e58 ,
+    nat:contentdescriptor-recognise-that-shapes-with-the-same-area-can-have-different-756ecb56 ,
+    nat:contentdescriptor-use-all-four-operations-for-calculations-involving-measure-65bd79fa ;
+  natcurric:includesStrandOrSubStrand nat:substrand-mensuration-and-calculation-5b1340ab ;
+  natcurric:isContentGroupOf nat:scheme-ks2-mathematics ;
+  rdfs:label "Mathematics Year 5 - Mensuration and calculation"@en .
+
+nat:contentgroup-ks2-mathematics-year-5-number-and-place-value-18d0852c
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-5 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-count-forwards-or-backwards-in-steps-of-powers-of-10-10-100-149a99e6 ,
+    nat:contentdescriptor-divide-1-into-2-4-5-and-10-equal-parts-and-read-scales-and-b276bcbf ,
+    nat:contentdescriptor-generate-and-continue-number-sequences-formed-by-counting-a6818b24 ,
+    nat:contentdescriptor-identify-patterns-and-relationships-in-numbers-and-0cce1f1f ,
+    nat:contentdescriptor-identify-represent-and-compare-fractions-with-related-a1f9bb6a ,
+    nat:contentdescriptor-identify-represent-and-estimate-numbers-including-decimals-fc84af6d ,
+    nat:contentdescriptor-read-and-write-decimal-numbers-as-fractions-dcc7093d ,
+    nat:contentdescriptor-recognise-and-use-thousandths-and-relate-them-to-tenths-cc2a0f90 ,
+    nat:contentdescriptor-recognise-generate-and-represent-equivalent-fractions-using-c3bae640 ,
+    nat:contentdescriptor-recognise-patterns-in-place-value-8421451e ,
+    nat:contentdescriptor-recognise-the-percent-symbol-and-understand-that-percent-8ec72998 ,
+    nat:contentdescriptor-round-decimals-with-up-to-three-decimal-places-to-the-08b8a676 ,
+    nat:contentdescriptor-use-number-lines-to-represent-compare-and-order-fractions-372fbec4 ,
+    nat:contentdescriptor-use-place-value-to-read-write-compare-order-and-represent-cf847e04 ,
+    nat:contentdescriptor-use-rounding-to-a-specified-degree-of-accuracy-use-rounding-e8f4dc4f ,
+    nat:contentdescriptor-use-standard-and-non-standard-partitioning-of-whole-numbers-e1695598 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-number-and-place-value-18d0852c ;
+  natcurric:isContentGroupOf nat:scheme-ks2-mathematics ;
+  rdfs:label "Mathematics Year 5 - Number and place value"@en .
+
+nat:contentgroup-ks2-mathematics-year-5-probability-f3a9f839
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-5 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-classify-future-outcomes-as-more-less-or-equally-likely-and-8127fb7d ;
+  natcurric:includesStrandOrSubStrand nat:substrand-probability-f3a9f839 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-mathematics ;
+  rdfs:label "Mathematics Year 5 - Probability"@en .
+
+nat:contentgroup-ks2-mathematics-year-5-properties-and-construction-0cd073c9
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-5 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-describe-and-build-3d-shapes-including-nets-1f826ade ,
+    nat:contentdescriptor-distinguish-between-regular-and-irregular-polygons-based-on-6e384137 ,
+    nat:contentdescriptor-draw-2d-shapes-using-given-dimensions-and-angles-75445565 ,
+    nat:contentdescriptor-draw-and-label-quadrilaterals-specified-by-coordinates-in-e37ac64b ,
+    nat:contentdescriptor-identify-3d-shapes-including-cubes-and-other-cuboids-from-846c5dc7 ,
+    nat:contentdescriptor-identify-acute-obtuse-and-reflex-angles-and-estimate-762687c0 ,
+    nat:contentdescriptor-identify-describe-and-represent-the-position-of-a-shape-30e0462b ,
+    nat:contentdescriptor-identify-describe-and-represent-the-position-of-a-shape-7ddcc405 ,
+    nat:contentdescriptor-justify-conclusions-about-shapes-and-their-properties-using-17e3309b ,
+    nat:contentdescriptor-know-angles-are-measured-in-degrees-use-the-symbol-for-63717363 ,
+    nat:contentdescriptor-know-that-angles-filling-the-space-around-a-point-add-to-cf772080 ,
+    nat:contentdescriptor-use-the-properties-of-quadrilaterals-to-deduce-related-bf624c2d ;
+  natcurric:includesStrandOrSubStrand nat:substrand-properties-and-construction-0cd073c9 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-mathematics ;
+  rdfs:label "Mathematics Year 5 - Properties and construction"@en .
+
+nat:contentgroup-ks2-mathematics-year-5-statistics-c0e26555
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-5 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-compare-and-contrast-different-representations-of-data-9d1427aa ,
+    nat:contentdescriptor-generate-a-hypothesis-and-use-data-to-test-the-hypothesis-786bca8c ,
+    nat:contentdescriptor-generate-questions-about-data-including-solving-comparison-c633898a ,
+    nat:contentdescriptor-represent-read-and-interpret-discrete-and-continuous-data-288c1ff3 ,
+    nat:contentdescriptor-sort-and-classify-objects-numbers-and-shapes-structuring-aacf8743 ,
+    nat:contentdescriptor-summarise-and-compare-two-or-more-data-sets-using-lowest-1214ad02 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-statistics-c0e26555 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-mathematics ;
+  rdfs:label "Mathematics Year 5 - Statistics"@en .
+
+nat:contentgroup-ks2-mathematics-year-5-time-19eb95fd
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-5 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-compare-the-duration-of-events-2b2a84b4 ,
+    nat:contentdescriptor-convert-hours-to-minutes-minutes-to-seconds-years-to-months-a9a2da34 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-time-19eb95fd ;
+  natcurric:isContentGroupOf nat:scheme-ks2-mathematics ;
+  rdfs:label "Mathematics Year 5 - Time"@en .
+
+nat:contentgroup-ks2-mathematics-year-6-calculation-93e14880
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-6 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-add-and-subtract-fractions-including-mixed-numbers-where-a-9f0aba55 ,
+    nat:contentdescriptor-calculate-with-and-convert-between-units-of-time-and-money-06693b3f ,
+    nat:contentdescriptor-derive-related-calculations-from-known-given-ones-using-544fb3e6 ,
+    nat:contentdescriptor-divide-multi-digit-numbers-by-integers-from-2-to-12-using-a-a5f5b105 ,
+    nat:contentdescriptor-find-non-unit-fractions-and-percentages-of-quantities-where-5a57bafa ,
+    nat:contentdescriptor-multiply-decimals-with-any-number-of-decimal-places-by-one-f2682dae ,
+    nat:contentdescriptor-multiply-multi-digit-numbers-by-a-two-digit-whole-number-2de077f6 ,
+    nat:contentdescriptor-represent-and-interpret-multiplicative-relationships-91e0abd6 ,
+    nat:contentdescriptor-represent-and-interpret-relationships-between-quantities-64f20d03 ,
+    nat:contentdescriptor-represent-and-reason-about-quantities-related-33241ed8 ,
+    nat:contentdescriptor-select-appropriate-mental-strategies-explain-why-they-are-5ea126f4 ,
+    nat:contentdescriptor-solve-calculations-involving-more-than-one-operation-d01b9698 ,
+    nat:contentdescriptor-use-column-addition-and-subtraction-with-decimals-2ab3c575 ,
+    nat:contentdescriptor-use-estimation-and-rounding-to-predict-and-check-results-eeab8e50 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-calculation-93e14880 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-mathematics ;
+  rdfs:label "Mathematics Year 6 - Calculation"@en .
+
+nat:contentgroup-ks2-mathematics-year-6-mensuration-and-calculation-5b1340ab
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-6 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-calculate-estimate-and-compare-volumes-of-cubes-and-cuboids-a159f180 ,
+    nat:contentdescriptor-calculate-with-and-convert-between-standard-units-of-length-85c084c0 ,
+    nat:contentdescriptor-decompose-parallelograms-to-recognise-that-a-parallelogram-f3033741 ,
+    nat:contentdescriptor-recognise-that-the-area-of-a-triangle-is-half-that-of-a-8fa86f2a ,
+    nat:contentdescriptor-use-all-four-operations-to-calculate-perimeter-and-area-of-53e2c18e ;
+  natcurric:includesStrandOrSubStrand nat:substrand-mensuration-and-calculation-5b1340ab ;
+  natcurric:isContentGroupOf nat:scheme-ks2-mathematics ;
+  rdfs:label "Mathematics Year 6 - Mensuration and calculation"@en .
+
+nat:contentgroup-ks2-mathematics-year-6-number-and-place-value-18d0852c
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-6 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-apply-partitioning-of-integers-and-decimal-numbers-to-6a4954ca ,
+    nat:contentdescriptor-compare-and-order-fractions-by-applying-equivalence-and-2fc48f7d ,
+    nat:contentdescriptor-count-forwards-and-backwards-with-positive-and-negative-6d3f70a3 ,
+    nat:contentdescriptor-divide-powers-of-10-from-hundredths-to-millions-into-2-4-5-60ca1f90 ,
+    nat:contentdescriptor-interpret-scales-and-number-lines-partitioned-into-equal-e124e683 ,
+    nat:contentdescriptor-justify-generalisations-using-mathematical-reasoning-89206527 ,
+    nat:contentdescriptor-read-write-compare-order-interpret-and-represent-integers-d3632807 ,
+    nat:contentdescriptor-use-common-factors-and-common-multiples-to-simplify-and-eebae39c ,
+    nat:contentdescriptor-use-number-line-representations-to-reason-about-magnitude-70e9eba2 ,
+    nat:contentdescriptor-use-place-value-to-read-write-compare-order-identify-and-21901a67 ,
+    nat:contentdescriptor-use-rounding-to-estimate-compare-and-judge-whether-results-920f7489 ,
+    nat:contentdescriptor-work-systematically-to-identify-all-possible-values-that-1434a3a4 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-number-and-place-value-18d0852c ;
+  natcurric:isContentGroupOf nat:scheme-ks2-mathematics ;
+  rdfs:label "Mathematics Year 6 - Number and place value"@en .
+
+nat:contentgroup-ks2-mathematics-year-6-probability-f3a9f839
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-6 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-recognise-that-some-outcomes-are-unlikely-but-possible-and-5246a12f ;
+  natcurric:includesStrandOrSubStrand nat:substrand-probability-f3a9f839 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-mathematics ;
+  rdfs:label "Mathematics Year 6 - Probability"@en .
+
+nat:contentgroup-ks2-mathematics-year-6-properties-and-construction-0cd073c9
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-6 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-classify-geometric-shapes-by-analysing-relationships-d2d3101c ,
+    nat:contentdescriptor-find-unknown-angles-in-triangles-quadrilaterals-and-regular-1a082f70 ,
+    nat:contentdescriptor-recognise-and-distinguish-between-translation-and-8452e5b4 ,
+    nat:contentdescriptor-recognise-angles-where-they-meet-at-a-point-are-on-a-ee99bb39 ,
+    nat:contentdescriptor-work-systematically-to-generate-classify-and-justify-all-132c7349 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-properties-and-construction-0cd073c9 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-mathematics ;
+  rdfs:label "Mathematics Year 6 - Properties and construction"@en .
+
+nat:contentgroup-ks2-mathematics-year-6-statistics-c0e26555
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-6 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-decide-on-and-justify-the-most-appropriate-representation-2f9292bc ,
+    nat:contentdescriptor-generate-hypotheses-and-design-and-carry-out-data-5185bb55 ,
+    nat:contentdescriptor-interpret-continuous-data-using-line-graphs-considering-760785ca ,
+    nat:contentdescriptor-represent-and-interpret-discrete-and-continuous-data-using-0c0b3559 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-statistics-c0e26555 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-mathematics ;
+  rdfs:label "Mathematics Year 6 - Statistics"@en .
+
+nat:contentgroup-ks2-mathematics-year-6-time-19eb95fd
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-6 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-use-all-four-operations-in-calculations-involving-time-b87af2f8 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-time-19eb95fd ;
+  natcurric:isContentGroupOf nat:scheme-ks2-mathematics ;
+  rdfs:label "Mathematics Year 6 - Time"@en .
+
+nat:contentgroup-ks3-mathematics-calculation-93e14880
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-continue-to-derive-related-calculations-from-known-or-given-a2fe05c3 ,
+    nat:contentdescriptor-continue-to-select-appropriate-mental-strategies-explain-e08885ed ,
+    nat:contentdescriptor-estimate-answers-to-calculations-by-rounding-numbers-to-an-8ef1ee7b ,
+    nat:contentdescriptor-extend-column-addition-and-subtraction-with-decimals-32cccbd9 ,
+    nat:contentdescriptor-extend-dividing-multidigit-numbers-by-integers-to-dividing-0e27c01b ,
+    nat:contentdescriptor-extend-division-to-dividing-decimals-2a82deec ,
+    nat:contentdescriptor-extend-mental-calculation-with-the-four-operations-to-cebed136 ,
+    nat:contentdescriptor-extend-multiplying-decimals-with-any-number-of-decimal-bd6989b3 ,
+    nat:contentdescriptor-extend-use-of-the-four-operations-to-include-negative-51719124 ,
+    nat:contentdescriptor-know-and-use-decimal-and-percentage-equivalents-of-c343ea10 ,
+    nat:contentdescriptor-know-how-to-use-the-common-functions-on-a-scientific-8e420c65 ,
+    nat:contentdescriptor-multiply-and-divide-proper-and-improper-fractions-and-mixed-30147d40 ,
+    nat:contentdescriptor-use-and-interpret-conventional-notation-for-the-priority-of-6c94cef3 ,
+    nat:contentdescriptor-use-inequality-notation-a-x-b-to-specify-and-interpret-596f6cd6 ,
+    nat:contentdescriptor-use-standard-units-of-time-standard-metric-units-of-mass-75366a8d ;
+  natcurric:includesStrandOrSubStrand nat:substrand-calculation-93e14880 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-mathematics ;
+  rdfs:label "Mathematics Key Stage 3 - Calculation"@en .
+
+nat:contentgroup-ks3-mathematics-creating-and-manipulating-expressions-7f49a4eb
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-compare-expressions-and-argue-mathematically-to-show-9736444f ,
+    nat:contentdescriptor-construct-and-evaluate-mathematical-arguments-and-proofs-735ad337 ,
+    nat:contentdescriptor-know-and-use-the-concepts-and-vocabulary-of-expressions-be7c9551 ,
+    nat:contentdescriptor-recognise-that-using-and-interpreting-algebraic-notation-is-b2fd5e17 ,
+    nat:contentdescriptor-represent-and-interpret-relationships-between-variables-22f25cb7 ,
+    nat:contentdescriptor-simplify-and-manipulate-algebraic-expressions-to-maintain-8b69d172 ,
+    nat:contentdescriptor-substitute-numerical-values-into-formulae-and-expressions-eee0839c ,
+    nat:contentdescriptor-use-algebra-to-argue-deductively-that-a-given-statement-is-c2262b5e ,
+    nat:contentdescriptor-use-and-interpret-algebraic-notation-to-represent-and-80696585 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-creating-and-manipulating-expressions-7f49a4eb ;
+  natcurric:isContentGroupOf nat:scheme-ks3-mathematics ;
+  rdfs:label "Mathematics Key Stage 3 - Creating and manipulating expressions"@en .
+
+nat:contentgroup-ks3-mathematics-equations-and-inequalities-50554fe0
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-transform-equivalent-expressions-to-solve-a-linear-equation-7944bae1 ,
+    nat:contentdescriptor-use-standard-mathematical-formulae-and-rearrange-formulae-323b9e3d ;
+  natcurric:includesStrandOrSubStrand nat:substrand-equations-and-inequalities-50554fe0 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-mathematics ;
+  rdfs:label "Mathematics Key Stage 3 - Equations and inequalities"@en .
+
+nat:contentgroup-ks3-mathematics-graphs-functions-and-sequences-cb3d4afd
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-extend-recognising-y-kx-to-recognising-general-linear-74d68016 ,
+    nat:contentdescriptor-generate-and-describe-sequences-including-non-linear-a7c7d77f ,
+    nat:contentdescriptor-identify-and-interpret-gradients-and-intercepts-of-graphs-cb9d757d ,
+    nat:contentdescriptor-plot-read-and-use-coordinates-in-all-four-quadrants-b45374f7 ,
+    nat:contentdescriptor-recognise-triangular-numbers-square-numbers-cube-numbers-4eb99fc7 ,
+    nat:contentdescriptor-represent-a-directly-proportional-relationship-in-the-form-8938d13c ,
+    nat:contentdescriptor-sketch-and-produce-graphs-of-linear-functions-of-one-c2297214 ,
+    nat:contentdescriptor-use-and-interpret-non-standard-line-graphs-of-relationships-0635ff9c ,
+    nat:contentdescriptor-use-graphs-of-a-variety-of-functions-including-non-linear-66cd8b85 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-graphs-functions-and-sequences-cb3d4afd ;
+  natcurric:isContentGroupOf nat:scheme-ks3-mathematics ;
+  rdfs:label "Mathematics Key Stage 3 - Graphs, functions and sequences"@en .
+
+nat:contentgroup-ks3-mathematics-mensuration-and-calculation-5b1340ab
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-know-and-use-the-formulae-for-the-circumference-of-a-circle-3f84e563 ,
+    nat:contentdescriptor-know-use-and-interpret-formulae-to-calculate-perimeter-and-49c8284a ,
+    nat:contentdescriptor-measure-line-segments-and-angles-in-geometric-figures-and-9581f40a ,
+    nat:contentdescriptor-use-standard-units-of-time-standard-metric-units-of-mass-4961f487 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-mensuration-and-calculation-5b1340ab ;
+  natcurric:isContentGroupOf nat:scheme-ks3-mathematics ;
+  rdfs:label "Mathematics Key Stage 3 - Mensuration and calculation"@en .
+
+nat:contentgroup-ks3-mathematics-number-and-place-value-18d0852c
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-convert-between-terminating-decimals-and-their-equivalent-07c7655c ,
+    nat:contentdescriptor-identify-and-use-additive-multiplicative-and-proportional-1b0955a6 ,
+    nat:contentdescriptor-interpret-and-compare-numbers-in-standard-form-a-times-10-n-9d135b48 ,
+    nat:contentdescriptor-make-and-test-generalisations-about-numbers-operations-and-b5c4a95d ,
+    nat:contentdescriptor-order-positive-and-negative-integers-decimals-and-fractions-b4e4b9d6 ,
+    nat:contentdescriptor-recognise-powers-of-2-3-4-5-and-10-88890e99 ,
+    nat:contentdescriptor-round-numbers-and-measures-to-a-specified-number-of-decimal-cde08e8f ,
+    nat:contentdescriptor-use-and-interpret-place-value-when-performing-calculations-02e62316 ,
+    nat:contentdescriptor-use-positive-integer-powers-and-associated-square-and-cube-affe2370 ,
+    nat:contentdescriptor-use-prime-numbers-factors-divisors-and-multiples-to-analyse-cc42e739 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-number-and-place-value-18d0852c ;
+  natcurric:isContentGroupOf nat:scheme-ks3-mathematics ;
+  rdfs:label "Mathematics Key Stage 3 - Number and place value"@en .
+
+nat:contentgroup-ks3-mathematics-probability-f3a9f839
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-construct-theoretical-sample-spaces-for-single-and-combined-c47c4f51 ,
+    nat:contentdescriptor-enumerate-sets-and-combinations-unions-intersections-of-ab0038ba ,
+    nat:contentdescriptor-record-describe-and-analyse-the-frequency-of-outcomes-of-09585f0a ,
+    nat:contentdescriptor-use-and-interpret-the-language-of-probability-impossible-cac58d73 ,
+    nat:contentdescriptor-use-and-interpret-the-property-that-the-probabilities-of-an-64bca08d ;
+  natcurric:includesStrandOrSubStrand nat:substrand-probability-f3a9f839 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-mathematics ;
+  rdfs:label "Mathematics Key Stage 3 - Probability"@en .
+
+nat:contentgroup-ks3-mathematics-properties-and-construction-0cd073c9
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-identify-and-interpret-properties-of-and-describe-the-7c7e116c ,
+    nat:contentdescriptor-identify-describe-interpret-and-construct-congruent-8a689b3d ,
+    nat:contentdescriptor-illustrate-and-use-properties-and-definitions-of-triangles-89ca9b3f ,
+    nat:contentdescriptor-know-and-use-the-sum-of-angles-in-a-triangle-to-deduce-the-61dfb343 ,
+    nat:contentdescriptor-know-how-to-construct-perpendicular-bisectors-and-angle-8d0ef4cf ,
+    nat:contentdescriptor-know-that-pythagoras-theorem-applies-to-all-right-angled-c431f812 ,
+    nat:contentdescriptor-know-the-standard-conventions-for-labelling-the-sides-and-050a5856 ,
+    nat:contentdescriptor-know-use-and-interpret-angle-facts-triangle-congruence-8021e09b ,
+    nat:contentdescriptor-use-and-interpret-conventional-terms-and-notations-to-dc81e82c ,
+    nat:contentdescriptor-use-and-interpret-the-basic-congruence-criteria-for-40ecec68 ,
+    nat:contentdescriptor-use-and-interpret-the-properties-and-definitions-of-special-e3103992 ,
+    nat:contentdescriptor-use-and-interpret-the-properties-of-angles-at-a-point-90c7411f ,
+    nat:contentdescriptor-use-and-interpret-the-properties-of-faces-surfaces-edges-4c58b239 ,
+    nat:contentdescriptor-use-and-interpret-the-relationship-between-parallel-lines-0ced4140 ,
+    nat:contentdescriptor-use-and-interpret-the-standard-conventions-for-labelling-33c33ff0 ,
+    nat:contentdescriptor-use-angle-facts-and-properties-of-polygons-to-determine-3c648a7c ,
+    nat:contentdescriptor-use-knowledge-of-angles-and-symmetry-to-find-interior-and-a4e16f2a ,
+    nat:contentdescriptor-use-known-results-to-obtain-proofs-16257c25 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-properties-and-construction-0cd073c9 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-mathematics ;
+  rdfs:label "Mathematics Key Stage 3 - Properties and construction"@en .
+
+nat:contentgroup-ks3-mathematics-ratio-proportion-and-rates-of-change-53d42fe4
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-compare-two-or-more-quantities-using-percentages-including-b873f208 ,
+    nat:contentdescriptor-construct-and-compare-similar-shapes-using-scale-factors-1d0dd128 ,
+    nat:contentdescriptor-construct-and-interpret-direct-proportional-relationships-a3b42f17 ,
+    nat:contentdescriptor-divide-a-given-quantity-into-two-parts-or-more-in-a-given-10f97767 ,
+    nat:contentdescriptor-express-one-quantity-as-a-fraction-of-another-to-represent-59b67313 ,
+    nat:contentdescriptor-express-one-quantity-as-a-percentage-of-another-eba04d1f ,
+    nat:contentdescriptor-identify-represent-and-interpret-relationships-involving-06036de9 ,
+    nat:contentdescriptor-interpret-percentages-and-percentage-changes-as-a-fraction-1060a99c ,
+    nat:contentdescriptor-interpret-the-gradient-of-a-straight-line-graph-m-in-y-mx-c-f6ede41b ,
+    nat:contentdescriptor-recognise-when-the-structure-of-a-context-is-additive-or-3097fb09 ,
+    nat:contentdescriptor-relate-ratios-to-fractions-and-represent-proportional-513140c6 ,
+    nat:contentdescriptor-represent-and-interpret-contexts-involving-proportional-68394afc ,
+    nat:contentdescriptor-represent-and-interpret-contexts-involving-scaling-using-81c98adb ,
+    nat:contentdescriptor-represent-enlargement-and-reduction-with-scale-factors-and-d5c3d725 ,
+    nat:contentdescriptor-understand-how-to-reduce-ratio-to-its-simplest-form-7b63f9d0 ,
+    nat:contentdescriptor-use-and-convert-between-standard-units-mass-length-area-6c672319 ,
+    nat:contentdescriptor-use-and-interpret-fractions-to-represent-and-compare-4e6f0701 ,
+    nat:contentdescriptor-use-and-interpret-percentage-change-multiplicatively-21512e68 ,
+    nat:contentdescriptor-use-and-interpret-ratio-notation-to-represent-and-compare-b5c5f9f5 ,
+    nat:contentdescriptor-use-compound-units-of-speed-and-acceleration-to-represent-a1656e3e ,
+    nat:contentdescriptor-use-fractions-to-represent-and-interpret-ratios-between-ed17c048 ,
+    nat:contentdescriptor-work-with-percentages-greater-than-100-aca0e75e ;
+  natcurric:includesStrandOrSubStrand nat:substrand-ratio-proportion-and-rates-of-change-53d42fe4 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-mathematics ;
+  rdfs:label "Mathematics Key Stage 3 - Ratio, proportion and rates of change"@en .
+
+nat:contentgroup-ks3-mathematics-statistics-c0e26555
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-construct-and-interpret-tables-and-line-graphs-for-time-995b00e3 ,
+    nat:contentdescriptor-construct-interpret-and-compare-distributions-of-a-single-5c8f8126 ,
+    nat:contentdescriptor-describe-and-interpret-mathematical-relationships-between-c5bfa2a3 ,
+    nat:contentdescriptor-describe-interpret-and-compare-distributions-of-a-single-2f0152bb ,
+    nat:contentdescriptor-generate-and-refine-hypotheses-and-design-and-carry-out-a-18e0cf30 ,
+    nat:contentdescriptor-identify-potential-sources-of-error-and-bias-when-2d244a1e ,
+    nat:contentdescriptor-use-measures-of-centre-and-spread-and-graphical-0bd54464 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-statistics-c0e26555 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-mathematics ;
+  rdfs:label "Mathematics Key Stage 3 - Statistics"@en .
+
+nat:contentgroup-ks4-mathematics-calculation-93e14880
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-calculate-and-express-results-exactly-with-8cd7dce4 ,
+    nat:contentdescriptor-calculate-with-fractional-powers-use-exact-values-and-08bf8c89 ,
+    nat:contentdescriptor-calculate-with-numbers-in-standard-form-a-times-10-n-where-a010123c ,
+    nat:contentdescriptor-calculate-with-roots-and-with-integer-powers-and-powers-of-a7170948 ,
+    nat:contentdescriptor-convert-between-recurring-decimals-and-their-corresponding-ed80a417 ,
+    nat:contentdescriptor-estimate-powers-and-roots-of-positive-numbers-bdd740ba ,
+    nat:contentdescriptor-simplify-surd-expressions-involving-squares-and-rationalise-da34f00e ,
+    nat:contentdescriptor-use-and-interpret-limits-of-accuracy-to-reason-about-4654878c ;
+  natcurric:includesStrandOrSubStrand nat:substrand-calculation-93e14880 ;
+  natcurric:isContentGroupOf nat:scheme-ks4-mathematics ;
+  rdfs:label "Mathematics Key Stage 4 - Calculation"@en .
+
+nat:contentgroup-ks4-mathematics-creating-and-manipulating-expressions-7f49a4eb
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-factorise-quadratic-expressions-of-the-form-ax2-bx-c-e20bf5b3 ,
+    nat:contentdescriptor-factorise-quadratic-expressions-of-the-form-x2-bx-c-9f8c5db5 ,
+    nat:contentdescriptor-interpret-the-succession-of-two-functions-as-a-composite-526aa3d0 ,
+    nat:contentdescriptor-know-the-difference-between-an-equation-and-an-identity-b0815db2 ,
+    nat:contentdescriptor-simplify-and-manipulate-algebraic-expressions-involving-08f92f5a ,
+    nat:contentdescriptor-simplify-and-manipulate-algebraic-expressions-to-maintain-514ca349 ,
+    nat:contentdescriptor-where-appropriate-interpret-expressions-as-functions-with-36a1d854 ,
+    nat:contentdescriptor-where-appropriate-interpret-the-reverse-process-as-the-b604202c ;
+  natcurric:includesStrandOrSubStrand nat:substrand-creating-and-manipulating-expressions-7f49a4eb ;
+  natcurric:isContentGroupOf nat:scheme-ks4-mathematics ;
+  rdfs:label "Mathematics Key Stage 4 - Creating and manipulating expressions"@en .
+
+nat:contentgroup-ks4-mathematics-equations-and-inequalities-50554fe0
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-find-approximate-solutions-to-quadratic-equations-excluding-ba1e813b ,
+    nat:contentdescriptor-form-two-simultaneous-equations-in-two-variables-linear-a5a1eb09 ,
+    nat:contentdescriptor-model-situations-or-procedures-by-e2dd0e8c ,
+    nat:contentdescriptor-solve-linear-inequalities-in-one-variable-including-those-84239388 ,
+    nat:contentdescriptor-solve-linear-inequalities-in-two-variables-and-quadratic-1101c0fc ,
+    nat:contentdescriptor-solve-quadratic-equations-including-those-that-require-e7e84015 ,
+    nat:contentdescriptor-solve-simultaneous-equations-by-the-form-ax-by-c-and-ax-dy-d51b4b49 ,
+    nat:contentdescriptor-solve-two-simultaneous-equations-in-two-variables-linear-44ec0c11 ,
+    nat:contentdescriptor-solve-two-simultaneous-equations-in-two-variables-linear-f824492c ;
+  natcurric:includesStrandOrSubStrand nat:substrand-equations-and-inequalities-50554fe0 ;
+  natcurric:isContentGroupOf nat:scheme-ks4-mathematics ;
+  rdfs:label "Mathematics Key Stage 4 - Equations and inequalities"@en .
+
+nat:contentgroup-ks4-mathematics-graphs-functions-and-sequences-cb3d4afd
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-analyse-generalise-and-represent-additive-multiplicative-68980075 ,
+    nat:contentdescriptor-calculate-or-estimate-gradients-of-graphs-and-areas-under-24a4f656 ,
+    nat:contentdescriptor-deduce-expressions-to-calculate-the-nth-term-of-linear-c3e4d5ba ,
+    nat:contentdescriptor-deduce-expressions-to-calculate-the-nth-term-of-quadratic-404d9982 ,
+    nat:contentdescriptor-deduce-roots-algebraically-and-maximum-and-minimum-points-53f1630d ,
+    nat:contentdescriptor-extend-understanding-of-sequences-to-recognise-and-use-06bfb6c8 ,
+    nat:contentdescriptor-extend-understanding-of-sequences-to-recognise-and-use-daa06609 ,
+    nat:contentdescriptor-find-the-equation-of-the-line-through-two-given-points-or-bca5327c ,
+    nat:contentdescriptor-identify-and-interpret-roots-intercepts-and-maximum-and-449ec4fd ,
+    nat:contentdescriptor-plot-and-interpret-exponential-and-reciprocal-graphs-and-0e1abe68 ,
+    nat:contentdescriptor-recognise-sketch-and-interpret-graphs-of-fd3b269e ,
+    nat:contentdescriptor-recognise-use-and-interpret-the-equation-of-a-circle-with-dcde3291 ,
+    nat:contentdescriptor-sketch-graphs-of-translations-f-x-a-and-f-x-a-reflections-f-d1cacff3 ,
+    nat:contentdescriptor-use-the-form-y-mx-c-to-identify-5f3999a9 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-graphs-functions-and-sequences-cb3d4afd ;
+  natcurric:isContentGroupOf nat:scheme-ks4-mathematics ;
+  rdfs:label "Mathematics Key Stage 4 - Graphs, functions and sequences"@en .
+
+nat:contentgroup-ks4-mathematics-mensuration-and-calculation-5b1340ab
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-calculate-and-interpret-arc-lengths-angles-and-areas-of-3665cbe3 ,
+    nat:contentdescriptor-know-use-and-interpret-area-1-2-ab-sin-c-to-calculate-the-33f2dd00 ,
+    nat:contentdescriptor-know-use-and-interpret-the-exact-values-of-sinth-and-costh-74db408f ,
+    nat:contentdescriptor-know-use-and-interpret-the-sine-rule-including-the-6c1d11d8 ,
+    nat:contentdescriptor-know-use-and-interpret-trigonometric-ratios-and-use-them-to-4f07edb3 ,
+    nat:contentdescriptor-use-and-interpret-congruence-and-similarity-including-8d1181de ,
+    nat:contentdescriptor-use-and-interpret-congruence-and-similarity-including-the-f0585f97 ,
+    nat:contentdescriptor-use-given-formulae-for-the-volumes-of-spheres-pyramids-and-6e72cd31 ,
+    nat:contentdescriptor-use-pythagoras-theorem-in-a-variety-of-3d-contexts-7c157d7f ;
+  natcurric:includesStrandOrSubStrand nat:substrand-mensuration-and-calculation-5b1340ab ;
+  natcurric:isContentGroupOf nat:scheme-ks4-mathematics ;
+  rdfs:label "Mathematics Key Stage 4 - Mensuration and calculation"@en .
+
+nat:contentgroup-ks4-mathematics-number-and-place-value-18d0852c
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-analyse-and-represent-additive-multiplicative-and-17067672 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-number-and-place-value-18d0852c ;
+  natcurric:isContentGroupOf nat:scheme-ks4-mathematics ;
+  rdfs:label "Mathematics Key Stage 4 - Number and place value"@en .
+
+nat:contentgroup-ks4-mathematics-probability-f3a9f839
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-apply-systematic-listing-strategies-including-use-of-the-b30f2a17 ,
+    nat:contentdescriptor-calculate-and-interpret-conditional-probabilities-from-ab546776 ,
+    nat:contentdescriptor-calculate-and-interpret-conditional-probabilities-using-d0eb66ac ,
+    nat:contentdescriptor-calculate-the-probability-of-non-exclusive-and-combined-9b23810d ,
+    nat:contentdescriptor-know-that-empirical-unbiased-samples-tend-towards-400b71ea ,
+    nat:contentdescriptor-use-and-interpret-ideas-of-randomness-fairness-and-equally-6a301440 ,
+    nat:contentdescriptor-use-systematic-listing-strategies-and-justify-that-the-list-706af050 ,
+    nat:contentdescriptor-use-the-language-of-independent-dependent-and-mutually-40b9a8db ;
+  natcurric:includesStrandOrSubStrand nat:substrand-probability-f3a9f839 ;
+  natcurric:isContentGroupOf nat:scheme-ks4-mathematics ;
+  rdfs:label "Mathematics Key Stage 4 - Probability"@en .
+
+nat:contentgroup-ks4-mathematics-properties-and-construction-0cd073c9
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-construct-and-interpret-plans-and-elevations-of-3d-shapes-cbdbe993 ,
+    nat:contentdescriptor-describe-use-and-interpret-the-following-transformations-of-9495b157 ,
+    nat:contentdescriptor-identify-describe-interpret-and-construct-congruent-and-3a308dd2 ,
+    nat:contentdescriptor-identify-use-and-interpret-circle-definitions-and-18c07065 ,
+    nat:contentdescriptor-select-and-combine-angle-facts-involving-intersecting-and-d0360c6b ,
+    nat:contentdescriptor-use-and-prove-the-standard-circle-theorems-concerning-05b74219 ,
+    nat:contentdescriptor-use-geometric-definitions-properties-and-precise-notation-to-76af9aa2 ,
+    nat:contentdescriptor-use-perpendicular-bisectors-angle-bisectors-and-d36c91e8 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-properties-and-construction-0cd073c9 ;
+  natcurric:isContentGroupOf nat:scheme-ks4-mathematics ;
+  rdfs:label "Mathematics Key Stage 4 - Properties and construction"@en .
+
+nat:contentgroup-ks4-mathematics-ratio-proportion-and-rates-of-change-53d42fe4
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-compare-lengths-areas-and-volumes-using-ratio-notation-and-54aee722 ,
+    nat:contentdescriptor-construct-and-interpret-inverse-proportional-relationships-33770c95 ,
+    nat:contentdescriptor-express-contexts-involving-growth-and-decay-as-a8331fbf ,
+    nat:contentdescriptor-interpret-iterative-processes-that-model-repeated-b6ff0204 ,
+    nat:contentdescriptor-interpret-the-gradient-at-a-point-on-a-curve-as-the-4d15c203 ,
+    nat:contentdescriptor-recognise-and-interpret-graphs-that-represent-inverse-2a225ace ,
+    nat:contentdescriptor-use-and-convert-between-standard-compound-units-speed-rates-2c2362bb ;
+  natcurric:includesStrandOrSubStrand nat:substrand-ratio-proportion-and-rates-of-change-53d42fe4 ;
+  natcurric:isContentGroupOf nat:scheme-ks4-mathematics ;
+  rdfs:label "Mathematics Key Stage 4 - Ratio, proportion and rates of change"@en .
+
+nat:contentgroup-ks4-mathematics-statistics-c0e26555
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-analyse-and-compare-the-distributions-of-data-sets-from-423c0347 ,
+    nat:contentdescriptor-analyse-and-compare-the-distributions-of-data-sets-from-dd130e2d ,
+    nat:contentdescriptor-apply-statistics-to-describe-a-population-and-interpret-the-be436c56 ,
+    nat:contentdescriptor-be-familiar-with-and-demonstrate-an-understanding-of-the-1bdd02d5 ,
+    nat:contentdescriptor-construct-and-interpret-box-plots-of-continuous-data-and-06c4dbb7 ,
+    nat:contentdescriptor-construct-and-interpret-histograms-with-equal-class-c2fb7571 ,
+    nat:contentdescriptor-construct-and-interpret-histograms-with-unequal-class-92f57deb ,
+    nat:contentdescriptor-construct-and-interpret-tables-charts-and-diagrams-2f05fa2d ,
+    nat:contentdescriptor-draw-estimated-lines-of-best-fit-and-use-these-to-make-and-fb796d6f ,
+    nat:contentdescriptor-identify-ways-to-reduce-error-and-bias-by-e8eeccc9 ,
+    nat:contentdescriptor-infer-properties-of-populations-or-distributions-from-a-51774cb6 ,
+    nat:contentdescriptor-recognise-correlation-and-know-that-it-does-not-indicate-360dcdb7 ,
+    nat:contentdescriptor-use-and-interpret-scatter-graphs-of-bivariate-data-and-c7074f70 ,
+    nat:contentdescriptor-use-cumulative-frequency-graphs-to-estimate-the-median-1b9e684f ,
+    nat:contentdescriptor-use-cumulative-frequency-tables-to-estimate-the-median-0044827c ,
+    nat:contentdescriptor-use-measures-of-centre-median-mean-spread-inter-quartile-0caa2bed ,
+    nat:contentdescriptor-use-measures-of-centre-median-mean-spread-inter-quartile-6d33a775 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-statistics-c0e26555 ;
+  natcurric:isContentGroupOf nat:scheme-ks4-mathematics ;
+  rdfs:label "Mathematics Key Stage 4 - Statistics"@en .
+
+nat:contentgroup-ks4-mathematics-vectors-fc9ac40f
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-use-and-interpret-position-vectors-addition-and-subtraction-11fa176e ,
+    nat:contentdescriptor-use-interpret-and-describe-translations-as-2d-vectors-d313d317 ,
+    nat:contentdescriptor-use-the-properties-of-parallel-vectors-and-vectors-between-c38635a2 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-vectors-fc9ac40f ;
+  natcurric:isContentGroupOf nat:scheme-ks4-mathematics ;
+  rdfs:label "Mathematics Key Stage 4 - Vectors"@en .
+
+nat:scheme-ks1-mathematics
+  a natcurric:Scheme ;
+  dcterms:description "Pupils become secure in fundamental mathematical knowledge and concepts that underpin future learning. They develop confidence with the composition, comparison and representation of increasingly large whole numbers and with the additive structures within that range, including counting to 100. They move flexibly between representations to explore the place value structure of the number system, and use these to pose and answer questions about number. They apply their number knowledge in practical contexts involving measure and data, and become increasingly accurate in estimating and evaluating results. Opportunities for spatial reasoning include exploring the characteristics of 2D and 3D shapes, and describing position and movement using increasingly sophisticated language."@en ;
+  natcurric:coversKeyStage nat:key-stage-1 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-mathematics ;
+  rdfs:label "KS1 Mathematics"@en .
+
+nat:scheme-ks2-mathematics
+  a natcurric:Scheme ;
+  dcterms:description "Pupils consolidate their knowledge by applying it in increasingly sophisticated contexts and making connections within and across the number system. Their growing fluency with whole numbers supports the development of multiplicative structures and reasoning, using all four operations to solve problems and reason mathematically. Their knowledge of the number system extends to decimals, including in the context of measure, and to negative numbers. They become fluent in multiplication facts, and use multiplicative relationships to connect whole numbers, common fractions and decimal numbers. In geometry, they become increasingly familiar with the properties and formal language of 2D and 3D shapes, and distinguish between movement in a straight line and rotation. They ask and answer questions about familiar contexts through collecting, representing and analysing data."@en ;
+  natcurric:coversKeyStage nat:key-stage-2 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-mathematics ;
+  rdfs:label "KS2 Mathematics"@en .
+
+nat:scheme-ks3-mathematics
+  a natcurric:Scheme ;
+  dcterms:description "Pupils become increasingly fluent in applying addition, subtraction, multiplication and division, including mental and written methods, to integers, decimals and fractions. They extend their understanding of multiplication and division through ratio and proportional reasoning, which underpins many of the new ideas encountered at this stage. Pupils learn to calculate with negative numbers, supporting work in algebra and coordinate geometry. They begin to use formal algebra to represent, generalise and reason, moving flexibly between numbers, equations, graphs and diagrams. Pupils explore linear and quadratic functions, and begin to reason deductively using mathematical arguments. In geometry, they extend their understanding of measure and properties of 2D and 3D shapes, applying ideas including Pythagoras’ theorem, congruence and similarity. In statistics, they interpret and compare data and begin to communicate statistical reasoning more formally."@en ;
+  natcurric:coversKeyStage nat:key-stage-3 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-mathematics ;
+  rdfs:label "KS3 Mathematics"@en .
+
+nat:scheme-ks4-mathematics
+  a natcurric:Scheme ;
+  dcterms:description "Pupils extend and apply their number and algebraic knowledge to include powers, roots and more sophisticated proportional reasoning, including recognising when a problem requires additive, multiplicative or proportional reasoning. They deepen their use of algebra to model, generalise and solve problems, including through graphical and symbolic representations. In geometry, they solve problems involving trigonometric similarity and become increasingly familiar with deductive and geometric proof. They encounter vectors for the first time. In statistics and probability, they reason about uncertainty, interpretation and inference, including understanding the limitations of statistical conclusions. They select and combine appropriate concepts, methods and techniques to solve unfamiliar problems, interpret solutions in context and evaluate the reasonableness of their results. This programme of study specifies content that should be taught to all pupils, with additional content for higher-attaining pupils specifically indicated."@en ;
+  natcurric:coversKeyStage nat:key-stage-4 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-mathematics ;
+  rdfs:label "KS4 Mathematics"@en .
+
+nat:subject-mathematics
+  a natcurric:Subject ;
+  natcurric:coversStrand nat:strand-mathematics-geometry-and-measures ,
+    nat:strand-mathematics-number-and-algebra ,
+    nat:strand-mathematics-probability-and-statistics ;
+  natcurric:hasAim nat:aim-mathematics-4f5cd3f8 ,
+    nat:aim-mathematics-6cda2866 ,
+    nat:aim-mathematics-8ce6ccc0 ,
+    nat:aim-mathematics-b4cf6216 ,
+    nat:aim-mathematics-bf071f4b ,
+    nat:aim-mathematics-cb12f9d4 ,
+    nat:aim-mathematics-f0a1ff00 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSubjectPracticeGroup nat:subjectpracticegroup-mathematics ;
+  natcurric:isSubjectOf nat:subjectgroup-mathematics ;
+  natcurric:subjectRationale "Mathematics provides a window to the deep structures of our universe. It is a creative and highly interconnected discipline developed over centuries, providing the solution to some of humanity’s most intriguing problems. \nPupils learn to think mathematically: to recognise patterns, structures and relationships; make connections and reason systematically; form and justify conclusions; and solve problems in which the route to a solution is not immediately apparent. Through this, they develop confidence in using mathematics purposefully, including in problems encountered in everyday life. \nAs well as being fundamental to the study of and progression in other disciplines, including science, technology, health and social sciences, mathematics provides a body of powerful knowledge essential for pupils’ development into citizens who are financially literate and can make use of mathematics in society and employment."@en ;
+  natcurric:technologicalToolsAndDataSets "Technological tools, including artificial intelligence, should not replace the development of secure mathematical understanding, reasoning and fluency. \nCalculators should not be used as a replacement for secure and flexible written and mental arithmetic. They should be introduced near the end of key stage 2 to support pupils’ conceptual understanding and exploration of more complex number problems if written mathematics and mental arithmetic are secure. The use of calculators should always be allied to effective estimation and approximation strategies. Pupils should be taught how, when and when not to use calculators.\nDynamic geometry supports the development of visualisation and geometrical thinking. Graphing tools help pupils understand relationships between algebraic functions and graphs. Other mathematical technology tools can promote fluency, support exploration, provide opportunities for mathematical reasoning, and help pupils represent and communicate mathematical ideas and solve problems.\nUse of curated data sets and digital tools can support the use of the statistical enquiry cycle in meaningful contexts. Cross-curricular links can be developed through the use of data sets relevant to other subjects. Digital tools can enable the analysis of data sets that would not otherwise be possible to manage due to size and/or complexity."@en ;
+  rdfs:label "Mathematics"@en .
+
+nat:subjectgroup-mathematics
+  a natcurric:SubjectGroup ;
+  natcurric:coversDiscipline nat:discipline-mathematics ;
+  natcurric:isSubjectGroupOf nat:national-curriculum ;
+  rdfs:label "Mathematics"@en .
+
+nat:subjectpractice-mathematics-mathematical-justification
+  a natcurric:SubjectPractice ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSubjectPracticeStatement nat:subjectpracticestatement-2a1573b5 ,
+    nat:subjectpracticestatement-76ca664a ,
+    nat:subjectpracticestatement-ef068f19 ;
+  natcurric:subjectPracticePosition "4"^^xsd:positiveInteger ;
+  rdfs:label "Mathematical justification"@en .
+
+nat:subjectpractice-mathematics-mathematical-thinking
+  a natcurric:SubjectPractice ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSubjectPracticeStatement nat:subjectpracticestatement-0144e241 ,
+    nat:subjectpracticestatement-276e74ed ,
+    nat:subjectpracticestatement-3a07a28b ,
+    nat:subjectpracticestatement-55ee4359 ,
+    nat:subjectpracticestatement-c89764f1 ,
+    nat:subjectpracticestatement-cf204c83 ;
+  natcurric:subjectPracticePosition "1"^^xsd:positiveInteger ;
+  rdfs:label "Mathematical thinking"@en .
+
+nat:subjectpractice-mathematics-recognition-and-representation-of-mathematical-structure
+  a natcurric:SubjectPractice ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSubjectPracticeStatement nat:subjectpracticestatement-14589534 ,
+    nat:subjectpracticestatement-6b4fb42d ,
+    nat:subjectpracticestatement-9e1b3488 ,
+    nat:subjectpracticestatement-c10d4533 ,
+    nat:subjectpracticestatement-f5b9f0a4 ;
+  natcurric:subjectPracticePosition "2"^^xsd:positiveInteger ;
+  rdfs:label "Recognition and representation of mathematical structure"@en .
+
+nat:subjectpractice-mathematics-systematic-reasoning
+  a natcurric:SubjectPractice ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSubjectPracticeStatement nat:subjectpracticestatement-02ff3310 ,
+    nat:subjectpracticestatement-4283100b ,
+    nat:subjectpracticestatement-7b361322 ,
+    nat:subjectpracticestatement-9c4ba233 ;
+  natcurric:subjectPracticePosition "3"^^xsd:positiveInteger ;
+  rdfs:label "Systematic reasoning"@en .
+
+nat:subjectpracticegroup-mathematics
+  a natcurric:SubjectPracticeGroup ;
+  dcterms:description "This section describes the disciplinary practices that underpin mathematical study. Enabling pupils to develop these is a key purpose of learning mathematics and all pupils of all levels of attainment should demonstrate these practices where appropriate in all content areas, and where relevant in combination. The practices are not separate from mathematical content: pupils develop and use them through their study of number and algebra, geometry and measures, and probability and statistics. Secure and connected mathematical knowledge supports reasoning and empowers pupils to solve problems, while reasoning and solving problems strengthens and deepens mathematical understanding of that knowledge. \nSolving problems provides important opportunities for pupils to draw on and combine mathematical knowledge and these practices, making decisions about which mathematics is relevant and how to apply it. Mathematics lessons and teaching and learning resources should emphasise the importance of these practices to encourage pupils' development as problem-solvers. \nAny contextual information should be purposeful and concise, avoiding unnecessary wording or detail. \nMathematical practices apply across all key stages, although certain parts of the content indicated are specific to key stages 3 and 4."@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSubjectPractice nat:subjectpractice-mathematics-mathematical-justification ,
+    nat:subjectpractice-mathematics-mathematical-thinking ,
+    nat:subjectpractice-mathematics-recognition-and-representation-of-mathematical-structure ,
+    nat:subjectpractice-mathematics-systematic-reasoning ;
+  rdfs:label "Mathematical practices"@en ;
+  skos:note "The statistical enquiry cycle is understood to mean a cyclical process consisting of five stages: planning, including generating a question to investigate statistically; collecting data, including designing collection methods; processing, analysing and presenting, including visualisations; interpreting, including making and justifying inferences; communicating and evaluating, including identifying improvements and refinements. \nNon-statutory examples and guidance should not be considered mandatory or exhaustive."@en .
+
+nat:subjectpracticestatement-0144e241
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "make simplifying assumptions about a situation, and judge how these affect the reliability of proposed solutions"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "5"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 5"@en .
+
+nat:subjectpracticestatement-02ff3310
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "plan, test and refine strategies for solving problems"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "1"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 1"@en .
+
+nat:subjectpracticestatement-14589534
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "identify patterns and express general relationships"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "4"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 4"@en .
+
+nat:subjectpracticestatement-276e74ed
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "use counterexamples appropriately to disprove a general statement"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "2"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 2"@en .
+
+nat:subjectpracticestatement-2a1573b5
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "communicate and justify mathematical reasoning using mathematical language, notation and representations"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "2"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 2"@en .
+
+nat:subjectpracticestatement-3a07a28b
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "distinguish between exact and approximate results, and interpret limits of accuracy"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "4"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 4"@en .
+
+nat:subjectpracticestatement-4283100b
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "work systematically and apply constraints to determine valid solutions"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "3"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 3"@en .
+
+nat:subjectpracticestatement-55ee4359
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "evaluate whether a proposed solution is reasonable in relation to the context"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "6"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 6"@en .
+
+nat:subjectpracticestatement-6b4fb42d
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "at key stages 3 and 4, identify variables and represent relationships algebraically and graphically"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "3"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 3"@en .
+
+nat:subjectpracticestatement-76ca664a
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "construct, refine, evaluate and communicate coherent mathematical arguments"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "1"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 1"@en .
+
+nat:subjectpracticestatement-7b361322
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "use the statistical enquiry cycle (defined below) to plan and address statistical problems"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "4"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 4"@en .
+
+nat:subjectpracticestatement-9c4ba233
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "organise information and cases logically to identify patterns and relationships, and use these to form generalisations"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "2"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 2"@en .
+
+nat:subjectpracticestatement-9e1b3488
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "select, interpret and translate between representations, including numerical, oral, written and diagrammatic forms. At key stages 3 and 4, extend these to include algebraic and graphical representations"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "2"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 2"@en .
+
+nat:subjectpracticestatement-c10d4533
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "identify and use additive and multiplicative relationships and structures in contexts. At key stages 3 and 4, extend these to include proportional relationships"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "1"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 1"@en .
+
+nat:subjectpracticestatement-c89764f1
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "form, test and refine conjectures, selecting examples purposefully and recognising the difference between examples and mathematical generalisations"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "1"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 1"@en .
+
+nat:subjectpracticestatement-cf204c83
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "use definitions accurately when forming or evaluating mathematical claims"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "3"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 3"@en .
+
+nat:subjectpracticestatement-ef068f19
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "explain how conclusions depend on the assumptions made and definitions used"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "3"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 3"@en .
+
+nat:subjectpracticestatement-f5b9f0a4
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "make connections across areas of mathematics by identifying shared structures"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "5"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 5"@en .

@@ -1,0 +1,566 @@
+@prefix natcurric: <https://nationalcurriculum.uk/def/natcurric/> .
+@prefix nat: <https://nationalcurriculum.uk/id/2028/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+# ===========================================================================
+# Draft national curriculum in England (2028) - Chemistry programme structure
+# ===========================================================================
+
+<https://nationalcurriculum.uk/id/2028/chemistry-programme-structure>
+  a owl:Ontology ;
+  dc:title "Draft national curriculum in England (2028) - Chemistry programme structure"@en ;
+  dcterms:created "2026-11-30"^^xsd:date ;
+  dcterms:creator <https://www.gov.uk/government/organisations/department-for-education> ;
+  dcterms:description "Chemistry programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isPartOf <https://nationalcurriculum.uk/id/dataset/2028/chemistry-programme-structure> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:license <http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> ;
+  dcterms:modified "2026-11-30T14:07:37Z"^^xsd:dateTime ;
+  dcterms:rights "Crown copyright"@en ;
+  owl:imports <https://nationalcurriculum.uk/def/natcurric> ,
+    nat:curriculum ,
+    nat:temporal-structure ,
+    nat:the-sciences-knowledge-taxonomy ;
+  owl:versionIRI <https://nationalcurriculum.uk/id/2028/chemistry-programme-structure/0.1.0> ;
+  owl:versionInfo "0.1.0" ;
+  rdfs:comment "Chemistry programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  rdfs:label "Draft national curriculum in England (2028) - Chemistry programme structure"@en .
+
+nat:aim-chemistry-21cb79d3
+  a natcurric:Aim ;
+  natcurric:aimPosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "engage in practical and investigative chemistry to explore substances, reactions, synthesis and changes, developing confidence in using and handling materials and equipment safely and effectively"@en .
+
+nat:aim-chemistry-2a615c7b
+  a natcurric:Aim ;
+  natcurric:aimPosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "develop understanding of how chemical science is carried out, including how chemists generate and refine explanations using observations, models and evidence, and how these explanations can inform decisions in society"@en .
+
+nat:aim-chemistry-4d124793
+  a natcurric:Aim ;
+  natcurric:aimPosition "5"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "reason with scientific knowledge, recognising how discussion and evidence-informed debate contribute to building and evaluating scientific understanding, and use critical thinking to distinguish evidence from opinion and to challenge misinformation when considering the personal, local and global applications of scientific knowledge"@en .
+
+nat:aim-chemistry-b7c26da4
+  a natcurric:Aim ;
+  natcurric:aimPosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "build strong understanding of chemical ideas that explain the properties of substances, their reactions and the changes they undergo, enabling pupils to use this knowledge to interpret evidence and make sense of how chemistry shapes the world around them"@en .
+
+nat:aim-chemistry-b7cb1074
+  a natcurric:Aim ;
+  natcurric:aimPosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "apply chemical knowledge to real‑life contexts and consider how chemists collaborate across disciplines to create new opportunities and address complex scientific, technological and societal challenges, including climate change, sustainable industrial processes, or the development of new materials"@en .
+
+nat:contentgroup-ks1-chemistry-experimental-skills-and-strategies-e54a52ba
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-add-data-to-pre-prepared-charts-and-tables-and-use-these-to-b609fc15 ,
+    nat:contentdescriptor-carry-out-controlled-tests-making-simple-comparisons-by-f8bd8897 ,
+    nat:contentdescriptor-make-predictions-and-suggest-simple-approaches-to-gather-18df71e1 ,
+    nat:contentdescriptor-use-equipment-safely-and-use-simple-information-sources-to-1668a40e ;
+  natcurric:includesStrandOrSubStrand nat:substrand-experimental-skills-and-strategies-e54a52ba ;
+  natcurric:isContentGroupOf nat:scheme-ks1-chemistry ;
+  rdfs:label "Chemistry Key Stage 1 - Experimental skills and strategies"@en .
+
+nat:contentgroup-ks1-chemistry-scientific-attitudes-language-and-ways-of-thinking-and-02a18f04
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-ask-simple-scientific-questions-based-on-everyday-c63d5481 ,
+    nat:contentdescriptor-distinguish-between-the-meaning-of-scientific-vocabulary-e655c414 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-scientific-attitudes-language-and-ways-of-thinking-and-02a18f04 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-chemistry ;
+  rdfs:label "Chemistry Key Stage 1 - Scientific attitudes, language and ways of thinking and reasoning"@en .
+
+nat:contentgroup-ks1-chemistry-year-1-strand-the-sciences-chemical-substances
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-1 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-observe-and-name-a-variety-of-everyday-solid-materials-ab0e48f4 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-chemical-substances ;
+  natcurric:isContentGroupOf nat:scheme-ks1-chemistry ;
+  rdfs:label "Chemistry Year 1 - Chemical substances"@en .
+
+nat:contentgroup-ks2-chemistry-experimental-skills-and-strategies-e54a52ba
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-carry-out-controlled-tests-making-simple-comparisons-by-ad45d3ea ,
+    nat:contentdescriptor-identify-strengths-and-limitations-of-the-approach-used-9a89f56d ,
+    nat:contentdescriptor-plan-approaches-based-on-prior-knowledge-including-by-e4c9a63c ,
+    nat:contentdescriptor-record-and-represent-data-using-tables-venn-and-carroll-3701d4f7 ,
+    nat:contentdescriptor-use-equipment-safely-and-use-information-sources-5b2aa24d ;
+  natcurric:includesStrandOrSubStrand nat:substrand-experimental-skills-and-strategies-e54a52ba ;
+  natcurric:isContentGroupOf nat:scheme-ks2-chemistry ;
+  rdfs:label "Chemistry Key Stage 2 - Experimental skills and strategies"@en .
+
+nat:contentgroup-ks2-chemistry-mathematical-skills-and-techniques-691db0dd
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-choose-suitable-units-and-simple-representations-for-c390a90b ;
+  natcurric:includesStrandOrSubStrand nat:substrand-mathematical-skills-and-techniques-691db0dd ;
+  natcurric:isContentGroupOf nat:scheme-ks2-chemistry ;
+  rdfs:label "Chemistry Key Stage 2 - Mathematical skills and techniques"@en .
+
+nat:contentgroup-ks2-chemistry-scientific-attitudes-language-and-ways-of-thinking-and-02a18f04
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-ask-scientific-questions-and-make-predictions-based-on-54bd644a ,
+    nat:contentdescriptor-contemporary-scientists-and-others-who-use-scientific-97976949 ,
+    nat:contentdescriptor-make-connections-across-the-sciences-and-with-other-5c330848 ,
+    nat:contentdescriptor-review-simply-presented-information-and-claims-related-to-ef7a91c7 ,
+    nat:contentdescriptor-understand-how-scientific-ideas-have-developed-over-time-b5b18eac ,
+    nat:contentdescriptor-use-evidence-models-diagrams-data-and-observations-to-9712e48a ,
+    nat:contentdescriptor-use-scientific-vocabulary-with-confidence-fluency-accuracy-6fc4af87 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-scientific-attitudes-language-and-ways-of-thinking-and-02a18f04 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-chemistry ;
+  rdfs:label "Chemistry Key Stage 2 - Scientific attitudes, language and ways of thinking and reasoning"@en .
+
+nat:contentgroup-ks2-chemistry-year-3-strand-the-sciences-chemical-substances
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-3 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-name-everyday-liquids-and-observe-that-liquids-flow-and-2202d581 ,
+    nat:contentdescriptor-observe-that-everyday-solids-have-a-defined-shape-and-do-ceb6dc17 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-chemical-substances ;
+  natcurric:isContentGroupOf nat:scheme-ks2-chemistry ;
+  rdfs:label "Chemistry Year 3 - Chemical substances"@en .
+
+nat:contentgroup-ks2-chemistry-year-3-strand-the-sciences-identifying-substances
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-3 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-separate-mixtures-of-solids-and-liquids-by-decanting-and-b21b3ae8 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-identifying-substances ;
+  natcurric:isContentGroupOf nat:scheme-ks2-chemistry ;
+  rdfs:label "Chemistry Year 3 - Identifying substances"@en .
+
+nat:contentgroup-ks2-chemistry-year-4-strand-the-sciences-bulk-properties-of-substances
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-4 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-compare-and-group-everyday-materials-according-to-their-662f6f18 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-bulk-properties-of-substances ;
+  natcurric:isContentGroupOf nat:scheme-ks2-chemistry ;
+  rdfs:label "Chemistry Year 4 - Bulk properties of substances"@en .
+
+nat:contentgroup-ks2-chemistry-year-4-strand-the-sciences-chemical-substances
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-4 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-observe-that-gases-do-not-have-a-defined-shape-and-fill-the-c4626087 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-chemical-substances ;
+  natcurric:isContentGroupOf nat:scheme-ks2-chemistry ;
+  rdfs:label "Chemistry Year 4 - Chemical substances"@en .
+
+nat:contentgroup-ks2-chemistry-year-4-strand-the-sciences-controlling-chemical-reactions
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-4 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-observe-that-changes-of-state-are-reversible-and-understand-0d64d75a ,
+    nat:contentdescriptor-observe-that-some-materials-change-state-when-they-are-2dbe25c2 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-controlling-chemical-reactions ;
+  natcurric:isContentGroupOf nat:scheme-ks2-chemistry ;
+  rdfs:label "Chemistry Year 4 - Controlling chemical reactions"@en .
+
+nat:contentgroup-ks2-chemistry-year-4-strand-the-sciences-earth-and-atmospheric-science
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-4 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-recognise-that-melting-is-a-change-of-state-that-can-be-0cb3331a ,
+    nat:contentdescriptor-recognise-there-are-different-gases-in-the-air-including-4262a747 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-earth-and-atmospheric-science ;
+  natcurric:isContentGroupOf nat:scheme-ks2-chemistry ;
+  rdfs:label "Chemistry Year 4 - Earth and atmospheric science"@en .
+
+nat:contentgroup-ks2-chemistry-year-5-strand-the-sciences-bulk-properties-of-substances
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-5 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-observe-that-some-solid-materials-and-gases-are-better-e04202ed ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-bulk-properties-of-substances ;
+  natcurric:isContentGroupOf nat:scheme-ks2-chemistry ;
+  rdfs:label "Chemistry Year 5 - Bulk properties of substances"@en .
+
+nat:contentgroup-ks2-chemistry-year-5-strand-the-sciences-chemical-substances
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-5 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-observe-that-some-solid-materials-are-soluble-and-dissolve-3caf64b2 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-chemical-substances ;
+  natcurric:isContentGroupOf nat:scheme-ks2-chemistry ;
+  rdfs:label "Chemistry Year 5 - Chemical substances"@en .
+
+nat:contentgroup-ks2-chemistry-year-5-strand-the-sciences-earth-and-atmospheric-science
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-5 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-recognise-that-the-materials-buildings-are-made-of-have-an-a55d0bac ,
+    nat:contentdescriptor-the-structure-of-the-earth-a6ede034 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-earth-and-atmospheric-science ;
+  natcurric:isContentGroupOf nat:scheme-ks2-chemistry ;
+  rdfs:label "Chemistry Year 5 - Earth and atmospheric science"@en .
+
+nat:contentgroup-ks2-chemistry-year-5-strand-the-sciences-identifying-substances
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-5 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-observe-that-a-solid-material-can-be-recovered-from-a-f9640660 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-identifying-substances ;
+  natcurric:isContentGroupOf nat:scheme-ks2-chemistry ;
+  rdfs:label "Chemistry Year 5 - Identifying substances"@en .
+
+nat:contentgroup-ks2-chemistry-year-6-strand-the-sciences-earth-and-atmospheric-science
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-6 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-how-increased-carbon-dioxide-in-the-atmosphere-contributes-22bbf35c ,
+    nat:contentdescriptor-understand-that-some-of-the-gases-in-air-affect-the-earths-40ba4586 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-earth-and-atmospheric-science ;
+  natcurric:isContentGroupOf nat:scheme-ks2-chemistry ;
+  rdfs:label "Chemistry Year 6 - Earth and atmospheric science"@en .
+
+nat:contentgroup-ks2-chemistry-year-6-strand-the-sciences-making-and-changing-substances
+  a natcurric:ContentGroup ;
+  natcurric:coversYearGroup nat:year-6 ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-how-burning-most-fuels-including-fossil-fuels-releases-76037391 ,
+    nat:contentdescriptor-observe-everyday-chemical-changes-including-rusting-burning-ba253cc4 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-making-and-changing-substances ;
+  natcurric:isContentGroupOf nat:scheme-ks2-chemistry ;
+  rdfs:label "Chemistry Year 6 - Making and changing substances"@en .
+
+nat:contentgroup-ks3-chemistry-experimental-skills-and-strategies-e54a52ba
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-follow-procedures-and-methods-to-answer-questions-explore-38cb2b05 ,
+    nat:contentdescriptor-identify-independent-dependent-and-control-variables-decide-5339dcab ,
+    nat:contentdescriptor-interpret-findings-draw-conclusions-and-develop-379ef226 ,
+    nat:contentdescriptor-make-and-record-observations-and-measurements-objectively-caf2c1d6 ,
+    nat:contentdescriptor-review-techniques-data-and-results-and-identify-anomalies-11655c9f ,
+    nat:contentdescriptor-use-appropriate-apparatus-materials-and-instruments-to-0482ca34 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-experimental-skills-and-strategies-e54a52ba ;
+  natcurric:isContentGroupOf nat:scheme-ks3-chemistry ;
+  rdfs:label "Chemistry Key Stage 3 - Experimental skills and strategies"@en .
+
+nat:contentgroup-ks3-chemistry-mathematical-skills-and-techniques-691db0dd
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-calculate-unknown-values-in-proportional-relationships-f0a3065c ,
+    nat:contentdescriptor-make-sense-of-and-use-various-types-of-relationships-d0effda3 ,
+    nat:contentdescriptor-plot-graphs-from-scientific-data-choosing-appropriate-b26dc91a ,
+    nat:contentdescriptor-select-appropriate-units-for-physical-quantities-including-c41b32b3 ,
+    nat:contentdescriptor-think-with-2-d-or-3-d-representations-of-systems-or-objects-3fe31ab2 ,
+    nat:contentdescriptor-use-estimates-to-check-measurements-and-calculated-values-01e3e3e0 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-mathematical-skills-and-techniques-691db0dd ;
+  natcurric:isContentGroupOf nat:scheme-ks3-chemistry ;
+  rdfs:label "Chemistry Key Stage 3 - Mathematical skills and techniques"@en .
+
+nat:contentgroup-ks3-chemistry-scientific-attitudes-language-and-ways-of-thinking-and-02a18f04
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-apply-general-scientific-principles-to-specific-cases-to-16851271 ,
+    nat:contentdescriptor-apply-scientific-ideas-processes-and-ways-of-thinking-in-a273a64e ,
+    nat:contentdescriptor-collaborate-constructively-and-resiliently-with-others-in-a5a69c76 ,
+    nat:contentdescriptor-describe-systems-in-terms-of-parts-interactions-and-4835d46d ,
+    nat:contentdescriptor-interpret-data-to-identify-patterns-and-trends-present-10c3551a ,
+    nat:contentdescriptor-recognise-and-use-simple-physical-diagrammatic-or-1d060e83 ,
+    nat:contentdescriptor-review-information-and-claims-related-to-scientific-issues-d06f1ef0 ,
+    nat:contentdescriptor-understand-that-scientific-ideas-developed-across-cultures-d66e21aa ,
+    nat:contentdescriptor-use-data-and-observations-to-identify-patterns-and-develop-ec305121 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-scientific-attitudes-language-and-ways-of-thinking-and-02a18f04 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-chemistry ;
+  rdfs:label "Chemistry Key Stage 3 - Scientific attitudes, language and ways of thinking and reasoning"@en .
+
+nat:contentgroup-ks3-chemistry-strand-the-sciences-behaviour-of-substances
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-atoms-can-form-chemical-bonds-with-each-other-to-produce-a-f5c73649 ,
+    nat:contentdescriptor-atoms-can-form-strong-or-weak-chemical-bonds-with-each-other-91c94a69 ,
+    nat:contentdescriptor-the-dalton-model-of-the-atom-described-as-tiny-indivisible-4270c55c ,
+    nat:contentdescriptor-the-link-between-the-electronic-structure-of-an-element-and-7c8e48ba ,
+    nat:contentdescriptor-the-modern-atomic-model-of-the-atom-consisting-of-protons-59f303dc ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-behaviour-of-substances ;
+  natcurric:isContentGroupOf nat:scheme-ks3-chemistry ;
+  rdfs:label "Chemistry Key Stage 3 - Behaviour of substances"@en .
+
+nat:contentgroup-ks3-chemistry-strand-the-sciences-bulk-properties-of-substances
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-changes-of-state-and-diffusion-in-liquids-and-gases-in-1126e8e3 ,
+    nat:contentdescriptor-characteristic-bulk-properties-of-metals-and-non-metals-a97a102d ,
+    nat:contentdescriptor-the-physical-properties-of-the-different-states-of-matter-2115eee1 ,
+    nat:contentdescriptor-using-chemistry-to-obtain-potable-water-47b9e8a2 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-bulk-properties-of-substances ;
+  natcurric:isContentGroupOf nat:scheme-ks3-chemistry ;
+  rdfs:label "Chemistry Key Stage 3 - Bulk properties of substances"@en .
+
+nat:contentgroup-ks3-chemistry-strand-the-sciences-chemical-substances
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-mixtures-including-solutions-and-dissolving-qualitative-e2682d52 ,
+    nat:contentdescriptor-the-concept-of-a-pure-substance-or-chemical-79ae3698 ,
+    nat:contentdescriptor-the-differences-between-atoms-elements-molecules-and-f87087f6 ,
+    nat:contentdescriptor-the-organisation-of-the-periodic-table-into-periods-and-3c8ac64b ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-chemical-substances ;
+  natcurric:isContentGroupOf nat:scheme-ks3-chemistry ;
+  rdfs:label "Chemistry Key Stage 3 - Chemical substances"@en .
+
+nat:contentgroup-ks3-chemistry-strand-the-sciences-controlling-chemical-reactions
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-exothermic-and-endothermic-reactions-in-terms-of-energy-920a7b66 ,
+    nat:contentdescriptor-how-chemical-reactions-result-from-collisions-between-2459b9bb ,
+    nat:contentdescriptor-the-activation-energy-of-a-reaction-c07cd4b6 ,
+    nat:contentdescriptor-the-change-in-state-of-a-substance-in-terms-of-the-particle-ee218633 ,
+    nat:contentdescriptor-the-effect-of-temperature-on-the-time-taken-for-a-chemical-b4500a8e ,
+    nat:contentdescriptor-the-energy-changes-that-occur-during-a-chemical-reaction-a4b4f688 ,
+    nat:contentdescriptor-the-time-taken-for-chemical-reactions-in-terms-of-the-3b22e098 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-controlling-chemical-reactions ;
+  natcurric:isContentGroupOf nat:scheme-ks3-chemistry ;
+  rdfs:label "Chemistry Key Stage 3 - Controlling chemical reactions"@en .
+
+nat:contentgroup-ks3-chemistry-strand-the-sciences-earth-and-atmospheric-science
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-how-chemistry-can-be-used-to-understand-climate-change-and-84c5c141 ,
+    nat:contentdescriptor-recycling-materials-using-chemistry-and-the-use-of-0060609d ,
+    nat:contentdescriptor-the-composition-of-the-atmosphere-d56bc641 ,
+    nat:contentdescriptor-the-environmental-impact-of-obtaining-renewable-and-non-3e5382ae ,
+    nat:contentdescriptor-using-chemistry-to-make-informed-decisions-on-sustainable-5b15a966 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-earth-and-atmospheric-science ;
+  natcurric:isContentGroupOf nat:scheme-ks3-chemistry ;
+  rdfs:label "Chemistry Key Stage 3 - Earth and atmospheric science"@en .
+
+nat:contentgroup-ks3-chemistry-strand-the-sciences-identifying-substances
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-how-substances-can-be-identified-quantified-and-separated-e6f0b327 ,
+    nat:contentdescriptor-identify-common-gases-using-simple-chemical-tests-3ac1747e ,
+    nat:contentdescriptor-use-indicator-dyes-and-ph-probes-for-estimating-ph-46a300cd ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-identifying-substances ;
+  natcurric:isContentGroupOf nat:scheme-ks3-chemistry ;
+  rdfs:label "Chemistry Key Stage 3 - Identifying substances"@en .
+
+nat:contentgroup-ks3-chemistry-strand-the-sciences-making-and-changing-substances
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-basic-chemical-reactions-used-to-make-or-change-important-5f6decee ,
+    nat:contentdescriptor-chemical-reactions-as-the-rearrangement-of-atoms-or-ions-1dae8dd6 ,
+    nat:contentdescriptor-conservation-of-mass-during-a-chemical-reaction-a2cacb02 ,
+    nat:contentdescriptor-how-substances-can-be-changed-by-reacting-them-with-each-f57dbd17 ,
+    nat:contentdescriptor-recognise-that-all-living-organisms-are-made-of-molecules-85bcb853 ,
+    nat:contentdescriptor-the-role-of-salts-in-food-agriculture-and-in-the-body-8892bf16 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-making-and-changing-substances ;
+  natcurric:isContentGroupOf nat:scheme-ks3-chemistry ;
+  rdfs:label "Chemistry Key Stage 3 - Making and changing substances"@en .
+
+nat:contentgroup-ks3-chemistry-strand-the-sciences-thinking-and-working-scientifically-in-chemistry
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-control-temperature-using-appropriate-heating-methods-and-d452a9f6 ,
+    nat:contentdescriptor-describe-the-physical-states-of-products-and-reactants-b8f4f3f5 ,
+    nat:contentdescriptor-make-and-record-and-interpret-qualitative-observations-afb13534 ,
+    nat:contentdescriptor-represent-elements-using-symbols-and-compounds-using-3fb4a21a ,
+    nat:contentdescriptor-safely-and-carefully-transfer-hot-and-cold-chemicals-and-119a42e8 ,
+    nat:contentdescriptor-set-up-and-use-chemistry-apparatus-including-specialist-1b95604d ,
+    nat:contentdescriptor-use-appropriate-techniques-to-separate-the-components-of-a-4c5993c6 ,
+    nat:contentdescriptor-use-chemical-tests-and-techniques-to-identify-unknown-06b1a604 ,
+    nat:contentdescriptor-use-modelling-and-simulation-software-as-useful-tools-for-da49f0ee ,
+    nat:contentdescriptor-use-particle-and-atomic-models-to-explain-chemical-02b14f96 ,
+    nat:contentdescriptor-use-simple-digital-tools-for-quantitative-data-collection-38986b48 ,
+    nat:contentdescriptor-use-simple-word-and-balanced-symbol-equations-to-represent-0394f4af ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-thinking-and-working-scientifically-in-chemistry ;
+  natcurric:isContentGroupOf nat:scheme-ks3-chemistry ;
+  rdfs:label "Chemistry Key Stage 3 - Thinking and working scientifically in chemistry"@en .
+
+nat:contentgroup-ks4-chemistry-experimental-skills-and-strategies-e54a52ba
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-follow-plan-and-adapt-procedures-including-investigations-3e191f63 ,
+    nat:contentdescriptor-interpret-observations-and-data-to-identify-patterns-trends-e058759e ,
+    nat:contentdescriptor-make-observations-and-measurements-including-repeat-1afe9fdd ,
+    nat:contentdescriptor-review-data-and-methods-in-terms-of-accuracy-precision-667b29cf ,
+    nat:contentdescriptor-set-up-and-manipulate-apparatus-and-consider-risk-and-fa2639c6 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-experimental-skills-and-strategies-e54a52ba ;
+  natcurric:isContentGroupOf nat:scheme-ks4-chemistry ;
+  rdfs:label "Chemistry Key Stage 4 - Experimental skills and strategies"@en .
+
+nat:contentgroup-ks4-chemistry-mathematical-skills-and-techniques-691db0dd
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-perform-multi-step-calculations-including-negative-numbers-069594b1 ,
+    nat:contentdescriptor-plot-appropriate-graphs-of-data-to-identify-trends-and-134ee7a4 ,
+    nat:contentdescriptor-recognise-calculate-and-use-rates-of-change-quantity-per-e76ccf59 ,
+    nat:contentdescriptor-recognise-relationships-that-express-proportion-and-inverse-f02f84d8 ,
+    nat:contentdescriptor-use-estimation-to-verify-that-calculated-values-are-of-the-a5ea164e ,
+    nat:contentdescriptor-use-precise-scientific-definitions-si-units-prefixes-powers-6ff25c4e ,
+    nat:contentdescriptor-use-spreadsheets-or-equivalent-to-predict-values-and-78da9878 ,
+    nat:contentdescriptor-use-statistical-methods-to-handle-scientific-data-6d58cb65 ,
+    nat:contentdescriptor-use-symbols-and-numbers-in-decimal-form-substitute-values-a77fd4ff ;
+  natcurric:includesStrandOrSubStrand nat:substrand-mathematical-skills-and-techniques-691db0dd ;
+  natcurric:isContentGroupOf nat:scheme-ks4-chemistry ;
+  rdfs:label "Chemistry Key Stage 4 - Mathematical skills and techniques"@en .
+
+nat:contentgroup-ks4-chemistry-scientific-attitudes-language-and-ways-of-thinking-and-02a18f04
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-critically-evaluate-explanations-counterclaims-reasoning-404f21a0 ,
+    nat:contentdescriptor-evaluate-the-personal-social-economic-and-environmental-d11e1c69 ,
+    nat:contentdescriptor-interpret-patterns-trends-and-relationships-in-observations-e9b3779d ,
+    nat:contentdescriptor-present-scientific-methods-data-ideas-and-implications-in-a-54a1d0e9 ,
+    nat:contentdescriptor-understand-how-the-sciences-address-societal-challenges-48a42286 ,
+    nat:contentdescriptor-understand-that-scientific-explanations-are-developed-8b4d3ef8 ,
+    nat:contentdescriptor-use-inductive-deductive-and-abductive-reasoning-to-reach-ddc79eda ,
+    nat:contentdescriptor-use-physical-descriptive-diagrammatic-abstract-numerical-3ac36649 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-scientific-attitudes-language-and-ways-of-thinking-and-02a18f04 ;
+  natcurric:isContentGroupOf nat:scheme-ks4-chemistry ;
+  rdfs:label "Chemistry Key Stage 4 - Scientific attitudes, language and ways of thinking and reasoning"@en .
+
+nat:contentgroup-ks4-chemistry-strand-the-sciences-behaviour-of-substances
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-changes-of-state-of-matter-in-terms-of-the-relative-b4dd494d ,
+    nat:contentdescriptor-electrostatic-attraction-as-an-important-force-at-the-759c8879 ,
+    nat:contentdescriptor-how-a-materials-ability-to-conduct-electricity-depends-on-e86bc214 ,
+    nat:contentdescriptor-how-a-substance-is-held-together-by-chemical-bonds-563f685a ,
+    nat:contentdescriptor-how-a-substances-bonding-explains-its-properties-7d9054e6 ,
+    nat:contentdescriptor-how-an-atom-is-held-together-by-the-balance-of-47e306e0 ,
+    nat:contentdescriptor-properties-of-diamond-graphite-and-graphene-as-carbon-d5fa78bc ,
+    nat:contentdescriptor-recognise-that-chemical-bonding-is-based-on-the-overall-48c732c8 ,
+    nat:contentdescriptor-the-typical-properties-of-each-type-of-substance-ionic-07279857 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-behaviour-of-substances ;
+  natcurric:isContentGroupOf nat:scheme-ks4-chemistry ;
+  rdfs:label "Chemistry Key Stage 4 - Behaviour of substances"@en .
+
+nat:contentgroup-ks4-chemistry-strand-the-sciences-bulk-properties-of-substances
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-the-bulk-properties-of-water-and-its-ability-as-a-solvent-78182216 ,
+    nat:contentdescriptor-the-use-of-non-aqueous-solvents-when-water-is-not-b4e7d343 ,
+    nat:contentdescriptor-waters-properties-that-make-it-an-effective-solvent-for-a7529724 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-bulk-properties-of-substances ;
+  natcurric:isContentGroupOf nat:scheme-ks4-chemistry ;
+  rdfs:label "Chemistry Key Stage 4 - Bulk properties of substances"@en .
+
+nat:contentgroup-ks4-chemistry-strand-the-sciences-chemical-substances
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-determine-the-concentration-of-substances-in-solution-using-32fd2189 ,
+    nat:contentdescriptor-the-concentration-of-a-solution-determined-by-the-mass-of-ca307f12 ,
+    nat:contentdescriptor-the-relationship-between-the-reactions-of-elements-and-the-0dfba158 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-chemical-substances ;
+  natcurric:isContentGroupOf nat:scheme-ks4-chemistry ;
+  rdfs:label "Chemistry Key Stage 4 - Chemical substances"@en .
+
+nat:contentgroup-ks4-chemistry-strand-the-sciences-controlling-chemical-reactions
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-measure-energy-changes-in-chemical-reactions-b39f6d9e ,
+    nat:contentdescriptor-practical-methods-for-determining-the-rate-of-a-given-f2e95401 ,
+    nat:contentdescriptor-represent-an-exothermic-and-an-endothermic-reaction-60fe91cf ,
+    nat:contentdescriptor-the-conservation-of-energy-during-a-chemical-reaction-5b17da44 ,
+    nat:contentdescriptor-the-effects-of-catalysts-on-the-activation-energy-and-d08cf424 ,
+    nat:contentdescriptor-the-effects-on-rates-of-reaction-of-changes-in-temperature-2eb2c9ca ,
+    nat:contentdescriptor-the-effects-on-rates-of-reaction-of-changes-in-the-size-of-0a873c95 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-controlling-chemical-reactions ;
+  natcurric:isContentGroupOf nat:scheme-ks4-chemistry ;
+  rdfs:label "Chemistry Key Stage 4 - Controlling chemical reactions"@en .
+
+nat:contentgroup-ks4-chemistry-strand-the-sciences-earth-and-atmospheric-science
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-how-chemistry-can-be-used-to-identify-and-address-the-e6215afe ,
+    nat:contentdescriptor-the-impacts-of-human-activity-on-earth-systems-and-how-757b7da4 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-earth-and-atmospheric-science ;
+  natcurric:isContentGroupOf nat:scheme-ks4-chemistry ;
+  rdfs:label "Chemistry Key Stage 4 - Earth and atmospheric science"@en .
+
+nat:contentgroup-ks4-chemistry-strand-the-sciences-identifying-substances
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-distinguish-between-pure-and-impure-substances-using-data-c67bb513 ,
+    nat:contentdescriptor-practical-advantages-and-uses-of-instrumental-spectroscopy-e0a85c18 ,
+    nat:contentdescriptor-separate-mixtures-based-on-the-component-substances-69e7ed73 ,
+    nat:contentdescriptor-separation-techniques-that-exploit-solubility-differences-e31dc829 ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-identifying-substances ;
+  natcurric:isContentGroupOf nat:scheme-ks4-chemistry ;
+  rdfs:label "Chemistry Key Stage 4 - Identifying substances"@en .
+
+nat:contentgroup-ks4-chemistry-strand-the-sciences-making-and-changing-substances
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-a-functional-group-as-a-specific-grouping-of-atoms-that-c1ac8c4b ,
+    nat:contentdescriptor-addition-reactions-across-a-double-bond-70a14678 ,
+    nat:contentdescriptor-calculate-relative-formula-masses-of-species-separately-and-25a7661b ,
+    nat:contentdescriptor-how-acids-form-hydrogen-ions-when-they-dissolve-in-water-e0da23d6 ,
+    nat:contentdescriptor-how-chemists-evaluate-and-balance-different-factors-when-5ee48963 ,
+    nat:contentdescriptor-how-iron-and-aluminium-can-be-used-as-fuels-58f091b0 ,
+    nat:contentdescriptor-how-metals-can-be-obtained-and-purified-by-means-other-than-16f3b66e ,
+    nat:contentdescriptor-how-the-reactivity-of-metals-with-water-or-dilute-acids-is-4b474f65 ,
+    nat:contentdescriptor-molar-mass-as-the-mass-of-one-mole-of-a-substance-expressed-f9fce7aa ,
+    nat:contentdescriptor-neutrality-and-relative-acidity-and-alkalinity-in-terms-of-19bd8f93 ,
+    nat:contentdescriptor-recognise-and-identify-members-of-a-homologous-series-by-2e55f3a5 ,
+    nat:contentdescriptor-recognise-that-the-petrochemical-industry-produces-many-of-3b7fff31 ,
+    nat:contentdescriptor-reduction-and-oxidation-in-terms-of-gain-or-loss-of-27551e50 ,
+    nat:contentdescriptor-steps-being-taken-to-make-the-petrochemical-industry-980c22dd ,
+    nat:contentdescriptor-the-chemical-reactions-of-carbon-based-compounds-using-d0424f67 ,
+    nat:contentdescriptor-the-environmental-impact-of-the-extraction-separation-and-d82c0963 ,
+    nat:contentdescriptor-the-importance-of-naturally-occurring-chemical-reactions-b61cb26a ,
+    nat:contentdescriptor-the-principles-of-industrial-processes-used-to-extract-dbb2ef7b ,
+    nat:contentdescriptor-the-reaction-between-metals-and-acids-to-form-a-salt-plus-243de5e2 ,
+    nat:contentdescriptor-the-stoichiometry-of-an-equation-deduced-from-the-masses-of-e7dbcde1 ,
+    nat:contentdescriptor-the-structural-formulae-using-displayed-formulae-of-the-b29f9e6d ,
+    nat:contentdescriptor-the-sustainability-benefits-of-using-catalysts-in-terms-of-8985e6a3 ,
+    nat:contentdescriptor-the-terms-dilute-and-concentrated-amount-of-substance-and-9d7ef0ee ,
+    nat:contentdescriptor-ways-to-prevent-the-corrosion-of-metals-including-1dd0b25a ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-making-and-changing-substances ;
+  natcurric:isContentGroupOf nat:scheme-ks4-chemistry ;
+  rdfs:label "Chemistry Key Stage 4 - Making and changing substances"@en .
+
+nat:contentgroup-ks4-chemistry-strand-the-sciences-thinking-and-working-scientifically-in-chemistry
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-compare-physical-and-chemical-properties-of-substances-6d922aa6 ,
+    nat:contentdescriptor-evaluate-the-benefits-and-drawbacks-of-microscale-fedc0bbb ,
+    nat:contentdescriptor-represent-chemical-bonds-using-appropriate-diagrams-and-02fe708e ,
+    nat:contentdescriptor-represent-energy-changes-in-reactions-using-diagrams-710e383f ,
+    nat:contentdescriptor-select-an-appropriate-technique-to-measure-the-rate-of-a-64484f3c ,
+    nat:contentdescriptor-separate-components-of-homogeneous-mixtures-using-e24ad55f ,
+    nat:contentdescriptor-set-up-and-use-specialist-chemistry-apparatus-for-synthesis-9857fb9b ,
+    nat:contentdescriptor-synthesise-and-purify-substances-including-recrystallisation-6d7b5185 ,
+    nat:contentdescriptor-use-an-accurate-technique-to-determine-the-end-point-of-a-767c441e ,
+    nat:contentdescriptor-use-balanced-symbol-equations-and-half-equations-to-bec8eb4e ,
+    nat:contentdescriptor-use-standardised-nomenclature-to-identify-chemical-entities-6d2f182b ;
+  natcurric:includesStrandOrSubStrand nat:strand-the-sciences-thinking-and-working-scientifically-in-chemistry ;
+  natcurric:isContentGroupOf nat:scheme-ks4-chemistry ;
+  rdfs:label "Chemistry Key Stage 4 - Thinking and working scientifically in chemistry"@en .
+
+nat:scheme-ks1-chemistry
+  a natcurric:Scheme ;
+  dcterms:description "Pupils learn that chemistry helps describe and explain everyday phenomena they can observe directly in the world around them. Through first-hand experiences, they notice how everyday objects are made from different solid materials, and how these can be grouped by their simple physical properties. They begin to use simple scientific language to talk about these ideas, ask questions about what they notice, and explore chemical substances through observation, comparison and simple tests. They start to connect what they see and feel with early scientific explanations of how materials behave and why they are chosen for particular uses."@en ;
+  natcurric:coversKeyStage nat:key-stage-1 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-chemistry ;
+  rdfs:label "KS1 Chemistry"@en .
+
+nat:scheme-ks2-chemistry
+  a natcurric:Scheme ;
+  dcterms:description "Pupils develop a broader understanding of chemical phenomena by explaining and comparing a wider range of effects observed in everyday life and the wider world. They learn that matter can exist in different states as solids, liquids or gases, and that substances can change state reversibly when heated or cooled. They learn that some solid materials are soluble and change physically when they dissolve to form solutions, and that physical techniques can be used to separate mixtures of solids and liquids. They also learn about the composition of air, and how burning fossil fuels impacts global temperatures and ocean acidity. They deepen understanding by testing ideas, recognising relationships and using evidence to explain patterns and interactions, including the behaviour of materials when heated, melting processes in the natural world, and the thermal properties of buildings. With increasing independence, they use scientific language, observations and simple data to justify their explanations, evaluate the sustainability of processes, and communicate their understanding."@en ;
+  natcurric:coversKeyStage nat:key-stage-2 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-chemistry ;
+  rdfs:label "KS2 Chemistry"@en .
+
+nat:scheme-ks3-chemistry
+  a natcurric:Scheme ;
+  dcterms:description "Pupils are introduced to the nature and behaviour of matter through particle and atomic models. They learn to classify substances by their properties, including elements using the periodic table, and to identify and separate substances using fundamental techniques. Pupils explore how substances react to form new materials, including the role of fossil fuels in producing everyday chemicals and their environmental impact. They begin to understand how reactions can be controlled by changing conditions and examine chemistry’s role in addressing climate change and exploring its solutions. Throughout, they develop fundamental practical skills and begin to use models, representations and nomenclature."@en ;
+  natcurric:coversKeyStage nat:key-stage-3 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-chemistry ;
+  rdfs:label "KS3 Chemistry"@en .
+
+nat:scheme-ks4-chemistry
+  a natcurric:Scheme ;
+  dcterms:description "Pupils deepen their understanding of particle behaviour and bonding to explain observations and chemical behaviour. They apply this to key substances such as water and to societal and environmental issues including a sophisticated understanding of climate change. Their understanding becomes more integrated and quantitative, including explaining bonding through electrostatic forces and describing reactions using measured data. Pupils study key reactions in industrial and petrochemical contexts. They learn to measure and manipulate energy and rate changes, with a focus on sustainability. They further develop practical skills, including assessing risk and sustainability, and apply chemical representations and nomenclature with greater fluency."@en ;
+  natcurric:coversKeyStage nat:key-stage-4 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-chemistry ;
+  rdfs:label "KS4 Chemistry"@en .
+
+nat:subject-chemistry
+  a natcurric:Subject ;
+  natcurric:coversStrand nat:strand-the-sciences-behaviour-of-substances ,
+    nat:strand-the-sciences-bulk-properties-of-substances ,
+    nat:strand-the-sciences-chemical-substances ,
+    nat:strand-the-sciences-controlling-chemical-reactions ,
+    nat:strand-the-sciences-earth-and-atmospheric-science ,
+    nat:strand-the-sciences-identifying-substances ,
+    nat:strand-the-sciences-making-and-changing-substances ,
+    nat:strand-the-sciences-thinking-and-working-scientifically-in-chemistry ,
+    nat:strand-the-sciences-thinking-and-working-scientifically-in-the-sciences ;
+  natcurric:hasAim nat:aim-chemistry-21cb79d3 ,
+    nat:aim-chemistry-2a615c7b ,
+    nat:aim-chemistry-4d124793 ,
+    nat:aim-chemistry-b7c26da4 ,
+    nat:aim-chemistry-b7cb1074 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSubjectOf nat:subjectgroup-the-sciences ;
+  natcurric:subjectRationale "Chemistry provides a distinct way of understanding the material world. Through developing their chemical knowledge, pupils can start to understand everyday phenomena, how matter behaves and how we can change it and develop a curiosity about the substances and reactions that underpin both natural processes and technological advances.\nBy exploring key chemical concepts, methods and processes, pupils build a strong understanding of foundational chemical ideas that explain the properties of substances, their reactions and the changes they undergo, and how this knowledge can be applied to create new opportunities and address contemporary challenges, including monitoring climate change and developing new materials and sustainable industrial processes.\nBiology, Chemistry and Physics are interconnected. They share key methodologies, such as evidence-based reasoning and evaluation, but also the shared goal of promoting our collective understanding and appreciation of the world around us, from the smallest cell to the wider universe. Science should be engaging, inspiring and practical, so that all pupils develop the knowledge, skills and curiosity to understand the world, make informed decisions and engage confidently with science in their lives, further study and work."@en ;
+  rdfs:label "Chemistry"@en .
+
+nat:subjectgroup-the-sciences
+  a natcurric:SubjectGroup ;
+  natcurric:coversDiscipline nat:discipline-the-sciences ;
+  natcurric:isSubjectGroupOf nat:national-curriculum ;
+  rdfs:label "The sciences"@en .

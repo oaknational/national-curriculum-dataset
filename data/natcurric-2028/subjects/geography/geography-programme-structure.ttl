@@ -1,0 +1,296 @@
+@prefix natcurric: <https://nationalcurriculum.uk/def/natcurric/> .
+@prefix nat: <https://nationalcurriculum.uk/id/2028/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+# ===========================================================================
+# Draft national curriculum in England (2028) - Geography programme structure
+# ===========================================================================
+
+<https://nationalcurriculum.uk/id/2028/geography-programme-structure>
+  a owl:Ontology ;
+  dc:title "Draft national curriculum in England (2028) - Geography programme structure"@en ;
+  dcterms:created "2026-11-30"^^xsd:date ;
+  dcterms:creator <https://www.gov.uk/government/organisations/department-for-education> ;
+  dcterms:description "Geography programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isPartOf <https://nationalcurriculum.uk/id/dataset/2028/geography-programme-structure> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:license <http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> ;
+  dcterms:modified "2026-11-30T14:07:37Z"^^xsd:dateTime ;
+  dcterms:rights "Crown copyright"@en ;
+  owl:imports <https://nationalcurriculum.uk/def/natcurric> ,
+    nat:curriculum ,
+    nat:geography-knowledge-taxonomy ,
+    nat:temporal-structure ;
+  owl:versionIRI <https://nationalcurriculum.uk/id/2028/geography-programme-structure/0.1.0> ;
+  owl:versionInfo "0.1.0" ;
+  rdfs:comment "Geography programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  rdfs:label "Draft national curriculum in England (2028) - Geography programme structure"@en .
+
+nat:aim-geography-01737f9e
+  a natcurric:Aim ;
+  natcurric:aimPosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "understand and apply geographical concepts to organise and develop geographical understanding"@en .
+
+nat:aim-geography-7aa1bf15
+  a natcurric:Aim ;
+  natcurric:aimPosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "develop and use speaking, listening, reading and writing to explore geographical information, questions, ideas and perspectives"@en .
+
+nat:aim-geography-a3e85cd2
+  a natcurric:Aim ;
+  natcurric:aimPosition "5"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "use and apply geographical enquiry, fieldwork and other geographical skills to: collect, interpret, critically analyse and evaluate different types of data and evidence; deepen understanding of processes and places; understand bias and uncertainty; and study people’s different experiences of real-world geographical issues"@en .
+
+nat:aim-geography-dd9a92f5
+  a natcurric:Aim ;
+  natcurric:aimPosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "understand how processes give rise to the world’s key physical and human features, how they are interconnected and how they bring about change over time and in different places"@en .
+
+nat:aim-geography-f2787497
+  a natcurric:Aim ;
+  natcurric:aimPosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "develop knowledge about the location and geographical characteristics of places at the local, regional, national and global scales"@en .
+
+nat:contentgroup-ks1-geography-fieldwork-7430314d
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-undertake-fieldwork-throughout-this-key-stage-to-draw-a4f5fb62 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-fieldwork-7430314d ;
+  natcurric:isContentGroupOf nat:scheme-ks1-geography ;
+  rdfs:label "Geography Key Stage 1 - Fieldwork"@en .
+
+nat:contentgroup-ks1-geography-geographical-concepts-dc218a96
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-begin-to-develop-an-understanding-of-concepts-such-as-place-8e3d2703 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-geographical-concepts-dc218a96 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-geography ;
+  rdfs:label "Geography Key Stage 1 - Geographical concepts"@en .
+
+nat:contentgroup-ks1-geography-geographical-enquiry-ead57b55
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-use-different-types-of-geographical-information-and-adeb02c8 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-geographical-enquiry-ead57b55 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-geography ;
+  rdfs:label "Geography Key Stage 1 - Geographical enquiry"@en .
+
+nat:contentgroup-ks1-geography-geographical-skills-71d3d2a0
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-identify-the-location-of-places-using-maps-atlases-globes-27174976 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-geographical-skills-71d3d2a0 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-geography ;
+  rdfs:label "Geography Key Stage 1 - Geographical skills"@en .
+
+nat:contentgroup-ks1-geography-human-geography-d0d94ab6
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-use-geographical-vocabulary-to-describe-features-including-06bad660 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-human-geography-d0d94ab6 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-geography ;
+  rdfs:label "Geography Key Stage 1 - Human geography"@en .
+
+nat:contentgroup-ks1-geography-people-environment-interactions-eb698e4e
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-how-an-areas-physical-features-can-influence-people-s-lives-3a3744d7 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-people-environment-interactions-eb698e4e ;
+  natcurric:isContentGroupOf nat:scheme-ks1-geography ;
+  rdfs:label "Geography Key Stage 1 - People – environment interactions"@en .
+
+nat:contentgroup-ks1-geography-physical-geography-b08548ec
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-identify-the-uks-four-seasons-and-its-daily-seasonal-321dec80 ,
+    nat:contentdescriptor-use-geographical-vocabulary-to-describe-features-including-af75c1c2 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-physical-geography-b08548ec ;
+  natcurric:isContentGroupOf nat:scheme-ks1-geography ;
+  rdfs:label "Geography Key Stage 1 - Physical geography"@en .
+
+nat:contentgroup-ks1-geography-place-knowledge-5359823b
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-identify-the-human-and-physical-features-of-their-local-95f41c6d ,
+    nat:contentdescriptor-name-and-locate-the-seven-continents-five-oceans-the-north-47fa36a9 ,
+    nat:contentdescriptor-name-locate-and-identify-key-features-of-the-uks-four-92d83c89 ,
+    nat:contentdescriptor-places-locations-and-similarities-and-differences-through-85431034 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-place-knowledge-5359823b ;
+  natcurric:isContentGroupOf nat:scheme-ks1-geography ;
+  rdfs:label "Geography Key Stage 1 - Place knowledge"@en .
+
+nat:contentgroup-ks2-geography-fieldwork-7430314d
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-undertake-fieldwork-throughout-this-key-stage-to-observe-a0a85c15 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-fieldwork-7430314d ;
+  natcurric:isContentGroupOf nat:scheme-ks2-geography ;
+  rdfs:label "Geography Key Stage 2 - Fieldwork"@en .
+
+nat:contentgroup-ks2-geography-geographical-concepts-dc218a96
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-develop-and-apply-their-understanding-of-concepts-such-as-0c2558de ;
+  natcurric:includesStrandOrSubStrand nat:substrand-geographical-concepts-dc218a96 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-geography ;
+  rdfs:label "Geography Key Stage 2 - Geographical concepts"@en .
+
+nat:contentgroup-ks2-geography-geographical-enquiry-ead57b55
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-ask-geographical-questions-about-places-features-and-4d4c54bb ;
+  natcurric:includesStrandOrSubStrand nat:substrand-geographical-enquiry-ead57b55 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-geography ;
+  rdfs:label "Geography Key Stage 2 - Geographical enquiry"@en .
+
+nat:contentgroup-ks2-geography-geographical-skills-71d3d2a0
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-use-different-types-of-maps-at-different-scales-and-in-524eb4e7 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-geographical-skills-71d3d2a0 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-geography ;
+  rdfs:label "Geography Key Stage 2 - Geographical skills"@en .
+
+nat:contentgroup-ks2-geography-human-geography-d0d94ab6
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-changing-economic-activity-in-the-uk-and-trade-and-cultural-d680b4c7 ,
+    nat:contentdescriptor-the-nature-and-diversity-of-the-uks-population-and-where-1913c689 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-human-geography-d0d94ab6 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-geography ;
+  rdfs:label "Geography Key Stage 2 - Human geography"@en .
+
+nat:contentgroup-ks2-geography-people-environment-interactions-eb698e4e
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-how-people-in-the-uk-are-responding-in-different-ways-to-535372c1 ,
+    nat:contentdescriptor-how-people-use-land-in-different-ways-including-how-d515295d ,
+    nat:contentdescriptor-the-distribution-and-use-of-at-least-one-natural-resource-ad9070ac ;
+  natcurric:includesStrandOrSubStrand nat:substrand-people-environment-interactions-eb698e4e ;
+  natcurric:isContentGroupOf nat:scheme-ks2-geography ;
+  rdfs:label "Geography Key Stage 2 - People – environment interactions"@en .
+
+nat:contentgroup-ks2-geography-physical-geography-b08548ec
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-how-landscapes-form-and-change-through-comparison-made-f56179e8 ,
+    nat:contentdescriptor-the-distribution-and-key-features-of-polar-temperate-arid-205ce5a5 ,
+    nat:contentdescriptor-the-uks-temperate-climate-its-daily-weather-patterns-and-9879e622 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-physical-geography-b08548ec ;
+  natcurric:isContentGroupOf nat:scheme-ks2-geography ;
+  rdfs:label "Geography Key Stage 2 - Physical geography"@en .
+
+nat:contentgroup-ks2-geography-place-knowledge-5359823b
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-locate-and-understand-the-significance-of-the-equator-32a4895d ,
+    nat:contentdescriptor-locate-significant-countries-and-locate-some-of-their-key-7c7ec936 ,
+    nat:contentdescriptor-name-and-locate-selected-uk-towns-cities-and-their-home-5a61c392 ,
+    nat:contentdescriptor-places-similarities-and-differences-through-comparing-the-20a02dc6 ,
+    nat:contentdescriptor-the-human-and-physical-features-of-at-least-one-uk-region-9b0f862d ;
+  natcurric:includesStrandOrSubStrand nat:substrand-place-knowledge-5359823b ;
+  natcurric:isContentGroupOf nat:scheme-ks2-geography ;
+  rdfs:label "Geography Key Stage 2 - Place knowledge"@en .
+
+nat:contentgroup-ks3-geography-fieldwork-7430314d
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-undertake-fieldwork-throughout-this-key-stage-in-locations-f1411db4 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-fieldwork-7430314d ;
+  natcurric:isContentGroupOf nat:scheme-ks3-geography ;
+  rdfs:label "Geography Key Stage 3 - Fieldwork"@en .
+
+nat:contentgroup-ks3-geography-geographical-concepts-dc218a96
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-understand-and-apply-concepts-such-as-place-scale-diversity-81a09460 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-geographical-concepts-dc218a96 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-geography ;
+  rdfs:label "Geography Key Stage 3 - Geographical concepts"@en .
+
+nat:contentgroup-ks3-geography-geographical-enquiry-ead57b55
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-undertake-geographical-enquiries-into-the-places-and-73a2d0db ;
+  natcurric:includesStrandOrSubStrand nat:substrand-geographical-enquiry-ead57b55 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-geography ;
+  rdfs:label "Geography Key Stage 3 - Geographical enquiry"@en .
+
+nat:contentgroup-ks3-geography-geographical-skills-71d3d2a0
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-analyse-and-interpret-different-sets-of-geographical-data-ffd9f90c ,
+    nat:contentdescriptor-use-mapping-digital-and-data-skills-to-locate-analyse-and-265130c8 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-geographical-skills-71d3d2a0 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-geography ;
+  rdfs:label "Geography Key Stage 3 - Geographical skills"@en .
+
+nat:contentgroup-ks3-geography-human-geography-d0d94ab6
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-human-processes-that-exemplify-diversity-and-change-in-2370f958 ,
+    nat:contentdescriptor-social-environmental-and-economic-inequality-and-levels-of-85e3df7f ,
+    nat:contentdescriptor-the-location-and-nature-of-economic-activity-including-3b19fa59 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-human-geography-d0d94ab6 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-geography ;
+  rdfs:label "Geography Key Stage 3 - Human geography"@en .
+
+nat:contentgroup-ks3-geography-people-environment-interactions-eb698e4e
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-peoples-management-of-natural-systems-including-how-the-ed728dc8 ,
+    nat:contentdescriptor-the-implications-and-impacts-of-climate-change-on-peoples-3b8d772b ;
+  natcurric:includesStrandOrSubStrand nat:substrand-people-environment-interactions-eb698e4e ;
+  natcurric:isContentGroupOf nat:scheme-ks3-geography ;
+  rdfs:label "Geography Key Stage 3 - People – environment interactions"@en .
+
+nat:contentgroup-ks3-geography-physical-geography-b08548ec
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-earth-systems-climate-geological-tectonic-weathering-and-12b20f91 ,
+    nat:contentdescriptor-how-earth-systems-the-physical-processes-that-form-and-40c74c26 ,
+    nat:contentdescriptor-how-the-global-climate-system-is-being-changed-through-437fd206 ,
+    nat:contentdescriptor-the-functioning-of-natural-systems-including-understanding-78790693 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-physical-geography-b08548ec ;
+  natcurric:isContentGroupOf nat:scheme-ks3-geography ;
+  rdfs:label "Geography Key Stage 3 - Physical geography"@en .
+
+nat:contentgroup-ks3-geography-place-knowledge-5359823b
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-develop-their-locational-knowledge-through-up-to-date-place-20b0ddf2 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-place-knowledge-5359823b ;
+  natcurric:isContentGroupOf nat:scheme-ks3-geography ;
+  rdfs:label "Geography Key Stage 3 - Place knowledge"@en .
+
+nat:scheme-ks1-geography
+  a natcurric:Scheme ;
+  dcterms:description "Pupils develop their understanding and sense of place about their local area and of different human and physical features of the United Kingdom (UK) and the world. They understand subject-specific vocabulary relating to human and physical geography; use geographical skills, including maps and fieldwork; enhance their locational awareness from the local to global scales and understand that people’s experiences of places can differ. Pupils should begin to develop their understanding of geographical concepts, how people’s actions impact on the environment and ask geographical questions about the world."@en ;
+  natcurric:coversKeyStage nat:key-stage-1 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-geography ;
+  rdfs:label "KS1 Geography"@en .
+
+nat:scheme-ks2-geography
+  a natcurric:Scheme ;
+  dcterms:description "Pupils develop up-to-date geographical knowledge and skills to enhance their understanding of places and how aspects of human and physical geography interconnect to form and change different landscapes, places and the environment. This will be through study of places, at different scales, selected from within the United Kingdom (UK), and in Europe, or North or South America, alongside the location of some of the world’s significant countries and geographical features. Pupils develop their application of geographical concepts, enquiry, fieldwork and geographical skills to develop their geographical understanding. Pupils learn how people use a natural resource, including the issue of sustainability, and how the UK’s climate is changing and the implications and people’s responses to these changes."@en ;
+  natcurric:coversKeyStage nat:key-stage-2 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-geography ;
+  rdfs:label "KS2 Geography"@en .
+
+nat:scheme-ks3-geography
+  a natcurric:Scheme ;
+  dcterms:description "Pupils consolidate and extend their up-to-date knowledge of the world’s people, places and environments and the world’s diverse physical and human features. They understand how geographical processes interact to create distinctive human and physical landscapes that change over time. In doing so, they develop an understanding of increasingly complex geographical systems in the world around them. Pupils gain greater competence in interpreting geographical data; applying spatial analysis and geographical enquiry; and using their geographical knowledge, concepts and skills to explore different and varied perspectives on the world. Pupils will understand and apply geographical concepts through their case studies, undertake geographical enquiries, and use fieldwork and geographical skills to investigate, analyse and draw conclusions about the world. Pupils will enrich their locational and place knowledge, develop their spatial understanding of geographical similarities and differences at a range of scales, and study the sustainable use and management of resources and the causes and implications of climate change, from the United Kingdom (UK) to the global scale."@en ;
+  natcurric:coversKeyStage nat:key-stage-3 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-geography ;
+  rdfs:label "KS3 Geography"@en .
+
+nat:subject-geography
+  a natcurric:Subject ;
+  natcurric:coversStrand nat:strand-geography-disciplinary-knowledge-in-geography ,
+    nat:strand-geography-substantive-knowledge-in-geography ;
+  natcurric:hasAim nat:aim-geography-01737f9e ,
+    nat:aim-geography-7aa1bf15 ,
+    nat:aim-geography-a3e85cd2 ,
+    nat:aim-geography-dd9a92f5 ,
+    nat:aim-geography-f2787497 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSubjectOf nat:subjectgroup-geography ;
+  natcurric:subjectRationale "A high-quality geography education should inspire pupils’ curiosity and fascination about the world’s people, places and environments that will remain with them for the rest of their lives. Teaching should equip pupils with up-to-date, accurate knowledge about different places, societies and natural, managed and built environments, together with an understanding of geographical processes and concepts. Pupils deepen their understanding of how physical and human processes interact and how landscapes and environments form, change and are used, including how and why the climate is changing and the importance of sustainability. As part of this, pupils develop the knowledge and skills to adapt to and mitigate future change. Geographical enquiry enables pupils to understand how the world works and their place within it. Pupils’ understanding of the world’s complexity and diversity is developed through a breadth of study and focused case studies which provide a nuanced and accurate representation of places, people and contexts.\n\nThrough studying geography, pupils become more engaged with the world and better understand how geography applies to their lives, careers and society."@en ;
+  rdfs:label "Geography"@en .
+
+nat:subjectgroup-geography
+  a natcurric:SubjectGroup ;
+  natcurric:coversDiscipline nat:discipline-geography ;
+  natcurric:isSubjectGroupOf nat:national-curriculum ;
+  rdfs:label "Geography"@en .

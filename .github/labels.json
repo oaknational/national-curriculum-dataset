@@ -1,0 +1,11 @@
+[
+  {"name": "needs triage", "color": "fbca04", "description": "New: a maintainer has not looked at it yet"},
+  {"name": "data error", "color": "d73a4a", "description": "Something in the data or the release files is wrong, missing or does not load"},
+  {"name": "documentation", "color": "0075ca", "description": "The documentation is wrong, unclear or missing something"},
+  {"name": "model question", "color": "5319e7", "description": "A question or a request about the model: its classes, relationships and identifiers"},
+  {"name": "curriculum content", "color": "c5def5", "description": "Feedback on what the curriculum itself says, which this repository does not change"},
+  {"name": "confirmed", "color": "0e8a16", "description": "A maintainer has checked it, and it will be fixed"},
+  {"name": "fixed in next release", "color": "bfdadc", "description": "The fix is made and will be in the next release"},
+  {"name": "duplicate", "color": "cfd3d7", "description": "The same as another issue, which is linked"},
+  {"name": "won't fix", "color": "ffffff", "description": "It will not be changed, for the reason given in the issue"}
+]

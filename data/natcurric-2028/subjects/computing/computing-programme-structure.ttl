@@ -1,0 +1,330 @@
+@prefix natcurric: <https://nationalcurriculum.uk/def/natcurric/> .
+@prefix nat: <https://nationalcurriculum.uk/id/2028/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+# ===========================================================================
+# Draft national curriculum in England (2028) - Computing programme structure
+# ===========================================================================
+
+<https://nationalcurriculum.uk/id/2028/computing-programme-structure>
+  a owl:Ontology ;
+  dc:title "Draft national curriculum in England (2028) - Computing programme structure"@en ;
+  dcterms:created "2026-11-30"^^xsd:date ;
+  dcterms:creator <https://www.gov.uk/government/organisations/department-for-education> ;
+  dcterms:description "Computing programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isPartOf <https://nationalcurriculum.uk/id/dataset/2028/computing-programme-structure> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:license <http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> ;
+  dcterms:modified "2026-11-30T14:07:37Z"^^xsd:dateTime ;
+  dcterms:rights "Crown copyright"@en ;
+  owl:imports <https://nationalcurriculum.uk/def/natcurric> ,
+    nat:computing-glossary ,
+    nat:computing-knowledge-taxonomy ,
+    nat:curriculum ,
+    nat:temporal-structure ;
+  owl:versionIRI <https://nationalcurriculum.uk/id/2028/computing-programme-structure/0.1.0> ;
+  owl:versionInfo "0.1.0" ;
+  rdfs:comment "Computing programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  rdfs:label "Draft national curriculum in England (2028) - Computing programme structure"@en .
+
+nat:aim-computing-268f3b59
+  a natcurric:Aim ;
+  natcurric:aimPosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "understand and use digital technology to create, retrieve, organise, modify, evaluate and communicate digital information and data effectively for a range of purposes and audiences"@en .
+
+nat:aim-computing-3508c75f
+  a natcurric:Aim ;
+  natcurric:aimPosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "understand the principles that underpin the creative, safe, secure and effective use of digital technologies and systems, and apply them confidently when using familiar and unfamiliar technologies"@en .
+
+nat:aim-computing-547024eb
+  a natcurric:Aim ;
+  natcurric:aimPosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "develop an informed understanding of the impact of technology on individuals, society, the economy and the environment, enabling critical thinking, well-reasoned judgements and personal agency about its opportunities, risks and ethical implications"@en .
+
+nat:aim-computing-565297de
+  a natcurric:Aim ;
+  natcurric:aimPosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "develop critical thinking to analyse problems computationally and apply the fundamental principles of computer science and creative thinking to design and create programs, systems and digital artefacts that explore new opportunities or solve real-world problems"@en .
+
+nat:aim-computing-e3508b0f
+  a natcurric:Aim ;
+  natcurric:aimPosition "5"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "develop the disciplinary vocabulary, reading, writing and communication skills needed to think computationally, read and interpret technical information, explain ideas and solutions clearly, and collaborate in the creation of digital artefacts"@en .
+
+nat:contentgroup-ks1-computing-algorithms-and-programming-40c504a2
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-identify-patterns-in-algorithms-and-programs-52c36dce ,
+    nat:contentdescriptor-listen-recall-and-follow-simple-instructions-to-complete-bdae21c9 ,
+    nat:contentdescriptor-understand-that-computer-programs-are-algorithms-written-in-de890f70 ,
+    nat:contentdescriptor-use-programs-to-control-on-screen-and-physical-outputs-d9f55139 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-algorithms-and-programming-40c504a2 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-computing ;
+  rdfs:label "Computing Key Stage 1 - Algorithms and programming"@en .
+
+nat:contentgroup-ks1-computing-artificial-intelligence-ai-777f4a09
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-be-aware-that-computers-can-be-designed-to-perform-tasks-27e465eb ,
+    nat:contentdescriptor-identify-common-uses-of-ai-technology-in-everyday-life-5571fc0d ,
+    nat:contentdescriptor-understand-that-ai-technology-uses-patterns-in-data-to-sort-341d17b3 ,
+    nat:contentdescriptor-understand-that-information-produced-by-ai-technology-may-d0206bb4 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-artificial-intelligence-ai-777f4a09 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-computing ;
+  rdfs:label "Computing Key Stage 1 - Artificial Intelligence (AI)"@en .
+
+nat:contentgroup-ks1-computing-computer-systems-106ab4e9
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-explore-different-ways-of-communicating-clearly-using-1e6e5eab ,
+    nat:contentdescriptor-identify-the-different-forms-digital-devices-take-for-f5eb5d76 ,
+    nat:contentdescriptor-interact-with-digital-technology-using-associated-input-76c3c8fc ;
+  natcurric:includesStrandOrSubStrand nat:substrand-computer-systems-106ab4e9 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-computing ;
+  rdfs:label "Computing Key Stage 1 - Computer systems"@en .
+
+nat:contentgroup-ks1-computing-creating-and-evaluating-digital-artefacts-061e3701
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-identify-where-simple-digital-artefacts-may-be-incorrect-or-bf9da573 ,
+    nat:contentdescriptor-use-technology-to-store-and-create-simple-digital-artefacts-250e1bfb ;
+  natcurric:includesStrandOrSubStrand nat:substrand-creating-and-evaluating-digital-artefacts-061e3701 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-computing ;
+  rdfs:label "Computing Key Stage 1 - Creating and evaluating digital artefacts"@en .
+
+nat:contentgroup-ks1-computing-digital-literacy-0076f696
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-describe-that-the-use-of-digital-technology-can-have-a8e48377 ,
+    nat:contentdescriptor-recognise-that-digital-content-is-owned-by-the-person-who-5ca315ba ,
+    nat:contentdescriptor-use-familiar-digital-devices-creatively-safely-and-b2f809c3 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-digital-literacy-0076f696 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-computing ;
+  rdfs:label "Computing Key Stage 1 - Digital literacy"@en .
+
+nat:contentgroup-ks2-computing-algorithms-and-programming-40c504a2
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-create-multi-step-programs-by-converting-algorithms-into-184b7c48 ,
+    nat:contentdescriptor-evaluate-test-and-debug-simple-programs-against-their-8c1fff83 ,
+    nat:contentdescriptor-identify-everyday-multi-step-tasks-decomposing-them-into-444d5203 ,
+    nat:contentdescriptor-predict-what-algorithms-and-programs-do-identifying-errors-89742e65 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-algorithms-and-programming-40c504a2 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-computing ;
+  rdfs:label "Computing Key Stage 2 - Algorithms and programming"@en .
+
+nat:contentgroup-ks2-computing-artificial-intelligence-ai-777f4a09
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-describe-in-simple-terms-how-machine-learning-uses-patterns-bc289f47 ,
+    nat:contentdescriptor-evaluate-how-the-selection-and-quality-of-training-data-61b86ff2 ,
+    nat:contentdescriptor-identify-issues-in-simple-examples-of-training-data-6b844cf3 ,
+    nat:contentdescriptor-identify-issues-that-may-arise-when-ai-technology-is-f11008df ,
+    nat:contentdescriptor-recognise-a-range-of-tasks-that-ai-technology-can-perform-f0972020 ,
+    nat:contentdescriptor-understand-how-and-why-ai-technology-might-present-false-709af10a ;
+  natcurric:includesStrandOrSubStrand nat:substrand-artificial-intelligence-ai-777f4a09 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-computing ;
+  rdfs:label "Computing Key Stage 2 - Artificial Intelligence (AI)"@en .
+
+nat:contentgroup-ks2-computing-computer-systems-106ab4e9
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-apply-the-input-process-output-model-to-describe-the-005475cf ,
+    nat:contentdescriptor-identify-the-purpose-of-the-key-physical-components-of-a-597f5f45 ,
+    nat:contentdescriptor-understand-that-computer-systems-are-made-up-of-hardware-c408f08e ,
+    nat:contentdescriptor-understand-that-computers-can-be-connected-in-local-68ae03c4 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-computer-systems-106ab4e9 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-computing ;
+  rdfs:label "Computing Key Stage 2 - Computer systems"@en .
+
+nat:contentgroup-ks2-computing-creating-and-evaluating-digital-artefacts-061e3701
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-apply-knowledge-of-how-to-use-features-in-familiar-software-865c9f11 ,
+    nat:contentdescriptor-evaluate-digital-artefacts-created-by-themselves-and-others-6540269a ,
+    nat:contentdescriptor-how-digital-artefacts-can-be-manipulated-to-mislead-and-the-d623030b ,
+    nat:contentdescriptor-use-appropriate-software-and-hardware-individually-and-in-197be5c9 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-creating-and-evaluating-digital-artefacts-061e3701 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-computing ;
+  rdfs:label "Computing Key Stage 2 - Creating and evaluating digital artefacts"@en .
+
+nat:contentgroup-ks2-computing-data-analysis-153b3f0b
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-collect-data-and-store-analyse-and-present-it-using-a-6f045fb4 ,
+    nat:contentdescriptor-understand-why-digital-data-needs-to-be-high-quality-and-9f9f95e9 ,
+    nat:contentdescriptor-use-digital-data-to-help-check-claims-and-inform-familiar-e9fcf314 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-data-analysis-153b3f0b ;
+  natcurric:isContentGroupOf nat:scheme-ks2-computing ;
+  rdfs:label "Computing Key Stage 2 - Data analysis"@en .
+
+nat:contentgroup-ks2-computing-digital-literacy-0076f696
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-make-choices-about-when-and-when-not-to-use-digital-032e3811 ,
+    nat:contentdescriptor-the-value-of-personal-information-and-its-use-by-third-1ac5c7f1 ,
+    nat:contentdescriptor-use-digital-technology-creatively-to-generate-ideas-combine-23d40f13 ,
+    nat:contentdescriptor-use-technology-safely-respectfully-and-responsibly-44f3689b ;
+  natcurric:includesStrandOrSubStrand nat:substrand-digital-literacy-0076f696 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-computing ;
+  rdfs:label "Computing Key Stage 2 - Digital literacy"@en .
+
+nat:contentgroup-ks3-computing-algorithms-and-programming-40c504a2
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-develop-programs-in-at-least-one-programming-language-that-083ca3b1 ,
+    nat:contentdescriptor-develop-programs-with-multiple-variables-which-are-updated-73eb327a ,
+    nat:contentdescriptor-follow-modular-algorithms-and-programs-using-logical-c51d1904 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-algorithms-and-programming-40c504a2 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-computing ;
+  rdfs:label "Computing Key Stage 3 - Algorithms and programming"@en .
+
+nat:contentgroup-ks3-computing-artificial-intelligence-ai-777f4a09
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-explain-how-ai-technology-is-used-across-disciplines-and-b25d574f ,
+    nat:contentdescriptor-explain-how-biased-training-data-can-lead-to-biased-outcomes-38afaf9e ,
+    nat:contentdescriptor-explain-the-benefits-and-challenges-that-ai-technology-da07c487 ,
+    nat:contentdescriptor-identify-different-types-of-ai-technology-including-machine-dec73744 ,
+    nat:contentdescriptor-recognise-that-an-ai-technology-might-overfit-its-model-to-9fd8009f ,
+    nat:contentdescriptor-understand-how-generative-ai-creates-content-by-making-907701a5 ,
+    nat:contentdescriptor-understand-the-environmental-impact-of-training-and-running-8f1cf77c ;
+  natcurric:includesStrandOrSubStrand nat:substrand-artificial-intelligence-ai-777f4a09 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-computing ;
+  rdfs:label "Computing Key Stage 3 - Artificial Intelligence (AI)"@en .
+
+nat:contentgroup-ks3-computing-computer-systems-106ab4e9
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-apply-basic-cybersecurity-measures-to-protect-device-s-and-50865464 ,
+    nat:contentdescriptor-identify-the-functions-of-the-hardware-components-of-a-8bd80809 ,
+    nat:contentdescriptor-understand-how-hardware-and-software-work-together-in-a-68ddaa5a ,
+    nat:contentdescriptor-understand-that-currently-computers-represent-data-653fd42e ,
+    nat:contentdescriptor-understand-that-new-hardware-and-software-are-being-a815fb2e ,
+    nat:contentdescriptor-understand-the-opportunities-and-associated-implications-of-302d76a6 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-computer-systems-106ab4e9 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-computing ;
+  rdfs:label "Computing Key Stage 3 - Computer systems"@en .
+
+nat:contentgroup-ks3-computing-creating-and-evaluating-digital-artefacts-061e3701
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-assess-the-trustworthiness-accuracy-and-potential-bias-of-32b4e5fc ,
+    nat:contentdescriptor-consider-the-technical-and-human-requirements-of-effective-d79342ed ,
+    nat:contentdescriptor-design-create-and-refine-digital-artefacts-for-a-range-of-4d75dce7 ,
+    nat:contentdescriptor-locate-digital-artefacts-including-ai-generated-artefacts-6b815a61 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-creating-and-evaluating-digital-artefacts-061e3701 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-computing ;
+  rdfs:label "Computing Key Stage 3 - Creating and evaluating digital artefacts"@en .
+
+nat:contentgroup-ks3-computing-data-analysis-153b3f0b
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-analyse-datasets-with-the-aid-of-digital-tools-that-support-13ebc2e4 ,
+    nat:contentdescriptor-identify-the-digital-data-needed-to-test-a-claim-including-98b04f23 ,
+    nat:contentdescriptor-present-data-using-a-software-package-to-communicate-31842382 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-data-analysis-153b3f0b ;
+  natcurric:isContentGroupOf nat:scheme-ks3-computing ;
+  rdfs:label "Computing Key Stage 3 - Data analysis"@en .
+
+nat:contentgroup-ks3-computing-digital-literacy-0076f696
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-apply-and-evaluate-measures-to-protect-data-devices-and-cf347360 ,
+    nat:contentdescriptor-evaluate-the-benefits-of-digital-technology-for-individuals-8dbe59d8 ,
+    nat:contentdescriptor-evaluate-the-effectiveness-of-digital-and-non-digital-bdda4fc9 ,
+    nat:contentdescriptor-evaluate-the-risks-and-challenges-to-individuals-6e401cf2 ,
+    nat:contentdescriptor-select-an-appropriate-digital-platform-for-communication-f60ef4c4 ,
+    nat:contentdescriptor-understand-how-the-design-use-and-disposal-of-digital-b13ceed1 ,
+    nat:contentdescriptor-understand-how-the-global-data-economy-has-arisen-in-90e51228 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-digital-literacy-0076f696 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-computing ;
+  rdfs:label "Computing Key Stage 3 - Digital literacy"@en .
+
+nat:contentgroup-ks4-computing-artificial-intelligence-ai-777f4a09
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-analyse-how-ai-technology-is-transforming-the-workplace-and-4ad1f15b ,
+    nat:contentdescriptor-use-ai-technology-responsibly-making-informed-judgements-8ee23076 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-artificial-intelligence-ai-777f4a09 ;
+  natcurric:isContentGroupOf nat:scheme-ks4-computing ;
+  rdfs:label "Computing Key Stage 4 - Artificial Intelligence (AI)"@en .
+
+nat:contentgroup-ks4-computing-creating-and-evaluating-digital-artefacts-061e3701
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-apply-the-technical-and-human-requirements-for-effective-892544d1 ,
+    nat:contentdescriptor-demonstrate-how-they-have-critically-considered-the-d3d1c065 ,
+    nat:contentdescriptor-design-and-create-digital-artefacts-that-integrate-text-8601c4bc ,
+    nat:contentdescriptor-evaluate-unfamiliar-digital-artefacts-for-their-c37d481e ,
+    nat:contentdescriptor-justify-their-reasons-when-selecting-digital-sources-66d09bf9 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-creating-and-evaluating-digital-artefacts-061e3701 ;
+  natcurric:isContentGroupOf nat:scheme-ks4-computing ;
+  rdfs:label "Computing Key Stage 4 - Creating and evaluating digital artefacts"@en .
+
+nat:contentgroup-ks4-computing-data-analysis-153b3f0b
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-evaluate-the-reliability-validity-and-limitations-of-data-0d3e3056 ,
+    nat:contentdescriptor-identify-decisions-or-predictions-that-can-be-tested-315cc7b4 ,
+    nat:contentdescriptor-identify-source-and-select-appropriate-digital-data-and-beacc6f5 ,
+    nat:contentdescriptor-use-digital-tools-and-appropriate-visualisations-to-3422b300 ,
+    nat:contentdescriptor-use-digital-tools-to-process-and-analyse-data-applying-6378980a ;
+  natcurric:includesStrandOrSubStrand nat:substrand-data-analysis-153b3f0b ;
+  natcurric:isContentGroupOf nat:scheme-ks4-computing ;
+  rdfs:label "Computing Key Stage 4 - Data analysis"@en .
+
+nat:contentgroup-ks4-computing-digital-literacy-0076f696
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-evaluate-the-impact-of-digital-technology-on-individuals-c01a123a ,
+    nat:contentdescriptor-select-the-most-appropriate-digital-technology-available-to-bd9e7679 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-digital-literacy-0076f696 ;
+  natcurric:isContentGroupOf nat:scheme-ks4-computing ;
+  rdfs:label "Computing Key Stage 4 - Digital literacy"@en .
+
+nat:scheme-ks1-computing
+  a natcurric:Scheme ;
+  dcterms:description "Pupils begin to use digital devices purposefully and safely, knowing simple ways to protect themselves and their information. They explore how technology can be both helpful and unhelpful in everyday tasks. They learn that devices are made of different parts, can follow simple instructions and can connect to share information. Pupils create and edit basic digital content using text and images, give and receive simple feedback and start to question whether online information is always accurate. They follow and create simple sequences of instructions (algorithms) and notice patterns. They understand that AI is a technology that can mimic human behaviour and help people do tasks, but that it does not think or feel, and its outputs may be incorrect or misleading. Data analysis is not specified at key stage 1, as pupils begin to develop the relevant statistical understanding through mathematics."@en ;
+  natcurric:coversKeyStage nat:key-stage-1 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-computing ;
+  rdfs:label "KS1 Computing"@en .
+
+nat:scheme-ks2-computing
+  a natcurric:Scheme ;
+  dcterms:description "Pupils make informed choices about when and how to use digital devices, understanding benefits, risks and ways to keep themselves and their data safe. They recognise how technology influences people, society and the environment, including issues of fairness and access. They learn that computer systems are made up of hardware and software and that computers can be connected in networks, both locally and globally. Pupils design, create and refine digital content for different audiences, working collaboratively and choosing appropriate tools. They evaluate digital content for accuracy, bias, reliability and purpose. They develop computational thinking by creating and improving algorithms and programs using sequence, selection, repetition, variables and simple Boolean logic. They collect, analyse and present data using digital tools, identifying patterns and considering data quality. They understand how AI uses patterns in data, how training data affects predictions and the risks of assuming AI possesses human qualities."@en ;
+  natcurric:coversKeyStage nat:key-stage-2 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-computing ;
+  rdfs:label "KS2 Computing"@en .
+
+nat:scheme-ks3-computing
+  a natcurric:Scheme ;
+  dcterms:description "Pupils build secure digital habits, consistently using technology safely, respectfully and responsibly. They understand how threats arise and how safeguarding and cybersecurity measures protect users and data. They evaluate the wider impact of digital technology on individuals, society, the economy and the environment, including issues of digital equity and sustainability. They understand how hardware and software work together, how data is represented in binary, how networks enable connectivity and how to apply basic cybersecurity measures. Pupils independently design, produce and refine multimedia content, making informed choices about tools, techniques and conventions. They locate and evaluate information and digital content for quality, relevance and fitness for purpose. They develop computational thinking by creating modular algorithms and programs using sequence, selection, repetition, procedures/functions and Boolean logic, applying decomposition and logical reasoning. They collect, process and analyse data across contexts and understand data representation. They understand different types of AI, how bias and overfitting affect outcomes, the benefits and challenges AI creates and the importance of human supervision."@en ;
+  natcurric:coversKeyStage nat:key-stage-3 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-computing ;
+  rdfs:label "KS3 Computing"@en .
+
+nat:scheme-ks4-computing
+  a natcurric:Scheme ;
+  dcterms:description "Pupils deepen their ability to apply and develop their computational thinking and choose and use digital technologies effectively across varied contexts, applying secure, responsible and privacy-conscious practices with sound judgement. They critically evaluate how digital technology affects individuals, society, the economy and the environment, considering equity, sustainability and long-term consequences. Behaviour becomes consistently informed by safeguarding and cybersecurity principles. Pupils design, refine and assess complex digital artefacts, selecting appropriate tools and conventions. They rigorously evaluate digital information and content using contextual understanding and technical insight. They collect, analyse and critique data and its presentation. They understand how different AI systems work, how training data shapes outcomes, how bias can be limited and its impacts recognised, and how to use AI responsibly and critically evaluate its outputs and effects. Content relating to programs, algorithms and systems is not specified at key stage 4 in the national curriculum, as it is delivered through GCSE computing."@en ;
+  natcurric:coversKeyStage nat:key-stage-4 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-computing ;
+  rdfs:label "KS4 Computing"@en .
+
+nat:subject-computing
+  a natcurric:Subject ;
+  natcurric:coversStrand nat:strand-computing-algorithms-programs-and-systems ,
+    nat:strand-computing-data-analysis-and-artificial-intelligence-ai ,
+    nat:strand-computing-digital-literacy-and-creative-making ;
+  natcurric:hasAim nat:aim-computing-268f3b59 ,
+    nat:aim-computing-3508c75f ,
+    nat:aim-computing-547024eb ,
+    nat:aim-computing-565297de ,
+    nat:aim-computing-e3508b0f ;
+  natcurric:hasGlossary nat:glossary-computing ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSubjectOf nat:subjectgroup-computing ;
+  natcurric:subjectRationale "A high-quality computing education inspires pupils’ curiosity, confidence and agency in a world increasingly shaped by data, automation and artificial intelligence (AI). It equips them with the fundamental computing knowledge and skills needed to become critical users and creative producers of digital artefacts, applying computational thinking to solve problems and innovate.\nPupils develop a foundational understanding of computer science by designing and evaluating algorithms and implementing them as programs. They learn how data is collected, represented, processed and applied to create new insights and support decisions. They apply this growing knowledge and understanding to create and evaluate digital artefacts with increasing independence, purpose and technical skill.\nAs they progress, pupils deepen their understanding of the opportunities digital technologies offer and their ethical, social and environmental implications. Pupils develop the digital literacy needed to adapt to ongoing technological change and the confidence needed for lifelong learning, future employment and active participation in the digital society they will help shape."@en ;
+  rdfs:label "Computing"@en .
+
+nat:subjectgroup-computing
+  a natcurric:SubjectGroup ;
+  natcurric:coversDiscipline nat:discipline-computing ;
+  natcurric:isSubjectGroupOf nat:national-curriculum ;
+  rdfs:label "Computing"@en .

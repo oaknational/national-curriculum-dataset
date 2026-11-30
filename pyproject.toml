@@ -1,0 +1,90 @@
+# The scripts of this repository: they build the release files of the dataset of the national
+# curriculum in England (2028) from its Turtle files, and load the data into SQLite or
+# PostgreSQL. They are not a package; `uv sync` installs what they need.
+
+[project]
+name = "national-curriculum-2028-scripts"
+version = "0.1.0"
+description = "Build the release files of the draft national curriculum in England (2028) dataset, and load it into SQLite or PostgreSQL"
+requires-python = ">=3.12,<3.13"
+license = "MIT"
+dependencies = [
+    "rdflib>=7.5.0",
+    "pyshacl>=0.31.0",
+    "owlready2>=0.46",
+    "psycopg[binary]>=3.2",
+]
+
+[dependency-groups]
+# The checks of the scripts, run by .github/workflows/ci.yml
+dev = [
+    "ruff>=0.15",
+    "pytest>=8.0",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["scripts", "tests"]
+
+# The same rules as the scripts are checked with where they are developed.
+[tool.ruff.lint]
+select = [
+    "E", "W",   # pycodestyle
+    "F",        # pyflakes
+    "I",        # isort
+    "B",        # flake8-bugbear
+    "UP",       # pyupgrade
+    "SIM",      # flake8-simplify
+    "RUF",      # ruff-specific
+    "N",        # pep8-naming
+    "PT",       # flake8-pytest-style
+    "G",        # flake8-logging-format
+    "C4",       # flake8-comprehensions
+    "PTH",      # flake8-use-pathlib
+    "RET",      # flake8-return
+    "TID",      # flake8-tidy-imports
+    "D",        # pydocstyle, Google convention
+    "ERA",      # commented-out code
+    "C90",      # complexity
+    "PLR",      # pylint refactoring: arguments, branches, statements, magic values
+    "S",        # flake8-bandit: security
+    "BLE",      # broad except
+    "T20",      # print
+]
+ignore = [
+    # The docstring of __init__ and of magic methods is the class's own.
+    "D105", "D107",
+    # Flags every subprocess call; shell=True, the real danger, stays banned by S602, and
+    # every program is started by its full path (S607).
+    "S603",
+]
+
+[tool.ruff.lint.per-file-ignores]
+# The scripts report to the terminal.
+"scripts/*.py" = ["T201"]
+# The loaders build SQL from the table names of their own table specs, never from input, and
+# pass every value as a parameter.
+"scripts/{rdf_loader,check_downloaded_release,check_release_files}.py" = ["S608"]
+# Test names say what they check; pytest's assert is the way to check; tests compare with
+# literal values and run the scripts.
+"tests/**/*.py" = ["D1", "S101", "PLR2004", "S607"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.ruff.lint.pylint]
+max-args = 7
+max-positional-args = 5
+
+[tool.ruff.lint.flake8-tidy-imports]
+ban-relative-imports = "all"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.uv]
+package = false
+# Floor for certificate bundles: if a dependency ever pulls in certifi, it must be a release that
+# distrusts the roots affected by the eMudhra intermediate CA compromise (October 2026).
+constraint-dependencies = ["certifi>=2026.10.19"]

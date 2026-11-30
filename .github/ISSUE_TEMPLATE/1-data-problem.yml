@@ -1,0 +1,41 @@
+name: Problem with the data or files
+description: Something in the data or the release files is wrong, missing or does not load.
+labels: ["needs triage", "data error"]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Comments on what the curriculum itself says go to the Department for Education's
+        [consultation feedback form](https://www.gov.uk/government/consultations/education-for-all-a-national-curriculum-with-ambition-for-every-child), not here.
+        Everything in an issue is public, so please do not include personal data.
+  - type: input
+    id: identifier
+    attributes:
+      label: The identifier or file
+      description: >-
+        The identifier (IRI) of the entity, or the name of the file. For example,
+        https://nationalcurriculum.uk/id/2028/contentdescriptor-develop-their-singing-voice-by-09908b12
+        or national-curriculum-2028.sqlite.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: The release version
+      description: The version of the release you used, for example 0.1.0.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+      description: What you expected, and what you found instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to see it
+      description: The steps, query or command that shows the problem, if there is one.
+    validations:
+      required: false

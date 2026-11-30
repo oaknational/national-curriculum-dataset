@@ -1,0 +1,24 @@
+name: Feedback on the documentation
+description: An example that does not work, or an explanation that is unclear or missing.
+labels: ["needs triage", "documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Comments on what the curriculum itself says go to the Department for Education's
+        [consultation feedback form](https://www.gov.uk/government/consultations/education-for-all-a-national-curriculum-with-ambition-for-every-child), not here.
+        Everything in an issue is public, so please do not include personal data.
+  - type: input
+    id: page
+    attributes:
+      label: The page or section
+      description: For example, docs/user-guide/sparql-examples.md, or the README's "Getting the data".
+    validations:
+      required: true
+  - type: textarea
+    id: feedback
+    attributes:
+      label: What could be better
+      description: What is wrong, unclear or missing, and what would help.
+    validations:
+      required: true

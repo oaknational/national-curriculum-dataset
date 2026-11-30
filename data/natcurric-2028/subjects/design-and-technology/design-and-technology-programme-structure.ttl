@@ -1,0 +1,226 @@
+@prefix natcurric: <https://nationalcurriculum.uk/def/natcurric/> .
+@prefix nat: <https://nationalcurriculum.uk/id/2028/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+# =======================================================================================
+# Draft national curriculum in England (2028) - Design and technology programme structure
+# =======================================================================================
+
+<https://nationalcurriculum.uk/id/2028/design-and-technology-programme-structure>
+  a owl:Ontology ;
+  dc:title "Draft national curriculum in England (2028) - Design and technology programme structure"@en ;
+  dcterms:created "2026-11-30"^^xsd:date ;
+  dcterms:creator <https://www.gov.uk/government/organisations/department-for-education> ;
+  dcterms:description "Design and technology programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isPartOf <https://nationalcurriculum.uk/id/dataset/2028/design-and-technology-programme-structure> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:license <http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> ;
+  dcterms:modified "2026-11-30T14:07:37Z"^^xsd:dateTime ;
+  dcterms:rights "Crown copyright"@en ;
+  owl:imports <https://nationalcurriculum.uk/def/natcurric> ,
+    nat:curriculum ,
+    nat:design-and-technology-knowledge-taxonomy ,
+    nat:temporal-structure ;
+  owl:versionIRI <https://nationalcurriculum.uk/id/2028/design-and-technology-programme-structure/0.1.0> ;
+  owl:versionInfo "0.1.0" ;
+  rdfs:comment "Design and technology programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  rdfs:label "Draft national curriculum in England (2028) - Design and technology programme structure"@en .
+
+nat:aim-design-and-technology-1c0c6ddb
+  a natcurric:Aim ;
+  natcurric:aimPosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "develop their ability to communicate design and technological thinking through spoken, written, visual and digital forms, enabling them to interpret information, refine ideas and explain decisions."@en .
+
+nat:aim-design-and-technology-86ae9320
+  a natcurric:Aim ;
+  natcurric:aimPosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "develop design and technology capability by using knowledge to investigate problems, generate ideas and create products and systems for different users, contexts and purposes"@en .
+
+nat:aim-design-and-technology-a1c198b4
+  a natcurric:Aim ;
+  natcurric:aimPosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "develop understanding of how design decisions are shaped by values, user needs and available resources, and how they affect people, places and the environment"@en .
+
+nat:contentgroup-ks1-design-and-technology-strand-design-and-technology-approaches-to-design-decisions-problem-framing-and-impact
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-communicate-their-designs-through-talking-drawing-making-805abf9c ,
+    nat:contentdescriptor-draw-inspiration-from-familiar-objects-situations-and-cdf8df68 ,
+    nat:contentdescriptor-identify-and-make-simple-improvements-in-response-to-f4bd50eb ,
+    nat:contentdescriptor-identify-design-problems-and-opportunities-in-products-969a2b15 ,
+    nat:contentdescriptor-identify-what-a-design-should-be-like-and-do-its-purpose-7a86e4a5 ,
+    nat:contentdescriptor-suggest-simple-adaptations-that-make-designs-fair-and-c5cd8ef2 ,
+    nat:contentdescriptor-use-the-purpose-of-a-design-and-who-it-is-for-to-guide-9570d4d7 ;
+  natcurric:includesStrandOrSubStrand nat:strand-design-and-technology-approaches-to-design-decisions-problem-framing-and-impact ;
+  natcurric:isContentGroupOf nat:scheme-ks1-design-and-technology ;
+  rdfs:label "Design and technology Key Stage 1 - Approaches to design decisions, problem framing and impact"@en .
+
+nat:contentgroup-ks1-design-and-technology-strand-design-and-technology-evaluative-and-critiquing-processes
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-discuss-the-strengths-and-weaknesses-of-existing-products-48f21462 ,
+    nat:contentdescriptor-discuss-the-strengths-and-weaknesses-of-their-own-ideas-and-57737722 ,
+    nat:contentdescriptor-evaluate-their-work-against-criteria-and-suggest-what-they-bd1b5208 ;
+  natcurric:includesStrandOrSubStrand nat:strand-design-and-technology-evaluative-and-critiquing-processes ;
+  natcurric:isContentGroupOf nat:scheme-ks1-design-and-technology ;
+  rdfs:label "Design and technology Key Stage 1 - Evaluative and critiquing processes"@en .
+
+nat:contentgroup-ks1-design-and-technology-strand-design-and-technology-making-and-manufacturing-processes
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-recognise-when-something-has-been-made-successfully-c095a7d2 ,
+    nat:contentdescriptor-select-and-use-tools-and-materials-safely-to-make-c9706c1a ,
+    nat:contentdescriptor-shape-materials-by-cutting-joining-applying-and-finishing-4b353a44 ,
+    nat:contentdescriptor-strengthen-and-stabilise-their-designs-7d3e002b ;
+  natcurric:includesStrandOrSubStrand nat:strand-design-and-technology-making-and-manufacturing-processes ;
+  natcurric:isContentGroupOf nat:scheme-ks1-design-and-technology ;
+  rdfs:label "Design and technology Key Stage 1 - Making and manufacturing processes"@en .
+
+nat:contentgroup-ks1-design-and-technology-strand-design-and-technology-material-structures-and-systems
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-how-shapes-and-their-arrangements-help-a-structure-stand-5fa39244 ,
+    nat:contentdescriptor-the-origins-of-materials-understanding-that-resources-are-fc10758e ,
+    nat:contentdescriptor-the-physical-properties-of-materials-and-the-way-materials-b7da2b8c ,
+    nat:contentdescriptor-ways-materials-can-be-combined-or-changed-to-alter-how-34564e6e ;
+  natcurric:includesStrandOrSubStrand nat:strand-design-and-technology-material-structures-and-systems ;
+  natcurric:isContentGroupOf nat:scheme-ks1-design-and-technology ;
+  rdfs:label "Design and technology Key Stage 1 - Material, structures and systems"@en .
+
+nat:contentgroup-ks2-design-and-technology-strand-design-and-technology-approaches-to-design-decisions-problem-framing-and-impact
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-collect-and-organise-relevant-information-from-familiar-and-cf0d531f ,
+    nat:contentdescriptor-explore-how-design-decisions-can-have-a-positive-and-bb48b18a ,
+    nat:contentdescriptor-identify-criteria-describing-what-a-design-should-be-like-bc9faffd ,
+    nat:contentdescriptor-investigate-interpret-and-frame-design-problems-and-67b6596d ,
+    nat:contentdescriptor-refine-their-ideas-by-making-changes-in-response-to-simple-6038cd2c ,
+    nat:contentdescriptor-suggest-adaptations-to-refine-their-early-ideas-a0a25008 ,
+    nat:contentdescriptor-use-ideation-strategies-to-explore-and-extend-possibilities-415bcb00 ;
+  natcurric:includesStrandOrSubStrand nat:strand-design-and-technology-approaches-to-design-decisions-problem-framing-and-impact ;
+  natcurric:isContentGroupOf nat:scheme-ks2-design-and-technology ;
+  rdfs:label "Design and technology Key Stage 2 - Approaches to design decisions, problem framing and impact"@en .
+
+nat:contentgroup-ks2-design-and-technology-strand-design-and-technology-evaluative-and-critiquing-processes
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-explain-how-well-existing-products-and-others-designs-work-6386c670 ,
+    nat:contentdescriptor-explain-how-well-their-own-ideas-and-prototypes-work-in-0e3ed9c3 ,
+    nat:contentdescriptor-use-feedback-testing-and-design-criteria-to-modify-ideas-e7b5ab41 ,
+    nat:contentdescriptor-use-insights-about-different-users-in-making-fair-and-deff5166 ;
+  natcurric:includesStrandOrSubStrand nat:strand-design-and-technology-evaluative-and-critiquing-processes ;
+  natcurric:isContentGroupOf nat:scheme-ks2-design-and-technology ;
+  rdfs:label "Design and technology Key Stage 2 - Evaluative and critiquing processes"@en .
+
+nat:contentgroup-ks2-design-and-technology-strand-design-and-technology-making-and-manufacturing-processes
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-apply-finishing-techniques-to-improve-appearance-and-6ed4e522 ,
+    nat:contentdescriptor-apply-making-processes-for-functional-sustainable-and-d3ff3a1d ,
+    nat:contentdescriptor-select-and-use-appropriate-tools-and-equipment-for-working-c8d46fac ,
+    nat:contentdescriptor-select-shape-and-finish-materials-for-the-desired-b198e80e ;
+  natcurric:includesStrandOrSubStrand nat:strand-design-and-technology-making-and-manufacturing-processes ;
+  natcurric:isContentGroupOf nat:scheme-ks2-design-and-technology ;
+  rdfs:label "Design and technology Key Stage 2 - Making and manufacturing processes"@en .
+
+nat:contentgroup-ks2-design-and-technology-strand-design-and-technology-material-structures-and-systems
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-how-inputs-processes-and-outputs-work-together-so-that-6e3c9739 ,
+    nat:contentdescriptor-how-material-combinations-and-modifications-influence-9ba1a429 ,
+    nat:contentdescriptor-how-materials-impact-the-natural-and-made-world-including-384306c8 ,
+    nat:contentdescriptor-how-structural-forms-and-arrangements-affect-stability-e1384c45 ,
+    nat:contentdescriptor-how-the-properties-and-behaviour-of-materials-affect-how-ad3c1a1f ;
+  natcurric:includesStrandOrSubStrand nat:strand-design-and-technology-material-structures-and-systems ;
+  natcurric:isContentGroupOf nat:scheme-ks2-design-and-technology ;
+  rdfs:label "Design and technology Key Stage 2 - Material, structures and systems"@en .
+
+nat:contentgroup-ks3-design-and-technology-strand-design-and-technology-approaches-to-design-decisions-problem-framing-and-impact
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-balance-competing-demands-and-constraints-including-cost-264892af ,
+    nat:contentdescriptor-communicate-ideas-using-annotated-sketches-detailed-plans-847c84a5 ,
+    nat:contentdescriptor-investigate-analyse-and-reframe-complex-design-problems-and-33348ae0 ,
+    nat:contentdescriptor-plan-and-carry-out-research-applying-the-findings-in-e4f01c3b ,
+    nat:contentdescriptor-refine-and-improve-their-ideas-through-iterative-cycles-of-56bdad85 ,
+    nat:contentdescriptor-select-and-apply-a-range-of-ideation-strategies-d7fc817d ,
+    nat:contentdescriptor-take-sustainable-approaches-to-design-considering-positive-ca8ed62d ;
+  natcurric:includesStrandOrSubStrand nat:strand-design-and-technology-approaches-to-design-decisions-problem-framing-and-impact ;
+  natcurric:isContentGroupOf nat:scheme-ks3-design-and-technology ;
+  rdfs:label "Design and technology Key Stage 3 - Approaches to design decisions, problem framing and impact"@en .
+
+nat:contentgroup-ks3-design-and-technology-strand-design-and-technology-evaluative-and-critiquing-processes
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-test-evaluate-and-critique-their-own-ideas-and-prototypes-070adacb ,
+    nat:contentdescriptor-use-data-to-inform-refinements-and-critique-outcomes-in-6266845a ,
+    nat:contentdescriptor-use-evidence-from-diverse-contexts-in-designing-inclusively-9ed8f46b ,
+    nat:contentdescriptor-use-evidence-from-feedback-testing-user-research-technical-53738822 ;
+  natcurric:includesStrandOrSubStrand nat:strand-design-and-technology-evaluative-and-critiquing-processes ;
+  natcurric:isContentGroupOf nat:scheme-ks3-design-and-technology ;
+  rdfs:label "Design and technology Key Stage 3 - Evaluative and critiquing processes"@en .
+
+nat:contentgroup-ks3-design-and-technology-strand-design-and-technology-making-and-manufacturing-processes
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-manage-risk-tolerances-and-quality-throughout-practical-56408018 ,
+    nat:contentdescriptor-plan-select-and-carry-out-making-processes-using-tools-673634f2 ,
+    nat:contentdescriptor-select-and-use-hand-machine-and-digital-manufacturing-tools-8c1c0a52 ,
+    nat:contentdescriptor-sequence-making-procedures-for-optimal-production-of-their-827aa2d7 ;
+  natcurric:includesStrandOrSubStrand nat:strand-design-and-technology-making-and-manufacturing-processes ;
+  natcurric:isContentGroupOf nat:scheme-ks3-design-and-technology ;
+  rdfs:label "Design and technology Key Stage 3 - Making and manufacturing processes"@en .
+
+nat:contentgroup-ks3-design-and-technology-strand-design-and-technology-material-structures-and-systems
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-how-material-combinations-and-modifications-influence-the-65f55332 ,
+    nat:contentdescriptor-how-materials-behave-in-different-situations-and-contexts-07d7236d ,
+    nat:contentdescriptor-how-parts-work-together-in-a-control-system-and-can-be-edb13898 ,
+    nat:contentdescriptor-how-responsible-material-selection-and-understanding-1fef628c ,
+    nat:contentdescriptor-how-shape-form-and-reinforcement-influence-the-strength-3865bc41 ;
+  natcurric:includesStrandOrSubStrand nat:strand-design-and-technology-material-structures-and-systems ;
+  natcurric:isContentGroupOf nat:scheme-ks3-design-and-technology ;
+  rdfs:label "Design and technology Key Stage 3 - Material, structures and systems"@en .
+
+nat:scheme-ks1-design-and-technology
+  a natcurric:Scheme ;
+  dcterms:description "Pupils explore familiar products and materials, learning that designs serve different users and contexts. They generate simple ideas through talking, sketches and models, and use basic tools safely. They begin to judge designs using simple criteria and recognise that resources are finite and choices have consequences. Pupils recognise that not all design solutions fit the needs and requirements of all people."@en ;
+  natcurric:coversKeyStage nat:key-stage-1 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-design-and-technology ;
+  rdfs:label "KS1 Design and technology"@en .
+
+nat:scheme-ks2-design-and-technology
+  a natcurric:Scheme ;
+  dcterms:description "Pupils interpret design problems by considering users, contexts and constraints. They gather and organise information to refine criteria and develop ideas using physical and digital tools. They test and revise concepts, apply accurate making skills, and use feedback to justify improvements, recognising how choices affect people and the environment."@en ;
+  natcurric:coversKeyStage nat:key-stage-2 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-design-and-technology ;
+  rdfs:label "KS2 Design and technology"@en .
+
+nat:scheme-ks3-design-and-technology
+  a natcurric:Scheme ;
+  dcterms:description "Pupils analyse complex design problems, synthesising contextual, technical and user information to create balanced criteria. They develop and test ideas through detailed modelling, planning and carrying out making processes, manage quality and tolerances, and use evidence and feedback to refine outcomes while evaluating wider societal and environmental implications. Pupils recognise that an inclusive, sustainable approach to design will normally result in better design outcomes."@en ;
+  natcurric:coversKeyStage nat:key-stage-3 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-design-and-technology ;
+  rdfs:label "KS3 Design and technology"@en .
+
+nat:subject-design-and-technology
+  a natcurric:Subject ;
+  natcurric:coversStrand nat:strand-design-and-technology-approaches-to-design-decisions-problem-framing-and-impact ,
+    nat:strand-design-and-technology-evaluative-and-critiquing-processes ,
+    nat:strand-design-and-technology-making-and-manufacturing-processes ,
+    nat:strand-design-and-technology-material-structures-and-systems ;
+  natcurric:hasAim nat:aim-design-and-technology-1c0c6ddb ,
+    nat:aim-design-and-technology-86ae9320 ,
+    nat:aim-design-and-technology-a1c198b4 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSubjectOf nat:subjectgroup-design-and-technology ;
+  natcurric:subjectRationale "Design and technology is a practical and creative subject in which pupils develop the capability to understand and shape the systems and products around them. Through designing and making products that respond to real-world needs, pupils develop a deep understanding of materials, processes, products and systems, and of how and why designed outcomes are created.\nPupils continually draw on and deepen their knowledge through practical designing and making, including investigating problems, exploring opportunities and developing solutions. They learn to translate ideas into functional outcomes, developing dexterity, confidence and practical capability through engagement with tools, materials, technologies and production processes. Through iterative cycles of exploring, developing, realising and critiquing ideas, they learn to make informed judgements, justify decisions and manage the compromises involved in design.\nThey learn how design decisions are shaped by values, user needs and available resources, and how designed outcomes can affect people, places and the planet. They use this understanding, together with their creativity and growing design and technology capability, to develop purposeful solutions to real-world challenges."@en ;
+  rdfs:label "Design and technology"@en .
+
+nat:subjectgroup-design-and-technology
+  a natcurric:SubjectGroup ;
+  natcurric:coversDiscipline nat:discipline-design-and-technology ;
+  natcurric:isSubjectGroupOf nat:national-curriculum ;
+  rdfs:label "Design and technology"@en .

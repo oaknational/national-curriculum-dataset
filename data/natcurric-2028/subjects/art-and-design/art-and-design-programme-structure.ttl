@@ -1,0 +1,182 @@
+@prefix natcurric: <https://nationalcurriculum.uk/def/natcurric/> .
+@prefix nat: <https://nationalcurriculum.uk/id/2028/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+# ================================================================================
+# Draft national curriculum in England (2028) - Art and design programme structure
+# ================================================================================
+
+<https://nationalcurriculum.uk/id/2028/art-and-design-programme-structure>
+  a owl:Ontology ;
+  dc:title "Draft national curriculum in England (2028) - Art and design programme structure"@en ;
+  dcterms:created "2026-11-30"^^xsd:date ;
+  dcterms:creator <https://www.gov.uk/government/organisations/department-for-education> ;
+  dcterms:description "Art and design programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isPartOf <https://nationalcurriculum.uk/id/dataset/2028/art-and-design-programme-structure> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:license <http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> ;
+  dcterms:modified "2026-11-30T14:07:37Z"^^xsd:dateTime ;
+  dcterms:rights "Crown copyright"@en ;
+  owl:imports <https://nationalcurriculum.uk/def/natcurric> ,
+    nat:art-and-design-knowledge-taxonomy ,
+    nat:curriculum ,
+    nat:temporal-structure ;
+  owl:versionIRI <https://nationalcurriculum.uk/id/2028/art-and-design-programme-structure/0.1.0> ;
+  owl:versionInfo "0.1.0" ;
+  rdfs:comment "Art and design programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  rdfs:label "Draft national curriculum in England (2028) - Art and design programme structure"@en .
+
+nat:aim-art-and-design-174c714b
+  a natcurric:Aim ;
+  natcurric:aimPosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "make observations, gather recordings and think creatively to develop ideas"@en .
+
+nat:aim-art-and-design-25dfbe5e
+  a natcurric:Aim ;
+  natcurric:aimPosition "5"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "discuss and contextualise their own work and that of others, sharing ideas, making connections and building on different viewpoints"@en .
+
+nat:aim-art-and-design-72700533
+  a natcurric:Aim ;
+  natcurric:aimPosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "engage with and analyse the work of a broad range of artists, craftspeople and designers from different contexts, past and present"@en .
+
+nat:aim-art-and-design-c07c7c69
+  a natcurric:Aim ;
+  natcurric:aimPosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "produce creative work, making purposeful choices of materials and techniques, reflecting on, adapting, and sharing their work"@en .
+
+nat:aim-art-and-design-c6877187
+  a natcurric:Aim ;
+  natcurric:aimPosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "develop confidence, adaptability, control and proficiency with a range of materials, techniques and processes, including in drawing, painting and sculpture"@en .
+
+nat:contentgroup-ks1-art-and-design-appreciation-and-analysis-abf00daf
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-discuss-where-and-why-works-of-art-craft-and-design-are-made-98456fb0 ,
+    nat:contentdescriptor-engage-with-the-work-of-a-broad-range-of-artists-38a85381 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-appreciation-and-analysis-abf00daf ;
+  natcurric:isContentGroupOf nat:scheme-ks1-art-and-design ;
+  rdfs:label "Art and design Key Stage 1 - Appreciation and analysis"@en .
+
+nat:contentgroup-ks1-art-and-design-developing-ideas-a78973ce
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-record-ideas-and-experiences-by-e83236d5 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-developing-ideas-a78973ce ;
+  natcurric:isContentGroupOf nat:scheme-ks1-art-and-design ;
+  rdfs:label "Art and design Key Stage 1 - Developing ideas"@en .
+
+nat:contentgroup-ks1-art-and-design-making-creative-work-717866a6
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-explore-a-range-of-techniques-and-processes-including-but-1b4d1160 ,
+    nat:contentdescriptor-explore-and-handle-a-range-of-2d-and-3d-materials-2d756bbc ,
+    nat:contentdescriptor-make-their-own-creative-work-and-share-their-ideas-c454fb86 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-making-creative-work-717866a6 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-art-and-design ;
+  rdfs:label "Art and design Key Stage 1 - Making creative work"@en .
+
+nat:contentgroup-ks2-art-and-design-appreciation-and-analysis-abf00daf
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-consider-purpose-audience-and-context-and-how-these-impact-b1d59741 ,
+    nat:contentdescriptor-engage-with-and-analyse-the-work-and-practices-of-a-broad-262e80fd ;
+  natcurric:includesStrandOrSubStrand nat:substrand-appreciation-and-analysis-abf00daf ;
+  natcurric:isContentGroupOf nat:scheme-ks2-art-and-design ;
+  rdfs:label "Art and design Key Stage 2 - Appreciation and analysis"@en .
+
+nat:contentgroup-ks2-art-and-design-developing-ideas-a78973ce
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-record-observations-and-review-test-and-refine-ideas-by-0bf9f0f6 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-developing-ideas-a78973ce ;
+  natcurric:isContentGroupOf nat:scheme-ks2-art-and-design ;
+  rdfs:label "Art and design Key Stage 2 - Developing ideas"@en .
+
+nat:contentgroup-ks2-art-and-design-making-creative-work-717866a6
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-develop-an-understanding-of-a-range-of-techniques-and-90d8cbd1 ,
+    nat:contentdescriptor-express-themselves-with-increasing-independence-and-control-d086aad1 ,
+    nat:contentdescriptor-manipulate-and-transform-materials-creatively-and-with-e0956106 ,
+    nat:contentdescriptor-reflect-and-adapt-throughout-the-making-process-identifying-051936b3 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-making-creative-work-717866a6 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-art-and-design ;
+  rdfs:label "Art and design Key Stage 2 - Making creative work"@en .
+
+nat:contentgroup-ks3-art-and-design-appreciation-and-analysis-abf00daf
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-analyse-respond-to-and-critique-the-work-practices-and-4554345a ,
+    nat:contentdescriptor-recognise-features-typical-of-a-range-of-traditional-modern-8a57c4f0 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-appreciation-and-analysis-abf00daf ;
+  natcurric:isContentGroupOf nat:scheme-ks3-art-and-design ;
+  rdfs:label "Art and design Key Stage 3 - Appreciation and analysis"@en .
+
+nat:contentgroup-ks3-art-and-design-developing-ideas-a78973ce
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-seek-out-and-record-subjects-or-ideas-that-inspire-further-f478a19e ,
+    nat:contentdescriptor-use-a-range-of-approaches-to-review-and-extend-their-e1153f33 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-developing-ideas-a78973ce ;
+  natcurric:isContentGroupOf nat:scheme-ks3-art-and-design ;
+  rdfs:label "Art and design Key Stage 3 - Developing ideas"@en .
+
+nat:contentgroup-ks3-art-and-design-making-creative-work-717866a6
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-produce-their-own-creative-work-realising-ideas-with-ff3d677f ,
+    nat:contentdescriptor-reflect-on-their-making-and-recognise-how-their-practice-is-0cfdd2e3 ,
+    nat:contentdescriptor-understand-and-experiment-with-a-range-of-2d-and-3d-845c5945 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-making-creative-work-717866a6 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-art-and-design ;
+  rdfs:label "Art and design Key Stage 3 - Making creative work"@en .
+
+nat:scheme-ks1-art-and-design
+  a natcurric:Scheme ;
+  dcterms:description "Pupils express themselves creatively and imaginatively. They explore a range of materials, techniques and processes, in disciplines including, but not limited to drawing, painting and sculpture. They learn how to observe, record and collect things that interest and inspire them. They apply their growing understanding of techniques, processes and materials to their own expressive and creative work, and learn to reflect on outcomes. In doing so, they develop their ability to conceptualise and communicate creatively. This learning is contextualised as pupils engage with the work of a broad range of artists, makers and designers, exploring how and why it was made."@en ;
+  natcurric:coversKeyStage nat:key-stage-1 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-art-and-design ;
+  rdfs:label "KS1 Art and design"@en .
+
+nat:scheme-ks2-art-and-design
+  a natcurric:Scheme ;
+  dcterms:description "Pupils explore and develop creative knowledge and skills. They experiment with the expressive potential of a range of materials, techniques and processes, in disciplines including, but not limited to, drawing, painting and sculpture. They develop increasing confidence and control. They use sketchbooks to gather, record, design and develop ideas, building observation skills, realising their ideas with increasing independence and reflecting on how their work is developing. Pupils analyse the work of a broad range of artists, makers and designers, exploring audience and purpose."@en ;
+  natcurric:coversKeyStage nat:key-stage-2 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-art-and-design ;
+  rdfs:label "KS2 Art and design"@en .
+
+nat:scheme-ks3-art-and-design
+  a natcurric:Scheme ;
+  dcterms:description "Pupils apply their knowledge and skill to express themselves creatively in their own making. They conceptualise and communicate their ideas, realising their intentions with increasing purpose and control. They learn to make informed choices as they develop proficiency with a range of materials, techniques and processes in disciplines including, but not limited to, drawing, painting, sculpture and digital media. They adapt their work, expanding their original intentions. Pupils research the work of a broad range of artists, makers, and designers, making links between others’ work and their own. They learn to evaluate and debate meaning, purpose and function, identifying the influence of context, including how disciplines and approaches have developed over time."@en ;
+  natcurric:coversKeyStage nat:key-stage-3 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-art-and-design ;
+  rdfs:label "KS3 Art and design"@en .
+
+nat:subject-art-and-design
+  a natcurric:Subject ;
+  natcurric:coversStrand nat:strand-art-and-design-appreciation-and-analysis ,
+    nat:strand-art-and-design-creative-practice ;
+  natcurric:hasAim nat:aim-art-and-design-174c714b ,
+    nat:aim-art-and-design-25dfbe5e ,
+    nat:aim-art-and-design-72700533 ,
+    nat:aim-art-and-design-c07c7c69 ,
+    nat:aim-art-and-design-c6877187 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSubjectOf nat:subjectgroup-art-and-design ;
+  natcurric:subjectRationale "Art and design education empowers pupils to engage with the world in imaginative ways. It develops creative and critical thinking, encouraging pupils to connect with and contribute to culture and community. Pupils explore with curiosity, communicate imaginatively and express their ideas through purposeful making. \n\nPupils build expressive and technical confidence, bringing their ideas to life with increasing control and independence. They observe and interpret their environment and experiences; gather inspiration and develop their ideas; and make their own work, taking creative risks while reflecting on and adapting their work to realise their intentions. Pupils engage with the purpose, impact and value of art, craft and design, exploring a broad range of work, and connecting that understanding to their own work.\n\nArt and design education ultimately focuses on the development of pupils’ own creative practice, inspired by what they learn and experience."@en ;
+  rdfs:label "Art and design"@en .
+
+nat:subjectgroup-art-and-design
+  a natcurric:SubjectGroup ;
+  natcurric:coversDiscipline nat:discipline-art-and-design ;
+  natcurric:isSubjectGroupOf nat:national-curriculum ;
+  rdfs:label "Art and design"@en .

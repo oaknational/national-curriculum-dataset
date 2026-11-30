@@ -1,0 +1,213 @@
+@prefix natcurric: <https://nationalcurriculum.uk/def/natcurric/> .
+@prefix nat: <https://nationalcurriculum.uk/id/2028/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+# ====================================================================================
+# Draft national curriculum in England (2028) - Food and nutrition programme structure
+# ====================================================================================
+
+<https://nationalcurriculum.uk/id/2028/food-and-nutrition-programme-structure>
+  a owl:Ontology ;
+  dc:title "Draft national curriculum in England (2028) - Food and nutrition programme structure"@en ;
+  dcterms:created "2026-11-30"^^xsd:date ;
+  dcterms:creator <https://www.gov.uk/government/organisations/department-for-education> ;
+  dcterms:description "Food and nutrition programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isPartOf <https://nationalcurriculum.uk/id/dataset/2028/food-and-nutrition-programme-structure> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:license <http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> ;
+  dcterms:modified "2026-11-30T14:07:37Z"^^xsd:dateTime ;
+  dcterms:rights "Crown copyright"@en ;
+  owl:imports <https://nationalcurriculum.uk/def/natcurric> ,
+    nat:curriculum ,
+    nat:design-and-technology-knowledge-taxonomy ,
+    nat:temporal-structure ;
+  owl:versionIRI <https://nationalcurriculum.uk/id/2028/food-and-nutrition-programme-structure/0.1.0> ;
+  owl:versionInfo "0.1.0" ;
+  rdfs:comment "Food and nutrition programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  rdfs:label "Draft national curriculum in England (2028) - Food and nutrition programme structure"@en .
+
+nat:aim-food-and-nutrition-054dcd06
+  a natcurric:Aim ;
+  natcurric:aimPosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "use creative thinking and practical food skills to successfully prepare and cook diverse dishes for different needs safely, applying nutrition, food science and hygiene principles while avoiding food waste"@en .
+
+nat:aim-food-and-nutrition-aa88ee07
+  a natcurric:Aim ;
+  natcurric:aimPosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "develop knowledge of healthy eating and nutrition science, alongside an understanding of the financial, ethical and sustainability dimensions of food in order to think critically to make informed, thoughtful choices about what they select, cook and eat"@en .
+
+nat:aim-food-and-nutrition-b3f1f488
+  a natcurric:Aim ;
+  natcurric:aimPosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "gain insight into the origins of food and how it is produced, including its environmental impact"@en .
+
+nat:aim-food-and-nutrition-c1bd6b71
+  a natcurric:Aim ;
+  natcurric:aimPosition "5"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "build confidence in reading, interpreting and communicating information about food, nutrition and health, enabling pupils to explain decisions, discuss outcomes using disciplinary vocabulary, and take part in informed discussions about diet, health and sustainability"@en .
+
+nat:aim-food-and-nutrition-de3e98d5
+  a natcurric:Aim ;
+  natcurric:aimPosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "strengthen knowledge, skills and confidence through practical application and real-world experiences, connecting food and nutrition learning to their everyday lives"@en .
+
+nat:contentgroup-ks1-food-and-nutrition-strand-design-and-technology-food-origins
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-know-that-food-and-drink-come-from-plants-fungi-or-animals-0b8e7803 ,
+    nat:contentdescriptor-know-that-food-must-be-changed-prepared-in-some-way-to-make-6fecad27 ;
+  natcurric:includesStrandOrSubStrand nat:strand-design-and-technology-food-origins ;
+  natcurric:isContentGroupOf nat:scheme-ks1-food-and-nutrition ;
+  rdfs:label "Food and nutrition Key Stage 1 - Food origins"@en .
+
+nat:contentgroup-ks1-food-and-nutrition-strand-design-and-technology-food-preparation-and-cooking
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-dispose-of-food-waste-and-recycle-food-and-drink-packaging-a3f6f34b ,
+    nat:contentdescriptor-get-ready-to-cook-by-following-good-hygiene-practices-and-c2c68481 ,
+    nat:contentdescriptor-identify-where-food-and-drinks-should-be-stored-so-they-are-7707ab31 ,
+    nat:contentdescriptor-read-and-follow-simple-recipes-and-with-support-plan-and-8287c38b ,
+    nat:contentdescriptor-talk-about-what-they-like-about-the-dishes-they-have-made-06fb67ed ,
+    nat:contentdescriptor-taste-and-describe-food-and-drinks-using-simple-sensory-44eece2c ;
+  natcurric:includesStrandOrSubStrand nat:strand-design-and-technology-food-preparation-and-cooking ;
+  natcurric:isContentGroupOf nat:scheme-ks1-food-and-nutrition ;
+  rdfs:label "Food and nutrition Key Stage 1 - Food preparation and cooking"@en .
+
+nat:contentgroup-ks1-food-and-nutrition-strand-design-and-technology-selecting-eating-and-drinking
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-know-that-people-eat-different-food-and-drink-depending-on-2d8248d0 ,
+    nat:contentdescriptor-know-that-people-need-a-variety-of-food-and-drink-to-live-670b6286 ,
+    nat:contentdescriptor-make-simple-food-and-drink-choices-that-help-us-grow-be-c90a2f31 ,
+    nat:contentdescriptor-understand-that-some-people-have-allergies-and-cannot-eat-1250195f ;
+  natcurric:includesStrandOrSubStrand nat:strand-design-and-technology-selecting-eating-and-drinking ;
+  natcurric:isContentGroupOf nat:scheme-ks1-food-and-nutrition ;
+  rdfs:label "Food and nutrition Key Stage 1 - Selecting, eating and drinking"@en .
+
+nat:contentgroup-ks2-food-and-nutrition-strand-design-and-technology-food-origins
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-explore-the-stages-food-goes-through-as-it-is-produced-b9a95513 ,
+    nat:contentdescriptor-explore-when-and-where-ingredients-are-produced-in-the-uk-07f98aec ,
+    nat:contentdescriptor-use-food-labels-to-make-informed-choices-about-where-food-8e6cb81d ;
+  natcurric:includesStrandOrSubStrand nat:strand-design-and-technology-food-origins ;
+  natcurric:isContentGroupOf nat:scheme-ks2-food-and-nutrition ;
+  rdfs:label "Food and nutrition Key Stage 2 - Food origins"@en .
+
+nat:contentgroup-ks2-food-and-nutrition-strand-design-and-technology-food-preparation-and-cooking
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-distinguish-between-edible-and-inedible-food-waste-to-c1076ac1 ,
+    nat:contentdescriptor-evaluate-dishes-suggesting-ways-they-could-be-modified-or-e1eb03bb ,
+    nat:contentdescriptor-explain-and-demonstrate-how-to-store-prepare-cook-and-taste-099156e3 ,
+    nat:contentdescriptor-explore-and-taste-a-range-of-food-and-drinks-expressing-4ef5ed57 ,
+    nat:contentdescriptor-know-that-food-can-spoil-and-decay-due-to-the-action-of-7d7220c2 ,
+    nat:contentdescriptor-plan-prepare-and-cook-with-guidance-affordable-healthier-009c1c8c ,
+    nat:contentdescriptor-understand-how-food-packaging-could-be-reduced-and-choose-c73559ed ,
+    nat:contentdescriptor-understand-the-use-of-storage-instructions-and-use-by-and-c4c2b729 ,
+    nat:contentdescriptor-use-a-range-of-equipment-and-food-skills-safely-with-49b1cc37 ;
+  natcurric:includesStrandOrSubStrand nat:strand-design-and-technology-food-preparation-and-cooking ;
+  natcurric:isContentGroupOf nat:scheme-ks2-food-and-nutrition ;
+  rdfs:label "Food and nutrition Key Stage 2 - Food preparation and cooking"@en .
+
+nat:contentgroup-ks2-food-and-nutrition-strand-design-and-technology-selecting-eating-and-drinking
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-explore-different-needs-and-eating-habits-and-how-these-9a074925 ,
+    nat:contentdescriptor-know-that-healthy-eating-and-drinking-and-active-lifestyles-3e9e34a5 ,
+    nat:contentdescriptor-know-that-some-people-are-allergic-to-or-intolerant-to-some-2afc7a60 ,
+    nat:contentdescriptor-understand-that-a-healthy-varied-diet-provides-the-energy-92c2687e ,
+    nat:contentdescriptor-use-and-apply-current-uk-healthy-eating-and-drinking-22ecf278 ;
+  natcurric:includesStrandOrSubStrand nat:strand-design-and-technology-selecting-eating-and-drinking ;
+  natcurric:isContentGroupOf nat:scheme-ks2-food-and-nutrition ;
+  rdfs:label "Food and nutrition Key Stage 2 - Selecting, eating and drinking"@en .
+
+nat:contentgroup-ks3-food-and-nutrition-strand-design-and-technology-food-origins
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-identify-the-factors-that-affect-local-and-global-food-82031ad4 ,
+    nat:contentdescriptor-trace-ingredient-origins-and-explain-why-people-choose-fdb01279 ,
+    nat:contentdescriptor-understand-how-food-is-produced-processed-and-sold-or-139d4d38 ;
+  natcurric:includesStrandOrSubStrand nat:strand-design-and-technology-food-origins ;
+  natcurric:isContentGroupOf nat:scheme-ks3-food-and-nutrition ;
+  rdfs:label "Food and nutrition Key Stage 3 - Food origins"@en .
+
+nat:contentgroup-ks3-food-and-nutrition-strand-design-and-technology-food-preparation-and-cooking
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-choose-store-prepare-and-cook-dishes-taste-food-and-perform-84a275ab ,
+    nat:contentdescriptor-evaluate-interpret-results-make-judgements-and-suggest-5604c553 ,
+    nat:contentdescriptor-explore-the-sensory-properties-of-different-food-and-drink-1a9b0efd ,
+    nat:contentdescriptor-make-cost-conscious-food-and-drink-choices-that-are-6cda7c52 ,
+    nat:contentdescriptor-plan-meals-and-use-portion-size-guidance-to-buy-and-cook-dad2032a ,
+    nat:contentdescriptor-plan-prepare-and-cook-a-broad-range-of-dishes-that-are-b45d0abf ,
+    nat:contentdescriptor-understand-and-use-storage-instructions-and-date-labels-4d0293a6 ,
+    nat:contentdescriptor-understand-how-to-use-food-waste-and-recycling-bins-49992e00 ,
+    nat:contentdescriptor-understand-the-causes-of-food-poisoning-and-explain-how-e369a3da ,
+    nat:contentdescriptor-use-a-broad-range-of-equipment-food-skills-techniques-and-19f042eb ,
+    nat:contentdescriptor-use-creative-decision-making-and-food-science-to-follow-065fe1ea ;
+  natcurric:includesStrandOrSubStrand nat:strand-design-and-technology-food-preparation-and-cooking ;
+  natcurric:isContentGroupOf nat:scheme-ks3-food-and-nutrition ;
+  rdfs:label "Food and nutrition Key Stage 3 - Food preparation and cooking"@en .
+
+nat:contentgroup-ks3-food-and-nutrition-strand-design-and-technology-selecting-eating-and-drinking
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-apply-current-healthy-eating-and-drinking-guidelines-and-5c5763d1 ,
+    nat:contentdescriptor-explain-the-sources-and-functions-of-energy-macronutrients-7652425a ,
+    nat:contentdescriptor-explore-factors-affecting-food-choice-f5db8d21 ,
+    nat:contentdescriptor-explore-nutritional-needs-and-recommendations-at-different-26cf6169 ,
+    nat:contentdescriptor-find-understand-and-use-reliable-evidence-based-information-e68e7690 ,
+    nat:contentdescriptor-identify-food-and-drink-that-can-cause-allergic-reactions-6f408342 ,
+    nat:contentdescriptor-understand-and-explain-that-healthy-dietary-patterns-4054ce71 ;
+  natcurric:includesStrandOrSubStrand nat:strand-design-and-technology-selecting-eating-and-drinking ;
+  natcurric:isContentGroupOf nat:scheme-ks3-food-and-nutrition ;
+  rdfs:label "Food and nutrition Key Stage 3 - Selecting, eating and drinking"@en .
+
+nat:scheme-ks1-food-and-nutrition
+  a natcurric:Scheme ;
+  dcterms:description "Pupils learn that food and drink are essential for life, begin making simple healthy choices, and understand that some people have allergies. They explore where food comes from and learn basic hygiene routines. They taste and describe foods, start following simple recipes with support, and develop early food skills safely while learning to minimise waste."@en ;
+  natcurric:coversKeyStage nat:key-stage-1 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-food-and-nutrition ;
+  rdfs:label "KS1 Food and nutrition"@en .
+
+nat:scheme-ks2-food-and-nutrition
+  a natcurric:Scheme ;
+  dcterms:description "Pupils apply healthy eating guidance, use simple food labels, and understand that diet and activity support well-being. They explore where food is produced, how it is processed, and how sustainability and seasonality influence choices. They develop a wider range of food skills, prepare predominantly savoury dishes, work hygienically, learn basic food science, and begin planning affordable, healthier and more sustainable meals."@en ;
+  natcurric:coversKeyStage nat:key-stage-2 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-food-and-nutrition ;
+  rdfs:label "KS2 Food and nutrition"@en .
+
+nat:scheme-ks3-food-and-nutrition
+  a natcurric:Scheme ;
+  dcterms:description "Pupils plan, select and cook a broad range of predominantly savoury dishes that are affordable, healthier and more sustainable and reflect the variety of food found in their communities and wider society, with increasing independence. They apply nutrition science, consider dietary needs and food labelling, and explore food provenance, production and environmental impacts. They use advanced food skills and equipment safely, understand food hygiene principles including preventing bacterial growth, apply food science knowledge, evaluate outcomes, and make informed, evidence‑based food decisions."@en ;
+  natcurric:coversKeyStage nat:key-stage-3 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-food-and-nutrition ;
+  rdfs:label "KS3 Food and nutrition"@en .
+
+nat:subject-food-and-nutrition
+  a natcurric:Subject ;
+  natcurric:coversStrand nat:strand-design-and-technology-food-origins ,
+    nat:strand-design-and-technology-food-preparation-and-cooking ,
+    nat:strand-design-and-technology-selecting-eating-and-drinking ;
+  natcurric:hasAim nat:aim-food-and-nutrition-054dcd06 ,
+    nat:aim-food-and-nutrition-aa88ee07 ,
+    nat:aim-food-and-nutrition-b3f1f488 ,
+    nat:aim-food-and-nutrition-c1bd6b71 ,
+    nat:aim-food-and-nutrition-de3e98d5 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSubjectOf nat:subjectgroup-design-and-technology ;
+  natcurric:subjectRationale "Food and nutrition is an enriching, practical and creative subject that equips pupils with the knowledge and skills to plan, select, cook and eat in affordable, healthier, safer and more sustainable ways, which will stay with them for life.\nPupils develop practical food skills, apply knowledge of ingredients and food science, and learn to taste, test, evaluate and solve problems.\nThrough practical experiences and everyday examples, pupils learn to make informed, thoughtful decisions about food and drink. They also explore where food comes from, how it is produced, and how food connects people, provides enjoyment, supports well-being and offers opportunities for future study or careers."@en ;
+  rdfs:label "Food and nutrition"@en .
+
+nat:subjectgroup-design-and-technology
+  a natcurric:SubjectGroup ;
+  natcurric:coversDiscipline nat:discipline-design-and-technology ;
+  natcurric:isSubjectGroupOf nat:national-curriculum ;
+  rdfs:label "Design and technology"@en .

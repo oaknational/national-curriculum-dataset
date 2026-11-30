@@ -1,0 +1,2081 @@
+@prefix natcurric: <https://nationalcurriculum.uk/def/natcurric/> .
+@prefix nat: <https://nationalcurriculum.uk/id/2028/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+# ======================================================================================
+# Draft national curriculum in England (2028) - Design and technology knowledge taxonomy
+# ======================================================================================
+
+<https://nationalcurriculum.uk/id/2028/design-and-technology-knowledge-taxonomy>
+  a owl:Ontology ;
+  dc:title "Draft national curriculum in England (2028) - Design and technology knowledge taxonomy"@en ;
+  dcterms:created "2026-11-30"^^xsd:date ;
+  dcterms:creator <https://www.gov.uk/government/organisations/department-for-education> ;
+  dcterms:description "Design and technology knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isPartOf <https://nationalcurriculum.uk/id/dataset/2028/design-and-technology-knowledge-taxonomy> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:license <http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> ;
+  dcterms:modified "2026-11-30T14:07:37Z"^^xsd:dateTime ;
+  dcterms:rights "Crown copyright"@en ;
+  owl:imports <https://nationalcurriculum.uk/def/natcurric> ;
+  owl:versionIRI <https://nationalcurriculum.uk/id/2028/design-and-technology-knowledge-taxonomy/0.1.0> ;
+  owl:versionInfo "0.1.0" ;
+  rdfs:comment "Design and technology knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  rdfs:label "Draft national curriculum in England (2028) - Design and technology knowledge taxonomy"@en .
+
+nat:contentdescriptor-apply-current-healthy-eating-and-drinking-guidelines-and-5c5763d1
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-0d8b4c76 ;
+  skos:broader nat:strand-design-and-technology-selecting-eating-and-drinking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "apply current healthy eating and drinking guidelines, and use portion size guidance, food labels and other evidence-based information, when planning for themselves and others, and when selecting, cooking, eating and drinking, as well as considering different diet-related health conditions"@en .
+
+nat:contentdescriptor-apply-finishing-techniques-to-improve-appearance-and-6ed4e522
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-making-and-manufacturing-processes ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "apply finishing techniques to improve appearance and performance"@en .
+
+nat:contentdescriptor-apply-making-processes-for-functional-sustainable-and-d3ff3a1d
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-making-and-manufacturing-processes ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "apply making processes for functional, sustainable and aesthetic outcomes, using templates, jigs and guides to improve consistency"@en .
+
+nat:contentdescriptor-balance-competing-demands-and-constraints-including-cost-264892af
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-6e4992db ;
+  skos:broader nat:strand-design-and-technology-approaches-to-design-decisions-problem-framing-and-impact ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "balance competing demands and constraints, including cost and affordability, making inclusive, responsible and transparent design decisions and actions"@en .
+
+nat:contentdescriptor-choose-store-prepare-and-cook-dishes-taste-food-and-perform-84a275ab
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-2d224d05 ;
+  skos:broader nat:strand-design-and-technology-food-preparation-and-cooking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "choose, store, prepare and cook dishes, taste food, and perform scientific investigations hygienically to minimise contamination, food poisoning and allergic reactions"@en .
+
+nat:contentdescriptor-collect-and-organise-relevant-information-from-familiar-and-cf0d531f
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-ac5efd26 ;
+  skos:broader nat:strand-design-and-technology-approaches-to-design-decisions-problem-framing-and-impact ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "collect and organise relevant information from familiar and unfamiliar sources about users and their needs, functions and constraints, to inform emerging design criteria"@en .
+
+nat:contentdescriptor-communicate-ideas-using-annotated-sketches-detailed-plans-847c84a5
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-approaches-to-design-decisions-problem-framing-and-impact ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "communicate ideas using annotated sketches, detailed plans, 3D modelling, and presentations"@en .
+
+nat:contentdescriptor-communicate-their-designs-through-talking-drawing-making-805abf9c
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-dcde4036 ;
+  skos:broader nat:strand-design-and-technology-approaches-to-design-decisions-problem-framing-and-impact ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "communicate their designs through talking, drawing, making, and simple physical and digital techniques appropriate to the design context"@en .
+
+nat:contentdescriptor-discuss-the-strengths-and-weaknesses-of-existing-products-48f21462
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-evaluative-and-critiquing-processes ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "discuss the strengths and weaknesses of existing products and the designs of others, listening to others’ views and sharing their own opinions"@en .
+
+nat:contentdescriptor-discuss-the-strengths-and-weaknesses-of-their-own-ideas-and-57737722
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-evaluative-and-critiquing-processes ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "discuss the strengths and weaknesses of their own ideas and prototypes, making simple changes to improve their designs"@en .
+
+nat:contentdescriptor-dispose-of-food-waste-and-recycle-food-and-drink-packaging-a3f6f34b
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-f99f7b5d ;
+  skos:broader nat:strand-design-and-technology-food-preparation-and-cooking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "dispose of food waste and recycle food and drink packaging appropriately, with support"@en .
+
+nat:contentdescriptor-distinguish-between-edible-and-inedible-food-waste-to-c1076ac1
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-8d2a9c6c ;
+  skos:broader nat:strand-design-and-technology-food-preparation-and-cooking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "distinguish between edible and inedible food waste to minimise the amount of food waste produced and independently use food waste bins"@en .
+
+nat:contentdescriptor-draw-inspiration-from-familiar-objects-situations-and-cdf8df68
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-5e7b31a1 ;
+  skos:broader nat:strand-design-and-technology-approaches-to-design-decisions-problem-framing-and-impact ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "draw inspiration from familiar objects, situations and settings in the natural and made world around them, to generate possibilities for what they could make"@en .
+
+nat:contentdescriptor-evaluate-dishes-suggesting-ways-they-could-be-modified-or-e1eb03bb
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-food-preparation-and-cooking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "evaluate dishes suggesting ways they could be modified or improved"@en .
+
+nat:contentdescriptor-evaluate-interpret-results-make-judgements-and-suggest-5604c553
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-04bb685a ;
+  skos:broader nat:strand-design-and-technology-food-preparation-and-cooking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "evaluate, interpret results, make judgements and suggest improvements to meals and dishes and ways of working"@en .
+
+nat:contentdescriptor-evaluate-their-work-against-criteria-and-suggest-what-they-bd1b5208
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-evaluative-and-critiquing-processes ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "evaluate their work against criteria and suggest what they like or would change"@en .
+
+nat:contentdescriptor-explain-and-demonstrate-how-to-store-prepare-cook-and-taste-099156e3
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-food-preparation-and-cooking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "explain and demonstrate how to store, prepare, cook and taste food hygienically to minimise the risk of contamination, food poisoning or an allergic reaction"@en .
+
+nat:contentdescriptor-explain-how-well-existing-products-and-others-designs-work-6386c670
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-0a1a7097 ;
+  skos:broader nat:strand-design-and-technology-evaluative-and-critiquing-processes ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "explain how well existing products and others’ designs work, or not, in relation to their intended purpose"@en .
+
+nat:contentdescriptor-explain-how-well-their-own-ideas-and-prototypes-work-in-0e3ed9c3
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-evaluative-and-critiquing-processes ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "explain how well their own ideas and prototypes work in relation to their intended purpose, reflecting on design choices"@en .
+
+nat:contentdescriptor-explain-the-sources-and-functions-of-energy-macronutrients-7652425a
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-selecting-eating-and-drinking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "explain the sources and functions of energy, macronutrients, micronutrients and fibre, and understand the balance between energy intake and expenditure"@en .
+
+nat:contentdescriptor-explore-and-taste-a-range-of-food-and-drinks-expressing-4ef5ed57
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-food-preparation-and-cooking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "explore and taste a range of food and drinks, expressing opinions and preferences using increasingly descriptive sensory vocabulary"@en .
+
+nat:contentdescriptor-explore-different-needs-and-eating-habits-and-how-these-9a074925
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-0ce7f7fa ,
+    nat:guidance-c0e48d8d ;
+  skos:broader nat:strand-design-and-technology-selecting-eating-and-drinking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "explore different needs and eating habits, and how these influence what we eat"@en .
+
+nat:contentdescriptor-explore-factors-affecting-food-choice-f5db8d21
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-a6f3de7f ;
+  skos:broader nat:strand-design-and-technology-selecting-eating-and-drinking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "explore factors affecting food choice"@en .
+
+nat:contentdescriptor-explore-how-design-decisions-can-have-a-positive-and-bb48b18a
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-c09ff288 ;
+  skos:broader nat:strand-design-and-technology-approaches-to-design-decisions-problem-framing-and-impact ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "explore how design decisions can have a positive and negative impact on the environment"@en .
+
+nat:contentdescriptor-explore-nutritional-needs-and-recommendations-at-different-26cf6169
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-selecting-eating-and-drinking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "explore nutritional needs and recommendations at different life stages and apply these when planning diets and making meals and dishes"@en .
+
+nat:contentdescriptor-explore-the-sensory-properties-of-different-food-and-drink-1a9b0efd
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-food-preparation-and-cooking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "explore the sensory properties of different food and drink and use precise sensory vocabulary to describe, compare and evaluate them"@en .
+
+nat:contentdescriptor-explore-the-stages-food-goes-through-as-it-is-produced-b9a95513
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-7944e0ee ;
+  skos:broader nat:strand-design-and-technology-food-origins ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "explore the stages food goes through as it is produced, processed, sold or distributed so it is edible and safe to eat"@en .
+
+nat:contentdescriptor-explore-when-and-where-ingredients-are-produced-in-the-uk-07f98aec
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-5db28a05 ;
+  skos:broader nat:strand-design-and-technology-food-origins ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "explore when and where ingredients are produced in the UK and globally and how climate, weather, seasons and other conditions affect this"@en .
+
+nat:contentdescriptor-find-understand-and-use-reliable-evidence-based-information-e68e7690
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-ab914a5a ;
+  skos:broader nat:strand-design-and-technology-selecting-eating-and-drinking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "find, understand and use reliable, evidence-based information around food to make healthier and more sustainable choices"@en .
+
+nat:contentdescriptor-get-ready-to-cook-by-following-good-hygiene-practices-and-c2c68481
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-c3f35f8a ;
+  skos:broader nat:strand-design-and-technology-food-preparation-and-cooking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "get ready to cook by following good hygiene practices and, with help, prepare, taste and make food hygienically"@en .
+
+nat:contentdescriptor-how-inputs-processes-and-outputs-work-together-so-that-6e3c9739
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-172d44b1 ;
+  skos:broader nat:strand-design-and-technology-material-structures-and-systems ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how inputs, processes and outputs work together so that control systems carry out intended functions"@en .
+
+nat:contentdescriptor-how-material-combinations-and-modifications-influence-9ba1a429
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-fec5b83a ;
+  skos:broader nat:strand-design-and-technology-material-structures-and-systems ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how material combinations and modifications influence appearance and performance"@en .
+
+nat:contentdescriptor-how-material-combinations-and-modifications-influence-the-65f55332
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-836a867c ;
+  skos:broader nat:strand-design-and-technology-material-structures-and-systems ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how material combinations and modifications influence the technical performance"@en .
+
+nat:contentdescriptor-how-materials-behave-in-different-situations-and-contexts-07d7236d
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-157b2ecc ;
+  skos:broader nat:strand-design-and-technology-material-structures-and-systems ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how materials behave in different situations and contexts, and how functionality and performance are influenced by more technical properties"@en .
+
+nat:contentdescriptor-how-materials-impact-the-natural-and-made-world-including-384306c8
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-64f5bd43 ;
+  skos:broader nat:strand-design-and-technology-material-structures-and-systems ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how materials impact the natural and made world, including how they are used, reused, recycled or disposed of"@en .
+
+nat:contentdescriptor-how-parts-work-together-in-a-control-system-and-can-be-edb13898
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-d61bbfb4 ;
+  skos:broader nat:strand-design-and-technology-material-structures-and-systems ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how parts work together in a control system, and can be adjusted, to achieve intended outcomes using inputs, processes, outputs and feedback"@en .
+
+nat:contentdescriptor-how-responsible-material-selection-and-understanding-1fef628c
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-30338964 ;
+  skos:broader nat:strand-design-and-technology-material-structures-and-systems ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how responsible material selection and understanding resource lifecycles, including whether resources are renewable, sustainably sourced, reused, recycled or disposed of responsibly, can have positive or negative impacts"@en .
+
+nat:contentdescriptor-how-shape-form-and-reinforcement-influence-the-strength-3865bc41
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-0c3e4436 ;
+  skos:broader nat:strand-design-and-technology-material-structures-and-systems ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how shape, form and reinforcement influence the strength, stability and performance of materials and products under load"@en .
+
+nat:contentdescriptor-how-shapes-and-their-arrangements-help-a-structure-stand-5fa39244
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-2a3a388b ;
+  skos:broader nat:strand-design-and-technology-material-structures-and-systems ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how shapes and their arrangements help a structure stand, stay stable and carry its own weight"@en .
+
+nat:contentdescriptor-how-structural-forms-and-arrangements-affect-stability-e1384c45
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-c014e397 ;
+  skos:broader nat:strand-design-and-technology-material-structures-and-systems ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how structural forms and arrangements affect stability, strength and the way a structure resists forces"@en .
+
+nat:contentdescriptor-how-the-properties-and-behaviour-of-materials-affect-how-ad3c1a1f
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-58b61327 ;
+  skos:broader nat:strand-design-and-technology-material-structures-and-systems ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how the properties and behaviour of materials affect how products function"@en .
+
+nat:contentdescriptor-identify-and-make-simple-improvements-in-response-to-f4bd50eb
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-c2af2aaa ;
+  skos:broader nat:strand-design-and-technology-approaches-to-design-decisions-problem-framing-and-impact ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "identify and make simple improvements in response to feedback and use and reuse materials and components responsibly to reduce waste"@en .
+
+nat:contentdescriptor-identify-criteria-describing-what-a-design-should-be-like-bc9faffd
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-5667cdbf ;
+  skos:broader nat:strand-design-and-technology-approaches-to-design-decisions-problem-framing-and-impact ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "identify criteria describing what a design should be like and do, its purpose and who it is for"@en .
+
+nat:contentdescriptor-identify-design-problems-and-opportunities-in-products-969a2b15
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-approaches-to-design-decisions-problem-framing-and-impact ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "identify design problems and opportunities in products, everyday needs and situations"@en .
+
+nat:contentdescriptor-identify-food-and-drink-that-can-cause-allergic-reactions-6f408342
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-selecting-eating-and-drinking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "identify food and drink that can cause allergic reactions or intolerances, and plan diets and make meals and dishes for themselves and others that are safe"@en .
+
+nat:contentdescriptor-identify-the-factors-that-affect-local-and-global-food-82031ad4
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-food-origins ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "identify the factors that affect local and global food availability, including geography, weather, climate, seasonality and human and natural disruptions"@en .
+
+nat:contentdescriptor-identify-what-a-design-should-be-like-and-do-its-purpose-7a86e4a5
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-approaches-to-design-decisions-problem-framing-and-impact ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "identify what a design should be like and do, its purpose and who it is for"@en .
+
+nat:contentdescriptor-identify-where-food-and-drinks-should-be-stored-so-they-are-7707ab31
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-food-preparation-and-cooking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "identify where food and drinks should be stored so they are safe to eat and at their best and understand that good food hygiene practices underpin all practical food activities"@en .
+
+nat:contentdescriptor-investigate-analyse-and-reframe-complex-design-problems-and-33348ae0
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-3e84a5d9 ;
+  skos:broader nat:strand-design-and-technology-approaches-to-design-decisions-problem-framing-and-impact ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "investigate, analyse and reframe complex design problems and opportunities, identifying essential and desirable criteria, weighing competing demands, challenging assumptions and considering how design decisions affect different users"@en .
+
+nat:contentdescriptor-investigate-interpret-and-frame-design-problems-and-67b6596d
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-a1231a9e ;
+  skos:broader nat:strand-design-and-technology-approaches-to-design-decisions-problem-framing-and-impact ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "investigate, interpret and frame design problems and opportunities considering users’ needs, preferences, contexts and purposes, and how design choices may include or exclude different users"@en .
+
+nat:contentdescriptor-know-that-food-and-drink-come-from-plants-fungi-or-animals-0b8e7803
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-food-origins ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "know that food and drink come from plants, fungi or animals; that some plants and fungi are poisonous and cannot be eaten; and that food is grown, reared or caught, with some food being seasonal"@en .
+
+nat:contentdescriptor-know-that-food-can-spoil-and-decay-due-to-the-action-of-7d7220c2
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-food-preparation-and-cooking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "know that food can spoil and decay due to the action of microorganisms, insects and other pests and can become unsafe to eat"@en .
+
+nat:contentdescriptor-know-that-food-must-be-changed-prepared-in-some-way-to-make-6fecad27
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-4f766026 ;
+  skos:broader nat:strand-design-and-technology-food-origins ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "know that food must be changed (prepared) in some way to make it safe and ready to eat"@en .
+
+nat:contentdescriptor-know-that-healthy-eating-and-drinking-and-active-lifestyles-3e9e34a5
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-14f0b249 ;
+  skos:broader nat:strand-design-and-technology-selecting-eating-and-drinking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "know that healthy eating and drinking, and active lifestyles can support overall well-being and help reduce the risk of health problems"@en .
+
+nat:contentdescriptor-know-that-people-eat-different-food-and-drink-depending-on-2d8248d0
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-16f5b0c8 ;
+  skos:broader nat:strand-design-and-technology-selecting-eating-and-drinking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "know that people eat different food and drink depending on their preferences"@en .
+
+nat:contentdescriptor-know-that-people-need-a-variety-of-food-and-drink-to-live-670b6286
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-429d328f ;
+  skos:broader nat:strand-design-and-technology-selecting-eating-and-drinking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "know that people need a variety of food and drink to live"@en .
+
+nat:contentdescriptor-know-that-some-people-are-allergic-to-or-intolerant-to-some-2afc7a60
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-selecting-eating-and-drinking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "know that some people are allergic to or intolerant to some food and drink and give examples, and develop an understanding of food allergies beyond eating, including the wider environmental risks they may pose to some people"@en .
+
+nat:contentdescriptor-make-cost-conscious-food-and-drink-choices-that-are-6cda7c52
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-ebf5e684 ;
+  skos:broader nat:strand-design-and-technology-food-preparation-and-cooking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "make cost-conscious food and drink choices that are informed, healthy, and more sustainable"@en .
+
+nat:contentdescriptor-make-simple-food-and-drink-choices-that-help-us-grow-be-c90a2f31
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-9f1e6ba4 ;
+  skos:broader nat:strand-design-and-technology-selecting-eating-and-drinking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "make simple food and drink choices that help us grow, be active and stay healthy"@en .
+
+nat:contentdescriptor-manage-risk-tolerances-and-quality-throughout-practical-56408018
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-making-and-manufacturing-processes ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "manage risk, tolerances and quality throughout practical work, adjusting processes in response to testing, accuracy measures and quality control requirements"@en .
+
+nat:contentdescriptor-plan-and-carry-out-research-applying-the-findings-in-e4f01c3b
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-approaches-to-design-decisions-problem-framing-and-impact ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "plan and carry out research, applying the findings in producing design specifications by synthesising user, technical and contextual information"@en .
+
+nat:contentdescriptor-plan-meals-and-use-portion-size-guidance-to-buy-and-cook-dad2032a
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-c99bbdc2 ;
+  skos:broader nat:strand-design-and-technology-food-preparation-and-cooking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "plan meals and use portion size guidance to buy and cook only what is needed and use leftovers safely to reduce food waste"@en .
+
+nat:contentdescriptor-plan-prepare-and-cook-a-broad-range-of-dishes-that-are-b45d0abf
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-70818a0b ;
+  skos:broader nat:strand-design-and-technology-food-preparation-and-cooking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "plan, prepare and cook a broad range of dishes that are affordable, healthier and predominantly savoury and reflect the variety of food found in their communities and wider society."@en .
+
+nat:contentdescriptor-plan-prepare-and-cook-with-guidance-affordable-healthier-009c1c8c
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-c89dc276 ;
+  skos:broader nat:strand-design-and-technology-food-preparation-and-cooking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "plan, prepare and cook, with guidance, affordable, healthier and predominantly savoury dishes, progressing to recipes using heat"@en .
+
+nat:contentdescriptor-plan-select-and-carry-out-making-processes-using-tools-673634f2
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-making-and-manufacturing-processes ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "plan, select and carry out making processes using tools, equipment and materials appropriate to the identified user requirements and the scale of production"@en .
+
+nat:contentdescriptor-read-and-follow-simple-recipes-and-with-support-plan-and-8287c38b
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-ae15b3bb ;
+  skos:broader nat:strand-design-and-technology-food-preparation-and-cooking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-arranging-and-presenting-38b1739d ,
+    nat:subcontentdescriptor-cutting-snipping-and-cutting-out-b1e4afdf ,
+    nat:subcontentdescriptor-mixing-mashing-pouring-spooning-and-spreading-79bb9904 ,
+    nat:subcontentdescriptor-peeling-and-grating-f515b80e ,
+    nat:subcontentdescriptor-shaping-layering-and-threading-dbae44ef ,
+    nat:subcontentdescriptor-weighing-and-measuring-4820e8ba ;
+  skos:prefLabel "read and follow simple recipes and, with support, plan and make healthier, predominantly savoury dishes using basic equipment and food skills safely including:"@en .
+
+nat:contentdescriptor-recognise-when-something-has-been-made-successfully-c095a7d2
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-making-and-manufacturing-processes ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "recognise when something has been made successfully"@en .
+
+nat:contentdescriptor-refine-and-improve-their-ideas-through-iterative-cycles-of-56bdad85
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-approaches-to-design-decisions-problem-framing-and-impact ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "refine and improve their ideas through iterative cycles of exploring, developing and critiquing, informed by multiple sources of feedback leading to a variety of possible design outcomes"@en .
+
+nat:contentdescriptor-refine-their-ideas-by-making-changes-in-response-to-simple-6038cd2c
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-1a9dfc16 ;
+  skos:broader nat:strand-design-and-technology-approaches-to-design-decisions-problem-framing-and-impact ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "refine their ideas by making changes in response to simple feedback, criteria or contextual requirements, recognising that ideas can be improved to better meet intended purposes"@en .
+
+nat:contentdescriptor-select-and-apply-a-range-of-ideation-strategies-d7fc817d
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-d58440db ;
+  skos:broader nat:strand-design-and-technology-approaches-to-design-decisions-problem-framing-and-impact ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "select and apply a range of ideation strategies purposefully in generating ideas, understanding how these different strategies shape ideas"@en .
+
+nat:contentdescriptor-select-and-use-appropriate-tools-and-equipment-for-working-c8d46fac
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-making-and-manufacturing-processes ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "select and use appropriate tools and equipment for working and shaping materials with accuracy"@en .
+
+nat:contentdescriptor-select-and-use-hand-machine-and-digital-manufacturing-tools-8c1c0a52
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-0193b847 ;
+  skos:broader nat:strand-design-and-technology-making-and-manufacturing-processes ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "select and use hand, machine and digital manufacturing tools appropriate to the task"@en .
+
+nat:contentdescriptor-select-and-use-tools-and-materials-safely-to-make-c9706c1a
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-making-and-manufacturing-processes ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "select and use tools and materials safely to make prototypes, following simple making sequences"@en .
+
+nat:contentdescriptor-select-shape-and-finish-materials-for-the-desired-b198e80e
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-making-and-manufacturing-processes ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "select, shape and finish materials for the desired performance outcomes"@en .
+
+nat:contentdescriptor-sequence-making-procedures-for-optimal-production-of-their-827aa2d7
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-03b7fc94 ;
+  skos:broader nat:strand-design-and-technology-making-and-manufacturing-processes ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "sequence making procedures for optimal production of their design"@en .
+
+nat:contentdescriptor-shape-materials-by-cutting-joining-applying-and-finishing-4b353a44
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-making-and-manufacturing-processes ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "shape materials by cutting, joining, applying and finishing"@en .
+
+nat:contentdescriptor-strengthen-and-stabilise-their-designs-7d3e002b
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-making-and-manufacturing-processes ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "strengthen and stabilise their designs"@en .
+
+nat:contentdescriptor-suggest-adaptations-to-refine-their-early-ideas-a0a25008
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-approaches-to-design-decisions-problem-framing-and-impact ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "suggest adaptations to refine their early ideas"@en .
+
+nat:contentdescriptor-suggest-simple-adaptations-that-make-designs-fair-and-c5cd8ef2
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-30fc6762 ;
+  skos:broader nat:strand-design-and-technology-approaches-to-design-decisions-problem-framing-and-impact ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "suggest simple adaptations that make designs fair and suitable for different people"@en .
+
+nat:contentdescriptor-take-sustainable-approaches-to-design-considering-positive-ca8ed62d
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-31e3bf5a ;
+  skos:broader nat:strand-design-and-technology-approaches-to-design-decisions-problem-framing-and-impact ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "take sustainable approaches to design, considering positive and negative societal and environmental impacts"@en .
+
+nat:contentdescriptor-talk-about-what-they-like-about-the-dishes-they-have-made-06fb67ed
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-food-preparation-and-cooking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "talk about what they like about the dishes they have made and how they might improve them"@en .
+
+nat:contentdescriptor-taste-and-describe-food-and-drinks-using-simple-sensory-44eece2c
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-food-preparation-and-cooking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "taste and describe food and drinks using simple sensory words and talk about personal preferences"@en .
+
+nat:contentdescriptor-test-evaluate-and-critique-their-own-ideas-and-prototypes-070adacb
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-evaluative-and-critiquing-processes ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "test, evaluate and critique their own ideas and prototypes against essential and desirable criteria, making inclusive and well-reasoned judgements"@en .
+
+nat:contentdescriptor-the-origins-of-materials-understanding-that-resources-are-fc10758e
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-c9959fe2 ;
+  skos:broader nat:strand-design-and-technology-material-structures-and-systems ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the origins of materials, understanding that resources are finite and their use can positively or negatively affect both the natural and made world"@en .
+
+nat:contentdescriptor-the-physical-properties-of-materials-and-the-way-materials-b7da2b8c
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-62fd8c07 ;
+  skos:broader nat:strand-design-and-technology-material-structures-and-systems ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the physical properties of materials and the way materials feel and behave when they are used"@en .
+
+nat:contentdescriptor-trace-ingredient-origins-and-explain-why-people-choose-fdb01279
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-7b9cace0 ;
+  skos:broader nat:strand-design-and-technology-food-origins ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "trace ingredient origins and explain why people choose different foods, applying this when planning and making meals and dishes"@en .
+
+nat:contentdescriptor-understand-and-explain-that-healthy-dietary-patterns-4054ce71
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-b25e81fa ;
+  skos:broader nat:strand-design-and-technology-selecting-eating-and-drinking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "understand and explain that healthy dietary patterns, including hydration, and active lifestyles can support overall well-being and help reduce the risk of health problems"@en .
+
+nat:contentdescriptor-understand-and-use-storage-instructions-and-date-labels-4d0293a6
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-food-preparation-and-cooking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "understand and use storage instructions and date labels when storing and using food and drink"@en .
+
+nat:contentdescriptor-understand-how-food-is-produced-processed-and-sold-or-139d4d38
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-17dc752c ,
+    nat:guidance-d75f7691 ;
+  skos:broader nat:strand-design-and-technology-food-origins ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "understand how food is produced, processed and sold or distributed at different scales, recognising that processing can improve safety, shelf life and convenience and can affect nutritional quality, and understand how production, processing and distribution choices can support healthier and more sustainable food choices"@en .
+
+nat:contentdescriptor-understand-how-food-packaging-could-be-reduced-and-choose-c73559ed
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-a983524c ;
+  skos:broader nat:strand-design-and-technology-food-preparation-and-cooking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "understand how food packaging could be reduced and choose the appropriate way to recycle food packaging independently"@en .
+
+nat:contentdescriptor-understand-how-to-use-food-waste-and-recycling-bins-49992e00
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-food-preparation-and-cooking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "understand how to use food waste and recycling bins independently, while minimising food packaging waste and reusing packaging where appropriate"@en .
+
+nat:contentdescriptor-understand-that-a-healthy-varied-diet-provides-the-energy-92c2687e
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-selecting-eating-and-drinking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "understand that a healthy, varied diet provides the energy, nutrients and fibre the body needs, that people require different amounts, and how energy balance is achieved"@en .
+
+nat:contentdescriptor-understand-that-some-people-have-allergies-and-cannot-eat-1250195f
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-selecting-eating-and-drinking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "understand that some people have allergies and cannot eat certain foods"@en .
+
+nat:contentdescriptor-understand-the-causes-of-food-poisoning-and-explain-how-e369a3da
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-food-preparation-and-cooking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "understand the causes of food poisoning and explain how bacterial multiplication occurs and how to prevent it"@en .
+
+nat:contentdescriptor-understand-the-use-of-storage-instructions-and-use-by-and-c4c2b729
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-40a3fe6e ;
+  skos:broader nat:strand-design-and-technology-food-preparation-and-cooking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "understand the use of storage instructions and use-by and best-before dates on food and drink labels"@en .
+
+nat:contentdescriptor-use-a-broad-range-of-equipment-food-skills-techniques-and-19f042eb
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-514d9ada ;
+  skos:broader nat:strand-design-and-technology-food-preparation-and-cooking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-chopping-dicing-and-slicing-82d2a43e ,
+    nat:subcontentdescriptor-draining-hot-liquids-5beec047 ,
+    nat:subcontentdescriptor-forming-shaping-coating-and-layering-20a6f4ed ,
+    nat:subcontentdescriptor-peeling-grating-and-zesting-6775ab53 ,
+    nat:subcontentdescriptor-portioning-presenting-and-finishing-skills-d098eb69 ,
+    nat:subcontentdescriptor-rubbing-in-and-rolling-out-0ae79996 ,
+    nat:subcontentdescriptor-sifting-folding-creaming-whisking-and-kneading-2a662b64 ,
+    nat:subcontentdescriptor-using-electrical-appliances-safely-such-as-blenders-hand-89ef10ae ,
+    nat:subcontentdescriptor-using-the-hob-grill-oven-air-fryer-and-microwave-with-due-15c05a72 ,
+    nat:subcontentdescriptor-weighing-measuring-and-adjusting-quantities-06f707b0 ;
+  skos:prefLabel "use a broad range of equipment, food skills, techniques, and cooking methods, safely, independently and precisely, including:"@en .
+
+nat:contentdescriptor-use-a-range-of-equipment-and-food-skills-safely-with-49b1cc37
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-83cdb0c3 ;
+  skos:broader nat:strand-design-and-technology-food-preparation-and-cooking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-cutting-snipping-and-cutting-out-4594b229 ,
+    nat:subcontentdescriptor-dividing-and-presenting-d2d35d8e ,
+    nat:subcontentdescriptor-mixing-and-combining-ingredients-and-kneading-e3a7ed61 ,
+    nat:subcontentdescriptor-opening-food-packaging-and-draining-b991298b ,
+    nat:subcontentdescriptor-peeling-grating-and-cracking-an-egg-d691572b ,
+    nat:subcontentdescriptor-rubbing-in-and-rolling-out-b9ba9ac8 ,
+    nat:subcontentdescriptor-spreading-shaping-threading-and-brushing-02e8fe3c ,
+    nat:subcontentdescriptor-using-the-hob-oven-air-fryer-and-toaster-with-support-965c9239 ,
+    nat:subcontentdescriptor-weighing-and-measuring-63ba89f0 ;
+  skos:prefLabel "use a range of equipment and food skills safely, with increasing accuracy and confidence, including:"@en .
+
+nat:contentdescriptor-use-and-apply-current-uk-healthy-eating-and-drinking-22ecf278
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-c03f1cb9 ;
+  skos:broader nat:strand-design-and-technology-selecting-eating-and-drinking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "use and apply current UK healthy eating and drinking guidelines and food labels to make food and drink choices"@en .
+
+nat:contentdescriptor-use-creative-decision-making-and-food-science-to-follow-065fe1ea
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-food-preparation-and-cooking ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "use creative decision-making and food science to follow, adapt, develop and compare recipes, design or modify dishes, investigate, solve problems and prevent or correct mistakes"@en .
+
+nat:contentdescriptor-use-data-to-inform-refinements-and-critique-outcomes-in-6266845a
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-evaluative-and-critiquing-processes ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "use data to inform refinements and critique outcomes in relation to intended use, performance, functionality and impact"@en .
+
+nat:contentdescriptor-use-evidence-from-diverse-contexts-in-designing-inclusively-9ed8f46b
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-926f0c7c ;
+  skos:broader nat:strand-design-and-technology-evaluative-and-critiquing-processes ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "use evidence from diverse contexts in designing inclusively, evaluating how design decisions influence users’ experiences and wider environmental, social and cultural outcomes"@en .
+
+nat:contentdescriptor-use-evidence-from-feedback-testing-user-research-technical-53738822
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-evaluative-and-critiquing-processes ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "use evidence from feedback, testing, user research, technical knowledge and design criteria to evaluate assumptions, weigh competing demands, and explain past and inform future design decisions and actions"@en .
+
+nat:contentdescriptor-use-feedback-testing-and-design-criteria-to-modify-ideas-e7b5ab41
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-evaluative-and-critiquing-processes ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "use feedback, testing and design criteria to modify ideas and prototypes, and explain how changes improve their suitability for intended users, purposes and contexts"@en .
+
+nat:contentdescriptor-use-food-labels-to-make-informed-choices-about-where-food-8e6cb81d
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-6b231fb4 ;
+  skos:broader nat:strand-design-and-technology-food-origins ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "use food labels to make informed choices about where food comes from"@en .
+
+nat:contentdescriptor-use-ideation-strategies-to-explore-and-extend-possibilities-415bcb00
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-06a43e62 ,
+    nat:guidance-6d74c46d ;
+  skos:broader nat:strand-design-and-technology-approaches-to-design-decisions-problem-framing-and-impact ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "use ideation strategies to explore and extend possibilities by drawing on a widening range of sources beyond their everyday experience, beginning to recognise how ideas can be shaped in response to criteria or context"@en .
+
+nat:contentdescriptor-use-insights-about-different-users-in-making-fair-and-deff5166
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-design-and-technology-evaluative-and-critiquing-processes ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "use insights about different users in making fair and inclusive judgements about proposed design ideas, explaining how design choices may include or exclude different users or have unintended consequences"@en .
+
+nat:contentdescriptor-use-the-purpose-of-a-design-and-who-it-is-for-to-guide-9570d4d7
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-6161609b ;
+  skos:broader nat:strand-design-and-technology-approaches-to-design-decisions-problem-framing-and-impact ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "Use the purpose of a design and who it is for to guide early ideas and decisions"@en .
+
+nat:contentdescriptor-ways-materials-can-be-combined-or-changed-to-alter-how-34564e6e
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-48d4e333 ;
+  skos:broader nat:strand-design-and-technology-material-structures-and-systems ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "ways materials can be combined or changed to alter how something looks or feels"@en .
+
+nat:discipline-design-and-technology
+  a natcurric:Discipline ,
+    skos:Concept ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:strand-design-and-technology-approaches-to-design-decisions-problem-framing-and-impact ,
+    nat:strand-design-and-technology-evaluative-and-critiquing-processes ,
+    nat:strand-design-and-technology-food-origins ,
+    nat:strand-design-and-technology-food-preparation-and-cooking ,
+    nat:strand-design-and-technology-making-and-manufacturing-processes ,
+    nat:strand-design-and-technology-material-structures-and-systems ,
+    nat:strand-design-and-technology-selecting-eating-and-drinking ;
+  skos:prefLabel "Design and technology"@en ;
+  skos:topConceptOf nat:knowledge-taxonomy .
+
+nat:guidance-0193b847
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, 3D and dye-sublimation printers and laser cutters are examples of digital manufacturing tools that pupils could use to create physical objects from their computer-aided design drawings."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-03b7fc94
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, optimising production might involve selecting materials with regard to their source and sustainability, reducing waste and energy use, improving manufacturing efficiency, accuracy, quality and consistency, and ensuring processes are fit for purpose to minimise errors or reworking."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-04bb685a
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, pupils could use sensory testing, nutritional analysis and feedback from themselves, peers or teachers to evaluate meals and dishes and suggest improvements."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-06a43e62
+  a natcurric:SupportingGuidance ;
+  dcterms:description "The term 'ideation' is a technical term used by designers to describe the generation, exploration, combination and development of ideas. It includes approaches that help pupils extend possibilities, challenge assumptions and move beyond their first ideas."@en ;
+  natcurric:guidancePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 2"@en .
+
+nat:guidance-0a1a7097
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, this could include gathering feedback from users and peers, listening carefully to different viewpoints, and reflecting on advice, alongside simple measurements or observations, to decide and justify what changes will most improve intended use, performance and functionality."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-0c3e4436
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, curved, folded or triangular forms can increase stiffness, while frameworks or shells can improve stability. This conceptual understanding helps pupils explain why particular structural arrangements are used in different designs."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-0ce7f7fa
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, pupils could consider how nutrition, preference, culture, faith or belief, cost, occasion and family or community traditions influence what people choose to prepare and eat."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-0d8b4c76
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Refer to the Eatwell Guide, the UK government’s healthy eating model, alongside current healthy eating guidelines such as the NHS’ 8 tips for healthy eating."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-14f0b249
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, pupils could focus on positive habits that support health and well-being. They could also learn how these habits can help reduce the risk of tooth decay and obesity."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-157b2ecc
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, materials can be considered in terms of how they respond to forces and conditions, and how technical properties affect performance. In woods, metals, plastics and textiles, this might include properties such as toughness, ductility, brittleness, malleability, hardness and machinability."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-16f5b0c8
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could explore why sharing food with others and eating sociably together is important."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-172d44b1
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, pupils could create series circuits using switches, bulbs, buzzers and motors, and mechanical systems using gears, pulleys, cams, levers and linkages."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-17dc752c
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, pupils could consider how food production and distribution choices affect sustainability, such as farming or fishing methods, ingredient production and the environmental impact of transporting and distributing food. They could explore healthier, more sustainable alternatives."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-1a9dfc16
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, pupils could learn how to respond constructively to feedback, use criteria to guide and evaluate developments, and adapt their ideas in response to contextual factors such as the needs of the user and where the solution will be used."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-2a3a388b
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, widening a base, joining parts securely or using shapes that hold their form to help explain why some structures stay stable while others do not."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-2d224d05
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, pupils could be introduced to the 4Cs - cleaning, cooking, chilling and cross-contamination - as an effective way to learn about and apply good food hygiene practices."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-30338964
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, a circular economy in which a designer considers material origin, availability, how materials can be reused, recycled, remanufactured and repaired by taking a systems approach to reducing the overall environmental impact of production."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-30fc6762
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, consider whether different people would be able to use their design successfully and consider how an improvement could make it more inclusive."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-31e3bf5a
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, lower-impact alternatives might be compared when responding to complex, real-world problems where there is no single best solution, and where trade-offs between competing demands and priorities need to be justified. This could include considering alternative construction techniques, materials and finishes, and recognising the positive role design can play in creating a more sustainable world."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-3e84a5d9
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, pupils could analyse a problem from a user’s perspective, identify essential and desirable criteria, and weigh competing demands such as function, cost, sustainability and user needs. They could compare how tightly framed briefs may limit solutions, while broader or more speculative framing can open up alternative directions, interpretations and possibilities, recognising that no single solution fully satisfies all requirements. They could also consider how design changes improve a product’s lifecycle and sustainability, such as designing parts to be repaired or replaced, considering end of life, or identifying alternative uses at the design stage."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-40a3fe6e
+  a natcurric:SupportingGuidance ;
+  dcterms:description "This includes understanding the difference between use-by and best-before dates and being aware that some foods, such as fruit and vegetables, can be visually inspected for spoilage, to avoid unnecessary food waste."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-429d328f
+  a natcurric:SupportingGuidance ;
+  dcterms:description "The overall focus at this age is on simple, actionable messages such as having a diet rich in fruit and vegetables and drinking plenty."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-48d4e333
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, combining materials with basic connections and observing how layering or adding simple decoration affects how something looks or feels."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-4f766026
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, pupils could be helped to understand that we cannot eat food straight from its source, such as a farm or the sea, because it has to be changed in some way. Sometimes it is changed in a small way, such as by being washed or peeled. Sometimes it must be cooked or treated."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-514d9ada
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Practical food activities in key stage 3 build on key stage 2 by increasing pupils’ independence, precision, technical control and decision-making. For example, pupils could use a wider range of cooking methods and equipment, manage temperature and timing more accurately, judge texture and consistency, and present dishes with greater attention to detail. They could also combine practical food skills and appliances within recipes or dishes, and use dovetailing and time plans where appropriate."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-5667cdbf
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, pupils could begin to explain specific adjustments to improve the design, showing progression from key stage 1, where criteria were identified but not yet used to justify changes."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-58b61327
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, pupils could compare the strength, stiffness, elasticity, durability or insulation of different woods, metals, plastics and fabrics to understand why some materials keep heat in, conduct or resist the flow of electricity, resist wear or support loads better than others."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-5db28a05
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, pupils could learn that the UK’s climate is well suited to growing foods such as wheat, potatoes, apples and strawberries, while some foods need a different climate so are imported. Many UK-grown foods are only in season at certain times of year, and extreme weather such as drought or flooding can affect harvests across the world. Pupils could also learn that water, energy and land are limited resources so we should use them wisely, and that healthy sustainable food should be produced and processed with care for the environment."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-5e7b31a1
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, they could adapt ideas from products they have explored or are familiar with, transfer features of things that already exist into their own designs, combine ideas from different objects, situations and settings."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-6161609b
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, pupils could identify a familiar problem, such as keeping classroom resources tidy, carrying a snack safely, or making a simple object easier for a chosen person to use, and use questions such as ‘Who is it for?’ and ‘What does it need to do?’ to guide their early ideas."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-62fd8c07
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, materials might be described using words such as hard/soft, rough/smooth, bendy/stiff, stretchy/not stretchy and waterproof/absorbent."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-64f5bd43
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, reusing and recycling materials can reduce the overall environmental impact of a design process, including by limiting waste, extending material use and reducing the need for new resources, considering provenance and availability of resources."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-6b231fb4
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, pupils could consider origin, food provenance and animal welfare."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-6d74c46d
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, ideation strategies might include abductive approaches, where an idea from one situation is projected onto a design situation; generative approaches, where ideas draw on existing knowledge, resources or experiences; and speculative approaches, where future, unfamiliar or unconnected situations are considered and applied to the design context."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-6e4992db
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, as well as cost and affordability, design decisions may involve identifying key constraints and competing demands, such as function, time, resource availability, safety and environmental impact, and using evidence from research and testing to justify responsible and transparent choices."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-70818a0b
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, pupils could make dishes that they may recognise from their own backgrounds, or from cultures they have researched, connecting food to the real-life experiences of themselves and others. This could include planning for the needs of others including dietary health."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-7944e0ee
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, pupils could explore the farm-to-fork journey of food and drink familiar to them, such as varieties of fruit and vegetables, eggs, meat or fish."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-7b9cace0
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, pupils could consider provenance, seasonality, sustainability, carbon footprint, food traceability and animal welfare. Food labels and information, including quality assurance logos, such as British Lion Quality, LEAF Marque, Red Tractor, RSPCA Assured, Soil Association Organic and others, can be used to guide choices."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-836a867c
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, blending fibres to improve elasticity, adding reinforcements to increase stiffness, or applying coatings to enhance durability or resistance can alter how a product performs in use."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-83cdb0c3
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Practical food activities in key stage 2 build pupils’ prior learning in key stage 1 by increasing the level of challenge, precision and independence expected. For example, pupils should move to weighing and measuring more accurately, combining and shaping ingredients by hand and with equipment and, with supervision, using knives, graters and peelers safely and with greater accuracy and control. With supervision, pupils should also begin to use cooking appliances safely."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-8d2a9c6c
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Edible food waste is food intended to be eaten that is thrown away; inedible food waste is parts of food not usually eaten. Food waste that cannot be reused should be placed in separate food waste bins."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-926f0c7c
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, pupils could analyse how the decisions made by past and present designers affect users, society and the environment, using this to inform their own judgements about inclusive and sustainable design."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-9f1e6ba4
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Refer to simplified versions of UK government guidance, such as The Eatwell Guide, in an age-appropriate way."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-a1231a9e
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, if belongings often get damaged, framing the problem as 'keeping things safe' leads towards protective solutions, while framing it as 'making things easier to carry' focuses attention on portability or stability."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-a6f3de7f
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, building on key stage 2, pupils could explore how a wider range of personal, social, cultural, economic and environmental factors influence food choices. Pupils could also consider how traditions, migration, trade, local food cultures and historical events have shaped dishes, meals and food practices, and how planning, preparing and sharing food with others can strengthen relationships, support well-being and bring communities together."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-a983524c
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could use charts explaining recycling symbols to help with this, and consider ways to reduce packaging, such as choosing loose fruit and vegetables, using their own reusable bags, and using refillable bottles and containers."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-ab914a5a
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, pupils could consider the influence of online content, including social media, food marketing and advertising on food choice."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-ac5efd26
+  a natcurric:SupportingGuidance ;
+  dcterms:description "The term ‘emerging’ is used here because the design criteria will develop whilst pupils ideate, generating, exploring, combining and developing ideas as they gain a deeper understanding of users."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-ae15b3bb
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Practical food activities at key stage 1 build pupils’ skills, confidence and independence over time. For example, pupils may begin by cutting soft foods with a table knife before progressing to firmer foods with a vegetable knife, using safe cutting techniques such as the fork secure, bridge hold and claw grip. Pupils may also use kitchen scissors to cut or snip foods. Similarly, grating may start with softer foods, such as cheese, before pupils move on to ingredients that require greater control and accuracy. In addition, pupils may begin to peel foods with their fingers and then progress to using a peeler."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-b25e81fa
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, pupils could build on their previous learning by focusing on positive dietary and lifestyle habits that support long-term health and well-being, and learning that overall patterns of eating, drinking and activity, rather than any single food or drink, influence long-term health and can help reduce the risk of diet-related health problems, such as dental caries, malnutrition, type 2 diabetes, osteoporosis, coronary heart disease and some cancers."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-c014e397
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, parts that support each other, shapes that hold their form, or simple braces can help a structure resist forces."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-c03f1cb9
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Refer to UK government guidance, such as The Eatwell Guide, in an age-appropriate way to support pupils in applying current healthy eating and drinking guidelines and recommendations."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-c09ff288
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, pupils could adapt a design so that parts can be repaired or replaced, extending how long it can be used. They could also consider how less material might be used or how the use of plastics might be avoided."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-c0e48d8d
+  a natcurric:SupportingGuidance ;
+  dcterms:description "They could plan, prepare and share food together, discussing how eating with others can support healthy habits, build relationships and encourage enjoyment of food."@en ;
+  natcurric:guidancePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 2"@en .
+
+nat:guidance-c2af2aaa
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, suggest one small change to their design that would save on material use."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-c3f35f8a
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, handwashing, cleaning up regularly, keeping work surfaces clean."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-c89dc276
+  a natcurric:SupportingGuidance ;
+  dcterms:description "This could include planning for the needs of others, including dietary health, comparing food costs and making cost-conscious choices around cooking, eating and drinking."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-c9959fe2
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, materials might be compared as natural or synthetic, and as renewable, biodegradable or finite. This could include examples of materials that can be replenished over time and others that cannot, supporting an early understanding of how resource choices can affect the natural and made world."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-c99bbdc2
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, planning ingredient quantities and prioritising ingredients close to the end of their usable life."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-d58440db
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, expansive approaches that generate possibilities without immediate constraint and focused approaches that develop ideas in direct response to criteria, users and context. At key stage 3, pupils draw on the strategies learned in key stages 1 and 2, synthesising these and developing approaches that focus on transformation, for example SCAMPER, biomimicry and 6-3-5."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-d61bbfb4
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, pupils could develop intelligent control systems using electrical and electronic circuits, sensors, actuators and programmable components to respond to inputs such as heat, light, sound and movement."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-d75f7691
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, pupils could consider the contribution the British agri-food sector makes to local communities, employment and the wider economy."@en ;
+  natcurric:guidancePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 2"@en .
+
+nat:guidance-dcde4036
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Digital techniques can include using simple digital tools to capture, develop and communicate design ideas in ways that suit the context and audience. For example, pupils might use digital drawing or annotation tools, basic computer-aided design or modelling software, digital photography or scanning to record prototypes, and simple presentation formats to explain and justify their decisions."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-ebf5e684
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, pupils could take part in budgeting and shopping activities to compare food prices, plan affordable and balanced dishes and meals for different occasions."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-f99f7b5d
+  a natcurric:SupportingGuidance ;
+  dcterms:description "This could include reducing food waste, knowing how to use food waste bins appropriately, recycling packaging responsibly, and composting suitable food scraps."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-fec5b83a
+  a natcurric:SupportingGuidance ;
+  dcterms:description "For example, layering, reinforcing, adding coatings or combining flexible and rigid materials can alter performance. These ideas apply across different types of products, textile items and simple systems."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:knowledge-taxonomy
+  a natcurric:KnowledgeTaxonomy ,
+    skos:ConceptScheme ;
+  dcterms:description "The concept scheme of the knowledge taxonomy of the national curriculum in England. Each discipline is a top concept, above its strands, sub-strands, content descriptors and sub-content descriptors."@en ;
+  skos:hasTopConcept nat:discipline-design-and-technology ;
+  skos:prefLabel "Knowledge taxonomy of the national curriculum in England"@en .
+
+nat:strand-design-and-technology-approaches-to-design-decisions-problem-framing-and-impact
+  a natcurric:Strand ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:discipline-design-and-technology ;
+  skos:definition "Pupils should be taught that designing involves investigating and understanding design contexts, challenges and problems; interpreting situations as design opportunities; setting and using criteria to guide creative and systematic ideation; and communicating and testing concepts through sketches, digital tools, models and prototypes. As ideas develop iteratively, they apply informed judgement to weigh needs, intentions, constraints and possibilities, balance competing demands, and consider how design choices affect function, meaning, user experience, and have ethical, social and environmental impacts."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-balance-competing-demands-and-constraints-including-cost-264892af ,
+    nat:contentdescriptor-collect-and-organise-relevant-information-from-familiar-and-cf0d531f ,
+    nat:contentdescriptor-communicate-ideas-using-annotated-sketches-detailed-plans-847c84a5 ,
+    nat:contentdescriptor-communicate-their-designs-through-talking-drawing-making-805abf9c ,
+    nat:contentdescriptor-draw-inspiration-from-familiar-objects-situations-and-cdf8df68 ,
+    nat:contentdescriptor-explore-how-design-decisions-can-have-a-positive-and-bb48b18a ,
+    nat:contentdescriptor-identify-and-make-simple-improvements-in-response-to-f4bd50eb ,
+    nat:contentdescriptor-identify-criteria-describing-what-a-design-should-be-like-bc9faffd ,
+    nat:contentdescriptor-identify-design-problems-and-opportunities-in-products-969a2b15 ,
+    nat:contentdescriptor-identify-what-a-design-should-be-like-and-do-its-purpose-7a86e4a5 ,
+    nat:contentdescriptor-investigate-analyse-and-reframe-complex-design-problems-and-33348ae0 ,
+    nat:contentdescriptor-investigate-interpret-and-frame-design-problems-and-67b6596d ,
+    nat:contentdescriptor-plan-and-carry-out-research-applying-the-findings-in-e4f01c3b ,
+    nat:contentdescriptor-refine-and-improve-their-ideas-through-iterative-cycles-of-56bdad85 ,
+    nat:contentdescriptor-refine-their-ideas-by-making-changes-in-response-to-simple-6038cd2c ,
+    nat:contentdescriptor-select-and-apply-a-range-of-ideation-strategies-d7fc817d ,
+    nat:contentdescriptor-suggest-adaptations-to-refine-their-early-ideas-a0a25008 ,
+    nat:contentdescriptor-suggest-simple-adaptations-that-make-designs-fair-and-c5cd8ef2 ,
+    nat:contentdescriptor-take-sustainable-approaches-to-design-considering-positive-ca8ed62d ,
+    nat:contentdescriptor-use-ideation-strategies-to-explore-and-extend-possibilities-415bcb00 ,
+    nat:contentdescriptor-use-the-purpose-of-a-design-and-who-it-is-for-to-guide-9570d4d7 ;
+  skos:prefLabel "Approaches to design decisions, problem framing and impact"@en .
+
+nat:strand-design-and-technology-evaluative-and-critiquing-processes
+  a natcurric:Strand ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:discipline-design-and-technology ;
+  skos:definition "Pupils should be taught to test and review their own and others’ ideas as ideas are explored, developed, modelled and prototyped, gathering feedback and judging performance against criteria to refine outcomes. They should learn to reflect on how design choices affect users, society, and the environment, and to use evidence and feedback to make judgements that are fair, inclusive and informed by priorities."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-discuss-the-strengths-and-weaknesses-of-existing-products-48f21462 ,
+    nat:contentdescriptor-discuss-the-strengths-and-weaknesses-of-their-own-ideas-and-57737722 ,
+    nat:contentdescriptor-evaluate-their-work-against-criteria-and-suggest-what-they-bd1b5208 ,
+    nat:contentdescriptor-explain-how-well-existing-products-and-others-designs-work-6386c670 ,
+    nat:contentdescriptor-explain-how-well-their-own-ideas-and-prototypes-work-in-0e3ed9c3 ,
+    nat:contentdescriptor-test-evaluate-and-critique-their-own-ideas-and-prototypes-070adacb ,
+    nat:contentdescriptor-use-data-to-inform-refinements-and-critique-outcomes-in-6266845a ,
+    nat:contentdescriptor-use-evidence-from-diverse-contexts-in-designing-inclusively-9ed8f46b ,
+    nat:contentdescriptor-use-evidence-from-feedback-testing-user-research-technical-53738822 ,
+    nat:contentdescriptor-use-feedback-testing-and-design-criteria-to-modify-ideas-e7b5ab41 ,
+    nat:contentdescriptor-use-insights-about-different-users-in-making-fair-and-deff5166 ;
+  skos:prefLabel "Evaluative and critiquing processes"@en .
+
+nat:strand-design-and-technology-food-origins
+  a natcurric:Strand ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:discipline-design-and-technology ;
+  skos:definition "The food origins strand teaches that food comes from plants, fungi and animals, which are grown, reared or caught, and then processed and sold or distributed, in the UK and around the world in different ways. It explores the origin of ingredients and why they are selected and prepared for eating or cooking, including seasonality and provenance, and how food labelling and quality assurance schemes support choice. It also examines how producing and processing food can influence both human and environmental health. The content in this strand is designed to be taught in an integrated way with the selecting, eating and drinking and food preparation and cooking strands, enabling pupils to make meaningful, practical connections across different areas of learning."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-explore-the-stages-food-goes-through-as-it-is-produced-b9a95513 ,
+    nat:contentdescriptor-explore-when-and-where-ingredients-are-produced-in-the-uk-07f98aec ,
+    nat:contentdescriptor-identify-the-factors-that-affect-local-and-global-food-82031ad4 ,
+    nat:contentdescriptor-know-that-food-and-drink-come-from-plants-fungi-or-animals-0b8e7803 ,
+    nat:contentdescriptor-know-that-food-must-be-changed-prepared-in-some-way-to-make-6fecad27 ,
+    nat:contentdescriptor-trace-ingredient-origins-and-explain-why-people-choose-fdb01279 ,
+    nat:contentdescriptor-understand-how-food-is-produced-processed-and-sold-or-139d4d38 ,
+    nat:contentdescriptor-use-food-labels-to-make-informed-choices-about-where-food-8e6cb81d ;
+  skos:prefLabel "Food origins"@en .
+
+nat:strand-design-and-technology-food-preparation-and-cooking
+  a natcurric:Strand ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:discipline-design-and-technology ;
+  skos:definition "The food preparation and cooking strand teaches how to use a variety of practical food skills, techniques, equipment and ingredients to make a broad range of predominantly savoury dishes that are affordable, healthier and reflect the variety of food found in their communities and wider society. It teaches good food hygiene and safety principles, applies food science knowledge, uses testing, evaluation and feedback to make improvements, encourages tasting new foods, and builds food skill precision, creativity and independence. The content in this strand is designed to be taught in an integrated way with the selecting, eating and drinking and food origins strands, enabling pupils to make meaningful, practical connections across different areas of learning."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-choose-store-prepare-and-cook-dishes-taste-food-and-perform-84a275ab ,
+    nat:contentdescriptor-dispose-of-food-waste-and-recycle-food-and-drink-packaging-a3f6f34b ,
+    nat:contentdescriptor-distinguish-between-edible-and-inedible-food-waste-to-c1076ac1 ,
+    nat:contentdescriptor-evaluate-dishes-suggesting-ways-they-could-be-modified-or-e1eb03bb ,
+    nat:contentdescriptor-evaluate-interpret-results-make-judgements-and-suggest-5604c553 ,
+    nat:contentdescriptor-explain-and-demonstrate-how-to-store-prepare-cook-and-taste-099156e3 ,
+    nat:contentdescriptor-explore-and-taste-a-range-of-food-and-drinks-expressing-4ef5ed57 ,
+    nat:contentdescriptor-explore-the-sensory-properties-of-different-food-and-drink-1a9b0efd ,
+    nat:contentdescriptor-get-ready-to-cook-by-following-good-hygiene-practices-and-c2c68481 ,
+    nat:contentdescriptor-identify-where-food-and-drinks-should-be-stored-so-they-are-7707ab31 ,
+    nat:contentdescriptor-know-that-food-can-spoil-and-decay-due-to-the-action-of-7d7220c2 ,
+    nat:contentdescriptor-make-cost-conscious-food-and-drink-choices-that-are-6cda7c52 ,
+    nat:contentdescriptor-plan-meals-and-use-portion-size-guidance-to-buy-and-cook-dad2032a ,
+    nat:contentdescriptor-plan-prepare-and-cook-a-broad-range-of-dishes-that-are-b45d0abf ,
+    nat:contentdescriptor-plan-prepare-and-cook-with-guidance-affordable-healthier-009c1c8c ,
+    nat:contentdescriptor-read-and-follow-simple-recipes-and-with-support-plan-and-8287c38b ,
+    nat:contentdescriptor-talk-about-what-they-like-about-the-dishes-they-have-made-06fb67ed ,
+    nat:contentdescriptor-taste-and-describe-food-and-drinks-using-simple-sensory-44eece2c ,
+    nat:contentdescriptor-understand-and-use-storage-instructions-and-date-labels-4d0293a6 ,
+    nat:contentdescriptor-understand-how-food-packaging-could-be-reduced-and-choose-c73559ed ,
+    nat:contentdescriptor-understand-how-to-use-food-waste-and-recycling-bins-49992e00 ,
+    nat:contentdescriptor-understand-the-causes-of-food-poisoning-and-explain-how-e369a3da ,
+    nat:contentdescriptor-understand-the-use-of-storage-instructions-and-use-by-and-c4c2b729 ,
+    nat:contentdescriptor-use-a-broad-range-of-equipment-food-skills-techniques-and-19f042eb ,
+    nat:contentdescriptor-use-a-range-of-equipment-and-food-skills-safely-with-49b1cc37 ,
+    nat:contentdescriptor-use-creative-decision-making-and-food-science-to-follow-065fe1ea ;
+  skos:prefLabel "Food preparation and cooking"@en .
+
+nat:strand-design-and-technology-making-and-manufacturing-processes
+  a natcurric:Strand ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:discipline-design-and-technology ;
+  skos:definition "Pupils should be taught how to select and use appropriate tools, materials and techniques safely and effectively; apply the principles of addition, subtraction, deforming and reforming, using finishing techniques where appropriate; transform ideas and resources into tangible outcomes through suitable making and manufacturing methods; and develop practical skills to achieve accuracy, quality and functionality in their work."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-apply-finishing-techniques-to-improve-appearance-and-6ed4e522 ,
+    nat:contentdescriptor-apply-making-processes-for-functional-sustainable-and-d3ff3a1d ,
+    nat:contentdescriptor-manage-risk-tolerances-and-quality-throughout-practical-56408018 ,
+    nat:contentdescriptor-plan-select-and-carry-out-making-processes-using-tools-673634f2 ,
+    nat:contentdescriptor-recognise-when-something-has-been-made-successfully-c095a7d2 ,
+    nat:contentdescriptor-select-and-use-appropriate-tools-and-equipment-for-working-c8d46fac ,
+    nat:contentdescriptor-select-and-use-hand-machine-and-digital-manufacturing-tools-8c1c0a52 ,
+    nat:contentdescriptor-select-and-use-tools-and-materials-safely-to-make-c9706c1a ,
+    nat:contentdescriptor-select-shape-and-finish-materials-for-the-desired-b198e80e ,
+    nat:contentdescriptor-sequence-making-procedures-for-optimal-production-of-their-827aa2d7 ,
+    nat:contentdescriptor-shape-materials-by-cutting-joining-applying-and-finishing-4b353a44 ,
+    nat:contentdescriptor-strengthen-and-stabilise-their-designs-7d3e002b ;
+  skos:prefLabel "Making and manufacturing processes"@en .
+
+nat:strand-design-and-technology-material-structures-and-systems
+  a natcurric:Strand ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:discipline-design-and-technology ;
+  skos:definition "Pupils should be taught to understand how the physical and working properties of different materials and the use of different structural forms and configurations influence the function, performance and appearance of designed outcomes. They learn that choosing, combining and modifying materials and components involves considering availability, origins and environmental impact, and that informed selection supports both effective design solutions and sustainable use of resources. Pupils should be taught to understand how embedded systems control products and environments to achieve intended outcomes in the natural and made world; and how feedback enables systems to monitor, adjust and maintain intended functions and outcomes."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-how-inputs-processes-and-outputs-work-together-so-that-6e3c9739 ,
+    nat:contentdescriptor-how-material-combinations-and-modifications-influence-9ba1a429 ,
+    nat:contentdescriptor-how-material-combinations-and-modifications-influence-the-65f55332 ,
+    nat:contentdescriptor-how-materials-behave-in-different-situations-and-contexts-07d7236d ,
+    nat:contentdescriptor-how-materials-impact-the-natural-and-made-world-including-384306c8 ,
+    nat:contentdescriptor-how-parts-work-together-in-a-control-system-and-can-be-edb13898 ,
+    nat:contentdescriptor-how-responsible-material-selection-and-understanding-1fef628c ,
+    nat:contentdescriptor-how-shape-form-and-reinforcement-influence-the-strength-3865bc41 ,
+    nat:contentdescriptor-how-shapes-and-their-arrangements-help-a-structure-stand-5fa39244 ,
+    nat:contentdescriptor-how-structural-forms-and-arrangements-affect-stability-e1384c45 ,
+    nat:contentdescriptor-how-the-properties-and-behaviour-of-materials-affect-how-ad3c1a1f ,
+    nat:contentdescriptor-the-origins-of-materials-understanding-that-resources-are-fc10758e ,
+    nat:contentdescriptor-the-physical-properties-of-materials-and-the-way-materials-b7da2b8c ,
+    nat:contentdescriptor-ways-materials-can-be-combined-or-changed-to-alter-how-34564e6e ;
+  skos:prefLabel "Material, structures and systems"@en .
+
+nat:strand-design-and-technology-selecting-eating-and-drinking
+  a natcurric:Strand ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:discipline-design-and-technology ;
+  skos:definition "The selecting, eating and drinking strand is the foundation to promoting lifelong healthier and more sustainable eating habits through developing a positive relationship with food. It teaches that there are a range of factors affecting food choice when planning what to select, cook, eat and drink, and how good nutrition and active lifestyles support overall health and well-being. In addition, it teaches how to make informed, thoughtful decisions using evidence-based, reliable sources of information in order to become responsible consumers. The content in this strand is designed to be taught in an integrated way with the food origins and food preparation and cooking strands, enabling pupils to make meaningful, practical connections across different areas of learning."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-apply-current-healthy-eating-and-drinking-guidelines-and-5c5763d1 ,
+    nat:contentdescriptor-explain-the-sources-and-functions-of-energy-macronutrients-7652425a ,
+    nat:contentdescriptor-explore-different-needs-and-eating-habits-and-how-these-9a074925 ,
+    nat:contentdescriptor-explore-factors-affecting-food-choice-f5db8d21 ,
+    nat:contentdescriptor-explore-nutritional-needs-and-recommendations-at-different-26cf6169 ,
+    nat:contentdescriptor-find-understand-and-use-reliable-evidence-based-information-e68e7690 ,
+    nat:contentdescriptor-identify-food-and-drink-that-can-cause-allergic-reactions-6f408342 ,
+    nat:contentdescriptor-know-that-healthy-eating-and-drinking-and-active-lifestyles-3e9e34a5 ,
+    nat:contentdescriptor-know-that-people-eat-different-food-and-drink-depending-on-2d8248d0 ,
+    nat:contentdescriptor-know-that-people-need-a-variety-of-food-and-drink-to-live-670b6286 ,
+    nat:contentdescriptor-know-that-some-people-are-allergic-to-or-intolerant-to-some-2afc7a60 ,
+    nat:contentdescriptor-make-simple-food-and-drink-choices-that-help-us-grow-be-c90a2f31 ,
+    nat:contentdescriptor-understand-and-explain-that-healthy-dietary-patterns-4054ce71 ,
+    nat:contentdescriptor-understand-that-a-healthy-varied-diet-provides-the-energy-92c2687e ,
+    nat:contentdescriptor-understand-that-some-people-have-allergies-and-cannot-eat-1250195f ,
+    nat:contentdescriptor-use-and-apply-current-uk-healthy-eating-and-drinking-22ecf278 ;
+  skos:prefLabel "Selecting, eating and drinking"@en .
+
+nat:subcontentdescriptor-arranging-and-presenting-38b1739d
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-read-and-follow-simple-recipes-and-with-support-plan-and-8287c38b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "arranging and presenting"@en .
+
+nat:subcontentdescriptor-chopping-dicing-and-slicing-82d2a43e
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-a-broad-range-of-equipment-food-skills-techniques-and-19f042eb ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "chopping, dicing and slicing"@en .
+
+nat:subcontentdescriptor-cutting-snipping-and-cutting-out-4594b229
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-a-range-of-equipment-and-food-skills-safely-with-49b1cc37 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "cutting, snipping and cutting out"@en .
+
+nat:subcontentdescriptor-cutting-snipping-and-cutting-out-b1e4afdf
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-read-and-follow-simple-recipes-and-with-support-plan-and-8287c38b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "cutting, snipping and cutting out"@en .
+
+nat:subcontentdescriptor-dividing-and-presenting-d2d35d8e
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-a-range-of-equipment-and-food-skills-safely-with-49b1cc37 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "dividing and presenting"@en .
+
+nat:subcontentdescriptor-draining-hot-liquids-5beec047
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-a-broad-range-of-equipment-food-skills-techniques-and-19f042eb ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "draining hot liquids"@en .
+
+nat:subcontentdescriptor-forming-shaping-coating-and-layering-20a6f4ed
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-a-broad-range-of-equipment-food-skills-techniques-and-19f042eb ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "forming, shaping, coating and layering"@en .
+
+nat:subcontentdescriptor-mixing-and-combining-ingredients-and-kneading-e3a7ed61
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-a-range-of-equipment-and-food-skills-safely-with-49b1cc37 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "mixing and combining ingredients, and kneading"@en .
+
+nat:subcontentdescriptor-mixing-mashing-pouring-spooning-and-spreading-79bb9904
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-read-and-follow-simple-recipes-and-with-support-plan-and-8287c38b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "mixing, mashing, pouring, spooning and spreading"@en .
+
+nat:subcontentdescriptor-opening-food-packaging-and-draining-b991298b
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-a-range-of-equipment-and-food-skills-safely-with-49b1cc37 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "opening food packaging and draining"@en .
+
+nat:subcontentdescriptor-peeling-and-grating-f515b80e
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-read-and-follow-simple-recipes-and-with-support-plan-and-8287c38b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "peeling and grating"@en .
+
+nat:subcontentdescriptor-peeling-grating-and-cracking-an-egg-d691572b
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-a-range-of-equipment-and-food-skills-safely-with-49b1cc37 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "peeling, grating and cracking an egg"@en .
+
+nat:subcontentdescriptor-peeling-grating-and-zesting-6775ab53
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-a-broad-range-of-equipment-food-skills-techniques-and-19f042eb ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "peeling, grating and zesting"@en .
+
+nat:subcontentdescriptor-portioning-presenting-and-finishing-skills-d098eb69
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-a-broad-range-of-equipment-food-skills-techniques-and-19f042eb ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "portioning, presenting and finishing skills"@en .
+
+nat:subcontentdescriptor-rubbing-in-and-rolling-out-0ae79996
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-a-broad-range-of-equipment-food-skills-techniques-and-19f042eb ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "rubbing-in and rolling-out"@en .
+
+nat:subcontentdescriptor-rubbing-in-and-rolling-out-b9ba9ac8
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-a-range-of-equipment-and-food-skills-safely-with-49b1cc37 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "rubbing-in and rolling-out"@en .
+
+nat:subcontentdescriptor-shaping-layering-and-threading-dbae44ef
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-read-and-follow-simple-recipes-and-with-support-plan-and-8287c38b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "shaping, layering and threading"@en .
+
+nat:subcontentdescriptor-sifting-folding-creaming-whisking-and-kneading-2a662b64
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-a-broad-range-of-equipment-food-skills-techniques-and-19f042eb ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "sifting, folding, creaming, whisking and kneading"@en .
+
+nat:subcontentdescriptor-spreading-shaping-threading-and-brushing-02e8fe3c
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-a-range-of-equipment-and-food-skills-safely-with-49b1cc37 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "spreading, shaping, threading and brushing"@en .
+
+nat:subcontentdescriptor-using-electrical-appliances-safely-such-as-blenders-hand-89ef10ae
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-a-broad-range-of-equipment-food-skills-techniques-and-19f042eb ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "using electrical appliances safely, such as blenders, hand-held whisks, kettles and food processors"@en .
+
+nat:subcontentdescriptor-using-the-hob-grill-oven-air-fryer-and-microwave-with-due-15c05a72
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-a-broad-range-of-equipment-food-skills-techniques-and-19f042eb ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "using the hob, grill, oven/air fryer and microwave, with due care to temperature control and timing"@en .
+
+nat:subcontentdescriptor-using-the-hob-oven-air-fryer-and-toaster-with-support-965c9239
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-a-range-of-equipment-and-food-skills-safely-with-49b1cc37 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "using the hob, oven/air fryer, and toaster (with support)"@en .
+
+nat:subcontentdescriptor-weighing-and-measuring-4820e8ba
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-read-and-follow-simple-recipes-and-with-support-plan-and-8287c38b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "weighing and measuring"@en .
+
+nat:subcontentdescriptor-weighing-and-measuring-63ba89f0
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-a-range-of-equipment-and-food-skills-safely-with-49b1cc37 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "weighing and measuring"@en .
+
+nat:subcontentdescriptor-weighing-measuring-and-adjusting-quantities-06f707b0
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-a-broad-range-of-equipment-food-skills-techniques-and-19f042eb ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "weighing, measuring and adjusting quantities"@en .

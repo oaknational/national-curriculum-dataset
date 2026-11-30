@@ -1,0 +1,1508 @@
+{
+  "breaking": [],
+  "components": {
+    "art-and-design-knowledge-taxonomy": {
+      "added": [],
+      "changed": [],
+      "issued": "2026-11-30",
+      "moved_in": [],
+      "moved_out": [],
+      "notes": "First release.",
+      "reinstated": [],
+      "removed": [],
+      "status": "new",
+      "version": "0.1.0",
+      "withdrawn": []
+    },
+    "art-and-design-programme-structure": {
+      "added": [],
+      "changed": [],
+      "issued": "2026-11-30",
+      "moved_in": [],
+      "moved_out": [],
+      "notes": "First release.",
+      "reinstated": [],
+      "removed": [],
+      "status": "new",
+      "version": "0.1.0",
+      "withdrawn": []
+    },
+    "biology-programme-structure": {
+      "added": [],
+      "changed": [],
+      "issued": "2026-11-30",
+      "moved_in": [],
+      "moved_out": [],
+      "notes": "First release.",
+      "reinstated": [],
+      "removed": [],
+      "status": "new",
+      "version": "0.1.0",
+      "withdrawn": []
+    },
+    "chemistry-programme-structure": {
+      "added": [],
+      "changed": [],
+      "issued": "2026-11-30",
+      "moved_in": [],
+      "moved_out": [],
+      "notes": "First release.",
+      "reinstated": [],
+      "removed": [],
+      "status": "new",
+      "version": "0.1.0",
+      "withdrawn": []
+    },
+    "citizenship-knowledge-taxonomy": {
+      "added": [],
+      "changed": [],
+      "issued": "2026-11-30",
+      "moved_in": [],
+      "moved_out": [],
+      "notes": "First release.",
+      "reinstated": [],
+      "removed": [],
+      "status": "new",
+      "version": "0.1.0",
+      "withdrawn": []
+    },
+    "citizenship-programme-structure": {
+      "added": [],
+      "changed": [],
+      "issued": "2026-11-30",
+      "moved_in": [],
+      "moved_out": [],
+      "notes": "First release.",
+      "reinstated": [],
+      "removed": [],
+      "status": "new",
+      "version": "0.1.0",
+      "withdrawn": []
+    },
+    "computing-glossary": {
+      "added": [],
+      "changed": [],
+      "issued": "2026-11-30",
+      "moved_in": [],
+      "moved_out": [],
+      "notes": "First release.",
+      "reinstated": [],
+      "removed": [],
+      "status": "new",
+      "version": "0.1.0",
+      "withdrawn": []
+    },
+    "computing-knowledge-taxonomy": {
+      "added": [],
+      "changed": [],
+      "issued": "2026-11-30",
+      "moved_in": [],
+      "moved_out": [],
+      "notes": "First release.",
+      "reinstated": [],
+      "removed": [],
+      "status": "new",
+      "version": "0.1.0",
+      "withdrawn": []
+    },
+    "computing-programme-structure": {
+      "added": [],
+      "changed": [],
+      "issued": "2026-11-30",
+      "moved_in": [],
+      "moved_out": [],
+      "notes": "First release.",
+      "reinstated": [],
+      "removed": [],
+      "status": "new",
+      "version": "0.1.0",
+      "withdrawn": []
+    },
+    "curriculum": {
+      "added": [],
+      "changed": [],
+      "issued": "2026-11-30",
+      "moved_in": [],
+      "moved_out": [],
+      "notes": "First release.",
+      "reinstated": [],
+      "removed": [],
+      "status": "new",
+      "version": "0.1.0",
+      "withdrawn": []
+    },
+    "design-and-technology-knowledge-taxonomy": {
+      "added": [],
+      "changed": [],
+      "issued": "2026-11-30",
+      "moved_in": [],
+      "moved_out": [],
+      "notes": "First release.",
+      "reinstated": [],
+      "removed": [],
+      "status": "new",
+      "version": "0.1.0",
+      "withdrawn": []
+    },
+    "design-and-technology-programme-structure": {
+      "added": [],
+      "changed": [],
+      "issued": "2026-11-30",
+      "moved_in": [],
+      "moved_out": [],
+      "notes": "First release.",
+      "reinstated": [],
+      "removed": [],
+      "status": "new",
+      "version": "0.1.0",
+      "withdrawn": []
+    },
+    "drama-programme-structure": {
+      "added": [],
+      "changed": [],
+      "issued": "2026-11-30",
+      "moved_in": [],
+      "moved_out": [],
+      "notes": "First release.",
+      "reinstated": [],
+      "removed": [],
+      "status": "new",
+      "version": "0.1.0",
+      "withdrawn": []
+    },
+    "english-glossary": {
+      "added": [],
+      "changed": [],
+      "issued": "2026-11-30",
+      "moved_in": [],
+      "moved_out": [],
+      "notes": "First release.",
+      "reinstated": [],
+      "removed": [],
+      "status": "new",
+      "version": "0.1.0",
+      "withdrawn": []
+    },
+    "english-knowledge-taxonomy": {
+      "added": [],
+      "changed": [],
+      "issued": "2026-11-30",
+      "moved_in": [],
+      "moved_out": [],
+      "notes": "First release.",
+      "reinstated": [],
+      "removed": [],
+      "status": "new",
+      "version": "0.1.0",
+      "withdrawn": []
+    },
+    "english-programme-structure": {
+      "added": [],
+      "changed": [],
+      "issued": "2026-11-30",
+      "moved_in": [],
+      "moved_out": [],
+      "notes": "First release.",
+      "reinstated": [],
+      "removed": [],
+      "status": "new",
+      "version": "0.1.0",
+      "withdrawn": []
+    },
+    "food-and-nutrition-programme-structure": {
+      "added": [],
+      "changed": [],
+      "issued": "2026-11-30",
+      "moved_in": [],
+      "moved_out": [],
+      "notes": "First release.",
+      "reinstated": [],
+      "removed": [],
+      "status": "new",
+      "version": "0.1.0",
+      "withdrawn": []
+    },
+    "geography-knowledge-taxonomy": {
+      "added": [],
+      "changed": [],
+      "issued": "2026-11-30",
+      "moved_in": [],
+      "moved_out": [],
+      "notes": "First release.",
+      "reinstated": [],
+      "removed": [],
+      "status": "new",
+      "version": "0.1.0",
+      "withdrawn": []
+    },
+    "geography-programme-structure": {
+      "added": [],
+      "changed": [],
+      "issued": "2026-11-30",
+      "moved_in": [],
+      "moved_out": [],
+      "notes": "First release.",
+      "reinstated": [],
+      "removed": [],
+      "status": "new",
+      "version": "0.1.0",
+      "withdrawn": []
+    },
+    "history-knowledge-taxonomy": {
+      "added": [],
+      "changed": [],
+      "issued": "2026-11-30",
+      "moved_in": [],
+      "moved_out": [],
+      "notes": "First release.",
+      "reinstated": [],
+      "removed": [],
+      "status": "new",
+      "version": "0.1.0",
+      "withdrawn": []
+    },
+    "history-programme-structure": {
+      "added": [],
+      "changed": [],
+      "issued": "2026-11-30",
+      "moved_in": [],
+      "moved_out": [],
+      "notes": "First release.",
+      "reinstated": [],
+      "removed": [],
+      "status": "new",
+      "version": "0.1.0",
+      "withdrawn": []
+    },
+    "languages-knowledge-taxonomy": {
+      "added": [],
+      "changed": [],
+      "issued": "2026-11-30",
+      "moved_in": [],
+      "moved_out": [],
+      "notes": "First release.",
+      "reinstated": [],
+      "removed": [],
+      "status": "new",
+      "version": "0.1.0",
+      "withdrawn": []
+    },
+    "languages-programme-structure": {
+      "added": [],
+      "changed": [],
+      "issued": "2026-11-30",
+      "moved_in": [],
+      "moved_out": [],
+      "notes": "First release.",
+      "reinstated": [],
+      "removed": [],
+      "status": "new",
+      "version": "0.1.0",
+      "withdrawn": []
+    },
+    "mathematics-knowledge-taxonomy": {
+      "added": [],
+      "changed": [],
+      "issued": "2026-11-30",
+      "moved_in": [],
+      "moved_out": [],
+      "notes": "First release.",
+      "reinstated": [],
+      "removed": [],
+      "status": "new",
+      "version": "0.1.0",
+      "withdrawn": []
+    },
+    "mathematics-programme-structure": {
+      "added": [],
+      "changed": [],
+      "issued": "2026-11-30",
+      "moved_in": [],
+      "moved_out": [],
+      "notes": "First release.",
+      "reinstated": [],
+      "removed": [],
+      "status": "new",
+      "version": "0.1.0",
+      "withdrawn": []
+    },
+    "music-knowledge-taxonomy": {
+      "added": [],
+      "changed": [],
+      "issued": "2026-11-30",
+      "moved_in": [],
+      "moved_out": [],
+      "notes": "First release.",
+      "reinstated": [],
+      "removed": [],
+      "status": "new",
+      "version": "0.1.0",
+      "withdrawn": []
+    },
+    "music-programme-structure": {
+      "added": [],
+      "changed": [],
+      "issued": "2026-11-30",
+      "moved_in": [],
+      "moved_out": [],
+      "notes": "First release.",
+      "reinstated": [],
+      "removed": [],
+      "status": "new",
+      "version": "0.1.0",
+      "withdrawn": []
+    },
+    "physical-education-knowledge-taxonomy": {
+      "added": [],
+      "changed": [],
+      "issued": "2026-11-30",
+      "moved_in": [],
+      "moved_out": [],
+      "notes": "First release.",
+      "reinstated": [],
+      "removed": [],
+      "status": "new",
+      "version": "0.1.0",
+      "withdrawn": []
+    },
+    "physical-education-programme-structure": {
+      "added": [],
+      "changed": [],
+      "issued": "2026-11-30",
+      "moved_in": [],
+      "moved_out": [],
+      "notes": "First release.",
+      "reinstated": [],
+      "removed": [],
+      "status": "new",
+      "version": "0.1.0",
+      "withdrawn": []
+    },
+    "physics-programme-structure": {
+      "added": [],
+      "changed": [],
+      "issued": "2026-11-30",
+      "moved_in": [],
+      "moved_out": [],
+      "notes": "First release.",
+      "reinstated": [],
+      "removed": [],
+      "status": "new",
+      "version": "0.1.0",
+      "withdrawn": []
+    },
+    "relationships-sex-and-health-education-knowledge-taxonomy": {
+      "added": [],
+      "changed": [],
+      "issued": "2026-11-30",
+      "moved_in": [],
+      "moved_out": [],
+      "notes": "First release.",
+      "reinstated": [],
+      "removed": [],
+      "status": "new",
+      "version": "0.1.0",
+      "withdrawn": []
+    },
+    "relationships-sex-and-health-education-programme-structure": {
+      "added": [],
+      "changed": [],
+      "issued": "2026-11-30",
+      "moved_in": [],
+      "moved_out": [],
+      "notes": "First release.",
+      "reinstated": [],
+      "removed": [],
+      "status": "new",
+      "version": "0.1.0",
+      "withdrawn": []
+    },
+    "temporal-structure": {
+      "added": [],
+      "changed": [],
+      "issued": "2026-11-30",
+      "moved_in": [],
+      "moved_out": [],
+      "notes": "First release.",
+      "reinstated": [],
+      "removed": [],
+      "status": "new",
+      "version": "0.1.0",
+      "withdrawn": []
+    },
+    "the-sciences-knowledge-taxonomy": {
+      "added": [],
+      "changed": [],
+      "issued": "2026-11-30",
+      "moved_in": [],
+      "moved_out": [],
+      "notes": "First release.",
+      "reinstated": [],
+      "removed": [],
+      "status": "new",
+      "version": "0.1.0",
+      "withdrawn": []
+    }
+  },
+  "constraints": {
+    "status": "new",
+    "terms": []
+  },
+  "counts": [
+    {
+      "file": "curriculum.ttl",
+      "kind": "Curriculum",
+      "number": 1
+    },
+    {
+      "file": "subjects/art-and-design/art-and-design-knowledge-taxonomy.ttl",
+      "kind": "Content Descriptor",
+      "number": 20
+    },
+    {
+      "file": "subjects/art-and-design/art-and-design-knowledge-taxonomy.ttl",
+      "kind": "Discipline",
+      "number": 1
+    },
+    {
+      "file": "subjects/art-and-design/art-and-design-knowledge-taxonomy.ttl",
+      "kind": "Example",
+      "number": 78
+    },
+    {
+      "file": "subjects/art-and-design/art-and-design-knowledge-taxonomy.ttl",
+      "kind": "Knowledge Taxonomy",
+      "number": 1
+    },
+    {
+      "file": "subjects/art-and-design/art-and-design-knowledge-taxonomy.ttl",
+      "kind": "Strand",
+      "number": 2
+    },
+    {
+      "file": "subjects/art-and-design/art-and-design-knowledge-taxonomy.ttl",
+      "kind": "Sub-Content Descriptor",
+      "number": 44
+    },
+    {
+      "file": "subjects/art-and-design/art-and-design-knowledge-taxonomy.ttl",
+      "kind": "Sub-Strand",
+      "number": 3
+    },
+    {
+      "file": "subjects/art-and-design/art-and-design-knowledge-taxonomy.ttl",
+      "kind": "Supporting Guidance",
+      "number": 10
+    },
+    {
+      "file": "subjects/art-and-design/art-and-design-programme-structure.ttl",
+      "kind": "Aim",
+      "number": 5
+    },
+    {
+      "file": "subjects/art-and-design/art-and-design-programme-structure.ttl",
+      "kind": "Content group",
+      "number": 9
+    },
+    {
+      "file": "subjects/art-and-design/art-and-design-programme-structure.ttl",
+      "kind": "Scheme",
+      "number": 3
+    },
+    {
+      "file": "subjects/art-and-design/art-and-design-programme-structure.ttl",
+      "kind": "Subject",
+      "number": 1
+    },
+    {
+      "file": "subjects/art-and-design/art-and-design-programme-structure.ttl",
+      "kind": "Subject Group",
+      "number": 1
+    },
+    {
+      "file": "subjects/citizenship/citizenship-knowledge-taxonomy.ttl",
+      "kind": "Content Descriptor",
+      "number": 64
+    },
+    {
+      "file": "subjects/citizenship/citizenship-knowledge-taxonomy.ttl",
+      "kind": "Discipline",
+      "number": 1
+    },
+    {
+      "file": "subjects/citizenship/citizenship-knowledge-taxonomy.ttl",
+      "kind": "Example",
+      "number": 92
+    },
+    {
+      "file": "subjects/citizenship/citizenship-knowledge-taxonomy.ttl",
+      "kind": "Knowledge Taxonomy",
+      "number": 1
+    },
+    {
+      "file": "subjects/citizenship/citizenship-knowledge-taxonomy.ttl",
+      "kind": "Strand",
+      "number": 2
+    },
+    {
+      "file": "subjects/citizenship/citizenship-knowledge-taxonomy.ttl",
+      "kind": "Sub-Strand",
+      "number": 7
+    },
+    {
+      "file": "subjects/citizenship/citizenship-knowledge-taxonomy.ttl",
+      "kind": "Supporting Guidance",
+      "number": 22
+    },
+    {
+      "file": "subjects/citizenship/citizenship-programme-structure.ttl",
+      "kind": "Aim",
+      "number": 7
+    },
+    {
+      "file": "subjects/citizenship/citizenship-programme-structure.ttl",
+      "kind": "Content group",
+      "number": 28
+    },
+    {
+      "file": "subjects/citizenship/citizenship-programme-structure.ttl",
+      "kind": "Scheme",
+      "number": 4
+    },
+    {
+      "file": "subjects/citizenship/citizenship-programme-structure.ttl",
+      "kind": "Subject",
+      "number": 1
+    },
+    {
+      "file": "subjects/citizenship/citizenship-programme-structure.ttl",
+      "kind": "Subject Group",
+      "number": 1
+    },
+    {
+      "file": "subjects/computing/computing-glossary.ttl",
+      "kind": "Glossary",
+      "number": 1
+    },
+    {
+      "file": "subjects/computing/computing-glossary.ttl",
+      "kind": "Glossary Term",
+      "number": 104
+    },
+    {
+      "file": "subjects/computing/computing-knowledge-taxonomy.ttl",
+      "kind": "Content Descriptor",
+      "number": 85
+    },
+    {
+      "file": "subjects/computing/computing-knowledge-taxonomy.ttl",
+      "kind": "Discipline",
+      "number": 1
+    },
+    {
+      "file": "subjects/computing/computing-knowledge-taxonomy.ttl",
+      "kind": "Example",
+      "number": 73
+    },
+    {
+      "file": "subjects/computing/computing-knowledge-taxonomy.ttl",
+      "kind": "Knowledge Taxonomy",
+      "number": 1
+    },
+    {
+      "file": "subjects/computing/computing-knowledge-taxonomy.ttl",
+      "kind": "Strand",
+      "number": 3
+    },
+    {
+      "file": "subjects/computing/computing-knowledge-taxonomy.ttl",
+      "kind": "Sub-Content Descriptor",
+      "number": 31
+    },
+    {
+      "file": "subjects/computing/computing-knowledge-taxonomy.ttl",
+      "kind": "Sub-Strand",
+      "number": 6
+    },
+    {
+      "file": "subjects/computing/computing-knowledge-taxonomy.ttl",
+      "kind": "Supporting Guidance",
+      "number": 23
+    },
+    {
+      "file": "subjects/computing/computing-programme-structure.ttl",
+      "kind": "Aim",
+      "number": 5
+    },
+    {
+      "file": "subjects/computing/computing-programme-structure.ttl",
+      "kind": "Content group",
+      "number": 21
+    },
+    {
+      "file": "subjects/computing/computing-programme-structure.ttl",
+      "kind": "Scheme",
+      "number": 4
+    },
+    {
+      "file": "subjects/computing/computing-programme-structure.ttl",
+      "kind": "Subject",
+      "number": 1
+    },
+    {
+      "file": "subjects/computing/computing-programme-structure.ttl",
+      "kind": "Subject Group",
+      "number": 1
+    },
+    {
+      "file": "subjects/design-and-technology/design-and-technology-knowledge-taxonomy.ttl",
+      "kind": "Content Descriptor",
+      "number": 108
+    },
+    {
+      "file": "subjects/design-and-technology/design-and-technology-knowledge-taxonomy.ttl",
+      "kind": "Discipline",
+      "number": 1
+    },
+    {
+      "file": "subjects/design-and-technology/design-and-technology-knowledge-taxonomy.ttl",
+      "kind": "Knowledge Taxonomy",
+      "number": 1
+    },
+    {
+      "file": "subjects/design-and-technology/design-and-technology-knowledge-taxonomy.ttl",
+      "kind": "Strand",
+      "number": 7
+    },
+    {
+      "file": "subjects/design-and-technology/design-and-technology-knowledge-taxonomy.ttl",
+      "kind": "Sub-Content Descriptor",
+      "number": 25
+    },
+    {
+      "file": "subjects/design-and-technology/design-and-technology-knowledge-taxonomy.ttl",
+      "kind": "Supporting Guidance",
+      "number": 66
+    },
+    {
+      "file": "subjects/design-and-technology/design-and-technology-programme-structure.ttl",
+      "kind": "Aim",
+      "number": 3
+    },
+    {
+      "file": "subjects/design-and-technology/design-and-technology-programme-structure.ttl",
+      "kind": "Content group",
+      "number": 12
+    },
+    {
+      "file": "subjects/design-and-technology/design-and-technology-programme-structure.ttl",
+      "kind": "Scheme",
+      "number": 3
+    },
+    {
+      "file": "subjects/design-and-technology/design-and-technology-programme-structure.ttl",
+      "kind": "Subject",
+      "number": 1
+    },
+    {
+      "file": "subjects/design-and-technology/design-and-technology-programme-structure.ttl",
+      "kind": "Subject Group",
+      "number": 1
+    },
+    {
+      "file": "subjects/design-and-technology/food-and-nutrition-programme-structure.ttl",
+      "kind": "Aim",
+      "number": 5
+    },
+    {
+      "file": "subjects/design-and-technology/food-and-nutrition-programme-structure.ttl",
+      "kind": "Content group",
+      "number": 9
+    },
+    {
+      "file": "subjects/design-and-technology/food-and-nutrition-programme-structure.ttl",
+      "kind": "Scheme",
+      "number": 3
+    },
+    {
+      "file": "subjects/design-and-technology/food-and-nutrition-programme-structure.ttl",
+      "kind": "Subject",
+      "number": 1
+    },
+    {
+      "file": "subjects/design-and-technology/food-and-nutrition-programme-structure.ttl",
+      "kind": "Subject Group",
+      "number": 1
+    },
+    {
+      "file": "subjects/english/drama-programme-structure.ttl",
+      "kind": "Aim",
+      "number": 7
+    },
+    {
+      "file": "subjects/english/drama-programme-structure.ttl",
+      "kind": "Content group",
+      "number": 2
+    },
+    {
+      "file": "subjects/english/drama-programme-structure.ttl",
+      "kind": "Scheme",
+      "number": 1
+    },
+    {
+      "file": "subjects/english/drama-programme-structure.ttl",
+      "kind": "Subject",
+      "number": 1
+    },
+    {
+      "file": "subjects/english/drama-programme-structure.ttl",
+      "kind": "Subject Group",
+      "number": 1
+    },
+    {
+      "file": "subjects/english/english-glossary.ttl",
+      "kind": "Example",
+      "number": 225
+    },
+    {
+      "file": "subjects/english/english-glossary.ttl",
+      "kind": "Glossary",
+      "number": 1
+    },
+    {
+      "file": "subjects/english/english-glossary.ttl",
+      "kind": "Glossary Term",
+      "number": 108
+    },
+    {
+      "file": "subjects/english/english-knowledge-taxonomy.ttl",
+      "kind": "Content Descriptor",
+      "number": 169
+    },
+    {
+      "file": "subjects/english/english-knowledge-taxonomy.ttl",
+      "kind": "Discipline",
+      "number": 1
+    },
+    {
+      "file": "subjects/english/english-knowledge-taxonomy.ttl",
+      "kind": "Example",
+      "number": 82
+    },
+    {
+      "file": "subjects/english/english-knowledge-taxonomy.ttl",
+      "kind": "Knowledge Taxonomy",
+      "number": 1
+    },
+    {
+      "file": "subjects/english/english-knowledge-taxonomy.ttl",
+      "kind": "Strand",
+      "number": 5
+    },
+    {
+      "file": "subjects/english/english-knowledge-taxonomy.ttl",
+      "kind": "Sub-Content Descriptor",
+      "number": 437
+    },
+    {
+      "file": "subjects/english/english-knowledge-taxonomy.ttl",
+      "kind": "Sub-Strand",
+      "number": 9
+    },
+    {
+      "file": "subjects/english/english-knowledge-taxonomy.ttl",
+      "kind": "Supporting Guidance",
+      "number": 793
+    },
+    {
+      "file": "subjects/english/english-programme-structure.ttl",
+      "kind": "Aim",
+      "number": 8
+    },
+    {
+      "file": "subjects/english/english-programme-structure.ttl",
+      "kind": "Content group",
+      "number": 54
+    },
+    {
+      "file": "subjects/english/english-programme-structure.ttl",
+      "kind": "Scheme",
+      "number": 4
+    },
+    {
+      "file": "subjects/english/english-programme-structure.ttl",
+      "kind": "Subject",
+      "number": 1
+    },
+    {
+      "file": "subjects/english/english-programme-structure.ttl",
+      "kind": "Subject Group",
+      "number": 1
+    },
+    {
+      "file": "subjects/english/english-programme-structure.ttl",
+      "kind": "Subject Practice",
+      "number": 3
+    },
+    {
+      "file": "subjects/english/english-programme-structure.ttl",
+      "kind": "Subject Practice Group",
+      "number": 1
+    },
+    {
+      "file": "subjects/english/english-programme-structure.ttl",
+      "kind": "Subject Practice Statement",
+      "number": 3
+    },
+    {
+      "file": "subjects/geography/geography-knowledge-taxonomy.ttl",
+      "kind": "Content Descriptor",
+      "number": 44
+    },
+    {
+      "file": "subjects/geography/geography-knowledge-taxonomy.ttl",
+      "kind": "Discipline",
+      "number": 1
+    },
+    {
+      "file": "subjects/geography/geography-knowledge-taxonomy.ttl",
+      "kind": "Example",
+      "number": 80
+    },
+    {
+      "file": "subjects/geography/geography-knowledge-taxonomy.ttl",
+      "kind": "Knowledge Taxonomy",
+      "number": 1
+    },
+    {
+      "file": "subjects/geography/geography-knowledge-taxonomy.ttl",
+      "kind": "Strand",
+      "number": 2
+    },
+    {
+      "file": "subjects/geography/geography-knowledge-taxonomy.ttl",
+      "kind": "Sub-Content Descriptor",
+      "number": 14
+    },
+    {
+      "file": "subjects/geography/geography-knowledge-taxonomy.ttl",
+      "kind": "Sub-Strand",
+      "number": 8
+    },
+    {
+      "file": "subjects/geography/geography-knowledge-taxonomy.ttl",
+      "kind": "Supporting Guidance",
+      "number": 7
+    },
+    {
+      "file": "subjects/geography/geography-programme-structure.ttl",
+      "kind": "Aim",
+      "number": 5
+    },
+    {
+      "file": "subjects/geography/geography-programme-structure.ttl",
+      "kind": "Content group",
+      "number": 24
+    },
+    {
+      "file": "subjects/geography/geography-programme-structure.ttl",
+      "kind": "Scheme",
+      "number": 3
+    },
+    {
+      "file": "subjects/geography/geography-programme-structure.ttl",
+      "kind": "Subject",
+      "number": 1
+    },
+    {
+      "file": "subjects/geography/geography-programme-structure.ttl",
+      "kind": "Subject Group",
+      "number": 1
+    },
+    {
+      "file": "subjects/history/history-knowledge-taxonomy.ttl",
+      "kind": "Content Descriptor",
+      "number": 30
+    },
+    {
+      "file": "subjects/history/history-knowledge-taxonomy.ttl",
+      "kind": "Content Selection Guidance",
+      "number": 1
+    },
+    {
+      "file": "subjects/history/history-knowledge-taxonomy.ttl",
+      "kind": "Discipline",
+      "number": 1
+    },
+    {
+      "file": "subjects/history/history-knowledge-taxonomy.ttl",
+      "kind": "Example",
+      "number": 99
+    },
+    {
+      "file": "subjects/history/history-knowledge-taxonomy.ttl",
+      "kind": "Knowledge Taxonomy",
+      "number": 1
+    },
+    {
+      "file": "subjects/history/history-knowledge-taxonomy.ttl",
+      "kind": "Strand",
+      "number": 2
+    },
+    {
+      "file": "subjects/history/history-knowledge-taxonomy.ttl",
+      "kind": "Sub-Content Descriptor",
+      "number": 94
+    },
+    {
+      "file": "subjects/history/history-knowledge-taxonomy.ttl",
+      "kind": "Sub-Strand",
+      "number": 14
+    },
+    {
+      "file": "subjects/history/history-programme-structure.ttl",
+      "kind": "Aim",
+      "number": 6
+    },
+    {
+      "file": "subjects/history/history-programme-structure.ttl",
+      "kind": "Content group",
+      "number": 17
+    },
+    {
+      "file": "subjects/history/history-programme-structure.ttl",
+      "kind": "Scheme",
+      "number": 3
+    },
+    {
+      "file": "subjects/history/history-programme-structure.ttl",
+      "kind": "Subject",
+      "number": 1
+    },
+    {
+      "file": "subjects/history/history-programme-structure.ttl",
+      "kind": "Subject Group",
+      "number": 1
+    },
+    {
+      "file": "subjects/languages/languages-knowledge-taxonomy.ttl",
+      "kind": "Content Descriptor",
+      "number": 302
+    },
+    {
+      "file": "subjects/languages/languages-knowledge-taxonomy.ttl",
+      "kind": "Discipline",
+      "number": 1
+    },
+    {
+      "file": "subjects/languages/languages-knowledge-taxonomy.ttl",
+      "kind": "Example",
+      "number": 361
+    },
+    {
+      "file": "subjects/languages/languages-knowledge-taxonomy.ttl",
+      "kind": "Knowledge Taxonomy",
+      "number": 1
+    },
+    {
+      "file": "subjects/languages/languages-knowledge-taxonomy.ttl",
+      "kind": "Phoneme",
+      "number": 77
+    },
+    {
+      "file": "subjects/languages/languages-knowledge-taxonomy.ttl",
+      "kind": "Strand",
+      "number": 6
+    },
+    {
+      "file": "subjects/languages/languages-knowledge-taxonomy.ttl",
+      "kind": "Sub-Content Descriptor",
+      "number": 799
+    },
+    {
+      "file": "subjects/languages/languages-knowledge-taxonomy.ttl",
+      "kind": "Sub-Strand",
+      "number": 28
+    },
+    {
+      "file": "subjects/languages/languages-knowledge-taxonomy.ttl",
+      "kind": "Supporting Guidance",
+      "number": 35
+    },
+    {
+      "file": "subjects/languages/languages-knowledge-taxonomy.ttl",
+      "kind": "Word List",
+      "number": 105
+    },
+    {
+      "file": "subjects/languages/languages-knowledge-taxonomy.ttl",
+      "kind": "Word List Item",
+      "number": 799
+    },
+    {
+      "file": "subjects/languages/languages-programme-structure.ttl",
+      "kind": "Aim",
+      "number": 5
+    },
+    {
+      "file": "subjects/languages/languages-programme-structure.ttl",
+      "kind": "Content group",
+      "number": 57
+    },
+    {
+      "file": "subjects/languages/languages-programme-structure.ttl",
+      "kind": "Scheme",
+      "number": 2
+    },
+    {
+      "file": "subjects/languages/languages-programme-structure.ttl",
+      "kind": "Subject",
+      "number": 1
+    },
+    {
+      "file": "subjects/languages/languages-programme-structure.ttl",
+      "kind": "Subject Group",
+      "number": 1
+    },
+    {
+      "file": "subjects/languages/languages-programme-structure.ttl",
+      "kind": "Subject Practice",
+      "number": 5
+    },
+    {
+      "file": "subjects/languages/languages-programme-structure.ttl",
+      "kind": "Subject Practice Group",
+      "number": 1
+    },
+    {
+      "file": "subjects/languages/languages-programme-structure.ttl",
+      "kind": "Subject Practice Statement",
+      "number": 26
+    },
+    {
+      "file": "subjects/mathematics/mathematics-knowledge-taxonomy.ttl",
+      "kind": "Content Descriptor",
+      "number": 437
+    },
+    {
+      "file": "subjects/mathematics/mathematics-knowledge-taxonomy.ttl",
+      "kind": "Discipline",
+      "number": 1
+    },
+    {
+      "file": "subjects/mathematics/mathematics-knowledge-taxonomy.ttl",
+      "kind": "Example",
+      "number": 476
+    },
+    {
+      "file": "subjects/mathematics/mathematics-knowledge-taxonomy.ttl",
+      "kind": "Knowledge Taxonomy",
+      "number": 1
+    },
+    {
+      "file": "subjects/mathematics/mathematics-knowledge-taxonomy.ttl",
+      "kind": "Strand",
+      "number": 3
+    },
+    {
+      "file": "subjects/mathematics/mathematics-knowledge-taxonomy.ttl",
+      "kind": "Sub-Content Descriptor",
+      "number": 54
+    },
+    {
+      "file": "subjects/mathematics/mathematics-knowledge-taxonomy.ttl",
+      "kind": "Sub-Strand",
+      "number": 12
+    },
+    {
+      "file": "subjects/mathematics/mathematics-knowledge-taxonomy.ttl",
+      "kind": "Supporting Guidance",
+      "number": 7
+    },
+    {
+      "file": "subjects/mathematics/mathematics-programme-structure.ttl",
+      "kind": "Aim",
+      "number": 7
+    },
+    {
+      "file": "subjects/mathematics/mathematics-programme-structure.ttl",
+      "kind": "Content group",
+      "number": 60
+    },
+    {
+      "file": "subjects/mathematics/mathematics-programme-structure.ttl",
+      "kind": "Scheme",
+      "number": 4
+    },
+    {
+      "file": "subjects/mathematics/mathematics-programme-structure.ttl",
+      "kind": "Subject",
+      "number": 1
+    },
+    {
+      "file": "subjects/mathematics/mathematics-programme-structure.ttl",
+      "kind": "Subject Group",
+      "number": 1
+    },
+    {
+      "file": "subjects/mathematics/mathematics-programme-structure.ttl",
+      "kind": "Subject Practice",
+      "number": 4
+    },
+    {
+      "file": "subjects/mathematics/mathematics-programme-structure.ttl",
+      "kind": "Subject Practice Group",
+      "number": 1
+    },
+    {
+      "file": "subjects/mathematics/mathematics-programme-structure.ttl",
+      "kind": "Subject Practice Statement",
+      "number": 18
+    },
+    {
+      "file": "subjects/music/music-knowledge-taxonomy.ttl",
+      "kind": "Content Descriptor",
+      "number": 65
+    },
+    {
+      "file": "subjects/music/music-knowledge-taxonomy.ttl",
+      "kind": "Discipline",
+      "number": 1
+    },
+    {
+      "file": "subjects/music/music-knowledge-taxonomy.ttl",
+      "kind": "Example",
+      "number": 35
+    },
+    {
+      "file": "subjects/music/music-knowledge-taxonomy.ttl",
+      "kind": "Knowledge Taxonomy",
+      "number": 1
+    },
+    {
+      "file": "subjects/music/music-knowledge-taxonomy.ttl",
+      "kind": "Strand",
+      "number": 3
+    },
+    {
+      "file": "subjects/music/music-knowledge-taxonomy.ttl",
+      "kind": "Sub-Content Descriptor",
+      "number": 62
+    },
+    {
+      "file": "subjects/music/music-knowledge-taxonomy.ttl",
+      "kind": "Sub-Strand",
+      "number": 6
+    },
+    {
+      "file": "subjects/music/music-knowledge-taxonomy.ttl",
+      "kind": "Supporting Guidance",
+      "number": 17
+    },
+    {
+      "file": "subjects/music/music-programme-structure.ttl",
+      "kind": "Aim",
+      "number": 7
+    },
+    {
+      "file": "subjects/music/music-programme-structure.ttl",
+      "kind": "Content group",
+      "number": 18
+    },
+    {
+      "file": "subjects/music/music-programme-structure.ttl",
+      "kind": "Scheme",
+      "number": 3
+    },
+    {
+      "file": "subjects/music/music-programme-structure.ttl",
+      "kind": "Subject",
+      "number": 1
+    },
+    {
+      "file": "subjects/music/music-programme-structure.ttl",
+      "kind": "Subject Group",
+      "number": 1
+    },
+    {
+      "file": "subjects/physical-education/physical-education-knowledge-taxonomy.ttl",
+      "kind": "Content Descriptor",
+      "number": 61
+    },
+    {
+      "file": "subjects/physical-education/physical-education-knowledge-taxonomy.ttl",
+      "kind": "Discipline",
+      "number": 1
+    },
+    {
+      "file": "subjects/physical-education/physical-education-knowledge-taxonomy.ttl",
+      "kind": "Example",
+      "number": 9
+    },
+    {
+      "file": "subjects/physical-education/physical-education-knowledge-taxonomy.ttl",
+      "kind": "Knowledge Taxonomy",
+      "number": 1
+    },
+    {
+      "file": "subjects/physical-education/physical-education-knowledge-taxonomy.ttl",
+      "kind": "Strand",
+      "number": 3
+    },
+    {
+      "file": "subjects/physical-education/physical-education-knowledge-taxonomy.ttl",
+      "kind": "Sub-Content Descriptor",
+      "number": 6
+    },
+    {
+      "file": "subjects/physical-education/physical-education-knowledge-taxonomy.ttl",
+      "kind": "Sub-Strand",
+      "number": 6
+    },
+    {
+      "file": "subjects/physical-education/physical-education-knowledge-taxonomy.ttl",
+      "kind": "Supporting Guidance",
+      "number": 84
+    },
+    {
+      "file": "subjects/physical-education/physical-education-programme-structure.ttl",
+      "kind": "Aim",
+      "number": 5
+    },
+    {
+      "file": "subjects/physical-education/physical-education-programme-structure.ttl",
+      "kind": "Content group",
+      "number": 24
+    },
+    {
+      "file": "subjects/physical-education/physical-education-programme-structure.ttl",
+      "kind": "Scheme",
+      "number": 4
+    },
+    {
+      "file": "subjects/physical-education/physical-education-programme-structure.ttl",
+      "kind": "Subject",
+      "number": 1
+    },
+    {
+      "file": "subjects/physical-education/physical-education-programme-structure.ttl",
+      "kind": "Subject Group",
+      "number": 1
+    },
+    {
+      "file": "subjects/physical-education/physical-education-programme-structure.ttl",
+      "kind": "Subject Practice",
+      "number": 4
+    },
+    {
+      "file": "subjects/physical-education/physical-education-programme-structure.ttl",
+      "kind": "Subject Practice Group",
+      "number": 1
+    },
+    {
+      "file": "subjects/physical-education/physical-education-programme-structure.ttl",
+      "kind": "Subject Practice Statement",
+      "number": 4
+    },
+    {
+      "file": "subjects/relationships-sex-and-health-education/relationships-sex-and-health-education-knowledge-taxonomy.ttl",
+      "kind": "Content Descriptor",
+      "number": 196
+    },
+    {
+      "file": "subjects/relationships-sex-and-health-education/relationships-sex-and-health-education-knowledge-taxonomy.ttl",
+      "kind": "Discipline",
+      "number": 1
+    },
+    {
+      "file": "subjects/relationships-sex-and-health-education/relationships-sex-and-health-education-knowledge-taxonomy.ttl",
+      "kind": "Knowledge Taxonomy",
+      "number": 1
+    },
+    {
+      "file": "subjects/relationships-sex-and-health-education/relationships-sex-and-health-education-knowledge-taxonomy.ttl",
+      "kind": "Strand",
+      "number": 2
+    },
+    {
+      "file": "subjects/relationships-sex-and-health-education/relationships-sex-and-health-education-knowledge-taxonomy.ttl",
+      "kind": "Sub-Content Descriptor",
+      "number": 3
+    },
+    {
+      "file": "subjects/relationships-sex-and-health-education/relationships-sex-and-health-education-knowledge-taxonomy.ttl",
+      "kind": "Sub-Strand",
+      "number": 14
+    },
+    {
+      "file": "subjects/relationships-sex-and-health-education/relationships-sex-and-health-education-programme-structure.ttl",
+      "kind": "Aim",
+      "number": 3
+    },
+    {
+      "file": "subjects/relationships-sex-and-health-education/relationships-sex-and-health-education-programme-structure.ttl",
+      "kind": "Content group",
+      "number": 26
+    },
+    {
+      "file": "subjects/relationships-sex-and-health-education/relationships-sex-and-health-education-programme-structure.ttl",
+      "kind": "Scheme",
+      "number": 4
+    },
+    {
+      "file": "subjects/relationships-sex-and-health-education/relationships-sex-and-health-education-programme-structure.ttl",
+      "kind": "Subject",
+      "number": 1
+    },
+    {
+      "file": "subjects/relationships-sex-and-health-education/relationships-sex-and-health-education-programme-structure.ttl",
+      "kind": "Subject Group",
+      "number": 1
+    },
+    {
+      "file": "subjects/the-sciences/biology-programme-structure.ttl",
+      "kind": "Aim",
+      "number": 5
+    },
+    {
+      "file": "subjects/the-sciences/biology-programme-structure.ttl",
+      "kind": "Content group",
+      "number": 47
+    },
+    {
+      "file": "subjects/the-sciences/biology-programme-structure.ttl",
+      "kind": "Scheme",
+      "number": 4
+    },
+    {
+      "file": "subjects/the-sciences/biology-programme-structure.ttl",
+      "kind": "Subject",
+      "number": 1
+    },
+    {
+      "file": "subjects/the-sciences/biology-programme-structure.ttl",
+      "kind": "Subject Group",
+      "number": 1
+    },
+    {
+      "file": "subjects/the-sciences/chemistry-programme-structure.ttl",
+      "kind": "Aim",
+      "number": 5
+    },
+    {
+      "file": "subjects/the-sciences/chemistry-programme-structure.ttl",
+      "kind": "Content group",
+      "number": 40
+    },
+    {
+      "file": "subjects/the-sciences/chemistry-programme-structure.ttl",
+      "kind": "Scheme",
+      "number": 4
+    },
+    {
+      "file": "subjects/the-sciences/chemistry-programme-structure.ttl",
+      "kind": "Subject",
+      "number": 1
+    },
+    {
+      "file": "subjects/the-sciences/chemistry-programme-structure.ttl",
+      "kind": "Subject Group",
+      "number": 1
+    },
+    {
+      "file": "subjects/the-sciences/physics-programme-structure.ttl",
+      "kind": "Aim",
+      "number": 5
+    },
+    {
+      "file": "subjects/the-sciences/physics-programme-structure.ttl",
+      "kind": "Content group",
+      "number": 34
+    },
+    {
+      "file": "subjects/the-sciences/physics-programme-structure.ttl",
+      "kind": "Scheme",
+      "number": 4
+    },
+    {
+      "file": "subjects/the-sciences/physics-programme-structure.ttl",
+      "kind": "Subject",
+      "number": 1
+    },
+    {
+      "file": "subjects/the-sciences/physics-programme-structure.ttl",
+      "kind": "Subject Group",
+      "number": 1
+    },
+    {
+      "file": "subjects/the-sciences/the-sciences-knowledge-taxonomy.ttl",
+      "kind": "Content Descriptor",
+      "number": 474
+    },
+    {
+      "file": "subjects/the-sciences/the-sciences-knowledge-taxonomy.ttl",
+      "kind": "Discipline",
+      "number": 1
+    },
+    {
+      "file": "subjects/the-sciences/the-sciences-knowledge-taxonomy.ttl",
+      "kind": "Example",
+      "number": 4
+    },
+    {
+      "file": "subjects/the-sciences/the-sciences-knowledge-taxonomy.ttl",
+      "kind": "Knowledge Taxonomy",
+      "number": 1
+    },
+    {
+      "file": "subjects/the-sciences/the-sciences-knowledge-taxonomy.ttl",
+      "kind": "Strand",
+      "number": 23
+    },
+    {
+      "file": "subjects/the-sciences/the-sciences-knowledge-taxonomy.ttl",
+      "kind": "Sub-Content Descriptor",
+      "number": 27
+    },
+    {
+      "file": "subjects/the-sciences/the-sciences-knowledge-taxonomy.ttl",
+      "kind": "Sub-Strand",
+      "number": 3
+    },
+    {
+      "file": "subjects/the-sciences/the-sciences-knowledge-taxonomy.ttl",
+      "kind": "Supporting Guidance",
+      "number": 356
+    },
+    {
+      "file": "temporal-structure.ttl",
+      "kind": "Key Stage",
+      "number": 4
+    },
+    {
+      "file": "temporal-structure.ttl",
+      "kind": "Phase",
+      "number": 2
+    },
+    {
+      "file": "temporal-structure.ttl",
+      "kind": "Year Group",
+      "number": 11
+    }
+  ],
+  "format_version": "1.0",
+  "issued": "2026-11-30",
+  "note": null,
+  "ontology": {
+    "status": "new",
+    "terms": []
+  },
+  "previous": null,
+  "title": "Draft national curriculum in England (2028): machine-readable dataset",
+  "validation": {
+    "conforms": true,
+    "violations": 0,
+    "warnings": 0
+  },
+  "version": "0.1.0"
+}

@@ -1,0 +1,128 @@
+name: Smoke test
+
+# Uses a published release as a data user would: downloads its files from the GitHub release,
+# checks their checksums and, when the repository is public, their build provenance; runs the
+# user guide's queries on the Turtle file; and loads the data into SQLite and PostgreSQL with
+# the release's schemas. The Release workflow runs it after each release; run it by hand with a
+# tag to check a release again.
+on:
+  workflow_call:
+    inputs:
+      tag:
+        type: string
+        required: true
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'The release tag, e.g. natcurric-2028/v1.0.0'
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: smoke-test-${{ inputs.tag }}
+  cancel-in-progress: false
+
+env:
+  TAG: ${{ inputs.tag }}
+
+# Every run step in bash with -e and pipefail, so a failing command in a pipe fails the step
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  smoke-test:
+    name: The release works as a data user would use it
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check the tag
+        run: |
+          if [[ ! "$TAG" =~ ^natcurric-2028/v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "Error: the tag must be natcurric-2028/v{major}.{minor}.{patch}, not $TAG" >&2
+            exit 1
+          fi
+
+      - name: Checkout the tag
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+          ref: ${{ inputs.tag }}
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d  # v10.4.0
+        with:
+          version: "0.13.9"
+          require-checksums: true
+          # No cache: the release is checked with the commit and the lockfile alone
+          enable-cache: false
+
+      - name: Install the scripts' dependencies
+        run: uv sync --locked
+
+      - name: Download the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download "$TAG" --dir "$RUNNER_TEMP/release"
+
+      - name: Check the checksums
+        run: |
+          cd "$RUNNER_TEMP/release"
+          sha256sum -c checksums-sha256.txt
+
+      # Every file, checksums-sha256.txt among them, signed by the Release workflow itself on one
+      # of GitHub's own runners, not by any other workflow of the repository
+      - name: Check the build provenance
+        if: ${{ github.event.repository.visibility == 'public' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd "$RUNNER_TEMP/release"
+          for file in *; do
+            gh attestation verify "$file" --repo "$GITHUB_REPOSITORY" \
+              --signer-workflow "$GITHUB_REPOSITORY/.github/workflows/release.yml" \
+              --deny-self-hosted-runners
+          done
+
+      - name: Start PostgreSQL
+        run: |
+          sudo systemctl start postgresql.service
+          sudo -u postgres createuser --superuser "$USER"
+          createdb curriculum
+
+      - name: Use the release
+        run: |
+          uv run --locked python scripts/check_downloaded_release.py --dir "$RUNNER_TEMP/release" \
+            --postgres "postgresql:///curriculum" | tee "$RUNNER_TEMP/result.txt"
+          { echo "## Smoke test of $TAG"; echo; grep -E '^(Passed|Failed|  - )' "$RUNNER_TEMP/result.txt"; } \
+            >> "$GITHUB_STEP_SUMMARY"
+
+      # Loading again into a database that holds a table of someone else's, connecting with a
+      # password: the loader drops and recreates only the curriculum's tables, and the password
+      # never reaches its log
+      - name: The PostgreSQL loader leaves other tables alone and never logs the password
+        run: |
+          RELEASE="$RUNNER_TEMP/release"
+          PASSWORD="$(openssl rand -hex 16)"
+          echo "::add-mask::$PASSWORD"
+          sudo -u postgres psql -q -c "ALTER ROLE \"$USER\" PASSWORD '$PASSWORD'"
+          psql -q -d curriculum -c "CREATE TABLE not_the_curriculum (id integer)" \
+            -c "INSERT INTO not_the_curriculum VALUES (1)"
+          for run in first second; do
+            echo "Loading the data, the $run time"
+            uv run --locked python scripts/load_rdf_to_postgres.py \
+              --data "$RELEASE/national-curriculum-2028.ttl" \
+              --schema "$RELEASE/national-curriculum-schema-postgres.sql" \
+              --dsn "postgresql://$USER:$PASSWORD@localhost/curriculum" 2>&1 \
+              | tee -a "$RUNNER_TEMP/load.log"
+          done
+          if grep -qF "$PASSWORD" "$RUNNER_TEMP/load.log"; then
+            echo "Error: the loader logged the password" >&2
+            exit 1
+          fi
+          if [[ "$(psql -d curriculum -tAc 'SELECT count(*) FROM not_the_curriculum')" != 1 ]]; then
+            echo "Error: the loader changed a table that is not the curriculum's" >&2
+            exit 1
+          fi

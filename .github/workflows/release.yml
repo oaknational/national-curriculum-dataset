@@ -1,0 +1,215 @@
+name: Release
+
+# Publishes a release of the dataset of the draft national curriculum in England (2028). Each release
+# arrives as one commit and its tag, natcurric-2028/v{version}, copied from the development
+# repository. Two jobs:
+#
+# 1. Build, with a token that can only read: checks that the tag's commit is on main, validates
+#    the data with its SHACL shapes, builds the release files, adds the release's change log in
+#    JSON with its JSON Schema, and makes their checksums. It passes the files to the next job.
+# 2. Publish, with the permissions to sign and to release: makes the build provenance
+#    attestations and creates the GitHub release, with the heading of the release's change log as
+#    its title and the rest of it as its notes. It runs no code but GitHub's own actions and the
+#    gh command, so nothing the build installs can sign an attestation or change a release.
+#
+# The smoke test then downloads the release and uses it as a data user would.
+#
+# Run it by hand with a tag to build a release whose workflow failed for a passing reason (for
+# example a download that timed out). A published release is never changed: if the release
+# already exists, the workflow stops.
+
+on:
+  push:
+    tags:
+      - 'natcurric-2028/v*'
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'The release tag, e.g. natcurric-2028/v1.0.0'
+        required: true
+
+permissions: {}
+
+concurrency:
+  group: release-${{ github.event.inputs.tag || github.ref_name }}
+  cancel-in-progress: false
+
+env:
+  DATASET: natcurric-2028
+  TAG: ${{ github.event.inputs.tag || github.ref_name }}
+
+# Every run step in bash with -e and pipefail, so a failing command in a pipe fails the step
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  build:
+    name: Build the release files
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+
+    steps:
+      - name: Check the tag
+        run: |
+          if [[ ! "$TAG" =~ ^${DATASET}/v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "Error: the tag must be ${DATASET}/v{major}.{minor}.{patch}, not $TAG" >&2
+            exit 1
+          fi
+          echo "VERSION=${TAG#"${DATASET}"/v}" >> "$GITHUB_ENV"
+
+      # The whole history, so that the next step can find the tag's commit on main
+      - name: Checkout the tag
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+          ref: ${{ env.TAG }}
+          fetch-depth: 0
+
+      # Only the copy can push to main, so a release is made only from what the copy brought
+      - name: Check that the tag's commit is on main
+        run: |
+          if ! git merge-base --is-ancestor HEAD origin/main; then
+            echo "Error: the commit of $TAG is not on main; a release is made only from main" >&2
+            exit 1
+          fi
+
+      - name: Stop if the release exists
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view "$TAG" > /dev/null 2>&1; then
+            echo "Error: the release $TAG exists already; a published release is never changed" >&2
+            exit 1
+          fi
+
+      - name: Install Apache Jena
+        uses: ./.github/actions/install-jena
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d  # v10.4.0
+        with:
+          version: "0.13.9"
+          require-checksums: true
+          # No cache: the release is built from the commit and the lockfile alone
+          enable-cache: false
+
+      - name: Install the scripts' dependencies
+        run: uv sync --locked
+
+      - name: Check that every file gives the version it should
+        run: uv run --locked python scripts/check_release_version.py --version "$VERSION"
+
+      - name: Build the release files
+        # Validates the data with the SHACL shapes first, and stops on any violation
+        run: ./scripts/build_static_data.sh
+
+      - name: Add the change log and its structure
+        run: |
+          CHANGES="docs/releases/${DATASET}-${VERSION}.json"
+          if [[ ! -f "$CHANGES" ]]; then
+            echo "Error: the release's change log $CHANGES is missing" >&2
+            exit 1
+          fi
+          cp "$CHANGES" "distributions/$DATASET/change-log.json"
+          cp docs/releases/change-log.schema.json "distributions/$DATASET/change-log.schema.json"
+
+      - name: Check every RDF file
+        run: |
+          for file in "distributions/$DATASET"/*.{ttl,nt,trig,nq,jsonld}; do
+            echo "Checking $(basename "$file")"
+            riot --validate "$file"
+          done
+
+      # The commit checked out, which a run by hand would not find in GITHUB_SHA
+      - name: Make the checksums and the build information
+        run: |
+          uv run --locked python scripts/generate_distribution_summary.py \
+            --dataset "$DATASET" \
+            --commit-sha "$(git rev-parse HEAD)" \
+            --ref "$TAG"
+
+      - name: Pass the release files to the publish job
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
+        with:
+          name: release-files
+          path: distributions/${{ env.DATASET }}/
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    name: Attest and publish the release
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write      # create the release
+      id-token: write      # sign the build provenance attestations
+      attestations: write  # store them
+
+    steps:
+      # The release's change log only, for the release's title and notes
+      - name: Checkout the change logs
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+          ref: ${{ env.TAG }}
+          sparse-checkout: docs/releases
+
+      - name: Take the release files from the build job
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333  # v8.0.2
+        with:
+          name: release-files
+          path: distributions/${{ env.DATASET }}
+
+      # GitHub stores attestations for public repositories on every plan, for private ones only
+      # on GitHub Enterprise Cloud; while this repository is private, the release is made
+      # without them and the run's summary says so
+      - name: Attest the build provenance of the release files
+        if: ${{ github.event.repository.visibility == 'public' }}
+        uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8  # v4.2.2
+        with:
+          subject-path: 'distributions/${{ env.DATASET }}/*'
+
+      - name: Note the missing attestations
+        if: ${{ github.event.repository.visibility != 'public' }}
+        run: |
+          echo "### No build provenance attestations: this repository is not public" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Create the GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VERSION="${TAG#"${DATASET}"/v}"
+          NOTES="docs/releases/${DATASET}-${VERSION}.md"
+          if [[ ! -f "$NOTES" ]]; then
+            echo "Error: the release's change log $NOTES is missing" >&2
+            exit 1
+          fi
+          # The title is the change log's heading, which says "Draft" for a release below 1.0.0;
+          # the notes are the rest of the change log, so GitHub does not show the heading twice
+          TITLE=$(head -n 1 "$NOTES" | sed 's/^# //')
+          BODY="$RUNNER_TEMP/release-notes.md"
+          tail -n +2 "$NOTES" | sed '/./,$!d' > "$BODY"
+          # The latest release is the highest version, even when an older one is run again by hand
+          HIGHEST=$(gh release list --limit 1000 --exclude-drafts --json tagName --jq '.[].tagName' \
+            | sed -n "s|^${DATASET}/v||p" | sort -V | tail -n 1)
+          LATEST=true
+          if [[ -n "$HIGHEST" && "$(printf '%s\n%s\n' "$HIGHEST" "$VERSION" | sort -V | tail -n 1)" != "$VERSION" ]]; then
+            LATEST=false
+          fi
+          gh release create "$TAG" "distributions/$DATASET"/* \
+            --verify-tag \
+            --latest="$LATEST" \
+            --title "$TITLE" \
+            --notes-file "$BODY"
+
+  smoke-test:
+    needs: publish
+    permissions:
+      contents: read
+    uses: ./.github/workflows/smoke-test.yml
+    with:
+      tag: ${{ github.event.inputs.tag || github.ref_name }}

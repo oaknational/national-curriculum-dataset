@@ -1,0 +1,39 @@
+name: Link check
+
+# Checks every link in the Markdown files; the rules are in lychee.toml. Runs weekly, as linked
+# sites change without any commit here, and by hand.
+on:
+  schedule:
+    - cron: '0 6 * * 1'  # Mondays at 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: true
+
+# Every run step in bash with -e and pipefail, so a failing command in a pipe fails the step
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  links:
+    name: Links in the docs work
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install lychee
+        uses: ./.github/actions/install-lychee
+      # The token is used for links to GitHub, which limits requests without one
+      - name: Check every link
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          lychee --config lychee.toml --format markdown --exclude-path .venv './**/*.md' \
+            | tee -a "$GITHUB_STEP_SUMMARY"

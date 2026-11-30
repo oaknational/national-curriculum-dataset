@@ -1,0 +1,1758 @@
+@prefix natcurric: <https://nationalcurriculum.uk/def/natcurric/> .
+@prefix nat: <https://nationalcurriculum.uk/id/2028/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+# ============================================================================
+# Draft national curriculum in England (2028) - Citizenship knowledge taxonomy
+# ============================================================================
+
+<https://nationalcurriculum.uk/id/2028/citizenship-knowledge-taxonomy>
+  a owl:Ontology ;
+  dc:title "Draft national curriculum in England (2028) - Citizenship knowledge taxonomy"@en ;
+  dcterms:created "2026-11-30"^^xsd:date ;
+  dcterms:creator <https://www.gov.uk/government/organisations/department-for-education> ;
+  dcterms:description "Citizenship knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isPartOf <https://nationalcurriculum.uk/id/dataset/2028/citizenship-knowledge-taxonomy> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:license <http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> ;
+  dcterms:modified "2026-11-30T14:07:37Z"^^xsd:dateTime ;
+  dcterms:rights "Crown copyright"@en ;
+  owl:imports <https://nationalcurriculum.uk/def/natcurric> ;
+  owl:versionIRI <https://nationalcurriculum.uk/id/2028/citizenship-knowledge-taxonomy/0.1.0> ;
+  owl:versionInfo "0.1.0" ;
+  rdfs:comment "Citizenship knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  rdfs:label "Draft national curriculum in England (2028) - Citizenship knowledge taxonomy"@en .
+
+nat:contentdescriptor-a-free-and-fair-media-and-the-role-of-regulation-in-a-4e7dbb47
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-241cffcd ,
+    nat:example-6ae29e9e ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-media-and-information-literacy-5ddce9bc ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "a free and fair media and the role of regulation in a democratic society, including the responsibility to provide accurate and reliable public information, and how media shapes and reflects public opinion, communicates news and ideas, holds those in power to account and represents a diverse and pluralistic society"@en .
+
+nat:contentdescriptor-budgeting-saving-and-planning-to-buy-things-we-need-and-ef41a8dc
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-3b18f62d ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-finance-work-and-the-economy-09c4bbe0 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "budgeting, saving and planning to buy things we need and want, making simple financial choices based on affordability and price, and using simple digital financial tools and products"@en .
+
+nat:contentdescriptor-communicate-a-balanced-persuasive-and-reasoned-argument-299e628f
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-citizenship-thinking-and-action-a08cb601 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "communicate a balanced, persuasive and reasoned argument about issues, using citizenship concepts and evidence to frame and justify responses, including to represent the views of others, challenge assumptions, recognise complexity, ambiguity, nuance and uncertainty, and draw reasoned conclusions"@en .
+
+nat:contentdescriptor-compare-different-types-of-electoral-and-voting-systems-5204f2e6
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-1b870021 ,
+    nat:example-21d75a20 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-decision-making-democracy-and-politics-9577c91a ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "compare different types of electoral and voting systems used in national, regional and local elections, and explore the impact of these systems on representation and the different ways they engage citizens in shaping decisions"@en .
+
+nat:contentdescriptor-compare-the-differing-roles-of-national-and-local-3dbafe60
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-6e005c1f ,
+    nat:guidance-f5672114 ;
+  skos:broader nat:substrand-decision-making-democracy-and-politics-9577c91a ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "compare the differing roles of national and local government and how decisions are made about the provision of public services that are accessible for everyone, examining how these are paid for and how hard choices about spending priorities are made"@en .
+
+nat:contentdescriptor-contrast-democratic-and-non-democratic-governments-bb12ba76
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-d10c0e39 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-decision-making-democracy-and-politics-9577c91a ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "contrast democratic and non-democratic governments"@en .
+
+nat:contentdescriptor-critically-evaluate-how-media-news-and-other-forms-of-3580b7d3
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-0b46a681 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-media-and-information-literacy-5ddce9bc ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "critically evaluate how media, news and other forms of digital communication convey and influence complex narratives in response to current affairs, world events and public debates, and how digital technologies can be used to influence during key news events"@en .
+
+nat:contentdescriptor-critically-evaluate-where-power-lies-and-how-people-and-2313d918
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-39b9bb4e ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-citizenship-thinking-and-action-a08cb601 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "critically evaluate where power lies and how people and groups seek to influence change through democratic action"@en .
+
+nat:contentdescriptor-critically-read-and-evaluate-news-and-information-about-e0762f0d
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-c92a6d12 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-media-and-information-literacy-5ddce9bc ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "critically read and evaluate news and information about issues, analysing multiple perspectives, checking sources, verifying reliability and accuracy, distinguishing between misinformation, disinformation and malinformation, and recognising bias and the effects of algorithm patterns and distortions"@en .
+
+nat:contentdescriptor-data-rights-privacy-the-law-and-age-verification-including-54c71b76
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-af5dbb22 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-media-and-information-literacy-5ddce9bc ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "data rights, privacy, the law and age verification, including the duties and responsibilities of digital platforms and of news and content providers"@en .
+
+nat:contentdescriptor-different-beliefs-values-and-views-about-money-and-wealth-aed8b1ba
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-a268e13d ;
+  skos:broader nat:substrand-finance-work-and-the-economy-09c4bbe0 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "different beliefs, values and views about money and wealth creation, and the roles of enterprise, markets, groups and individuals in shaping these in a democratic society"@en .
+
+nat:contentdescriptor-different-forms-of-media-and-sources-of-news-and-how-these-9069d51f
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-3667cac6 ,
+    nat:example-a8fd4058 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-media-and-information-literacy-5ddce9bc ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "different forms of media and sources of news and how these help us find and share information about the world"@en .
+
+nat:contentdescriptor-different-kinds-of-rights-including-childrens-rights-why-06fb2015
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-806f3440 ,
+    nat:example-908e2a27 ,
+    nat:example-b012e675 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-rights-and-the-law-8c438634 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "different kinds of rights, including children’s rights, why they exist, how they support equality and fairness, and how the law provides protection"@en .
+
+nat:contentdescriptor-discuss-and-deliberate-citizenship-issues-and-problems-c85e1704
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-2fb66157 ,
+    nat:guidance-3ca0bfd1 ;
+  skos:broader nat:substrand-citizenship-thinking-and-action-a08cb601 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "discuss and deliberate citizenship issues and problems, making evidence-based arguments to support their own and others’ viewpoints, agreeing to disagree respectfully, extending and challenging the views of others, recognising multiple perspectives and complexity, and being open to changing their mind"@en .
+
+nat:contentdescriptor-diverse-identities-the-meaning-of-equality-and-equity-and-15afc58e
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-6381439a ,
+    nat:guidance-cddf1356 ;
+  skos:broader nat:substrand-communities-and-belonging-5141645d ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "diverse identities, the meaning of equality and equity, and how representation can empower people and communities and help us live together"@en .
+
+nat:contentdescriptor-financial-planning-managing-money-and-making-informed-cb3776d4
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-2e4b2814 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-finance-work-and-the-economy-09c4bbe0 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "financial planning, managing money and making informed financial choices as they begin work and to achieve life goals, including diversification of risk, budgeting, saving, investing, short- and long-term borrowing, debt, compound interest and knowing how to get impartial financial help"@en .
+
+nat:contentdescriptor-financial-responsibility-making-informed-consumer-choices-b3895971
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-37597a5d ,
+    nat:example-5c0c718b ,
+    nat:example-d42f3200 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-finance-work-and-the-economy-09c4bbe0 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "financial responsibility, making informed consumer choices about products and services, the rights they have as consumers, and money management, including managing risk and the impact of inflation and interest rates"@en .
+
+nat:contentdescriptor-find-and-use-sources-for-investigating-citizenship-issues-d97ad9ca
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-02f35b7e ,
+    nat:guidance-c7f742f4 ;
+  skos:broader nat:substrand-citizenship-thinking-and-action-a08cb601 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "find and use sources for investigating citizenship issues that affect their school, community or local environment"@en .
+
+nat:contentdescriptor-how-and-why-laws-and-legal-ages-evolve-to-reflect-a-1c6a92d1
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-163ac5ad ,
+    nat:example-1820ca31 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-96c99cdb ;
+  skos:broader nat:substrand-rights-and-the-law-8c438634 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how and why laws and legal ages evolve to reflect a changing society, and where to find information about the law"@en .
+
+nat:contentdescriptor-how-citizens-in-the-uk-have-a-voice-and-can-shape-decisions-79cec3c2
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-5ba50a82 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-decision-making-democracy-and-politics-9577c91a ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how citizens in the UK have a voice and can shape decisions that affect them, including through local and national elections and other kinds of forums"@en .
+
+nat:contentdescriptor-how-communities-are-shaped-and-change-and-different-ideas-a4538796
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-68297d1e ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-communities-and-belonging-5141645d ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how communities are shaped and change, and different ideas about representation and identity"@en .
+
+nat:contentdescriptor-how-economic-growth-in-the-uk-can-be-uneven-across-the-80389ad9
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-43f84d9c ,
+    nat:example-b852c265 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-finance-work-and-the-economy-09c4bbe0 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how economic growth in the UK can be uneven across the country and is affected by factors including inflation"@en .
+
+nat:contentdescriptor-how-elections-and-voting-work-including-registration-a8feda6c
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-712bf68b ,
+    nat:example-85cfe492 ,
+    nat:example-febd194f ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-decision-making-democracy-and-politics-9577c91a ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how elections and voting work, including registration, factors that shape viewpoints and voting behaviour, who can and cannot vote, and sources of reliable information about different political ideas and policies that can be used to make informed decisions"@en .
+
+nat:contentdescriptor-how-governments-cooperate-internationally-to-formulate-56be6abf
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-eb14f74a ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-citizenship-and-the-environment-b79e2101 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how governments cooperate internationally to formulate targets and interventions in relation to sustainability and environmental change that protect humans and nature and minimise associated risks"@en .
+
+nat:contentdescriptor-how-groups-make-decisions-the-role-of-decision-makers-and-b847cc9b
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-d372ebf4 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-decision-making-democracy-and-politics-9577c91a ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how groups make decisions, the role of decision-makers and how to take part in simple forms of decision-making, including voting"@en .
+
+nat:contentdescriptor-how-the-rights-of-people-with-disabilities-can-be-supported-513c3cb2
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-cc1b1356 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-398189f7 ;
+  skos:broader nat:substrand-communities-and-belonging-5141645d ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how the rights of people with disabilities can be supported and barriers removed to improve equality, inclusion and participation and prevent discrimination in everyday situations"@en .
+
+nat:contentdescriptor-how-to-look-after-nature-and-the-environment-including-12294f03
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-1d8d8a68 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-citizenship-and-the-environment-b79e2101 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how to look after nature and the environment, including making simple sustainable choices"@en .
+
+nat:contentdescriptor-key-features-of-the-uks-democracy-and-decision-making-e91dd5e8
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-39282cf6 ,
+    nat:example-bde7b478 ,
+    nat:example-cd23b75a ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-797da04a ;
+  skos:broader nat:substrand-decision-making-democracy-and-politics-9577c91a ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "key features of the UK’s democracy and decision-making, including the roles of national and local government, the separation of powers, the two Houses of Parliament, and the functions of UK government, opposition, elected politicians, political parties, monarchy, a free media, citizens and groups"@en .
+
+nat:contentdescriptor-political-social-economic-and-cultural-interconnections-5d3450a4
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-communities-and-belonging-5141645d ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "political, social, economic and cultural interconnections between the UK and the rest of Europe, the Commonwealth and the wider world, and how these shape individuals’, groups’ and communities’ views of the world"@en .
+
+nat:contentdescriptor-reflect-on-what-shapes-their-sense-of-community-belonging-c2908299
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-a2117a16 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-communities-and-belonging-5141645d ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "reflect on what shapes their sense of community, belonging and identity, recognising the value of respect for different groups within communities, what discrimination is and why it is wrong and should be challenged"@en .
+
+nat:contentdescriptor-research-discuss-deliberate-and-explore-citizenship-ideas-1a47f8ad
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-0894f6b3 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-citizenship-thinking-and-action-a08cb601 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "research, discuss, deliberate and explore citizenship ideas, public debates and forms of democratic action, weighing up information, data and evidence, and using dialogue to consider different perspectives as they seek to address problems or work towards consensus"@en .
+
+nat:contentdescriptor-respecting-similarities-and-differences-and-how-we-are-f28154e3
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-b504f2c5 ,
+    nat:example-e6683d71 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-communities-and-belonging-5141645d ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "respecting similarities and differences, and how we are connected to people and communities"@en .
+
+nat:contentdescriptor-responsibilities-that-governments-organisations-and-c02e2a6d
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-ce377c96 ,
+    nat:example-fe431482 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-rights-and-the-law-8c438634 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "responsibilities that governments, organisations and citizens have towards each other, communities and the environment"@en .
+
+nat:contentdescriptor-rights-freedoms-duties-and-equality-including-universal-1467ce1b
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-1bcc6f08 ,
+    nat:example-2d5967a7 ,
+    nat:example-991139d7 ,
+    nat:example-f14abc71 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-rights-and-the-law-8c438634 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "rights, freedoms, duties and equality, including universal human rights, social and environmental rights, key conventions and laws that protect human dignity, the impact of rights violations, and the responsibility to respect the rights of others"@en .
+
+nat:contentdescriptor-sharing-limited-resources-and-simple-ideas-of-borrowing-and-38b7cd8a
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-d2d8014c ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-finance-work-and-the-economy-09c4bbe0 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "sharing limited resources and simple ideas of borrowing and lending"@en .
+
+nat:contentdescriptor-strategies-and-policies-used-by-governments-businesses-and-183ee8b5
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-42cda591 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-citizenship-and-the-environment-b79e2101 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "strategies and policies used by governments, businesses and groups to respond to environmental and climate change and build resilience, and the roles that individuals can take"@en .
+
+nat:contentdescriptor-talk-about-citizenship-issues-listen-to-others-respond-to-1cc83a19
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-59acc821 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-citizenship-thinking-and-action-a08cb601 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "talk about citizenship issues, listen to others, respond to questions, make relevant contributions, share ideas and recognise that people have different views"@en .
+
+nat:contentdescriptor-the-changing-diversity-of-the-uk-the-reasons-for-and-017ba758
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-4bbb14be ,
+    nat:example-cdd31e97 ,
+    nat:example-d9a2bf57 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-communities-and-belonging-5141645d ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the changing diversity of the UK, the reasons for and impacts of change, and the need for mutual respect, understanding and challenging all forms of discrimination"@en .
+
+nat:contentdescriptor-the-changing-nature-of-the-media-and-how-news-current-a3662eb5
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-7f3f329c ,
+    nat:example-93744671 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-b4bbc4ea ;
+  skos:broader nat:substrand-media-and-information-literacy-5ddce9bc ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the changing nature of the media, and how news, current affairs and information are created for different purposes, including to inform public debate, persuade and promote certain values"@en .
+
+nat:contentdescriptor-the-criminal-and-civil-justice-systems-including-types-of-51e17dc8
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-2fccf3c3 ,
+    nat:example-45743126 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-rights-and-the-law-8c438634 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the criminal and civil justice systems, including types of courts and their operation, how crimes are prosecuted and sentencing"@en .
+
+nat:contentdescriptor-the-difference-between-needs-and-wants-and-how-all-people-c2189bae
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-fba12722 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-rights-and-the-law-8c438634 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the difference between needs and wants, and how all people have basic rights and responsibilities"@en .
+
+nat:contentdescriptor-the-difference-between-right-and-wrong-and-fair-and-unfair-91e5aafe
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-0bc66cda ,
+    nat:example-7010e009 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-rights-and-the-law-8c438634 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the difference between right and wrong, and fair and unfair, recognising what rules and laws are and how they help us"@en .
+
+nat:contentdescriptor-the-different-people-who-work-in-the-justice-system-fb9d2d51
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-0544c484 ;
+  skos:broader nat:substrand-rights-and-the-law-8c438634 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the different people who work in the justice system, including the role of the police and judges, what a crime is and how laws protect people"@en .
+
+nat:contentdescriptor-the-economic-and-social-impacts-of-environmental-and-585c005b
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-417888a6 ,
+    nat:example-c0581b9c ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-citizenship-and-the-environment-b79e2101 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the economic and social impacts of environmental and climate change on individuals, businesses and the impacts on economic growth in the UK and beyond, and the roles of national and local government, businesses, groups and individuals in promoting sustainability and valuing and protecting nature through the law and policies"@en .
+
+nat:contentdescriptor-the-impacts-of-environmental-change-on-children-s-rights-3ef0ecac
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-7c78396e ,
+    nat:example-a5d14c96 ,
+    nat:example-abeaba52 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-citizenship-and-the-environment-b79e2101 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the impacts of environmental change on children's rights, how exposure to impacts can be minimised, and how individuals, groups and those in positions of power can take action to improve the environment and care for nature, including making sustainable choices and reducing resource use"@en .
+
+nat:contentdescriptor-the-impacts-of-inequality-and-discrimination-on-individuals-1b307505
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-d9dcee4c ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-communities-and-belonging-5141645d ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the impacts of inequality and discrimination on individuals, groups and society; protected characteristics; and the need to challenge all discrimination"@en .
+
+nat:contentdescriptor-the-operation-of-the-uks-political-system-and-government-e07e6caa
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-7989f5f2 ,
+    nat:example-e59b79d3 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-decision-making-democracy-and-politics-9577c91a ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the operation of the UK’s political system and government, the constitutional roles of the executive, legislature and judiciary, and how Parliament, citizens, groups and committees can hold those in power to account, shape policy and scrutinise legislation"@en .
+
+nat:contentdescriptor-the-role-and-purposes-of-laws-the-rule-of-law-the-justice-4a24c75d
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-0e5e6b96 ,
+    nat:example-533e8311 ,
+    nat:example-9f391083 ,
+    nat:example-c3b94f0f ,
+    nat:example-d72679ea ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-rights-and-the-law-8c438634 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the role and purposes of laws, the rule of law, the justice system, how laws are created, changed, upheld and enforced, and who is involved"@en .
+
+nat:contentdescriptor-the-role-of-different-media-in-supporting-childrens-right-60c48ac7
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-media-and-information-literacy-5ddce9bc ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the role of different media in supporting children’s right to information and news on matters that affect them, and the value of reading information and news regularly"@en .
+
+nat:contentdescriptor-the-uk-economy-including-the-use-of-resources-and-the-role-1cce5e93
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-326ff2d3 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-finance-work-and-the-economy-09c4bbe0 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the UK economy, including the use of resources and the role of taxation"@en .
+
+nat:contentdescriptor-the-uks-role-alongside-that-of-the-rest-of-europe-and-the-20b3b35f
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-e5fd0698 ,
+    nat:example-e7c59ebe ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-decision-making-democracy-and-politics-9577c91a ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the UK’s role, alongside that of the rest of Europe and the international community, in addressing citizenship issues"@en .
+
+nat:contentdescriptor-the-unequal-socio-economic-impacts-of-environmental-and-2e632e5a
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-2e5775f1 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-citizenship-and-the-environment-b79e2101 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the unequal socio-economic impacts of environmental and climate change"@en .
+
+nat:contentdescriptor-think-critically-about-democratic-society-and-the-ways-098a693c
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-da241858 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-citizenship-thinking-and-action-a08cb601 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "think critically about democratic society and the ways individuals and groups can bring about positive change through democratic, collective, voluntary and community-based action"@en .
+
+nat:contentdescriptor-use-different-sources-and-research-methods-to-identify-df9c473b
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-1d04381f ,
+    nat:guidance-488f0e82 ,
+    nat:guidance-a56a18f6 ;
+  skos:broader nat:substrand-citizenship-thinking-and-action-a08cb601 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "use different sources and research methods to identify citizenship issues that affect their school, community, or local environment, and plan informed democratic action to bring about positive influence or change"@en .
+
+nat:contentdescriptor-use-exploratory-talk-for-discussing-citizenship-issues-62d1d02c
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-b1a4c6e7 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-citizenship-thinking-and-action-a08cb601 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "use exploratory talk for discussing citizenship issues, consider differing opinions respectfully, including those they may not agree with, and explain and justify their views"@en .
+
+nat:contentdescriptor-use-group-discussion-and-decision-making-to-identify-a-030d9ea6
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-31a0a8d4 ,
+    nat:example-f2ab61f9 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-9f7896a0 ;
+  skos:broader nat:substrand-citizenship-thinking-and-action-a08cb601 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "use group discussion and decision-making to identify a citizenship issue, plan and carry out action to bring about positive change, and reflect on the difference they make in their school, community or local environment"@en .
+
+nat:contentdescriptor-weigh-up-different-perspectives-on-human-social-e5ef21da
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-0608dafc ,
+    nat:example-3685a0e1 ,
+    nat:example-bbf5e7f5 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-rights-and-the-law-8c438634 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "weigh up different perspectives on human, social, environmental, political and legal rights, freedoms, duties and responsibilities, including how rights are upheld in the UK and internationally, and how citizens, institutions and groups work to seek justice and protect rights"@en .
+
+nat:contentdescriptor-what-democracy-is-who-represents-us-in-the-uk-parliament-d54689fc
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-0736bbdb ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-decision-making-democracy-and-politics-9577c91a ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "what democracy is, who represents us in the UK Parliament and locally, how they are elected and how public services are provided to help communities"@en .
+
+nat:contentdescriptor-what-inflation-and-interest-are-and-how-they-affect-people-de27f590
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-605cff91 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-finance-work-and-the-economy-09c4bbe0 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "what inflation and interest are, and how they affect people"@en .
+
+nat:contentdescriptor-what-misinformation-and-disinformation-are-and-how-to-check-74a89983
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-ffe0290c ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-media-and-information-literacy-5ddce9bc ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "what misinformation and disinformation are, and how to check accuracy and distinguish between facts, opinions and false information"@en .
+
+nat:contentdescriptor-what-money-is-and-how-people-earn-save-and-keep-money-safe-5afbdc2d
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-1b0c47ee ,
+    nat:example-be0f4fe9 ,
+    nat:example-d7fe3751 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-finance-work-and-the-economy-09c4bbe0 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "what money is, and how people earn, save and keep money safe"@en .
+
+nat:contentdescriptor-work-cooperatively-and-collaboratively-with-others-to-carry-05f7f6de
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-cdf92ce9 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-48f4c45f ;
+  skos:broader nat:substrand-citizenship-thinking-and-action-a08cb601 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "work cooperatively and collaboratively with others to carry out democratic active citizenship that addresses or influences issues affecting their school, community or local environment, being accountable for their own actions and critically evaluating the impact and scale of action undertaken"@en .
+
+nat:contentdescriptor-work-cooperatively-to-undertake-active-citizenship-taking-4746b2f0
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-04f888f7 ,
+    nat:guidance-26c59260 ;
+  skos:broader nat:substrand-citizenship-thinking-and-action-a08cb601 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "work cooperatively to undertake active citizenship, taking on a range of roles within a group, being ready to adapt to new situations that arise and critically evaluating the effectiveness of actions they and others take"@en .
+
+nat:contentdescriptor-work-with-others-to-plan-and-take-part-in-simple-forms-of-3f02c921
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-58e5aa86 ,
+    nat:example-7892cf0c ,
+    nat:example-fb9f18e7 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-0d0b56a8 ;
+  skos:broader nat:substrand-citizenship-thinking-and-action-a08cb601 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "work with others to plan and take part in simple forms of active citizenship, contributing to positive change in their school, community or local environment"@en .
+
+nat:discipline-citizenship
+  a natcurric:Discipline ,
+    skos:Concept ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:strand-citizenship-citizenship-democracy-and-society ,
+    nat:strand-citizenship-citizenship-in-a-changing-world ;
+  skos:prefLabel "Citizenship"@en ;
+  skos:topConceptOf nat:knowledge-taxonomy .
+
+nat:example-0608dafc
+  a natcurric:Example ;
+  dcterms:description "Legal rights could relate to the environment, work or education; to consumers using public services or buying or renting property; or to the different experiences of protected groups."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-0736bbdb
+  a natcurric:Example ;
+  dcterms:description "This could include how public services are paid for through central and local government funding."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-0894f6b3
+  a natcurric:Example ;
+  dcterms:description "Pupils could use primary and secondary sources to choose and investigate an issue or problem and potential ways of addressing or influencing it. This could involve pupils managing group discussion as they weigh up evidence and decide what to do."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-0b46a681
+  a natcurric:Example ;
+  dcterms:description "Pupils could explore the changing ways in which digital media and information, including AI, can be used to support the democratisation of information, and how they can be manipulated to distort, influence and persuade audiences to distrust what they see, hear or read."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-0bc66cda
+  a natcurric:Example ;
+  dcterms:description "Pupils could explore how rules vary, while laws apply to everyone in all situations."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-0e5e6b96
+  a natcurric:Example ;
+  dcterms:description "Pupils could learn about how laws, the rule of law and the justice system work together and why they exist."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-163ac5ad
+  a natcurric:Example ;
+  dcterms:description "Pupils could explore how citizens can seek changes to the law."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-1820ca31
+  a natcurric:Example ;
+  dcterms:description "Legal ages could include those for criminal responsibility, voting, driving a car and social media use."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-1b0c47ee
+  a natcurric:Example ;
+  dcterms:description "Pupils could learn about different types of money, including cash, vouchers and digital money."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-1b870021
+  a natcurric:Example ;
+  dcterms:description "Pupils could focus on an example within the UK or another democracy of digital technology being used to engage citizens in voting choices or to shape public policies locally or nationally."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-1bcc6f08
+  a natcurric:Example ;
+  dcterms:description "Other rights explored could include political, consumer and work-related rights."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-1d8d8a68
+  a natcurric:Example ;
+  dcterms:description "Pupils could engage with the local environment and nature as part of active citizenship, for example to protect habitats, reduce and recycle waste, or contribute to ‘greening’ the school environment."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-21d75a20
+  a natcurric:Example ;
+  dcterms:description "Pupils could explore the impact of voter turnout on the composition of representation within the UK’s political system, including the balance of gender, ethnicity, age, background and other characteristics of representatives."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-241cffcd
+  a natcurric:Example ;
+  dcterms:description "Pupils could explore debates about free speech and regulation, including the role of Ofcom, and how news and published information can reflect the values of owners or funding."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-2d5967a7
+  a natcurric:Example ;
+  dcterms:description "Pupils could learn about the European Convention on Human Rights, key acts that protect everyone such as the Human Rights Act 1998 and the Equality Act 2010, treaties and conventions that set out human rights, freedoms and equality, and legal protection that helps ensure equality for protected groups."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-2e4b2814
+  a natcurric:Example ;
+  dcterms:description "Financial planning could include assessing products and evaluating risks and rewards against goals, including rental costs, mortgages, pensions, insurance, savings and investments. Investments could be both regulated and unregulated, for example cryptocurrencies. Borrowing could include illegal money-lending and products that encourage delaying payment."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-2e5775f1
+  a natcurric:Example ;
+  dcterms:description "This could include learning about the roles of groups and organisations seeking to protect the environment. Pupils could understand the disproportionate effects that environmental and climate change can have on some groups."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-2fccf3c3
+  a natcurric:Example ;
+  dcterms:description "Pupils could learn about the roles of different legal professionals, including solicitors, barristers and judges."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-31a0a8d4
+  a natcurric:Example ;
+  dcterms:description "Pupils’ active citizenship could involve trying to make the school or community more democratic, inclusive or sustainable, for example through informing others, advocating for a group, issue or cause, or contacting decision-makers."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-326ff2d3
+  a natcurric:Example ;
+  dcterms:description "Pupils could learn about the basics of the economy as a system of production, trade, work and money, and how the economy relates to everyday life. This could include the roles of private, public and non-profit businesses and organisations, including co-operatives and mutuals."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-3667cac6
+  a natcurric:Example ;
+  dcterms:description "Pupils could explore simple messages and their purpose and impact in relation to the school and community."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-3685a0e1
+  a natcurric:Example ;
+  dcterms:description "Pupils could compare and contrast approaches taken to human rights, freedom and liberty in the UK and different countries, including the roles of citizens, groups, governments and non-governmental organisations."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-37597a5d
+  a natcurric:Example ;
+  dcterms:description "When deepening their understanding of concepts, pupils could explore inflation as one reason why prices change and how this affects purchasing power."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-39282cf6
+  a natcurric:Example ;
+  dcterms:description "Pupils could explore the roles and separation of the executive, legislature and judiciary in a parliamentary democracy and why the UK Parliament has two Houses."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-39b9bb4e
+  a natcurric:Example ;
+  dcterms:description "Pupils could explore the representative and participatory nature of UK democracy, including how individuals, groups, civil society, the media, public institutions and businesses seek to exercise power and influence through their actions."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-3b18f62d
+  a natcurric:Example ;
+  dcterms:description "This could include the role of banks and using digital financial tools and products to make informed consumer decisions and look after money online."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-417888a6
+  a natcurric:Example ;
+  dcterms:description "Pupils could explore how the law and policies protect the environment and biodiversity and enable access to the natural world for all members of society, and different ways that pupils can support this."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-42cda591
+  a natcurric:Example ;
+  dcterms:description "Pupils could learn about becoming more resilient as a society, including climate adaptation and mitigation. For example, they could explore reducing pollution; decarbonising and securing energy resources; incentivising behaviour change to reduce consumption of fossil fuel; encouraging a circular economy; regenerative businesses; the role of co-operatives and mutuals; developing ‘green skills’ and jobs; supporting more resilient public services; minimising security implications of resource depletion or climate change; and legislative protections for animals, plants and areas such as land and sea."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-43f84d9c
+  a natcurric:Example ;
+  dcterms:description "Other factors that affect growth could be studied, including business confidence, levels of investment, taxation, decision-making events like the Budget, and how the government manages public finances and international events."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-45743126
+  a natcurric:Example ;
+  dcterms:description "Pupils could learn about different types of courts and their roles."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-4bbb14be
+  a natcurric:Example ;
+  dcterms:description "Pupils could explore diversity and change, including factors such as birth and death rates, migration (in and out), and the impact on communities and the UK as a whole."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-533e8311
+  a natcurric:Example ;
+  dcterms:description "Pupils could explore the operation of different courts, tribunals and the youth justice system, including youth courts, youth justice support, restorative and reparative justice."@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-58e5aa86
+  a natcurric:Example ;
+  dcterms:description "Pupils’ active citizenship could involve simple decision-making activities, including seeking consensus when there are different ideas."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-59acc821
+  a natcurric:Example ;
+  dcterms:description "Pupils’ discussions could focus on social and moral issues or on questions of fairness."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-5ba50a82
+  a natcurric:Example ;
+  dcterms:description "Pupils could explore having a voice on issues that affect them through children’s and neighbourhood forums, public consultations, elections, and engagement with decision-makers and politicians."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-5c0c718b
+  a natcurric:Example ;
+  dcterms:description "Pupils could learn about economic and financial crime, the risk of fraud and scams, and how young people can protect themselves."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-605cff91
+  a natcurric:Example ;
+  dcterms:description "Pupils could be introduced to inflation in the context of why prices and the rates paid on savings change, and how this affects us in everyday life."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-68297d1e
+  a natcurric:Example ;
+  dcterms:description "Pupils could consider different views about how and why communities change over time and the different kinds of communities that people can belong to, including those based on geography, interest, identity (race, culture, religion, belief), practice or skills, and online communities."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-6ae29e9e
+  a natcurric:Example ;
+  dcterms:description "Pupils could consider values, ethics and rules in relation to their own content creation, including truth, accuracy, impartiality and accountability, in line with the code of conduct journalists follow to respect privacy and dignity. Pupils could investigate why this code may not be followed by other content creators."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-7010e009
+  a natcurric:Example ;
+  dcterms:description "Pupils could explore the consequences of not following rules and laws."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-712bf68b
+  a natcurric:Example ;
+  dcterms:description "Different factors that shape the voting behaviour of groups and individuals could include whether a representative is seen as doing a good job (competence of the incumbent); political leadership; polling data; alignment of values and priorities on policies; the economy and standards of living."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-7892cf0c
+  a natcurric:Example ;
+  dcterms:description "Circle time, a class council or a pupil meeting could be used to make decisions about what to do."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-7989f5f2
+  a natcurric:Example ;
+  dcterms:description "Pupils could examine the nature of free and fair democratic politics; the different roles of the executive, legislature and judiciary within the constitution; the differences between codified and uncodified constitutions; and the distinctions between the bicameral UK Parliament and the unicameral systems in Wales, Scotland and Northern Ireland."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-7c78396e
+  a natcurric:Example ;
+  dcterms:description "Pupils could learn how governments, businesses, groups and individuals build resilience to climate change and take action to improve the environment and care for nature."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-7f3f329c
+  a natcurric:Example ;
+  dcterms:description "Pupils could explore the different motivations of those who create misinformation, disinformation and malinformation."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-806f3440
+  a natcurric:Example ;
+  dcterms:description "Pupils could be introduced to the United Nations Convention on the Rights of the Child."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-85cfe492
+  a natcurric:Example ;
+  dcterms:description "Pupils could critically evaluate political information from reliable digital and other sources and a range of political parties to inform their own views and decisions."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-908e2a27
+  a natcurric:Example ;
+  dcterms:description "Rights explored could include human rights, environmental rights, data rights and consumer rights."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-93744671
+  a natcurric:Example ;
+  dcterms:description "Pupils could explore what influences decisions about what to report and share, and what to leave out."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-991139d7
+  a natcurric:Example ;
+  dcterms:description "Pupils could critically explore the impact of rights violations on individuals, groups, communities, the environment and nature, how to hold people and duty bearers to account for these, and where responsibility lies."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-9f391083
+  a natcurric:Example ;
+  dcterms:description "Pupils could consider examples of how citizens can exercise their right to use laws to hold the government to account."@en ;
+  natcurric:examplePosition "5"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 5"@en .
+
+nat:example-a2117a16
+  a natcurric:Example ;
+  dcterms:description "Pupils could explore the idea of similarities and differences both between and within different groups and communities in everyday life, for example within their class or school, and how to take simple steps to understand each other, promote respect and inclusion, and challenge prejudice or discrimination."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-a5d14c96
+  a natcurric:Example ;
+  dcterms:description "As the focus for active citizenship, pupils could take action to protect a species, help to maintain the school environment or a local community garden, re-use and recycle waste, or take part in a citizen science or community nature event."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-a8fd4058
+  a natcurric:Example ;
+  dcterms:description "Forms of media could include television, radio, newspapers and online content."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-abeaba52
+  a natcurric:Example ;
+  dcterms:description "Impacts could be on basic human rights, access to resources (such as food and water) and access to nature for health and well-being."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-af5dbb22
+  a natcurric:Example ;
+  dcterms:description "Pupils could critically explore debates about age-related legislation and the law in relation to content, and how the law is used to protect children and young people."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-b012e675
+  a natcurric:Example ;
+  dcterms:description "Children’s data rights could include how children and their parents or carers can access and use information held and processed about them, responsibilities around the use of information, and their right to privacy."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-b1a4c6e7
+  a natcurric:Example ;
+  dcterms:description "Discussing citizenship issues could involve deliberation and other forms of talk, communication and oracy, including thinking through, negotiation, consensus-building and supporting views with evidence and reasoning."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-b504f2c5
+  a natcurric:Example ;
+  dcterms:description "Pupils could explore what shapes their identity."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-b852c265
+  a natcurric:Example ;
+  dcterms:description "Pupils could explore the impact of uneven growth on jobs and prospects and how this can be addressed through public and private investment."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-bbf5e7f5
+  a natcurric:Example ;
+  dcterms:description "Case studies could be used to examine how international humanitarian law and the law in different parts of the UK protect rights and fairness."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-bde7b478
+  a natcurric:Example ;
+  dcterms:description "Pupils could explore the role of the national government, including keeping citizens and the country safe, and making decisions about the armed forces."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-be0f4fe9
+  a natcurric:Example ;
+  dcterms:description "Pupils could learn about how money is earned through paid work."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-c0581b9c
+  a natcurric:Example ;
+  dcterms:description "Impacts could include access to resources needed for life (such as food and water), access to nature for health and well-being, damage to infrastructure and property, health-related effects such as excessive heat or air pollution, disruption to trade, pressure on public services, impact on economic growth and effects on businesses that depend on natural resources or nature (for example, farms, nature tourism, areas of outstanding natural beauty and activity centres)."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-c3b94f0f
+  a natcurric:Example ;
+  dcterms:description "Pupils could consider how laws help to solve complex problems, including maintaining order, protecting people and property, resolving disputes, promoting justice and fairness, and supporting social change."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-c92a6d12
+  a natcurric:Example ;
+  dcterms:description "This could include determining the sources and impacts of misinformation, disinformation and malinformation; assessing the type, accuracy and reliability of information; testing claims; reviewing images or videos; checking assumptions and opinions; checking for bias; using a search; and using information generated from algorithms or AI."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-cc1b1356
+  a natcurric:Example ;
+  dcterms:description "This can include the consideration and removal of barriers for disabled people in everyday life such as access to buildings with ramps or alternatives to stairs, or providing ways to engage with text-based books for those with visual impairment such as through full text recordings being available upon publication of a new book."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-cd23b75a
+  a natcurric:Example ;
+  dcterms:description "Pupils could explore how citizens and groups can contribute to politics, public life and society through different forms of community advocacy and voluntary action and by holding those in power to account. This might include through elections, public debates and consultations, meetings with representatives and decision-makers, local council and parliamentary committees, petitions and advocacy groups."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-cdd31e97
+  a natcurric:Example ;
+  dcterms:description "Pupils could consider how individuals can hold different identities."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-cdf92ce9
+  a natcurric:Example ;
+  dcterms:description "Pupils could critically evaluate active citizenship undertaken in relation to how well it achieved intended outcomes, its influence and their own contribution to, and learning from, the process."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-ce377c96
+  a natcurric:Example ;
+  dcterms:description "Pupils could explore legal responsibilities in relation to nature, the environment or animal welfare."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-d10c0e39
+  a natcurric:Example ;
+  dcterms:description "Non-democratic governments could include dictatorships, one-party states, absolute monarchies, theocracies and authoritarian states."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-d2d8014c
+  a natcurric:Example ;
+  dcterms:description "Pupils could explore how limited resources are shared in familiar situations, such as in the classroom or at home."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-d372ebf4
+  a natcurric:Example ;
+  dcterms:description "Decision-makers could include people who make decisions that affect pupils in school, at home and in the local community."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-d42f3200
+  a natcurric:Example ;
+  dcterms:description "Making informed consumer choices could include using different forms of credit, assessing value for money, affordability, rights, rewards, and the ethics of decisions taken."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-d72679ea
+  a natcurric:Example ;
+  dcterms:description "Pupils could learn about the role of the police in enforcing law, investigating crimes, gathering evidence and maintaining order."@en ;
+  natcurric:examplePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 3"@en .
+
+nat:example-d7fe3751
+  a natcurric:Example ;
+  dcterms:description "Pupils could learn about why we need money."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-d9a2bf57
+  a natcurric:Example ;
+  dcterms:description "Pupils could consider the changing composition of the UK in relation to different social groups, class and the nature of religious, regional and personal identities."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-d9dcee4c
+  a natcurric:Example ;
+  dcterms:description "This could include the opportunity to consider issues, consequences and impacts of decisions and actions in relation to what the law says about equalities, including through key legislation such as the Equality Act 2010. Pupils could explore how equalities legislation has changed over time."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-da241858
+  a natcurric:Example ;
+  dcterms:description "Building on their knowledge of democracy, pupils could explore the practicalities of how different types of community-based and other voluntary groups, including charities, contribute to society, locally and beyond."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-e59b79d3
+  a natcurric:Example ;
+  dcterms:description "Pupils could examine the roles of the Prime Minister, political leaders and cabinet government; the role of the Electoral Commission in overseeing elections and regulating political finance; and the roles of citizens and groups in helping to influence policy and legislation."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-e5fd0698
+  a natcurric:Example ;
+  dcterms:description "Pupils could explore one citizenship issue in depth, for example climate change, migration or conflict."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-e6683d71
+  a natcurric:Example ;
+  dcterms:description "Pupils could explore what makes a community and how we are connected to people across the UK and around the world."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-e7c59ebe
+  a natcurric:Example ;
+  dcterms:description "Pupils could learn about the roles of advocacy groups, non-governmental organisations, and international and supranational organisations such as the United Nations, World Trade Organization, Council of Europe, Commonwealth or NATO."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-eb14f74a
+  a natcurric:Example ;
+  dcterms:description "Examples of cooperation could include international agreements on reducing emissions, cross-border protections of nature and biodiversity, and changes to industry to adopt sustainable practices or reduce resource use."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-f14abc71
+  a natcurric:Example ;
+  dcterms:description "Pupils could examine how well rights, laws and policies protect particular groups and benefit everyone."@en ;
+  natcurric:examplePosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 4"@en .
+
+nat:example-f2ab61f9
+  a natcurric:Example ;
+  dcterms:description "Pupils could take action in the local community, such as through intergenerational activity."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-fb9f18e7
+  a natcurric:Example ;
+  dcterms:description "Pupils could engage with the local environment and nature as part of active citizenship, for example to protect habitats or contribute to improving the school environment."@en ;
+  natcurric:examplePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 2"@en .
+
+nat:example-fba12722
+  a natcurric:Example ;
+  dcterms:description "Pupils could explore basic rights that everyone has, for example the right to food, water, shelter, education and health, the right to be listened to on matters that affect them, and how these rights are protected."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-fe431482
+  a natcurric:Example ;
+  dcterms:description "Pupils could be introduced to the idea of the duties of governments, organisations and citizens to help communities and the country run effectively and fairly for everyone."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-febd194f
+  a natcurric:Example ;
+  dcterms:description "Learning could include practical opportunities to be part of decision-making and how to register for and vote in different elections, including through accessible voting methods."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-ffe0290c
+  a natcurric:Example ;
+  dcterms:description "This could include checking and verifying sources of information and news (including information generated by AI), fact-checking, image-checking and understanding that information sources can be inaccurate or false."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:guidance-02f35b7e
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could explore the role of individuals, groups, charities and other organisations in addressing one or more issues during their study of the subject."@en ;
+  natcurric:guidancePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 2"@en .
+
+nat:guidance-04f888f7
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Active citizenship could involve developing leadership, collaboration, negotiation, representation and advocacy."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-0544c484
+  a natcurric:SupportingGuidance ;
+  dcterms:description "When learning about the justice system, pupils could explore the purpose of courts and how justice supports different groups and protects fairness and equality."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-0d0b56a8
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils' active citizenship could focus on citizenship concepts such as democracy, fairness, rights, justice or equality."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-1d04381f
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Links could be made with content about media literacy and journalism."@en ;
+  natcurric:guidancePosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 3"@en .
+
+nat:guidance-26c59260
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Active citizenship could include different forms and scales of activity. Examples of school and locally-based approaches include working with school decision-making structures such as a student parliament, raising awareness of issues or events, creating and signing petitions, organising a social enterprise, and engaging with elected officials or those in decision-making positions. Wider opportunities for taking action could also be linked with what schools provide as enrichment activities in school and the community, including civic participation."@en ;
+  natcurric:guidancePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 2"@en .
+
+nat:guidance-2fb66157
+  a natcurric:SupportingGuidance ;
+  dcterms:description "A citizenship issue is often open-ended, with multiple perspectives and shared or public interests. Discussion could therefore involve pupils learning to integrate multiple perspectives into the development of their own arguments."@en ;
+  natcurric:guidancePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 2"@en .
+
+nat:guidance-398189f7
+  a natcurric:SupportingGuidance ;
+  dcterms:description "This can include learning about the social model of disability that says that people are disabled by barriers in society, not by their impairment or condition. How anyone chooses to talk about their impairment is up to them and not everyone uses the social model of disability."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-3ca0bfd1
+  a natcurric:SupportingGuidance ;
+  dcterms:description "A citizenship issue is a real-world controversy or problem related to key concepts such as democracy, power, authority, representation, rights and responsibilities, equality and equity, fairness, justice, the law, community, and the local environment."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-488f0e82
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Research and decision-making could offer opportunities to use deliberative and consensus-building skills developed through enquiry, oracy and communication."@en ;
+  natcurric:guidancePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 2"@en .
+
+nat:guidance-48f4c45f
+  a natcurric:SupportingGuidance ;
+  dcterms:description "This provides opportunities to participate in different forms of democratic and active citizenship in relation to a range of local issues and problems that affect people, communities or the local environment. Actions could include voluntary forms of community action and relate to political or social issues where different views and perspectives are held about how power, resources and decision-making are distributed."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-6381439a
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could consider different views about the value of inclusion and representation within a pluralistic and democratic society, including how a range of viewpoints and perspectives are considered in different areas of everyday life."@en ;
+  natcurric:guidancePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 2"@en .
+
+nat:guidance-6e005c1f
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could explore the different approaches to organising and funding the NHS and social care, transport, and services for young people."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-797da04a
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Learning could connect developing knowledge about democracy with pupils’ experience of using skills and taking part in different forms of democratic action and active citizenship."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-96c99cdb
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils' learning could involve using reliable sources of information on the law and legal cases."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-9f7896a0
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Active citizenship takes different forms and happens on different scales during the key stage and can include opportunities for pupils to contribute to decision-making and positive change."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-a268e13d
+  a natcurric:SupportingGuidance ;
+  dcterms:description "This recognises that people have different values and hold different ethical and religious perspectives about money, profit, tax, wealth creation and how the UK economy is managed and developed using the country's resources."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-a56a18f6
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Sources could include different forms of public information, news, data and evidence."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-b4bbc4ea
+  a natcurric:SupportingGuidance ;
+  dcterms:description "The media includes individuals and influencers, as well as traditional media outlets."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-c7f742f4
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Citizenship issues could relate to key concepts such as democracy, justice, rights and responsibilities, fairness, equality, discrimination, the local environment or sustainability."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-cddf1356
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils could explore their personal, citizen and group identities, including how these are complex, interrelated, can change in different contexts and include values we hold in common."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-f5672114
+  a natcurric:SupportingGuidance ;
+  dcterms:description "This learning could include considering how to improve the resilience and accessibility of public services."@en ;
+  natcurric:guidancePosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 2"@en .
+
+nat:knowledge-taxonomy
+  a natcurric:KnowledgeTaxonomy ,
+    skos:ConceptScheme ;
+  dcterms:description "The concept scheme of the knowledge taxonomy of the national curriculum in England. Each discipline is a top concept, above its strands, sub-strands, content descriptors and sub-content descriptors."@en ;
+  skos:hasTopConcept nat:discipline-citizenship ;
+  skos:prefLabel "Knowledge taxonomy of the national curriculum in England"@en .
+
+nat:strand-citizenship-citizenship-democracy-and-society
+  a natcurric:Strand ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:discipline-citizenship ;
+  skos:definition "Pupils deepen their knowledge of foundational citizenship concepts through critical thinking, deliberation and action. They focus on decision-making, democracy and politics; human rights, equality and the law; and communities and belonging. Pupils develop knowledge of how to participate in democracy, and gain experience through planning and undertaking democratic action to influence and create change in school, the community or the local environment. \n\nTeaching this subject includes exploring issues which people may feel strongly about and may be subject to wider public debate. When political issues and matters are explored, teachers must take account of the legal requirements and guidance for maintaining impartiality during teaching."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:substrand-citizenship-thinking-and-action-a08cb601 ,
+    nat:substrand-communities-and-belonging-5141645d ,
+    nat:substrand-decision-making-democracy-and-politics-9577c91a ,
+    nat:substrand-rights-and-the-law-8c438634 ;
+  skos:prefLabel "Citizenship, democracy and society"@en .
+
+nat:strand-citizenship-citizenship-in-a-changing-world
+  a natcurric:Strand ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:discipline-citizenship ;
+  skos:definition "Pupils engage critically with contemporary political and social questions in real-world contexts. They learn about finance, work and the economy in the context of their own lives and society; explore the impact of and responses to environmental change; and engage with and make sense of the changing media and information landscape. In doing so, they make meaningful connections between citizenship concepts, behaviours and actions in our evolving world. Teaching this subject includes exploring issues which people may feel strongly about and may be subject to wider public debate. When political issues and matters are explored, teachers must take account of the legal requirements and guidance for maintaining impartiality during teaching."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:substrand-citizenship-and-the-environment-b79e2101 ,
+    nat:substrand-finance-work-and-the-economy-09c4bbe0 ,
+    nat:substrand-media-and-information-literacy-5ddce9bc ;
+  skos:prefLabel "Citizenship in a changing world"@en .
+
+nat:substrand-citizenship-and-the-environment-b79e2101
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-citizenship-citizenship-in-a-changing-world ;
+  skos:definition "Pupils engage with environmental and climate change, its impacts and challenges, and the different ways in which individuals, groups and governments respond. They explore how we can live together sustainably, considering political, social, legal, economic and rights-based issues."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-how-governments-cooperate-internationally-to-formulate-56be6abf ,
+    nat:contentdescriptor-how-to-look-after-nature-and-the-environment-including-12294f03 ,
+    nat:contentdescriptor-strategies-and-policies-used-by-governments-businesses-and-183ee8b5 ,
+    nat:contentdescriptor-the-economic-and-social-impacts-of-environmental-and-585c005b ,
+    nat:contentdescriptor-the-impacts-of-environmental-change-on-children-s-rights-3ef0ecac ,
+    nat:contentdescriptor-the-unequal-socio-economic-impacts-of-environmental-and-2e632e5a ;
+  skos:prefLabel "Citizenship and the environment"@en .
+
+nat:substrand-citizenship-thinking-and-action-a08cb601
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-citizenship-citizenship-democracy-and-society ;
+  skos:definition "Pupils use critical thinking, enquiry and research to explore real issues and problems and take part in active citizenship. They deliberate issues, weigh up evidence, consider multiple perspectives, and form and justify viewpoints. They initiate and plan democratic actions and work collaboratively and cooperatively to bring about positive change in their school, community or local environment. This deepens their knowledge of democracy and society and gives them confidence to be active citizens through activities that enable all pupils to participate in accessible active citizenship and contribute to positive change."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-communicate-a-balanced-persuasive-and-reasoned-argument-299e628f ,
+    nat:contentdescriptor-critically-evaluate-where-power-lies-and-how-people-and-2313d918 ,
+    nat:contentdescriptor-discuss-and-deliberate-citizenship-issues-and-problems-c85e1704 ,
+    nat:contentdescriptor-find-and-use-sources-for-investigating-citizenship-issues-d97ad9ca ,
+    nat:contentdescriptor-research-discuss-deliberate-and-explore-citizenship-ideas-1a47f8ad ,
+    nat:contentdescriptor-talk-about-citizenship-issues-listen-to-others-respond-to-1cc83a19 ,
+    nat:contentdescriptor-think-critically-about-democratic-society-and-the-ways-098a693c ,
+    nat:contentdescriptor-use-different-sources-and-research-methods-to-identify-df9c473b ,
+    nat:contentdescriptor-use-exploratory-talk-for-discussing-citizenship-issues-62d1d02c ,
+    nat:contentdescriptor-use-group-discussion-and-decision-making-to-identify-a-030d9ea6 ,
+    nat:contentdescriptor-work-cooperatively-and-collaboratively-with-others-to-carry-05f7f6de ,
+    nat:contentdescriptor-work-cooperatively-to-undertake-active-citizenship-taking-4746b2f0 ,
+    nat:contentdescriptor-work-with-others-to-plan-and-take-part-in-simple-forms-of-3f02c921 ;
+  skos:prefLabel "Citizenship thinking and action"@en .
+
+nat:substrand-communities-and-belonging-5141645d
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-citizenship-citizenship-democracy-and-society ;
+  skos:definition "Pupils develop knowledge of identities and communities and how individuals connect with others and belong to different groups. This also gives them an understanding of identities, places, local communities and how these develop. They explore how identities and communities form and change, and how this relates to representation and democracy. They learn that UK society is diverse, interconnected with the wider world and founded on British values such as respect for human dignity and tolerance of different views and beliefs. They learn why challenging discrimination and supporting equality and cohesion are important."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-diverse-identities-the-meaning-of-equality-and-equity-and-15afc58e ,
+    nat:contentdescriptor-how-communities-are-shaped-and-change-and-different-ideas-a4538796 ,
+    nat:contentdescriptor-how-the-rights-of-people-with-disabilities-can-be-supported-513c3cb2 ,
+    nat:contentdescriptor-political-social-economic-and-cultural-interconnections-5d3450a4 ,
+    nat:contentdescriptor-reflect-on-what-shapes-their-sense-of-community-belonging-c2908299 ,
+    nat:contentdescriptor-respecting-similarities-and-differences-and-how-we-are-f28154e3 ,
+    nat:contentdescriptor-the-changing-diversity-of-the-uk-the-reasons-for-and-017ba758 ,
+    nat:contentdescriptor-the-impacts-of-inequality-and-discrimination-on-individuals-1b307505 ;
+  skos:prefLabel "Communities and belonging"@en .
+
+nat:substrand-decision-making-democracy-and-politics-9577c91a
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-citizenship-citizenship-democracy-and-society ;
+  skos:definition "Pupils develop knowledge of decision-making and democracy in the UK, including how the political system and government work nationally and locally, how elections work and how public services are provided. They explore how citizens have a voice and can shape political decisions and how representatives and those in power are held to account. They contrast democratic and non-democratic governments, and explore the UK’s role in addressing international issues."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-compare-different-types-of-electoral-and-voting-systems-5204f2e6 ,
+    nat:contentdescriptor-compare-the-differing-roles-of-national-and-local-3dbafe60 ,
+    nat:contentdescriptor-contrast-democratic-and-non-democratic-governments-bb12ba76 ,
+    nat:contentdescriptor-how-citizens-in-the-uk-have-a-voice-and-can-shape-decisions-79cec3c2 ,
+    nat:contentdescriptor-how-elections-and-voting-work-including-registration-a8feda6c ,
+    nat:contentdescriptor-how-groups-make-decisions-the-role-of-decision-makers-and-b847cc9b ,
+    nat:contentdescriptor-key-features-of-the-uks-democracy-and-decision-making-e91dd5e8 ,
+    nat:contentdescriptor-the-operation-of-the-uks-political-system-and-government-e07e6caa ,
+    nat:contentdescriptor-the-uks-role-alongside-that-of-the-rest-of-europe-and-the-20b3b35f ,
+    nat:contentdescriptor-what-democracy-is-who-represents-us-in-the-uk-parliament-d54689fc ;
+  skos:prefLabel "Decision-making, democracy and politics"@en .
+
+nat:substrand-finance-work-and-the-economy-09c4bbe0
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-citizenship-citizenship-in-a-changing-world ;
+  skos:definition "Pupils develop knowledge and understanding of finance, work and the economy, exploring issues, decisions and priorities that affect individuals, groups, the environment and society. Key economic and financial concepts include scarcity, inflation, risk and reward, and value for money. Pupils learn about the economy as a system and explore how both public and personal financial decisions are made."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-budgeting-saving-and-planning-to-buy-things-we-need-and-ef41a8dc ,
+    nat:contentdescriptor-different-beliefs-values-and-views-about-money-and-wealth-aed8b1ba ,
+    nat:contentdescriptor-financial-planning-managing-money-and-making-informed-cb3776d4 ,
+    nat:contentdescriptor-financial-responsibility-making-informed-consumer-choices-b3895971 ,
+    nat:contentdescriptor-how-economic-growth-in-the-uk-can-be-uneven-across-the-80389ad9 ,
+    nat:contentdescriptor-sharing-limited-resources-and-simple-ideas-of-borrowing-and-38b7cd8a ,
+    nat:contentdescriptor-the-uk-economy-including-the-use-of-resources-and-the-role-1cce5e93 ,
+    nat:contentdescriptor-what-inflation-and-interest-are-and-how-they-affect-people-de27f590 ,
+    nat:contentdescriptor-what-money-is-and-how-people-earn-save-and-keep-money-safe-5afbdc2d ;
+  skos:prefLabel "Finance, work and the economy"@en .
+
+nat:substrand-media-and-information-literacy-5ddce9bc
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-citizenship-citizenship-in-a-changing-world ;
+  skos:definition "Pupils consider and use different forms of media and sources of news and current affairs to engage with citizenship issues. They explore how media is changing, how news and information are created and shared, and learn about data rights and the law in relation to content. They explore the responsibilities of different media, content creators, journalists and users in democratic society. They use information sources to critically assess ideas, distinguish facts and opinions, and verify evidence."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-a-free-and-fair-media-and-the-role-of-regulation-in-a-4e7dbb47 ,
+    nat:contentdescriptor-critically-evaluate-how-media-news-and-other-forms-of-3580b7d3 ,
+    nat:contentdescriptor-critically-read-and-evaluate-news-and-information-about-e0762f0d ,
+    nat:contentdescriptor-data-rights-privacy-the-law-and-age-verification-including-54c71b76 ,
+    nat:contentdescriptor-different-forms-of-media-and-sources-of-news-and-how-these-9069d51f ,
+    nat:contentdescriptor-the-changing-nature-of-the-media-and-how-news-current-a3662eb5 ,
+    nat:contentdescriptor-the-role-of-different-media-in-supporting-childrens-right-60c48ac7 ,
+    nat:contentdescriptor-what-misinformation-and-disinformation-are-and-how-to-check-74a89983 ;
+  skos:prefLabel "Media and information literacy"@en .
+
+nat:substrand-rights-and-the-law-8c438634
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-citizenship-citizenship-democracy-and-society ;
+  skos:definition "Pupils develop knowledge and understanding of rights, freedoms, duties and responsibilities. They explore how human rights support equality and justice, how the law protects individuals, groups, communities and the environment, and the responsibilities of governments, organisations and citizens. They learn about the rule of law, the justice system and how rights and laws are developed and applied, in particular in relation to children and young people."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-different-kinds-of-rights-including-childrens-rights-why-06fb2015 ,
+    nat:contentdescriptor-how-and-why-laws-and-legal-ages-evolve-to-reflect-a-1c6a92d1 ,
+    nat:contentdescriptor-responsibilities-that-governments-organisations-and-c02e2a6d ,
+    nat:contentdescriptor-rights-freedoms-duties-and-equality-including-universal-1467ce1b ,
+    nat:contentdescriptor-the-criminal-and-civil-justice-systems-including-types-of-51e17dc8 ,
+    nat:contentdescriptor-the-difference-between-needs-and-wants-and-how-all-people-c2189bae ,
+    nat:contentdescriptor-the-difference-between-right-and-wrong-and-fair-and-unfair-91e5aafe ,
+    nat:contentdescriptor-the-different-people-who-work-in-the-justice-system-fb9d2d51 ,
+    nat:contentdescriptor-the-role-and-purposes-of-laws-the-rule-of-law-the-justice-4a24c75d ,
+    nat:contentdescriptor-weigh-up-different-perspectives-on-human-social-e5ef21da ;
+  skos:prefLabel "Rights and the law"@en .

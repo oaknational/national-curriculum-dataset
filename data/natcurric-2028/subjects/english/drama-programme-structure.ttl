@@ -1,0 +1,129 @@
+@prefix natcurric: <https://nationalcurriculum.uk/def/natcurric/> .
+@prefix nat: <https://nationalcurriculum.uk/id/2028/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+# =======================================================================
+# Draft national curriculum in England (2028) - Drama programme structure
+# =======================================================================
+
+<https://nationalcurriculum.uk/id/2028/drama-programme-structure>
+  a owl:Ontology ;
+  dc:title "Draft national curriculum in England (2028) - Drama programme structure"@en ;
+  dcterms:created "2026-11-30"^^xsd:date ;
+  dcterms:creator <https://www.gov.uk/government/organisations/department-for-education> ;
+  dcterms:description "Drama programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isPartOf <https://nationalcurriculum.uk/id/dataset/2028/drama-programme-structure> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:license <http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> ;
+  dcterms:modified "2026-11-30T14:07:37Z"^^xsd:dateTime ;
+  dcterms:rights "Crown copyright"@en ;
+  owl:imports <https://nationalcurriculum.uk/def/natcurric> ,
+    nat:curriculum ,
+    nat:english-knowledge-taxonomy ,
+    nat:temporal-structure ;
+  owl:versionIRI <https://nationalcurriculum.uk/id/2028/drama-programme-structure/0.1.0> ;
+  owl:versionInfo "0.1.0" ;
+  rdfs:comment "Drama programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  rdfs:label "Draft national curriculum in England (2028) - Drama programme structure"@en .
+
+nat:aim-drama-37848ecc
+  a natcurric:Aim ;
+  natcurric:aimPosition "6"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "understand how dramatic structure, character, language and staging communicate meaning and support interpretation"@en .
+
+nat:aim-drama-420a9e7a
+  a natcurric:Aim ;
+  natcurric:aimPosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "develop and apply vocal, physical and collaborative skills to create, refine and perform dramatic work"@en .
+
+nat:aim-drama-5249205f
+  a natcurric:Aim ;
+  natcurric:aimPosition "5"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "analyse, evaluate and reflect on their own work and that of others, including live and recorded theatre"@en .
+
+nat:aim-drama-8af098ac
+  a natcurric:Aim ;
+  natcurric:aimPosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "experiment with and apply theatrical conventions, styles, forms and genres when creating and interpreting drama, and learn through experiment from the influence of practitioners"@en .
+
+nat:aim-drama-8b710568
+  a natcurric:Aim ;
+  natcurric:aimPosition "7"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "appreciate the relationship between performer and audience, and how performance shapes and influences the responses of the audience"@en .
+
+nat:aim-drama-bc7e85d1
+  a natcurric:Aim ;
+  natcurric:aimPosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "apply the principles of directing and design when improvising, devising, rehearsing and staging drama"@en .
+
+nat:aim-drama-e9df95a7
+  a natcurric:Aim ;
+  natcurric:aimPosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "explore and appreciate a broad range of play texts, theatrical traditions and practitioners, understanding their social, cultural and historical contexts"@en .
+
+nat:contentgroup-ks3-drama-strand-english-process-of-drama-creating-and-developing
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-analyse-through-extracts-the-features-and-devices-of-02182ba2 ,
+    nat:contentdescriptor-analyse-through-studying-an-entire-play-text-how-dramatic-0dfb6efb ,
+    nat:contentdescriptor-use-and-develop-vocal-skills-in-communicating-character-5ef7ef40 ,
+    nat:contentdescriptor-use-dramatic-techniques-within-improvised-devised-and-59ba382a ,
+    nat:contentdescriptor-use-rehearsal-and-development-techniques-in-exploring-6211ac0b ,
+    nat:contentdescriptor-use-their-physicality-in-communicating-character-a2ed3c58 ;
+  natcurric:includesStrandOrSubStrand nat:strand-english-process-of-drama-creating-and-developing ;
+  natcurric:isContentGroupOf nat:scheme-ks3-drama ;
+  rdfs:label "Drama Key Stage 3 - Process of drama – creating and developing"@en .
+
+nat:contentgroup-ks3-drama-strand-english-product-of-theatre-performing-and-reviewing
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-analyse-and-evaluate-how-dramatic-techniques-and-theatrical-9ac8f0b9 ,
+    nat:contentdescriptor-analyse-and-evaluate-their-own-work-the-work-of-their-peers-70df6292 ,
+    nat:contentdescriptor-enhance-dramatic-work-by-applying-technical-and-design-e20cc9a4 ,
+    nat:contentdescriptor-perform-individually-in-pairs-and-as-part-of-an-ensemble-94e4dfda ,
+    nat:contentdescriptor-review-and-reflect-on-their-own-work-identifying-strengths-dd19238e ,
+    nat:contentdescriptor-understand-how-performers-directors-designers-and-9996777c ;
+  natcurric:includesStrandOrSubStrand nat:strand-english-product-of-theatre-performing-and-reviewing ;
+  natcurric:isContentGroupOf nat:scheme-ks3-drama ;
+  rdfs:label "Drama Key Stage 3 - Product of theatre – performing and reviewing"@en .
+
+nat:scheme-ks3-drama
+  a natcurric:Scheme ;
+  natcurric:coversKeyStage nat:key-stage-3 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-drama ;
+  rdfs:label "KS3 Drama"@en .
+
+nat:subject-drama
+  a natcurric:Subject ;
+  natcurric:coversStrand nat:strand-english-process-of-drama-creating-and-developing ,
+    nat:strand-english-product-of-theatre-performing-and-reviewing ;
+  natcurric:hasAim nat:aim-drama-37848ecc ,
+    nat:aim-drama-420a9e7a ,
+    nat:aim-drama-5249205f ,
+    nat:aim-drama-8af098ac ,
+    nat:aim-drama-8b710568 ,
+    nat:aim-drama-bc7e85d1 ,
+    nat:aim-drama-e9df95a7 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSubjectOf nat:subjectgroup-english ;
+  natcurric:subjectRationale "The word ‘drama’ derives from the Greek word meaning ‘action’ or ‘to do’. As one of the oldest and most expressive art forms, it combines storytelling, performance and shared experience to explore ideas, emotions and human relationships. Drama provides all pupils with practical and meaningful opportunities to create, perform, interpret and evaluate theatre. Through devising, rehearsing and performing, they learn how voice, movement, space and design communicate meaning. They experience drama from the perspectives of performer, director, designer and audience, while engaging with a broad range of performance texts, theatrical styles, genres and practitioners. As an academic discipline, drama is grounded in the study of spoken language, theatrical conventions and critical analysis. Pupils develop the ability to make informed creative choices, reflect on their work and communicate their ideas using subject-specific vocabulary. Drama enables pupils to develop creativity, collaboration, empathy and critical thinking, preparing them to become articulate, culturally aware communicators who participate actively in society."@en ;
+  rdfs:label "Drama"@en .
+
+nat:subjectgroup-english
+  a natcurric:SubjectGroup ;
+  natcurric:coversDiscipline nat:discipline-english ;
+  natcurric:isSubjectGroupOf nat:national-curriculum ;
+  rdfs:label "English"@en .

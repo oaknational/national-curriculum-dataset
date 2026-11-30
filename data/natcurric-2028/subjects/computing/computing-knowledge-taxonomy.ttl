@@ -1,0 +1,2185 @@
+@prefix natcurric: <https://nationalcurriculum.uk/def/natcurric/> .
+@prefix nat: <https://nationalcurriculum.uk/id/2028/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+# ==========================================================================
+# Draft national curriculum in England (2028) - Computing knowledge taxonomy
+# ==========================================================================
+
+<https://nationalcurriculum.uk/id/2028/computing-knowledge-taxonomy>
+  a owl:Ontology ;
+  dc:title "Draft national curriculum in England (2028) - Computing knowledge taxonomy"@en ;
+  dcterms:created "2026-11-30"^^xsd:date ;
+  dcterms:creator <https://www.gov.uk/government/organisations/department-for-education> ;
+  dcterms:description "Computing knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isPartOf <https://nationalcurriculum.uk/id/dataset/2028/computing-knowledge-taxonomy> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:license <http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> ;
+  dcterms:modified "2026-11-30T14:07:37Z"^^xsd:dateTime ;
+  dcterms:rights "Crown copyright"@en ;
+  owl:imports <https://nationalcurriculum.uk/def/natcurric> ;
+  owl:versionIRI <https://nationalcurriculum.uk/id/2028/computing-knowledge-taxonomy/0.1.0> ;
+  owl:versionInfo "0.1.0" ;
+  rdfs:comment "Computing knowledge taxonomy of the draft national curriculum in England (2028). It holds the discipline's strands, sub-strands, content descriptors and sub-content descriptors. Depending on the subject, some content descriptors are word lists, whose sub-content descriptors are the words, or phonemes, the speech sounds taught. Descriptors may also have supporting guidance and examples, and some content descriptors link to guidance on how teachers select content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  rdfs:label "Draft national curriculum in England (2028) - Computing knowledge taxonomy"@en .
+
+nat:contentdescriptor-analyse-datasets-with-the-aid-of-digital-tools-that-support-13ebc2e4
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-b09e8375 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-data-analysis-153b3f0b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-compare-datasets-with-the-aid-of-digital-tools-and-identify-393fa6d2 ,
+    nat:subcontentdescriptor-evaluate-the-reliability-and-usefulness-of-data-10f3924a ;
+  skos:prefLabel "analyse datasets with the aid of digital tools that support data visualisations, including tables, graphs and charts"@en .
+
+nat:contentdescriptor-analyse-how-ai-technology-is-transforming-the-workplace-and-4ad1f15b
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-artificial-intelligence-ai-777f4a09 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "analyse how AI technology is transforming the workplace and the implications for future careers"@en .
+
+nat:contentdescriptor-apply-and-evaluate-measures-to-protect-data-devices-and-cf347360
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-56e9e06e ;
+  skos:broader nat:substrand-digital-literacy-0076f696 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-adopt-automated-file-management-18b3bb09 ,
+    nat:subcontentdescriptor-apply-understanding-of-the-privacy-implications-of-how-web-5d34a8c7 ;
+  skos:prefLabel "apply and evaluate measures to protect data, devices and people"@en .
+
+nat:contentdescriptor-apply-basic-cybersecurity-measures-to-protect-device-s-and-50865464
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-0b754422 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-computer-systems-106ab4e9 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "apply basic cybersecurity measures to protect device(s) and data"@en .
+
+nat:contentdescriptor-apply-knowledge-of-how-to-use-features-in-familiar-software-865c9f11
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-a82d62d6 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-creating-and-evaluating-digital-artefacts-061e3701 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "apply knowledge of how to use features in familiar software when exploring new software"@en .
+
+nat:contentdescriptor-apply-the-input-process-output-model-to-describe-the-005475cf
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-0f159113 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-computer-systems-106ab4e9 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "apply the input-process-output model to describe the information flow in everyday digital systems"@en .
+
+nat:contentdescriptor-apply-the-technical-and-human-requirements-for-effective-892544d1
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-aa2753b6 ;
+  skos:broader nat:substrand-creating-and-evaluating-digital-artefacts-061e3701 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "apply the technical and human requirements for effective collaboration to the production of digital artefacts"@en .
+
+nat:contentdescriptor-assess-the-trustworthiness-accuracy-and-potential-bias-of-32b4e5fc
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-26309a92 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-creating-and-evaluating-digital-artefacts-061e3701 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "assess the trustworthiness, accuracy and potential bias of digital artefacts, using an understanding of context and production methods"@en .
+
+nat:contentdescriptor-be-aware-that-computers-can-be-designed-to-perform-tasks-27e465eb
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-31fbc8cd ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-dbf01348 ;
+  skos:broader nat:substrand-artificial-intelligence-ai-777f4a09 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "be aware that computers can be designed to perform tasks that mimic human behaviour, but they do not think or feel"@en .
+
+nat:contentdescriptor-collect-data-and-store-analyse-and-present-it-using-a-6f045fb4
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-0f5b2cae ;
+  skos:broader nat:substrand-data-analysis-153b3f0b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-create-a-simple-spreadsheet-using-basic-arithmetical-b6ed3df4 ,
+    nat:subcontentdescriptor-present-digital-data-in-a-spreadsheet-including-using-42f556b5 ,
+    nat:subcontentdescriptor-review-data-in-a-spreadsheet-to-draw-simple-conclusions-699fb140 ;
+  skos:prefLabel "collect data and store, analyse and present it using a spreadsheet"@en .
+
+nat:contentdescriptor-consider-the-technical-and-human-requirements-of-effective-d79342ed
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-f4bd30b0 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-creating-and-evaluating-digital-artefacts-061e3701 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "consider the technical and human requirements of effective digital collaboration when creating digital artefacts"@en .
+
+nat:contentdescriptor-create-multi-step-programs-by-converting-algorithms-into-184b7c48
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-algorithms-and-programming-40c504a2 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-explore-simple-programs-that-use-inputs-outputs-and-8ccaec7b ,
+    nat:subcontentdescriptor-increase-the-efficiency-and-readability-of-programs-by-eebfb43b ,
+    nat:subcontentdescriptor-use-selection-in-programs-including-checking-conditions-22fc0bef ;
+  skos:prefLabel "create multi-step programs by converting algorithms into computer programs, understanding the need for precision in the sequence of steps"@en .
+
+nat:contentdescriptor-demonstrate-how-they-have-critically-considered-the-d3d1c065
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-ce769fde ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-creating-and-evaluating-digital-artefacts-061e3701 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "demonstrate how they have critically considered the technical processes involved in the creation or manipulation of digital artefacts"@en .
+
+nat:contentdescriptor-describe-in-simple-terms-how-machine-learning-uses-patterns-bc289f47
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-bc881770 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-artificial-intelligence-ai-777f4a09 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "describe in simple terms how machine learning uses patterns in data to make predictions"@en .
+
+nat:contentdescriptor-describe-that-the-use-of-digital-technology-can-have-a8e48377
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-bc1e9305 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-digital-literacy-0076f696 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "describe that the use of digital technology can have helpful and unhelpful consequences"@en .
+
+nat:contentdescriptor-design-and-create-digital-artefacts-that-integrate-text-8601c4bc
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-4a58b691 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-creating-and-evaluating-digital-artefacts-061e3701 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-plan-content-and-structure-choosing-styles-media-types-and-9312a149 ,
+    nat:subcontentdescriptor-refine-digital-artefacts-by-seeking-feedback-and-using-d5d3625b ;
+  skos:prefLabel "design and create digital artefacts that integrate text, images, graphs, charts and other assets for different purposes and contexts"@en .
+
+nat:contentdescriptor-design-create-and-refine-digital-artefacts-for-a-range-of-4d75dce7
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-ebe11aa5 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-creating-and-evaluating-digital-artefacts-061e3701 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-apply-conventions-in-the-design-of-digital-artefacts-ef581bb0 ,
+    nat:subcontentdescriptor-integrate-digital-assets-and-media-effectively-77f818f2 ;
+  skos:prefLabel "design, create and refine digital artefacts for a range of purposes and audiences, matching design decisions and the choice of software and tools to the purpose"@en .
+
+nat:contentdescriptor-develop-programs-in-at-least-one-programming-language-that-083ca3b1
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-1701f569 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-algorithms-and-programming-40c504a2 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "develop programs in at least one programming language that meet needs by combining sequence, selection, and repetition, including choosing appropriate control structures, and using nesting, count-controlled and condition-controlled loops"@en .
+
+nat:contentdescriptor-develop-programs-with-multiple-variables-which-are-updated-73eb327a
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-algorithms-and-programming-40c504a2 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-create-modular-solutions-using-abstraction-procedures-ca8bb87e ,
+    nat:subcontentdescriptor-develop-modular-programs-iteratively-with-support-from-ea0e947e ,
+    nat:subcontentdescriptor-use-logical-reasoning-to-trace-test-and-debug-modular-461808a2 ;
+  skos:prefLabel "develop programs with multiple variables which are updated in response to conditions and inputs, applying arithmetical operations and simple Boolean logic"@en .
+
+nat:contentdescriptor-evaluate-digital-artefacts-created-by-themselves-and-others-6540269a
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-dd271f2e ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-creating-and-evaluating-digital-artefacts-061e3701 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "evaluate digital artefacts created by themselves and others, applying design thinking to consider audiences"@en .
+
+nat:contentdescriptor-evaluate-how-the-selection-and-quality-of-training-data-61b86ff2
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-071b40d5 ;
+  skos:broader nat:substrand-artificial-intelligence-ai-777f4a09 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "evaluate how the selection and quality of training data affect the predictions made by AI technology"@en .
+
+nat:contentdescriptor-evaluate-test-and-debug-simple-programs-against-their-8c1fff83
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-a42d8c94 ;
+  skos:broader nat:substrand-algorithms-and-programming-40c504a2 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "evaluate, test and debug simple programs against their intended purposes"@en .
+
+nat:contentdescriptor-evaluate-the-benefits-of-digital-technology-for-individuals-8dbe59d8
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-4edc4be0 ;
+  skos:broader nat:substrand-digital-literacy-0076f696 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "evaluate the benefits of digital technology for individuals, organisations and society"@en .
+
+nat:contentdescriptor-evaluate-the-effectiveness-of-digital-and-non-digital-bdda4fc9
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-583ba082 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-digital-literacy-0076f696 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "evaluate the effectiveness of digital and non-digital approaches and justify the digital devices and software chosen"@en .
+
+nat:contentdescriptor-evaluate-the-impact-of-digital-technology-on-individuals-c01a123a
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-2034db73 ;
+  skos:broader nat:substrand-digital-literacy-0076f696 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-adopt-practices-that-minimise-environmental-impact-ef64d20f ,
+    nat:subcontentdescriptor-identify-ways-in-which-the-challenges-of-using-digital-e5276880 ,
+    nat:subcontentdescriptor-think-critically-and-ethically-about-the-benefits-of-using-f26b7024 ;
+  skos:prefLabel "evaluate the impact of digital technology on individuals, society, the economy and the environment"@en .
+
+nat:contentdescriptor-evaluate-the-reliability-validity-and-limitations-of-data-0d3e3056
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-data-analysis-153b3f0b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "evaluate the reliability, validity and limitations of data and datasets, recognising the risks of potential bias, incomplete data and misleading representations"@en .
+
+nat:contentdescriptor-evaluate-the-risks-and-challenges-to-individuals-6e401cf2
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-be848001 ;
+  skos:broader nat:substrand-digital-literacy-0076f696 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "evaluate the risks and challenges to individuals, organisations and society created by the use of digital technology"@en .
+
+nat:contentdescriptor-evaluate-unfamiliar-digital-artefacts-for-their-c37d481e
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-ee5f847e ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-creating-and-evaluating-digital-artefacts-061e3701 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "evaluate unfamiliar digital artefacts for their trustworthiness, accuracy, potential bias, and fitness for purpose"@en .
+
+nat:contentdescriptor-explain-how-ai-technology-is-used-across-disciplines-and-b25d574f
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-34b1bff9 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-artificial-intelligence-ai-777f4a09 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "explain how AI technology is used across disciplines and sectors to analyse data and support decision-making"@en .
+
+nat:contentdescriptor-explain-how-biased-training-data-can-lead-to-biased-outcomes-38afaf9e
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-5b5785da ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-artificial-intelligence-ai-777f4a09 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "explain how biased training data can lead to biased outcomes"@en .
+
+nat:contentdescriptor-explain-the-benefits-and-challenges-that-ai-technology-da07c487
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-6a13f9a8 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-artificial-intelligence-ai-777f4a09 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "explain the benefits and challenges that AI technology creates for individuals and society and the importance of human supervision"@en .
+
+nat:contentdescriptor-explore-different-ways-of-communicating-clearly-using-1e6e5eab
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-computer-systems-106ab4e9 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "explore different ways of communicating clearly using technology"@en .
+
+nat:contentdescriptor-follow-modular-algorithms-and-programs-using-logical-c51d1904
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-20d3de68 ;
+  skos:broader nat:substrand-algorithms-and-programming-40c504a2 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "follow modular algorithms and programs using logical reasoning to predict what they will do"@en .
+
+nat:contentdescriptor-how-digital-artefacts-can-be-manipulated-to-mislead-and-the-d623030b
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-570adf46 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-creating-and-evaluating-digital-artefacts-061e3701 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "how digital artefacts can be manipulated to mislead and the impact and motives behind this"@en .
+
+nat:contentdescriptor-identify-common-uses-of-ai-technology-in-everyday-life-5571fc0d
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-8f37798a ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-artificial-intelligence-ai-777f4a09 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "identify common uses of AI technology in everyday life"@en .
+
+nat:contentdescriptor-identify-decisions-or-predictions-that-can-be-tested-315cc7b4
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-090f3266 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-data-analysis-153b3f0b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "identify decisions or predictions that can be tested through collecting and analysing digital data in more complex or unfamiliar contexts"@en .
+
+nat:contentdescriptor-identify-different-types-of-ai-technology-including-machine-dec73744
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-89167f66 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-artificial-intelligence-ai-777f4a09 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "identify different types of AI technology, including machine learning, agentic and generative AI"@en .
+
+nat:contentdescriptor-identify-everyday-multi-step-tasks-decomposing-them-into-444d5203
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-14460179 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-algorithms-and-programming-40c504a2 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "identify everyday multi-step tasks, decomposing them into smaller parts and representing them as algorithms"@en .
+
+nat:contentdescriptor-identify-issues-in-simple-examples-of-training-data-6b844cf3
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-artificial-intelligence-ai-777f4a09 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "identify issues in simple examples of training data, including potential bias or missing data"@en .
+
+nat:contentdescriptor-identify-issues-that-may-arise-when-ai-technology-is-f11008df
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-d785f5c3 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-artificial-intelligence-ai-777f4a09 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "identify issues that may arise when AI technology is assumed to possess human qualities"@en .
+
+nat:contentdescriptor-identify-patterns-in-algorithms-and-programs-52c36dce
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-57e442b5 ;
+  skos:broader nat:substrand-algorithms-and-programming-40c504a2 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "identify patterns in algorithms and programs"@en .
+
+nat:contentdescriptor-identify-source-and-select-appropriate-digital-data-and-beacc6f5
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-f2372645 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-data-analysis-153b3f0b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "identify, source and select appropriate digital data and datasets, including combining data from multiple sources where appropriate"@en .
+
+nat:contentdescriptor-identify-the-different-forms-digital-devices-take-for-f5eb5d76
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-8d6068bd ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-computer-systems-106ab4e9 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "identify the different forms digital devices take for different purposes and their main physical components"@en .
+
+nat:contentdescriptor-identify-the-digital-data-needed-to-test-a-claim-including-98b04f23
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-0feb86d3 ;
+  skos:broader nat:substrand-data-analysis-153b3f0b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "identify the digital data needed to test a claim, including comparing datasets from different sources"@en .
+
+nat:contentdescriptor-identify-the-functions-of-the-hardware-components-of-a-8bd80809
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-eb0913f1 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-computer-systems-106ab4e9 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "identify the functions of the hardware components of a network"@en .
+
+nat:contentdescriptor-identify-the-purpose-of-the-key-physical-components-of-a-597f5f45
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-bd2d6d2b ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-computer-systems-106ab4e9 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "identify the purpose of the key physical components of a computer system including input devices and output devices"@en .
+
+nat:contentdescriptor-identify-where-simple-digital-artefacts-may-be-incorrect-or-bf9da573
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-25685c9a ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-creating-and-evaluating-digital-artefacts-061e3701 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "identify where simple digital artefacts may be incorrect or misleading"@en .
+
+nat:contentdescriptor-interact-with-digital-technology-using-associated-input-76c3c8fc
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-e429184f ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-computer-systems-106ab4e9 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "interact with digital technology using associated input devices, recalling and inputting simple sequences of instructions directly"@en .
+
+nat:contentdescriptor-justify-their-reasons-when-selecting-digital-sources-66d09bf9
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-a4dac531 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-creating-and-evaluating-digital-artefacts-061e3701 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "justify their reasons when selecting digital sources (including AI-generated content) for a given purpose and audience in a variety of contexts"@en .
+
+nat:contentdescriptor-listen-recall-and-follow-simple-instructions-to-complete-bdae21c9
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-86f289dd ;
+  skos:broader nat:substrand-algorithms-and-programming-40c504a2 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "listen, recall and follow simple instructions to complete and create simple algorithms relating to everyday tasks, using text and symbols"@en .
+
+nat:contentdescriptor-locate-digital-artefacts-including-ai-generated-artefacts-6b815a61
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-98988407 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-creating-and-evaluating-digital-artefacts-061e3701 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "locate digital artefacts (including AI-generated artefacts) using multiple criteria for a given purpose and save them, whilst recognising issues of ownership and copyright"@en .
+
+nat:contentdescriptor-make-choices-about-when-and-when-not-to-use-digital-032e3811
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-433fb680 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-digital-literacy-0076f696 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "make choices about when, and when not, to use digital technology"@en .
+
+nat:contentdescriptor-predict-what-algorithms-and-programs-do-identifying-errors-89742e65
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-e3e93840 ;
+  skos:broader nat:substrand-algorithms-and-programming-40c504a2 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "predict what algorithms and programs do, identifying errors and suggesting improvements using logical reasoning"@en .
+
+nat:contentdescriptor-present-data-using-a-software-package-to-communicate-31842382
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-df856423 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-data-analysis-153b3f0b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "present data using a software package to communicate findings to others"@en .
+
+nat:contentdescriptor-recognise-a-range-of-tasks-that-ai-technology-can-perform-f0972020
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-b4ffc2f5 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-artificial-intelligence-ai-777f4a09 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "recognise a range of tasks that AI technology can perform in everyday contexts"@en .
+
+nat:contentdescriptor-recognise-that-an-ai-technology-might-overfit-its-model-to-9fd8009f
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-7dd3b5b5 ;
+  skos:broader nat:substrand-artificial-intelligence-ai-777f4a09 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "recognise that an AI technology might overfit its model to training data"@en .
+
+nat:contentdescriptor-recognise-that-digital-content-is-owned-by-the-person-who-5ca315ba
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-digital-literacy-0076f696 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "recognise that digital content is owned by the person who created it and should only be shared with their permission"@en .
+
+nat:contentdescriptor-select-an-appropriate-digital-platform-for-communication-f60ef4c4
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-7d958d77 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-digital-literacy-0076f696 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "select an appropriate digital platform for communication for a purpose and use it responsibly and respectfully"@en .
+
+nat:contentdescriptor-select-the-most-appropriate-digital-technology-available-to-bd9e7679
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-digital-literacy-0076f696 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-manage-the-risks-associated-with-using-digital-technology-42b10dfd ,
+    nat:subcontentdescriptor-take-responsibility-for-organising-their-work-from-across-413d1f78 ;
+  skos:prefLabel "select the most appropriate digital technology available to them for given tasks across all aspects of their learning, using it effectively"@en .
+
+nat:contentdescriptor-the-value-of-personal-information-and-its-use-by-third-1ac5c7f1
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "about"@en ;
+  natcurric:hasExample nat:example-4659b8e2 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-digital-literacy-0076f696 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "the value of personal information and its use by third parties"@en .
+
+nat:contentdescriptor-understand-how-and-why-ai-technology-might-present-false-709af10a
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-2ba4d925 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-artificial-intelligence-ai-777f4a09 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "understand how and why AI technology might present false information as fact when incorrectly identifying patterns in training data, or when data is missing"@en .
+
+nat:contentdescriptor-understand-how-generative-ai-creates-content-by-making-907701a5
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-b3eddece ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-artificial-intelligence-ai-777f4a09 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "understand how generative AI creates content by making predictions based on patterns, in ways that are not transparent to the user"@en .
+
+nat:contentdescriptor-understand-how-hardware-and-software-work-together-in-a-68ddaa5a
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-3c1abac0 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-computer-systems-106ab4e9 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "understand how hardware and software work together in a computer"@en .
+
+nat:contentdescriptor-understand-how-the-design-use-and-disposal-of-digital-b13ceed1
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-digital-literacy-0076f696 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "understand how the design, use and disposal of digital technology can affect the environment"@en .
+
+nat:contentdescriptor-understand-how-the-global-data-economy-has-arisen-in-90e51228
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-4b767bdd ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-digital-literacy-0076f696 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "understand how the global data economy has arisen in response to the value of data"@en .
+
+nat:contentdescriptor-understand-that-ai-technology-uses-patterns-in-data-to-sort-341d17b3
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-artificial-intelligence-ai-777f4a09 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-make-plausible-suggestions-about-the-type-of-data-required-48058181 ,
+    nat:subcontentdescriptor-make-predictions-about-the-reliability-of-a-simple-image-9987dc22 ;
+  skos:prefLabel "understand that AI technology uses patterns in data to sort data into categories"@en .
+
+nat:contentdescriptor-understand-that-computer-programs-are-algorithms-written-in-de890f70
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-cf2b66f6 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-algorithms-and-programming-40c504a2 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "understand that computer programs are algorithms written in a language a computer can follow"@en .
+
+nat:contentdescriptor-understand-that-computer-systems-are-made-up-of-hardware-c408f08e
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-fae40e28 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-computer-systems-106ab4e9 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "understand that computer systems are made up of hardware components and software and to distinguish between these"@en .
+
+nat:contentdescriptor-understand-that-computers-can-be-connected-in-local-68ae03c4
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-bb38abc4 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-computer-systems-106ab4e9 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "understand that computers can be connected in local networks, that the internet is a global network of interconnected local networks and devices, and some of the capabilities this brings"@en .
+
+nat:contentdescriptor-understand-that-currently-computers-represent-data-653fd42e
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-5d8ff4cc ;
+  skos:broader nat:substrand-computer-systems-106ab4e9 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "understand that currently computers represent data, information and instructions in binary, including how whole numbers from 0 to 255 can be represented in binary, recognising that one byte = 8 bits, which can represent from 0 to 255"@en .
+
+nat:contentdescriptor-understand-that-information-produced-by-ai-technology-may-d0206bb4
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-e464b43d ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-artificial-intelligence-ai-777f4a09 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "understand that information produced by AI technology may be incorrect or misleading"@en .
+
+nat:contentdescriptor-understand-that-new-hardware-and-software-are-being-a815fb2e
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-328bb432 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-computer-systems-106ab4e9 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "understand that new hardware and software are being developed continually, recognise some recent developments and identify their implications"@en .
+
+nat:contentdescriptor-understand-the-environmental-impact-of-training-and-running-8f1cf77c
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-e55c28f9 ;
+  skos:broader nat:substrand-artificial-intelligence-ai-777f4a09 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "understand the environmental impact of training and running AI technology and how it can be minimised"@en .
+
+nat:contentdescriptor-understand-the-opportunities-and-associated-implications-of-302d76a6
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-4e436880 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-computer-systems-106ab4e9 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "understand the opportunities and associated implications of internet connectivity"@en .
+
+nat:contentdescriptor-understand-why-digital-data-needs-to-be-high-quality-and-9f9f95e9
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-data-analysis-153b3f0b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "understand why digital data needs to be high quality, and how incomplete or low-quality data can affect decisions"@en .
+
+nat:contentdescriptor-use-ai-technology-responsibly-making-informed-judgements-8ee23076
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-af9323c0 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-artificial-intelligence-ai-777f4a09 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "use AI technology responsibly, making informed judgements about when and how to use it, applying iterative development practices, and critically evaluating AI-generated outputs and their effects"@en .
+
+nat:contentdescriptor-use-appropriate-software-and-hardware-individually-and-in-197be5c9
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-fd91a09b ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-creating-and-evaluating-digital-artefacts-061e3701 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-refine-digital-artefacts-in-terms-of-purpose-and-quality-19f1e8f4 ,
+    nat:subcontentdescriptor-share-digital-artefacts-they-are-developing-with-others-to-563670fe ;
+  skos:prefLabel "use appropriate software and hardware, individually and in combination, to create, edit and save a range of digital artefacts for a defined purpose"@en .
+
+nat:contentdescriptor-use-digital-data-to-help-check-claims-and-inform-familiar-e9fcf314
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-686a6556 ;
+  skos:broader nat:substrand-data-analysis-153b3f0b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "use digital data to help check claims and inform familiar decisions"@en .
+
+nat:contentdescriptor-use-digital-technology-creatively-to-generate-ideas-combine-23d40f13
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-3fa14994 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-digital-literacy-0076f696 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "use digital technology creatively to generate ideas, combine concepts and find information to solve problems"@en .
+
+nat:contentdescriptor-use-digital-tools-and-appropriate-visualisations-to-3422b300
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-60b23ec1 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-data-analysis-153b3f0b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "use digital tools and appropriate visualisations to communicate findings, making reasoned judgements based on patterns, relationships and outliers"@en .
+
+nat:contentdescriptor-use-digital-tools-to-process-and-analyse-data-applying-6378980a
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-data-analysis-153b3f0b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "use digital tools to process and analyse data, applying appropriate calculations and techniques to draw conclusions"@en .
+
+nat:contentdescriptor-use-familiar-digital-devices-creatively-safely-and-b2f809c3
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-7f43573d ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-digital-literacy-0076f696 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-follow-instructions-and-use-common-input-devices-including-544cb5ad ,
+    nat:subcontentdescriptor-recognise-when-and-when-not-to-use-digital-technology-6c77d018 ;
+  skos:prefLabel "use familiar digital devices creatively, safely and respectfully for simple purposes"@en .
+
+nat:contentdescriptor-use-programs-to-control-on-screen-and-physical-outputs-d9f55139
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-d8bb18af ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-algorithms-and-programming-40c504a2 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "use programs to control on-screen and physical outputs"@en .
+
+nat:contentdescriptor-use-technology-safely-respectfully-and-responsibly-44f3689b
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-8a16c2d7 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-digital-literacy-0076f696 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:subcontentdescriptor-adopt-a-range-of-ways-to-keep-their-devices-and-the-content-d9e0b716 ,
+    nat:subcontentdescriptor-recognise-that-laws-exist-to-help-protect-digital-devices-9612bdeb ,
+    nat:subcontentdescriptor-recognise-the-benefits-and-risks-that-exist-when-using-873387d0 ;
+  skos:prefLabel "use technology safely, respectfully and responsibly, recognising how online behaviour can affect others"@en .
+
+nat:contentdescriptor-use-technology-to-store-and-create-simple-digital-artefacts-250e1bfb
+  a natcurric:ContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-b8c07e2c ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:substrand-creating-and-evaluating-digital-artefacts-061e3701 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "use technology to store and create simple digital artefacts"@en .
+
+nat:discipline-computing
+  a natcurric:Discipline ,
+    skos:Concept ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:strand-computing-algorithms-programs-and-systems ,
+    nat:strand-computing-data-analysis-and-artificial-intelligence-ai ,
+    nat:strand-computing-digital-literacy-and-creative-making ;
+  skos:prefLabel "Computing"@en ;
+  skos:topConceptOf nat:knowledge-taxonomy .
+
+nat:example-090f3266
+  a natcurric:Example ;
+  dcterms:description "Using digital data in academic or real-world contexts – such as analysing performance data within physical education."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-0b24462a
+  a natcurric:Example ;
+  dcterms:description "Where a non-digital approach better supports learning or communication, and where a digital approach can better support editing or visualisation."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-0b754422
+  a natcurric:Example ;
+  dcterms:description "Multi-factor authentication adds an extra step beyond a password."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-0f159113
+  a natcurric:Example ;
+  dcterms:description "A search engine takes a search term as an input, processes it against indexed web pages and outputs a list of results."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-0fa8e0d2
+  a natcurric:Example ;
+  dcterms:description "Combining text, images, audio or video in ways that support the intended purpose."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-14460179
+  a natcurric:Example ;
+  dcterms:description "Decomposing a familiar multi-step task (such as planning a school trip) into smaller parts and representing these diagrammatically (such as through a simple flowchart) as an algorithm."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-1701f569
+  a natcurric:Example ;
+  dcterms:description "A program controlling an online maths test could include a FOR loop to control the number of rounds in a game with UNTIL loops nested within, each one controlling the amount of time given to answer each question."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-23b79c55
+  a natcurric:Example ;
+  dcterms:description "Reducing energy use, managing data and extending device life."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-25685c9a
+  a natcurric:Example ;
+  dcterms:description "Edited images or incorrect facts help pupils understand that digital content varies in reliability."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-26309a92
+  a natcurric:Example ;
+  dcterms:description "Considering how a digital artefact was created or edited (including through AI generation), where it was found and who created it."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-29f43926
+  a natcurric:Example ;
+  dcterms:description "Structuring content clearly, using appropriate layouts and formats and applying consistent design features."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-2ba4d925
+  a natcurric:Example ;
+  dcterms:description "An AI system trained on data that does not represent all groups fairly may make inaccurate predictions about people or situations; where relevant data is missing, it may generate information that sounds plausible but is incorrect."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-31fbc8cd
+  a natcurric:Example ;
+  dcterms:description "Voice assistants can respond to spoken commands, but they do not understand language in the way people do."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-328bb432
+  a natcurric:Example ;
+  dcterms:description "Developments in hardware and software may have implications for speed, security and how digital services are used – impacting areas such as health data and digital security."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-34b1bff9
+  a natcurric:Example ;
+  dcterms:description "AI tools and systems can analyse large datasets to identify patterns, such as supporting weather forecasting or helping doctors interpret medical scans."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-362190d3
+  a natcurric:Example ;
+  dcterms:description "Following an algorithm precisely to confirm it produces the expected output for the given input, such as by recording inputs, variables and outputs. Testing whether a program works as expected when the user does the right thing, testing with unexpected inputs such as ‘seven’ instead of ‘7’ and seeking user feedback on whether everything is clear."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-3a0fec63
+  a natcurric:Example ;
+  dcterms:description "Simple conclusions are based on identifying similarities, differences and straightforward patterns in data, using informal reasoning such as ‘it appears’, ‘more than’ or ‘less than’."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-3c1abac0
+  a natcurric:Example ;
+  dcterms:description "A game relies on software instructions being carried out by hardware components such as the processor, memory and graphics hardware."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-3fa14994
+  a natcurric:Example ;
+  dcterms:description "Using a search engine to find a fact and combining this with prior knowledge to produce a digital artefact."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-433fb680
+  a natcurric:Example ;
+  dcterms:description "Writing something by hand can make it easier to remember, whereas digital tools can allow for editing and revision without altering the original."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-4659b8e2
+  a natcurric:Example ;
+  dcterms:description "Personal information collected by businesses can help them identify who needs their products the most, enabling them to target their advertising and increase their revenue. However, ‘bad actors’ can use this information to target scams."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-4a58b691
+  a natcurric:Example ;
+  dcterms:description "Presentations, annotated video or a timeline of events."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-4b767bdd
+  a natcurric:Example ;
+  dcterms:description "Digital services may collect and use data to shape content or services."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-4e436880
+  a natcurric:Example ;
+  dcterms:description "The services the internet supports including communications, information, transactional, and data sharing and storage services."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-570adf46
+  a natcurric:Example ;
+  dcterms:description "This could include enhancing images and sound, adding, removing or editing content, and AI-created deepfakes."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-583ba082
+  a natcurric:Example ;
+  dcterms:description "Some tasks may be better completed using non-digital approaches (for example, referring between sections of a physical book) whilst others benefit from digital tools (for example, using accessibility features in e-readers)."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-5b5785da
+  a natcurric:Example ;
+  dcterms:description "Training a model on weather data from a particular locality may not predict variations in another area."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-60b23ec1
+  a natcurric:Example ;
+  dcterms:description "Selecting between datasets that address the same question by considering their relevance, reliability and provenance."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-6a13f9a8
+  a natcurric:Example ;
+  dcterms:description "AI technology can be used to develop creative ideas, inform decision-making and expedite medical research. Challenges may include misleading outputs, poor decisions, and reduced opportunities to remember, reason, solve problems, develop skills and exercise human judgement."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-7d958d77
+  a natcurric:Example ;
+  dcterms:description "Videoconferencing, collaboration on documents and using one-to-one and group communications. Responsible and respectful use includes conventions in electronic communications including email."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-7f43573d
+  a natcurric:Example ;
+  dcterms:description "Familiar digital devices include tablets and basic computers; simple purposes can include creating photos and accessing online information."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-816c84c7
+  a natcurric:Example ;
+  dcterms:description "The digital tool could be a spreadsheet."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-864db061
+  a natcurric:Example ;
+  dcterms:description "Using IF...THEN to direct which path a game program should follow."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-89167f66
+  a natcurric:Example ;
+  dcterms:description "Generative AI produces digital artefacts based on patterns in data, whilst agentic AI acts independently to achieve a goal."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-89faa3e0
+  a natcurric:Example ;
+  dcterms:description "Some images may not be classified correctly due to a lack of representation in the training data."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-8a16c2d7
+  a natcurric:Example ;
+  dcterms:description "Examples include following school policies for behaviour and reporting concerns."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-8d6068bd
+  a natcurric:Example ;
+  dcterms:description "Digital devices may be fixed, portable or handheld, and may use different forms of input, such as buttons, keyboards or touchscreens."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-8f37798a
+  a natcurric:Example ;
+  dcterms:description "Voice assistants and image recognition are examples of AI technology."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-98988407
+  a natcurric:Example ;
+  dcterms:description "Using filters such as date, file type or usage licence."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-9bce5607
+  a natcurric:Example ;
+  dcterms:description "Pupils are alert to harmful online behaviours, such as bullying, abuse or harassment, take responsibility for reporting concerns, and protect privacy and content through practices such as limiting data use, anonymising information and storing it securely."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-a4dac531
+  a natcurric:Example ;
+  dcterms:description "Selecting sources that are appropriate for the intended audience and purpose, considering factors such as relevance, provenance and reliability."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-a82d62d6
+  a natcurric:Example ;
+  dcterms:description "Features such as save, copy and paste, which are common across different software applications."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-af9323c0
+  a natcurric:Example ;
+  dcterms:description "Considering accuracy, bias, provenance, privacy, appropriate reliance, effects on learning and skills, and when human expertise or judgement is required."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-b09e8375
+  a natcurric:Example ;
+  dcterms:description "Visualisations could also include heat maps, scatter graphs, line graphs and bar charts, with pupils drawing on their understanding of statistics gained in mathematics."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-b3eddece
+  a natcurric:Example ;
+  dcterms:description "AI models can contain millions or billions of calculations used to predict the next word in a sentence which a human could not follow."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-b49d9016
+  a natcurric:Example ;
+  dcterms:description "The Computer Misuse Act protects against unauthorised access to data stored on computers."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-b4ffc2f5
+  a natcurric:Example ;
+  dcterms:description "AI technology includes predictive typing and media recommendations."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-b8c07e2c
+  a natcurric:Example ;
+  dcterms:description "Producing short texts, simple pictures, photos, videos or basic audio in familiar contexts and using feedback to make improvements."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-bb38abc4
+  a natcurric:Example ;
+  dcterms:description "A school network allows devices to share files and printers locally, whilst internet connectivity enables access to online services and information worldwide."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-bc1e9305
+  a natcurric:Example ;
+  dcterms:description "Helpful consequences could include saving time or keeping in touch; unhelpful consequences could include distraction or reduced sleep."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-bc881770
+  a natcurric:Example ;
+  dcterms:description "Recommendation algorithms can use patterns in user data to predict the user’s interests to suggest content – such as shopping products or music streaming services creating playlists based on genres and artists the user listens to."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-bd2d6d2b
+  a natcurric:Example ;
+  dcterms:description "Input devices include keyboards, mice, touchscreens, microphones, sensors and assistive technology. Output devices include screens, printers, actuators and speakers."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-ce769fde
+  a natcurric:Example ;
+  dcterms:description "Explaining how editing, enhancement, automation or AI generation may have influenced the content, meaning or reliability of a digital artefact."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-cf2b66f6
+  a natcurric:Example ;
+  dcterms:description "Everyday language may vary in precision; however, computers require instructions to be expressed in a clear and consistent form that a computer can follow."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-d310c85d
+  a natcurric:Example ;
+  dcterms:description "Action from individuals, organisations, governments or international cooperation."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-d785f5c3
+  a natcurric:Example ;
+  dcterms:description "Assuming AI has human understanding, feelings or judgement may lead people to disclose personal data, rely on its advice or form an emotional attachment."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-d8bb18af
+  a natcurric:Example ;
+  dcterms:description "Simple outputs are the visible, audible or physical results of instructions in a program, such as on-screen changes, sounds or lights."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-dc2e3eb1
+  a natcurric:Example ;
+  dcterms:description "Loops may be used to REPEAT instructions a fixed number of times, UNTIL a condition is met (such as reaching a set temperature), or WHILE a condition is true."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-dd271f2e
+  a natcurric:Example ;
+  dcterms:description "Design thinking is a process of designing, testing and improving digital artefacts to meet users’ needs."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-df856423
+  a natcurric:Example ;
+  dcterms:description "Building on their understanding of statistics gained in mathematics, pupils could choose a multiple line graph relating food prices and sales to reveal trends or outliers."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-e0ae2ac0
+  a natcurric:Example ;
+  dcterms:description "A prompt that generates a simple prototype, enabling testing before adding functionality incrementally. Prompts can specify requirements such as variables or outputs, with AI-generated code tested and debugged at each stage."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-e429184f
+  a natcurric:Example ;
+  dcterms:description "Sequences of instructions may be inputted through buttons corresponding to specific actions and controls that set values such as how far a robot has to move."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-e464b43d
+  a natcurric:Example ;
+  dcterms:description "An AI tool may provide an answer that sounds convincing but is incorrect because it identifies patterns in data rather than understanding information in the way people do."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-ea10b676
+  a natcurric:Example ;
+  dcterms:description "Modular solutions may use procedures or functions to reuse code for different inputs – such as returning the average of a set of numbers or drawing a set of polygons with different numbers of sides."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-ea42433f
+  a natcurric:Example ;
+  dcterms:description "An image classifier would need to be trained on many different images of spiders and insects to be able to make accurate classifications."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-eb0913f1
+  a natcurric:Example ;
+  dcterms:description "The hardware components of a network that communicate, store and process data, and connect users and systems."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-ebe11aa5
+  a natcurric:Example ;
+  dcterms:description "Documents, presentations, podcasts/audio, 2D and 3D images, and video content. Design decisions include explicitly matching the medium, composition and choice of tools to the goal and user needs."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-ee5f847e
+  a natcurric:Example ;
+  dcterms:description "Considering whether a digital artefact contains errors, omissions, misleading representations or bias and whether it effectively meets its intended purpose."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-f228fae1
+  a natcurric:Example ;
+  dcterms:description "Understanding how web applications store data, such as through cookies or terms of use."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-f2372645
+  a natcurric:Example ;
+  dcterms:description "Identifying questions that can be investigated using digital data, such as whether a factor influences an outcome or whether a trend is likely to continue."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-f4bd30b0
+  a natcurric:Example ;
+  dcterms:description "Technical requirements could include managing shared access and version control; human requirements could include agreeing responsibilities when working with others, accepting accountability for decisions and outputs and respecting the conventions that support these such as when to share a document or a link."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-fae40e28
+  a natcurric:Example ;
+  dcterms:description "Hardware may include peripherals and hardware to provide accessibility."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:example-fd91a09b
+  a natcurric:Example ;
+  dcterms:description "Digital artefacts may include text, images, audio, video, animations or interactive content."@en ;
+  natcurric:examplePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Example - 1"@en .
+
+nat:guidance-071b40d5
+  a natcurric:SupportingGuidance ;
+  dcterms:description "At key stage 2, AI may be demonstrated by teachers or explored through simulations to compare predictions produced from different training datasets. Pupils are not required to operate AI tools independently."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-0f5b2cae
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils may draw simple conclusions by identifying similarities, differences or straightforward patterns in digital data, drawing on their understanding of statistics gained in mathematics."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-0feb86d3
+  a natcurric:SupportingGuidance ;
+  dcterms:description "This builds on pupils’ understanding of statistics gained in mathematics."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-2034db73
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Pupils can draw on the knowledge and understanding acquired in earlier key stages when evaluating the impacts of digital technology (for example, using their prior understanding of algorithms to consider how digital services influence behaviour and attention)."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-20d3de68
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Algorithms and programs could be presented in a range of formats, including block-based and text-based programs, flow charts, or in everyday language."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-4edc4be0
+  a natcurric:SupportingGuidance ;
+  dcterms:description "New roles linked to AI, robotics and digital design are being created through advances in digital technology (for example, improving access to services, supporting creative work and increasing efficiency through data and automation)."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-56e9e06e
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Basic security measures include secure passwords, access controls such as read-only or edit, and effective file management."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-57e442b5
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Repeated patterns could include traffic lights or repeating actions in an animation."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-5d8ff4cc
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Computers currently represent data using binary. Whilst alternative approaches such as quantum computing are being developed, these are beyond the scope of the current curriculum."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-66c7d725
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Automated file management includes features such as automatic naming, saving, sorting or backup – supporting organisation, consistency and data security."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-686a6556
+  a natcurric:SupportingGuidance ;
+  dcterms:description "This builds on pupils’ understanding of statistics gained in mathematics."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-7dd3b5b5
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Overfitting occurs when an AI fits its model to training data \"noise\" rather than learning underlying patterns, resulting in high training accuracy but poor performance on new data."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-86f289dd
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Algorithms are sets of clear instructions or rules that solve a problem – an everyday task could be getting ready for school, which illustrates that a ‘sequence’ is a set of ordered steps."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-9b5a0242
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Over-reliance on digital technology to complete simple tasks can reduce opportunities to remember information and think independently. This is sometimes called cognitive offloading - pupils are not expected to understand this term at KS1."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-9f18b9e4
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Programs can use variables to represent changing values and respond to different inputs."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-a42d8c94
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Debugging includes simple strategies such as trying simple modifications."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-aa2753b6
+  a natcurric:SupportingGuidance ;
+  dcterms:description "The technical requirements include the ability to share comments, make edits, ascribe ownership and maintain version control; human requirements include identifying the content, how to assign roles and any process for signing off changes."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-abf93702
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Benefits include using technology to learn new skills or to explore new hobbies; risks could include cyberbullying or phishing."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-be848001
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Risks and challenges may arise from how digital technology is used, designed and accessed. These may affect individuals, organisations and society, including through financial harm, data breaches and unequal access to technology."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-dbf01348
+  a natcurric:SupportingGuidance ;
+  dcterms:description "At key stage 1, AI may be demonstrated by teachers or explored through simulations. Pupils are not required to operate AI tools independently."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-dda9b30a
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Reliability and usefulness may depend on factors such as accuracy, relevance and how up to date the data is."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-e3e93840
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Logical reasoning includes explaining why a program produces a particular output and identifying where changes are needed to achieve the intended outcome."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:guidance-e55c28f9
+  a natcurric:SupportingGuidance ;
+  dcterms:description "Training and running AI systems can require electricity and water to power and cool data centres, increasing pressure on natural resources. However, data centres also underpin essential digital services and can support more efficient use of energy and resources."@en ;
+  natcurric:guidancePosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftNonStatutoryContent ;
+  rdfs:label "Guidance - 1"@en .
+
+nat:knowledge-taxonomy
+  a natcurric:KnowledgeTaxonomy ,
+    skos:ConceptScheme ;
+  dcterms:description "The concept scheme of the knowledge taxonomy of the national curriculum in England. Each discipline is a top concept, above its strands, sub-strands, content descriptors and sub-content descriptors."@en ;
+  skos:hasTopConcept nat:discipline-computing ;
+  skos:prefLabel "Knowledge taxonomy of the national curriculum in England"@en .
+
+nat:strand-computing-algorithms-programs-and-systems
+  a natcurric:Strand ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:discipline-computing ;
+  skos:definition "The knowledge and skills needed to create and refine algorithms, data structures and computer programs in response to opportunities and challenges. This also includes understanding hardware, software and computer systems including computer networks."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:substrand-algorithms-and-programming-40c504a2 ,
+    nat:substrand-computer-systems-106ab4e9 ;
+  skos:prefLabel "Algorithms, programs and systems"@en .
+
+nat:strand-computing-data-analysis-and-artificial-intelligence-ai
+  a natcurric:Strand ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:discipline-computing ;
+  skos:definition "The knowledge and skills needed to use data and AI tools effectively, critically and ethically in a variety of contexts to solve problems or refine solutions. This includes understanding how data is collected, analysed and visualised, and the differences between different types of AI."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:substrand-artificial-intelligence-ai-777f4a09 ,
+    nat:substrand-data-analysis-153b3f0b ;
+  skos:prefLabel "Data analysis and Artificial Intelligence (AI)"@en .
+
+nat:strand-computing-digital-literacy-and-creative-making
+  a natcurric:Strand ,
+    skos:Concept ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:discipline-computing ;
+  skos:definition "The knowledge and skills needed to use digital technology confidently, creatively and responsibly, including creating and evaluating digital artefacts, collaborating digitally and making informed judgements about digital content and critical judgements about the implications and impacts of digital technology.\n\nDigital literacy is also developed across the wider curriculum, including in art and design, citizenship, design and technology, geography, mathematics, music, RSHE and the sciences."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:substrand-creating-and-evaluating-digital-artefacts-061e3701 ,
+    nat:substrand-digital-literacy-0076f696 ;
+  skos:prefLabel "Digital literacy and creative making"@en .
+
+nat:subcontentdescriptor-adopt-a-range-of-ways-to-keep-their-devices-and-the-content-d9e0b716
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-technology-safely-respectfully-and-responsibly-44f3689b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "adopt a range of ways to keep their devices and the content on them safe"@en .
+
+nat:subcontentdescriptor-adopt-automated-file-management-18b3bb09
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-66c7d725 ;
+  skos:broader nat:contentdescriptor-apply-and-evaluate-measures-to-protect-data-devices-and-cf347360 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "adopt automated file management"@en .
+
+nat:subcontentdescriptor-adopt-practices-that-minimise-environmental-impact-ef64d20f
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-23b79c55 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-evaluate-the-impact-of-digital-technology-on-individuals-c01a123a ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "adopt practices that minimise environmental impact"@en .
+
+nat:subcontentdescriptor-apply-conventions-in-the-design-of-digital-artefacts-ef581bb0
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-29f43926 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-design-create-and-refine-digital-artefacts-for-a-range-of-4d75dce7 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "apply conventions in the design of digital artefacts"@en .
+
+nat:subcontentdescriptor-apply-understanding-of-the-privacy-implications-of-how-web-5d34a8c7
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-f228fae1 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-apply-and-evaluate-measures-to-protect-data-devices-and-cf347360 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "apply understanding of the privacy implications of how web applications store data"@en .
+
+nat:subcontentdescriptor-compare-datasets-with-the-aid-of-digital-tools-and-identify-393fa6d2
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-816c84c7 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-analyse-datasets-with-the-aid-of-digital-tools-that-support-13ebc2e4 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "compare datasets with the aid of digital tools and identify patterns and relationships, including trends and outliers"@en .
+
+nat:subcontentdescriptor-create-a-simple-spreadsheet-using-basic-arithmetical-b6ed3df4
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-collect-data-and-store-analyse-and-present-it-using-a-6f045fb4 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "create a simple spreadsheet using basic arithmetical operations"@en .
+
+nat:subcontentdescriptor-create-modular-solutions-using-abstraction-procedures-ca8bb87e
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-ea10b676 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-develop-programs-with-multiple-variables-which-are-updated-73eb327a ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "create modular solutions using abstraction, procedures, functions and parameters"@en .
+
+nat:subcontentdescriptor-develop-modular-programs-iteratively-with-support-from-ea0e947e
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-e0ae2ac0 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-develop-programs-with-multiple-variables-which-are-updated-73eb327a ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "develop modular programs iteratively with support from generative AI, using their understanding of programming constructs and techniques to prompt, debug and refine AI-generated code"@en .
+
+nat:subcontentdescriptor-evaluate-the-reliability-and-usefulness-of-data-10f3924a
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-dda9b30a ;
+  skos:broader nat:contentdescriptor-analyse-datasets-with-the-aid-of-digital-tools-that-support-13ebc2e4 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "evaluate the reliability and usefulness of data"@en .
+
+nat:subcontentdescriptor-explore-simple-programs-that-use-inputs-outputs-and-8ccaec7b
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-9f18b9e4 ;
+  skos:broader nat:contentdescriptor-create-multi-step-programs-by-converting-algorithms-into-184b7c48 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "explore simple programs that use inputs, outputs and variables"@en .
+
+nat:subcontentdescriptor-follow-instructions-and-use-common-input-devices-including-544cb5ad
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-familiar-digital-devices-creatively-safely-and-b2f809c3 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "follow instructions and use common input devices including keyboards, mice, buttons and touchscreens"@en .
+
+nat:subcontentdescriptor-identify-ways-in-which-the-challenges-of-using-digital-e5276880
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-d310c85d ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-evaluate-the-impact-of-digital-technology-on-individuals-c01a123a ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "identify ways in which the challenges of using digital technology can be addressed"@en .
+
+nat:subcontentdescriptor-increase-the-efficiency-and-readability-of-programs-by-eebfb43b
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-dc2e3eb1 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-create-multi-step-programs-by-converting-algorithms-into-184b7c48 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "increase the efficiency and readability of programs by using count-controlled and condition-controlled loops"@en .
+
+nat:subcontentdescriptor-integrate-digital-assets-and-media-effectively-77f818f2
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-0fa8e0d2 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-design-create-and-refine-digital-artefacts-for-a-range-of-4d75dce7 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "integrate digital assets and media effectively"@en .
+
+nat:subcontentdescriptor-make-plausible-suggestions-about-the-type-of-data-required-48058181
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-ea42433f ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-understand-that-ai-technology-uses-patterns-in-data-to-sort-341d17b3 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "make plausible suggestions about the type of data required to train a simple image classifier"@en .
+
+nat:subcontentdescriptor-make-predictions-about-the-reliability-of-a-simple-image-9987dc22
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-89faa3e0 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-understand-that-ai-technology-uses-patterns-in-data-to-sort-341d17b3 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "make predictions about the reliability of a simple image classifier based on information about the training data"@en .
+
+nat:subcontentdescriptor-manage-the-risks-associated-with-using-digital-technology-42b10dfd
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-9bce5607 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-select-the-most-appropriate-digital-technology-available-to-bd9e7679 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "manage the risks associated with using digital technology when engaging online, consistently applying safe and secure practices"@en .
+
+nat:subcontentdescriptor-plan-content-and-structure-choosing-styles-media-types-and-9312a149
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-design-and-create-digital-artefacts-that-integrate-text-8601c4bc ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "plan content and structure, choosing styles, media types and presentation suited to the context"@en .
+
+nat:subcontentdescriptor-present-digital-data-in-a-spreadsheet-including-using-42f556b5
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-collect-data-and-store-analyse-and-present-it-using-a-6f045fb4 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "present digital data in a spreadsheet including using pictograms, bar charts and simple tables, understanding where each is appropriate"@en .
+
+nat:subcontentdescriptor-recognise-that-laws-exist-to-help-protect-digital-devices-9612bdeb
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-b49d9016 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-technology-safely-respectfully-and-responsibly-44f3689b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "recognise that laws exist to help protect digital devices and content"@en .
+
+nat:subcontentdescriptor-recognise-the-benefits-and-risks-that-exist-when-using-873387d0
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-abf93702 ;
+  skos:broader nat:contentdescriptor-use-technology-safely-respectfully-and-responsibly-44f3689b ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "recognise the benefits and risks that exist when using technology"@en .
+
+nat:subcontentdescriptor-recognise-when-and-when-not-to-use-digital-technology-6c77d018
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-0b24462a ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSupportingGuidance nat:guidance-9b5a0242 ;
+  skos:broader nat:contentdescriptor-use-familiar-digital-devices-creatively-safely-and-b2f809c3 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "recognise when and when not to use digital technology"@en .
+
+nat:subcontentdescriptor-refine-digital-artefacts-by-seeking-feedback-and-using-d5d3625b
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-design-and-create-digital-artefacts-that-integrate-text-8601c4bc ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "refine digital artefacts by seeking feedback and using version control"@en .
+
+nat:subcontentdescriptor-refine-digital-artefacts-in-terms-of-purpose-and-quality-19f1e8f4
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-appropriate-software-and-hardware-individually-and-in-197be5c9 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "refine digital artefacts in terms of purpose and quality"@en .
+
+nat:subcontentdescriptor-review-data-in-a-spreadsheet-to-draw-simple-conclusions-699fb140
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-3a0fec63 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-collect-data-and-store-analyse-and-present-it-using-a-6f045fb4 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "review data in a spreadsheet to draw simple conclusions"@en .
+
+nat:subcontentdescriptor-share-digital-artefacts-they-are-developing-with-others-to-563670fe
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-use-appropriate-software-and-hardware-individually-and-in-197be5c9 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "share digital artefacts they are developing with others to support collaboration"@en .
+
+nat:subcontentdescriptor-take-responsibility-for-organising-their-work-from-across-413d1f78
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-select-the-most-appropriate-digital-technology-available-to-bd9e7679 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "take responsibility for organising their work from across diverse learning contexts, applying effective file management practices consistently"@en .
+
+nat:subcontentdescriptor-think-critically-and-ethically-about-the-benefits-of-using-f26b7024
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-evaluate-the-impact-of-digital-technology-on-individuals-c01a123a ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "think critically and ethically about the benefits of using digital technology and how these are realised"@en .
+
+nat:subcontentdescriptor-use-logical-reasoning-to-trace-test-and-debug-modular-461808a2
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-362190d3 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-develop-programs-with-multiple-variables-which-are-updated-73eb327a ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "use logical reasoning to trace, test and debug modular algorithms and programs, compared against their intended purposes"@en .
+
+nat:subcontentdescriptor-use-selection-in-programs-including-checking-conditions-22fc0bef
+  a natcurric:SubContentDescriptor ,
+    skos:Concept ;
+  natcurric:descriptorConnector "to"@en ;
+  natcurric:hasExample nat:example-864db061 ;
+  natcurric:hasPupilTier natcurric:ContentForAllPupils ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:contentdescriptor-create-multi-step-programs-by-converting-algorithms-into-184b7c48 ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:prefLabel "use selection in programs, including checking conditions"@en .
+
+nat:substrand-algorithms-and-programming-40c504a2
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-computing-algorithms-programs-and-systems ;
+  skos:definition "The knowledge and skills needed to solve computational problems by creating and refining algorithms and data structures, using programming constructs, variables in modular programs, and evaluating how effectively programs address a problem in a given context. AI is used to support the development and refinement of programs. Programming may be undertaken using block-based, text-based or other programming environments, as appropriate to the context and pupils’ needs."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-create-multi-step-programs-by-converting-algorithms-into-184b7c48 ,
+    nat:contentdescriptor-develop-programs-in-at-least-one-programming-language-that-083ca3b1 ,
+    nat:contentdescriptor-develop-programs-with-multiple-variables-which-are-updated-73eb327a ,
+    nat:contentdescriptor-evaluate-test-and-debug-simple-programs-against-their-8c1fff83 ,
+    nat:contentdescriptor-follow-modular-algorithms-and-programs-using-logical-c51d1904 ,
+    nat:contentdescriptor-identify-everyday-multi-step-tasks-decomposing-them-into-444d5203 ,
+    nat:contentdescriptor-identify-patterns-in-algorithms-and-programs-52c36dce ,
+    nat:contentdescriptor-listen-recall-and-follow-simple-instructions-to-complete-bdae21c9 ,
+    nat:contentdescriptor-predict-what-algorithms-and-programs-do-identifying-errors-89742e65 ,
+    nat:contentdescriptor-understand-that-computer-programs-are-algorithms-written-in-de890f70 ,
+    nat:contentdescriptor-use-programs-to-control-on-screen-and-physical-outputs-d9f55139 ;
+  skos:prefLabel "Algorithms and programming"@en .
+
+nat:substrand-artificial-intelligence-ai-777f4a09
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-computing-data-analysis-and-artificial-intelligence-ai ;
+  skos:definition "The knowledge and skills needed to use AI tools effectively, including the differences between different types of AI, the role of data in training and testing AI technology, and the opportunities these offer. The ethical and societal issues of fairness, accountability and transparency that can arise, and issues of data protection.\n\nAny use of AI should adhere to relevant Department for Education guidance and legal, ethical and safeguarding requirements, ensuring AI is used safely and responsibly."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-analyse-how-ai-technology-is-transforming-the-workplace-and-4ad1f15b ,
+    nat:contentdescriptor-be-aware-that-computers-can-be-designed-to-perform-tasks-27e465eb ,
+    nat:contentdescriptor-describe-in-simple-terms-how-machine-learning-uses-patterns-bc289f47 ,
+    nat:contentdescriptor-evaluate-how-the-selection-and-quality-of-training-data-61b86ff2 ,
+    nat:contentdescriptor-explain-how-ai-technology-is-used-across-disciplines-and-b25d574f ,
+    nat:contentdescriptor-explain-how-biased-training-data-can-lead-to-biased-outcomes-38afaf9e ,
+    nat:contentdescriptor-explain-the-benefits-and-challenges-that-ai-technology-da07c487 ,
+    nat:contentdescriptor-identify-common-uses-of-ai-technology-in-everyday-life-5571fc0d ,
+    nat:contentdescriptor-identify-different-types-of-ai-technology-including-machine-dec73744 ,
+    nat:contentdescriptor-identify-issues-in-simple-examples-of-training-data-6b844cf3 ,
+    nat:contentdescriptor-identify-issues-that-may-arise-when-ai-technology-is-f11008df ,
+    nat:contentdescriptor-recognise-a-range-of-tasks-that-ai-technology-can-perform-f0972020 ,
+    nat:contentdescriptor-recognise-that-an-ai-technology-might-overfit-its-model-to-9fd8009f ,
+    nat:contentdescriptor-understand-how-and-why-ai-technology-might-present-false-709af10a ,
+    nat:contentdescriptor-understand-how-generative-ai-creates-content-by-making-907701a5 ,
+    nat:contentdescriptor-understand-that-ai-technology-uses-patterns-in-data-to-sort-341d17b3 ,
+    nat:contentdescriptor-understand-that-information-produced-by-ai-technology-may-d0206bb4 ,
+    nat:contentdescriptor-understand-the-environmental-impact-of-training-and-running-8f1cf77c ,
+    nat:contentdescriptor-use-ai-technology-responsibly-making-informed-judgements-8ee23076 ;
+  skos:prefLabel "Artificial Intelligence (AI)"@en .
+
+nat:substrand-computer-systems-106ab4e9
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-computing-algorithms-programs-and-systems ;
+  skos:definition "The knowledge and understanding of the key hardware and software components of computer systems and how these are connected in networks to share data, information and resources."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-apply-basic-cybersecurity-measures-to-protect-device-s-and-50865464 ,
+    nat:contentdescriptor-apply-the-input-process-output-model-to-describe-the-005475cf ,
+    nat:contentdescriptor-explore-different-ways-of-communicating-clearly-using-1e6e5eab ,
+    nat:contentdescriptor-identify-the-different-forms-digital-devices-take-for-f5eb5d76 ,
+    nat:contentdescriptor-identify-the-functions-of-the-hardware-components-of-a-8bd80809 ,
+    nat:contentdescriptor-identify-the-purpose-of-the-key-physical-components-of-a-597f5f45 ,
+    nat:contentdescriptor-interact-with-digital-technology-using-associated-input-76c3c8fc ,
+    nat:contentdescriptor-understand-how-hardware-and-software-work-together-in-a-68ddaa5a ,
+    nat:contentdescriptor-understand-that-computer-systems-are-made-up-of-hardware-c408f08e ,
+    nat:contentdescriptor-understand-that-computers-can-be-connected-in-local-68ae03c4 ,
+    nat:contentdescriptor-understand-that-currently-computers-represent-data-653fd42e ,
+    nat:contentdescriptor-understand-that-new-hardware-and-software-are-being-a815fb2e ,
+    nat:contentdescriptor-understand-the-opportunities-and-associated-implications-of-302d76a6 ;
+  skos:prefLabel "Computer systems"@en .
+
+nat:substrand-creating-and-evaluating-digital-artefacts-061e3701
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-computing-digital-literacy-and-creative-making ;
+  skos:definition "The knowledge and skills needed to design, create, refine and evaluate digital artefacts for different purposes and audiences, including working collaboratively, integrating digital assets and assessing artefacts for trustworthiness, accuracy, bias and fitness for purpose."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-apply-knowledge-of-how-to-use-features-in-familiar-software-865c9f11 ,
+    nat:contentdescriptor-apply-the-technical-and-human-requirements-for-effective-892544d1 ,
+    nat:contentdescriptor-assess-the-trustworthiness-accuracy-and-potential-bias-of-32b4e5fc ,
+    nat:contentdescriptor-consider-the-technical-and-human-requirements-of-effective-d79342ed ,
+    nat:contentdescriptor-demonstrate-how-they-have-critically-considered-the-d3d1c065 ,
+    nat:contentdescriptor-design-and-create-digital-artefacts-that-integrate-text-8601c4bc ,
+    nat:contentdescriptor-design-create-and-refine-digital-artefacts-for-a-range-of-4d75dce7 ,
+    nat:contentdescriptor-evaluate-digital-artefacts-created-by-themselves-and-others-6540269a ,
+    nat:contentdescriptor-evaluate-unfamiliar-digital-artefacts-for-their-c37d481e ,
+    nat:contentdescriptor-how-digital-artefacts-can-be-manipulated-to-mislead-and-the-d623030b ,
+    nat:contentdescriptor-identify-where-simple-digital-artefacts-may-be-incorrect-or-bf9da573 ,
+    nat:contentdescriptor-justify-their-reasons-when-selecting-digital-sources-66d09bf9 ,
+    nat:contentdescriptor-locate-digital-artefacts-including-ai-generated-artefacts-6b815a61 ,
+    nat:contentdescriptor-use-appropriate-software-and-hardware-individually-and-in-197be5c9 ,
+    nat:contentdescriptor-use-technology-to-store-and-create-simple-digital-artefacts-250e1bfb ;
+  skos:prefLabel "Creating and evaluating digital artefacts"@en .
+
+nat:substrand-data-analysis-153b3f0b
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-computing-data-analysis-and-artificial-intelligence-ai ;
+  skos:definition "The knowledge and skills needed to use digital data to understand the world, question claims and make informed decisions. This builds on statistical knowledge and skills learned in mathematics and includes identifying questions that can be answered using digital technology, and gathering, organising, analysing and presenting qualitative and quantitative data from a range of sources to explore relationships and patterns in the data."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-analyse-datasets-with-the-aid-of-digital-tools-that-support-13ebc2e4 ,
+    nat:contentdescriptor-collect-data-and-store-analyse-and-present-it-using-a-6f045fb4 ,
+    nat:contentdescriptor-evaluate-the-reliability-validity-and-limitations-of-data-0d3e3056 ,
+    nat:contentdescriptor-identify-decisions-or-predictions-that-can-be-tested-315cc7b4 ,
+    nat:contentdescriptor-identify-source-and-select-appropriate-digital-data-and-beacc6f5 ,
+    nat:contentdescriptor-identify-the-digital-data-needed-to-test-a-claim-including-98b04f23 ,
+    nat:contentdescriptor-present-data-using-a-software-package-to-communicate-31842382 ,
+    nat:contentdescriptor-understand-why-digital-data-needs-to-be-high-quality-and-9f9f95e9 ,
+    nat:contentdescriptor-use-digital-data-to-help-check-claims-and-inform-familiar-e9fcf314 ,
+    nat:contentdescriptor-use-digital-tools-and-appropriate-visualisations-to-3422b300 ,
+    nat:contentdescriptor-use-digital-tools-to-process-and-analyse-data-applying-6378980a ;
+  skos:prefLabel "Data analysis"@en .
+
+nat:substrand-digital-literacy-0076f696
+  a natcurric:SubStrand ,
+    skos:Concept ;
+  natcurric:descriptorStem "Pupils should be taught"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  skos:broader nat:strand-computing-digital-literacy-and-creative-making ;
+  skos:definition "The knowledge and skills needed to use digital technology effectively and responsibly, including choosing when and why to use digital and non-digital approaches and the benefits of these, recognising risks and how to respond to them, protecting data and devices and understanding the impacts of digital technology on individuals, society, the economy, and the environment, including issues of inclusion and equitable access."@en ;
+  skos:inScheme nat:knowledge-taxonomy ;
+  skos:narrower nat:contentdescriptor-apply-and-evaluate-measures-to-protect-data-devices-and-cf347360 ,
+    nat:contentdescriptor-describe-that-the-use-of-digital-technology-can-have-a8e48377 ,
+    nat:contentdescriptor-evaluate-the-benefits-of-digital-technology-for-individuals-8dbe59d8 ,
+    nat:contentdescriptor-evaluate-the-effectiveness-of-digital-and-non-digital-bdda4fc9 ,
+    nat:contentdescriptor-evaluate-the-impact-of-digital-technology-on-individuals-c01a123a ,
+    nat:contentdescriptor-evaluate-the-risks-and-challenges-to-individuals-6e401cf2 ,
+    nat:contentdescriptor-make-choices-about-when-and-when-not-to-use-digital-032e3811 ,
+    nat:contentdescriptor-recognise-that-digital-content-is-owned-by-the-person-who-5ca315ba ,
+    nat:contentdescriptor-select-an-appropriate-digital-platform-for-communication-f60ef4c4 ,
+    nat:contentdescriptor-select-the-most-appropriate-digital-technology-available-to-bd9e7679 ,
+    nat:contentdescriptor-the-value-of-personal-information-and-its-use-by-third-1ac5c7f1 ,
+    nat:contentdescriptor-understand-how-the-design-use-and-disposal-of-digital-b13ceed1 ,
+    nat:contentdescriptor-understand-how-the-global-data-economy-has-arisen-in-90e51228 ,
+    nat:contentdescriptor-use-digital-technology-creatively-to-generate-ideas-combine-23d40f13 ,
+    nat:contentdescriptor-use-familiar-digital-devices-creatively-safely-and-b2f809c3 ,
+    nat:contentdescriptor-use-technology-safely-respectfully-and-responsibly-44f3689b ;
+  skos:prefLabel "Digital literacy"@en .

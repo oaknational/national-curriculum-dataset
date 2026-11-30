@@ -1,0 +1,389 @@
+@prefix natcurric: <https://nationalcurriculum.uk/def/natcurric/> .
+@prefix nat: <https://nationalcurriculum.uk/id/2028/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+# ====================================================================================
+# Draft national curriculum in England (2028) - Physical education programme structure
+# ====================================================================================
+
+<https://nationalcurriculum.uk/id/2028/physical-education-programme-structure>
+  a owl:Ontology ;
+  dc:title "Draft national curriculum in England (2028) - Physical education programme structure"@en ;
+  dcterms:created "2026-11-30"^^xsd:date ;
+  dcterms:creator <https://www.gov.uk/government/organisations/department-for-education> ;
+  dcterms:description "Physical education programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  dcterms:isPartOf <https://nationalcurriculum.uk/id/dataset/2028/physical-education-programme-structure> ;
+  dcterms:issued "2026-11-30"^^xsd:date ;
+  dcterms:license <http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> ;
+  dcterms:modified "2026-11-30T14:07:37Z"^^xsd:dateTime ;
+  dcterms:rights "Crown copyright"@en ;
+  owl:imports <https://nationalcurriculum.uk/def/natcurric> ,
+    nat:curriculum ,
+    nat:physical-education-knowledge-taxonomy ,
+    nat:temporal-structure ;
+  owl:versionIRI <https://nationalcurriculum.uk/id/2028/physical-education-programme-structure/0.1.0> ;
+  owl:versionInfo "0.1.0" ;
+  rdfs:comment "Physical education programme structure of the draft national curriculum in England (2028). It holds the subject, its aims, its scheme for each key stage and its content groups, which link the schemes to the knowledge taxonomy and to key stages and year groups. Some subjects also have practices that apply across all of their content. This is a draft: its content and identifiers may change before the curriculum's final publication, and its identifiers do not resolve yet."@en ;
+  rdfs:label "Draft national curriculum in England (2028) - Physical education programme structure"@en .
+
+nat:aim-physical-education-2043dfd6
+  a natcurric:Aim ;
+  natcurric:aimPosition "3"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "develop understanding, creative thinking, communication, and social skills through participating in physical activity and sport by sharing and explaining ideas and decisions, giving and responding to feedback, solving problems, collaborating with others and demonstrating leadership"@en .
+
+nat:aim-physical-education-21759372
+  a natcurric:Aim ;
+  natcurric:aimPosition "2"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "develop physical competence and confidence across a broad range of physical activities and competitive sports"@en .
+
+nat:aim-physical-education-b0681c1e
+  a natcurric:Aim ;
+  natcurric:aimPosition "4"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "develop their understanding of how the mind influences physical performance, using practice, reflection, feedback, and self-regulation to manage effort, overcome challenges and improve performance"@en .
+
+nat:aim-physical-education-ddb2bd88
+  a natcurric:Aim ;
+  natcurric:aimPosition "5"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "who demonstrate particular strengths or aptitude in sport, physical activity and dance are identified and supported to further develop their skills, performance and competitive experiences, and are signposted to appropriate opportunities for continued participation and development beyond PE and school"@en .
+
+nat:aim-physical-education-f59b796e
+  a natcurric:Aim ;
+  natcurric:aimPosition "1"^^xsd:positiveInteger ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  rdfs:label "value physical activity and develop active habits that support a healthy, active lifestyle"@en .
+
+nat:contentgroup-ks1-physical-education-creativity-and-problem-solving-54921471
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-create-and-select-dance-actions-in-response-to-different-e95dff98 ,
+    nat:contentdescriptor-respond-to-simple-challenges-within-adventurous-activities-096f1ae6 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-creativity-and-problem-solving-54921471 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-physical-education ;
+  rdfs:label "Physical education Key Stage 1 - Creativity and problem-solving"@en .
+
+nat:contentgroup-ks1-physical-education-developing-active-habits-dd6154da
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-demonstrate-safe-practices-during-activities-88e86e10 ,
+    nat:contentdescriptor-sustain-activity-and-show-strength-and-flexibility-when-9d23d411 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-developing-active-habits-dd6154da ;
+  natcurric:isContentGroupOf nat:scheme-ks1-physical-education ;
+  rdfs:label "Physical education Key Stage 1 - Developing active habits"@en .
+
+nat:contentgroup-ks1-physical-education-developing-movement-skills-e6c22dd2
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-develop-fundamental-movement-skills-13d9e35e ,
+    nat:contentdescriptor-link-fundamental-movement-skills-developing-agility-balance-5cc57a78 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-developing-movement-skills-e6c22dd2 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-physical-education ;
+  rdfs:label "Physical education Key Stage 1 - Developing movement skills"@en .
+
+nat:contentgroup-ks1-physical-education-participation-performance-and-competition-6245746e
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-follow-and-understand-the-basic-rules-of-different-e9bc6d40 ,
+    nat:contentdescriptor-participate-and-perform-short-dance-sequences-and-gymnastic-67a0803a ,
+    nat:contentdescriptor-take-part-in-a-range-of-competitive-and-cooperative-c65c88d8 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-participation-performance-and-competition-6245746e ;
+  natcurric:isContentGroupOf nat:scheme-ks1-physical-education ;
+  rdfs:label "Physical education Key Stage 1 - Participation, performance and competition"@en .
+
+nat:contentgroup-ks1-physical-education-teamwork-and-leadership-41bee6fe
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-actively-assist-in-the-organisation-of-activities-c3a46eb0 ,
+    nat:contentdescriptor-communicate-respectfully-and-cooperate-with-others-during-0c8b0566 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-teamwork-and-leadership-41bee6fe ;
+  natcurric:isContentGroupOf nat:scheme-ks1-physical-education ;
+  rdfs:label "Physical education Key Stage 1 - Teamwork and leadership"@en .
+
+nat:contentgroup-ks1-physical-education-valuing-physical-activity-65f83769
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-identify-places-and-spaces-to-be-active-6c1bc4f4 ,
+    nat:contentdescriptor-recognise-the-basic-effects-of-activity-on-their-body-while-4b25c4d5 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-valuing-physical-activity-65f83769 ;
+  natcurric:isContentGroupOf nat:scheme-ks1-physical-education ;
+  rdfs:label "Physical education Key Stage 1 - Valuing physical activity"@en .
+
+nat:contentgroup-ks2-physical-education-creativity-and-problem-solving-54921471
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-actively-find-solutions-to-adventurous-activity-challenges-6b77fa3f ,
+    nat:contentdescriptor-apply-tactics-and-strategies-including-the-principles-of-82dfbc49 ,
+    nat:contentdescriptor-create-and-organise-dance-sequences-to-communicate-ideas-509e77b6 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-creativity-and-problem-solving-54921471 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-physical-education ;
+  rdfs:label "Physical education Key Stage 2 - Creativity and problem-solving"@en .
+
+nat:contentgroup-ks2-physical-education-developing-active-habits-dd6154da
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-demonstrate-increasing-endurance-strength-and-flexibility-e4d066cd ,
+    nat:contentdescriptor-identify-and-minimise-risk-when-active-92d86727 ,
+    nat:contentdescriptor-prepare-for-and-recover-from-activity-effectively-9dc355a4 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-developing-active-habits-dd6154da ;
+  natcurric:isContentGroupOf nat:scheme-ks2-physical-education ;
+  rdfs:label "Physical education Key Stage 2 - Developing active habits"@en .
+
+nat:contentgroup-ks2-physical-education-developing-movement-skills-e6c22dd2
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-perform-safe-self-rescue-including-3b131959 ,
+    nat:contentdescriptor-select-combine-and-adapt-fundamental-movement-skills-to-4165fdeb ,
+    nat:contentdescriptor-swim-at-least-25m-without-flotation-aids-in-a-safe-and-7545c56f ;
+  natcurric:includesStrandOrSubStrand nat:substrand-developing-movement-skills-e6c22dd2 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-physical-education ;
+  rdfs:label "Physical education Key Stage 2 - Developing movement skills"@en .
+
+nat:contentgroup-ks2-physical-education-participation-performance-and-competition-6245746e
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-identify-strengths-and-use-reflection-feedback-and-personal-079516f5 ,
+    nat:contentdescriptor-participate-perform-and-compete-in-a-wide-range-of-age-7ad3c771 ,
+    nat:contentdescriptor-perform-dance-with-increasing-confidence-control-and-b9e25c59 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-participation-performance-and-competition-6245746e ;
+  natcurric:isContentGroupOf nat:scheme-ks2-physical-education ;
+  rdfs:label "Physical education Key Stage 2 - Participation, performance and competition"@en .
+
+nat:contentgroup-ks2-physical-education-teamwork-and-leadership-41bee6fe
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-actively-plan-facilitate-or-lead-safe-small-group-ae3d5a8f ,
+    nat:contentdescriptor-communicate-and-collaborate-during-team-and-group-16c3934b ;
+  natcurric:includesStrandOrSubStrand nat:substrand-teamwork-and-leadership-41bee6fe ;
+  natcurric:isContentGroupOf nat:scheme-ks2-physical-education ;
+  rdfs:label "Physical education Key Stage 2 - Teamwork and leadership"@en .
+
+nat:contentgroup-ks2-physical-education-valuing-physical-activity-65f83769
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-demonstrate-an-understanding-of-the-short-term-effects-and-8cdd0af4 ,
+    nat:contentdescriptor-implement-awareness-of-how-active-to-be-each-day-and-where-f3c5e869 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-valuing-physical-activity-65f83769 ;
+  natcurric:isContentGroupOf nat:scheme-ks2-physical-education ;
+  rdfs:label "Physical education Key Stage 2 - Valuing physical activity"@en .
+
+nat:contentgroup-ks3-physical-education-creativity-and-problem-solving-54921471
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-construct-and-undertake-activities-and-adapt-strategies-to-e5d75468 ,
+    nat:contentdescriptor-create-rehearse-refine-and-evaluate-choreography-explaining-e5f4b142 ,
+    nat:contentdescriptor-respond-to-physical-challenges-by-selecting-solutions-and-5f7b4cc2 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-creativity-and-problem-solving-54921471 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-physical-education ;
+  rdfs:label "Physical education Key Stage 3 - Creativity and problem-solving"@en .
+
+nat:contentgroup-ks3-physical-education-developing-active-habits-dd6154da
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-monitor-and-manage-personal-safety-health-and-wellbeing-46ba319c ,
+    nat:contentdescriptor-select-and-engage-in-activities-that-develop-endurance-de16b578 ,
+    nat:contentdescriptor-use-participation-experiences-to-review-and-adapt-a-b05c3e08 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-developing-active-habits-dd6154da ;
+  natcurric:isContentGroupOf nat:scheme-ks3-physical-education ;
+  rdfs:label "Physical education Key Stage 3 - Developing active habits"@en .
+
+nat:contentgroup-ks3-physical-education-developing-movement-skills-e6c22dd2
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-apply-and-sequence-skills-and-actions-with-increasing-ed7bc1b8 ,
+    nat:contentdescriptor-refine-activity-and-sport-specific-skills-with-control-and-421019e3 ,
+    nat:contentdescriptor-transfer-physical-competence-from-one-activity-to-another-28b4e82a ;
+  natcurric:includesStrandOrSubStrand nat:substrand-developing-movement-skills-e6c22dd2 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-physical-education ;
+  rdfs:label "Physical education Key Stage 3 - Developing movement skills"@en .
+
+nat:contentgroup-ks3-physical-education-participation-performance-and-competition-6245746e
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-apply-evaluation-and-analysis-of-previous-performances-for-d3a451a7 ,
+    nat:contentdescriptor-apply-personal-bests-and-review-progress-between-d14dd0cc ,
+    nat:contentdescriptor-demonstrate-focus-self-regulation-and-resilience-when-e67a5524 ,
+    nat:contentdescriptor-rehearse-refine-and-perform-dance-with-increasing-technical-f37159ee ;
+  natcurric:includesStrandOrSubStrand nat:substrand-participation-performance-and-competition-6245746e ;
+  natcurric:isContentGroupOf nat:scheme-ks3-physical-education ;
+  rdfs:label "Physical education Key Stage 3 - Participation, performance and competition"@en .
+
+nat:contentgroup-ks3-physical-education-teamwork-and-leadership-41bee6fe
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-actively-plan-facilitate-lead-or-officiate-safe-and-dd55a982 ,
+    nat:contentdescriptor-model-respectful-fair-and-inclusive-behaviour-when-5e6d2daf ;
+  natcurric:includesStrandOrSubStrand nat:substrand-teamwork-and-leadership-41bee6fe ;
+  natcurric:isContentGroupOf nat:scheme-ks3-physical-education ;
+  rdfs:label "Physical education Key Stage 3 - Teamwork and leadership"@en .
+
+nat:contentgroup-ks3-physical-education-valuing-physical-activity-65f83769
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-develop-fitness-for-life-6bae97b7 ,
+    nat:contentdescriptor-meet-the-activity-for-health-recommendation-and-monitor-a86d2665 ,
+    nat:contentdescriptor-reflect-on-experiences-during-and-after-participation-by-b3e18a44 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-valuing-physical-activity-65f83769 ;
+  natcurric:isContentGroupOf nat:scheme-ks3-physical-education ;
+  rdfs:label "Physical education Key Stage 3 - Valuing physical activity"@en .
+
+nat:contentgroup-ks4-physical-education-creativity-and-problem-solving-54921471
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-analyse-the-intent-creativity-and-quality-of-performances-e2c0880a ,
+    nat:contentdescriptor-create-and-refine-strategies-maximising-effectiveness-in-66bddd1f ,
+    nat:contentdescriptor-develop-select-and-justify-solutions-to-complex-physical-fa72dd16 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-creativity-and-problem-solving-54921471 ;
+  natcurric:isContentGroupOf nat:scheme-ks4-physical-education ;
+  rdfs:label "Physical education Key Stage 4 - Creativity and problem-solving"@en .
+
+nat:contentgroup-ks4-physical-education-developing-active-habits-dd6154da
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-actively-plan-apply-and-adapt-activity-specific-preparation-96a67d6d ,
+    nat:contentdescriptor-assess-risks-and-apply-protective-actions-during-physical-23eb7d59 ,
+    nat:contentdescriptor-design-implement-and-adapt-a-personalised-activity-0d2ec592 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-developing-active-habits-dd6154da ;
+  natcurric:isContentGroupOf nat:scheme-ks4-physical-education ;
+  rdfs:label "Physical education Key Stage 4 - Developing active habits"@en .
+
+nat:contentgroup-ks4-physical-education-developing-movement-skills-e6c22dd2
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-apply-and-adapt-movements-to-respond-to-new-changing-or-6893c975 ,
+    nat:contentdescriptor-refine-and-modify-skills-develop-advanced-techniques-and-85c6bc84 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-developing-movement-skills-e6c22dd2 ;
+  natcurric:isContentGroupOf nat:scheme-ks4-physical-education ;
+  rdfs:label "Physical education Key Stage 4 - Developing movement skills"@en .
+
+nat:contentgroup-ks4-physical-education-participation-performance-and-competition-6245746e
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-rehearse-and-practise-in-order-to-perform-and-compete-557a0578 ,
+    nat:contentdescriptor-use-challenging-goals-to-sustain-effort-overcome-setbacks-319a51e6 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-participation-performance-and-competition-6245746e ;
+  natcurric:isContentGroupOf nat:scheme-ks4-physical-education ;
+  rdfs:label "Physical education Key Stage 4 - Participation, performance and competition"@en .
+
+nat:contentgroup-ks4-physical-education-teamwork-and-leadership-41bee6fe
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-actively-plan-facilitate-lead-or-officiate-safe-purposeful-06b5b692 ,
+    nat:contentdescriptor-actively-promote-inclusion-as-a-performer-leader-or-official-0b1cdb9e ;
+  natcurric:includesStrandOrSubStrand nat:substrand-teamwork-and-leadership-41bee6fe ;
+  natcurric:isContentGroupOf nat:scheme-ks4-physical-education ;
+  rdfs:label "Physical education Key Stage 4 - Teamwork and leadership"@en .
+
+nat:contentgroup-ks4-physical-education-valuing-physical-activity-65f83769
+  a natcurric:ContentGroup ;
+  natcurric:includesContentDescriptor nat:contentdescriptor-identify-and-utilise-positive-influences-on-activity-6701adb4 ,
+    nat:contentdescriptor-monitor-and-maintain-activity-and-health-related-fitness-to-076fc943 ;
+  natcurric:includesStrandOrSubStrand nat:substrand-valuing-physical-activity-65f83769 ;
+  natcurric:isContentGroupOf nat:scheme-ks4-physical-education ;
+  rdfs:label "Physical education Key Stage 4 - Valuing physical activity"@en .
+
+nat:scheme-ks1-physical-education
+  a natcurric:Scheme ;
+  dcterms:description "At key stage 1, the focus is on developing the fundamental movement skills to participate, perform and compete with confidence. It should involve developing social skills and being respectful and encouraging of others when playing. It should also include learning the basic effects of activity on the body.\nSchools must teach the key stage 1 content through all four activity areas: adventure and water activities; competitive and cooperative; expressive and creative; and health and wellbeing."@en ;
+  natcurric:coversKeyStage nat:key-stage-1 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-physical-education ;
+  rdfs:label "KS1 Physical education"@en .
+
+nat:scheme-ks2-physical-education
+  a natcurric:Scheme ;
+  dcterms:description "Building on and refining the fundamental movement skills acquired in key stage 1, the focus at key stage 2 is on pupils developing a broad range of age-appropriate activity specific skills, tactics and strategies that underpin confident, positive and effective participation. This should include achieving standards in essential life skills such as swimming and water safety. Through participation in physical activity and sport, pupils should have opportunities to develop important social and emotional skills. Playing in teams, cooperating with others and taking part in competition provide practical opportunities to develop collaboration, communication, respect, fairness, resilience and responsible decision-making. Pupils should also develop an understanding of the physical, cognitive, social and emotional benefits of being active through practical experience. Pupils should begin to identify strengths and develop areas for improvement in their own and others' performance.\nSchools must teach the key stage 2 content through all four activity areas: adventure and water activities; competitive and cooperative; expressive and creative; and health and wellbeing."@en ;
+  natcurric:coversKeyStage nat:key-stage-2 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-physical-education ;
+  rdfs:label "KS2 Physical education"@en .
+
+nat:scheme-ks3-physical-education
+  a natcurric:Scheme ;
+  dcterms:description "At key stage 3, the focus is on applying skills across a broad range of activities in order to participate, perform and compete with focus, control and confidence. It involves a range of roles such as performer, facilitator, leader and official. It should include adapting tactics and strategies to enhance effectiveness, overcoming challenges, and evaluating, analysing and interpreting performance. It should also involve planning, following and evaluating a personalised activity plan based on individual goals and interests and understanding the wide-ranging benefits of activity for health, wellbeing, learning and life.\nSchools must teach the key stage 3 content through all four activity areas: adventure and water activities; competitive and cooperative; expressive and creative; and health and wellbeing."@en ;
+  natcurric:coversKeyStage nat:key-stage-3 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-physical-education ;
+  rdfs:label "KS3 Physical education"@en .
+
+nat:scheme-ks4-physical-education
+  a natcurric:Scheme ;
+  dcterms:description "At key stage 4, the focus is on developing and applying advanced techniques to support participation and performance and on engaging in activities that are personally relevant, enjoyable and appropriately challenging to build confidence and a commitment to activity within and beyond school. It should involve planning ahead for fitness for life. It should also develop a sense of community through facilitating, leading and officiating activity sessions for others.\nSchools must teach the key stage 4 content through the competitive and cooperative and health and wellbeing activity areas and at least one other activity area from adventure and water activities; and expressive and creative."@en ;
+  natcurric:coversKeyStage nat:key-stage-4 ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:isSchemeOf nat:subject-physical-education ;
+  rdfs:label "KS4 Physical education"@en .
+
+nat:subject-physical-education
+  a natcurric:Subject ;
+  natcurric:coversStrand nat:strand-physical-education-developing-wider-skills-through-physical-activity ,
+    nat:strand-physical-education-physical-activity-for-health-and-wellbeing ,
+    nat:strand-physical-education-physical-competence-and-confidence ;
+  natcurric:hasAim nat:aim-physical-education-2043dfd6 ,
+    nat:aim-physical-education-21759372 ,
+    nat:aim-physical-education-b0681c1e ,
+    nat:aim-physical-education-ddb2bd88 ,
+    nat:aim-physical-education-f59b796e ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSubjectPracticeGroup nat:subjectpracticegroup-physical-education ;
+  natcurric:isSubjectOf nat:subjectgroup-physical-education ;
+  natcurric:subjectRationale "Physical education supports growth and development by building physical competence and confidence, laying the foundation for an active lifestyle and meaningful engagement in competitive sport. Through inclusive, age appropriate, engaging and challenging physical activities, every child can participate, progress and find activities they want to pursue throughout their lives. This includes pupils with disabilities and those with additional learning needs, who should be supported to participate, achieve and thrive alongside their peers through high-quality inclusive practice. Physical education nurtures the skills, understanding, attributes and attitudes that develop pupils physically, cognitively, socially and emotionally and enables them to thrive as healthy, active citizens. Through participation in a broad range of physical activities and competitive experiences, pupils develop skills such as team working, problem-solving, creative thinking and leadership which make a significant contribution to character development, wider outcomes and future employability."@en ;
+  rdfs:label "Physical education"@en .
+
+nat:subjectgroup-physical-education
+  a natcurric:SubjectGroup ;
+  natcurric:coversDiscipline nat:discipline-physical-education ;
+  natcurric:isSubjectGroupOf nat:national-curriculum ;
+  rdfs:label "Physical education"@en .
+
+nat:subjectpractice-physical-education-adventure-and-water-activities
+  a natcurric:SubjectPractice ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSubjectPracticeStatement nat:subjectpracticestatement-1648ccb3 ;
+  natcurric:subjectPracticePosition "1"^^xsd:positiveInteger ;
+  rdfs:label "Adventure and water activities"@en .
+
+nat:subjectpractice-physical-education-competitive-and-cooperative
+  a natcurric:SubjectPractice ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSubjectPracticeStatement nat:subjectpracticestatement-19e0e1c6 ;
+  natcurric:subjectPracticePosition "2"^^xsd:positiveInteger ;
+  rdfs:label "Competitive and cooperative"@en .
+
+nat:subjectpractice-physical-education-expressive-and-creative
+  a natcurric:SubjectPractice ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSubjectPracticeStatement nat:subjectpracticestatement-4e748ea7 ;
+  natcurric:subjectPracticePosition "3"^^xsd:positiveInteger ;
+  rdfs:label "Expressive and creative"@en .
+
+nat:subjectpractice-physical-education-health-and-wellbeing
+  a natcurric:SubjectPractice ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSubjectPracticeStatement nat:subjectpracticestatement-d6173bc1 ;
+  natcurric:subjectPracticePosition "4"^^xsd:positiveInteger ;
+  rdfs:label "Health and wellbeing"@en .
+
+nat:subjectpracticegroup-physical-education
+  a natcurric:SubjectPracticeGroup ;
+  dcterms:description "The four activity areas provide broad categories of sport and physical activity through which schools can deliver the statutory content across the key stages. They give schools flexibility to select activities that meet pupils’ needs and reflect their local context, facilities and opportunities.\nThe four areas are competitive and cooperative; health and wellbeing: adventure and water activities; and expressive and creative. Activities may sit within different areas depending on the nature and purpose of the learning. For example, swimming and water-based survival sit within adventure and water activities; synchronised swimming within expressive and creative; competitive swimming within competitive and cooperative; and recreational swimming within health and wellbeing.\nLearning in physical education is compulsory and must take place predominantly through pupils being physically active and engaged in movement. Pupils should spend the majority of lesson time learning through meaningful physical activity.\nSchools must ensure that activities are delivered in line with age-appropriate safety guidance and technical standards provided by recognised national organisations and relevant National Governing Bodies (NGBs).\nThe key features of these activity areas are as follows:"@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:hasSubjectPractice nat:subjectpractice-physical-education-adventure-and-water-activities ,
+    nat:subjectpractice-physical-education-competitive-and-cooperative ,
+    nat:subjectpractice-physical-education-expressive-and-creative ,
+    nat:subjectpractice-physical-education-health-and-wellbeing ;
+  rdfs:label "Physical activity areas"@en .
+
+nat:subjectpracticestatement-1648ccb3
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "This activity area focuses on learning in challenging and natural environments. Through these experiences, pupils learn to manage risk, navigate challenges and develop communication, problem-solving, teamwork and leadership skills. Outdoor education is an essential component of this context and includes activities such as orienteering, team challenges involving problem-solving, nature walks, cycling, climbing/bouldering, abseiling, raft building, canoeing and sailing. This activity area also includes swimming and water-based survival which require specific standards of attainment by the end of key stage 2."@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "1"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 1"@en .
+
+nat:subjectpracticestatement-19e0e1c6
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "This activity area develops teamwork, cooperation and competition through individual, group and team-based activities. Pupils learn to work towards shared goals, apply tactics and strategies, respect rules, manage emotions and strive to improve personal performance. Competitive sport is central to this area and can be developed through a broad range of sports and activities. These could include, but are not limited to, athletics, swimming, basketball, football, hockey, netball, rugby, badminton, tennis, volleyball, cricket, flag football, rounders and softball. Learning should take place through a broad and inclusive range of sports and physical activities, including recognised paralympic, disability and adapted sports in their own right. Examples may include wheelchair basketball, boccia, goalball, blind football, powerchair football, table cricket, wheelchair rugby, wheelchair tennis, para badminton and sitting volleyball, alongside many other sports and activities."@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "1"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 1"@en .
+
+nat:subjectpracticestatement-4e748ea7
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "This activity area develops creativity, communication and expression through movement. It includes dance, gymnastics and other creative activities such as synchronised swimming, parkour and games making. Pupils create, refine and perform movement sequences, working independently and with others. Dance is a core component across key stages 1, 2 and 3, enabling pupils to communicate ideas, emotions and stories through choreography, performance and appreciation. Gymnastics develops fundamental movement actions, including travelling, jumping, balancing, rolling, climbing and swinging, across a range of gymnastic forms including trampolining."@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "1"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 1"@en .
+
+nat:subjectpracticestatement-d6173bc1
+  a natcurric:SubjectPracticeStatement ;
+  dcterms:description "This activity area focuses on promoting lifelong participation in physical activity and supporting physical, cognitive, social and emotional wellbeing. Pupils develop the knowledge, skills and confidence to improve personal fitness, manage their health and make positive lifestyle choices. The emphasis is on experiencing activities that develop and maintain personal fitness and wellbeing, and which can be sustained into adulthood regardless of whether an individual continues to participate in competitive sport. Activities include brisk walking, propelling, jogging, skipping, recreational swimming, aerobics, aqua-aerobics, spinning, boxercise, Pilates, yoga, martial arts, dance-fitness and circuits. Through these experiences, all pupils learn to value and maintain healthy, active lifestyles."@en ;
+  natcurric:hasStatutoryStatus natcurric:DraftStatutoryContent ;
+  natcurric:subjectPracticeStatementPosition "1"^^xsd:positiveInteger ;
+  rdfs:label "Statement - 1"@en .

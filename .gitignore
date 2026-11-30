@@ -1,0 +1,20 @@
+# Database connection details
+.env
+.env.*
+.pgpass
+
+# Python environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# What the release build and the scripts write locally
+/distributions/
+/schema-*.sql
+*.sqlite
+
+# Operating system files
+.DS_Store
+Thumbs.db

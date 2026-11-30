@@ -1,0 +1,36 @@
+name: Install Apache Jena
+description: >-
+  Sets up Java 21 and installs Apache Jena, for its riot command, on a Linux runner. Jena comes
+  from Maven Central, which keeps every version and is made for automated downloads, and is
+  checked against the SHA-512 committed here, not one fetched beside it. The download is tried up
+  to six times, as Maven Central sometimes fails a request for a moment. Nothing is cached, as the
+  action runs in the workflow that builds and attests each release.
+
+runs:
+  using: composite
+  steps:
+    - name: Set up Java 21
+      uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880  # v6.3.0
+      with:
+        distribution: 'temurin'
+        java-version: '21'
+
+    - name: Download and verify Apache Jena
+      shell: bash
+      # The step adds a fixed folder under the runner's temporary directory to PATH; no input
+      # reaches it.
+      env:
+        JENA_VERSION: "6.1.0"
+        # Apache's SHA-512 of apache-jena-$JENA_VERSION.tar.gz; change it with the version
+        JENA_SHA512: "6aa4bb8eeb41c0d05c30f3c91a7eb065bd867af00a6a95fd10f7873b90271c62734b28aebd7ae648d5be6b1e185c9037df90633c471a68b791b19026fd03ea3a"
+      run: |  # zizmor: ignore[github-env]
+        set -euo pipefail
+        cd "$RUNNER_TEMP"
+        curl -fsSL --proto '=https' --retry 5 --retry-all-errors --retry-delay 5 \
+          -o "apache-jena-${JENA_VERSION}.tar.gz" \
+          "https://repo1.maven.org/maven2/org/apache/jena/apache-jena/${JENA_VERSION}/apache-jena-${JENA_VERSION}.tar.gz"
+        echo "${JENA_SHA512}  apache-jena-${JENA_VERSION}.tar.gz" | sha512sum -c -
+        tar xzf "apache-jena-${JENA_VERSION}.tar.gz"
+        rm "apache-jena-${JENA_VERSION}.tar.gz"
+        "$RUNNER_TEMP/apache-jena-${JENA_VERSION}/bin/riot" --version
+        echo "$RUNNER_TEMP/apache-jena-${JENA_VERSION}/bin" >> "$GITHUB_PATH"
